@@ -65,3 +65,20 @@
 /* the logo (steam locomotive roundel + wordmark): large enough for the roundel's detail */
 body .tc-header .tc-brand img { height: 60px; width: auto; }
 @media (max-width: 700px) { body .tc-header .tc-brand img { height: 46px; } }
+
+/* 4. grade crossings */
+.ot-xing { max-width: 1100px; }
+.otx-find { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; padding: 14px; background: #fff; border: 1px solid #DDD8CC; border-radius: 6px; }
+.otx-find label { display: grid; gap: 3px; font-size: .8rem; font-weight: 700; color: #1C2B3A; }
+.otx-find select, .otx-find input[type=text] { font: inherit; font-weight: 400; padding: 8px 9px; border: 1px solid #C9C3B5; border-radius: 4px; min-width: 190px; }
+.otx-find .otx-pub { display: flex; align-items: center; gap: 6px; padding-bottom: 9px; }
+.otx-count { color: #6B6F75; margin: 12px 0; }
+.otx-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+.otx-item { background: #fff; border: 1px solid #DDD8CC; border-radius: 6px; padding: 12px 14px; font-size: .9rem; }
+.otx-item h3 { margin: 2px 0; font-size: 1.05rem; }
+.otx-id { margin: 0; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #8A6D2B; }
+.otx-where { margin: 0 0 6px; color: #5A5E63; }
+.otx-item dl { display: grid; gap: 3px; margin: 6px 0; }
+.otx-item dl div { display: grid; grid-template-columns: 130px 1fr; gap: 6px; }
+.otx-item dt { color: #6B6F75; } .otx-item dd { margin: 0; font-weight: 600; }
+.otx-links { margin: 6px 0 0; font-size: .85rem; }

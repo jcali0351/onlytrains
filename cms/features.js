@@ -6,7 +6,8 @@
    2. .ot-sun      Sun and light planner: sun direction and height for a place and time (NOAA's solar equations), sunrise,
                    sunset, golden hour, and whether a train on the track in front of you is lit from your side.
                    Spotting location pages with a latitude and longitude get it filled in.
-   3. .ot-yard     Switchyard: a dispatch puzzle. Route each arriving cut of cars into the siding of its colour.
+   3. .ot-yard     Switchyard: a dispatch puzzle.
+   4. .ot-xing     Grade crossings: the FRA crossing inventory (data.transportation.gov, read live), by city or near you. Route each arriving cut of cars into the siding of its colour.
    Everything runs in the visitor's browser; nothing is sent anywhere. */
 (function () {
   "use strict";
@@ -256,5 +257,82 @@
       var n = parseInt(e.key, 10); if (n >= 1 && n <= 5) { setRoute(n - 1); e.preventDefault(); }
     });
     setRoute(0); draw();
+  })();
+
+  // ---------------------------------------------------------------- 4. grade crossings (.ot-xing): the FRA crossing inventory, live
+  (function () {
+    var box = $(".ot-xing"); if (!box) return;
+    var API = "https://data.transportation.gov/resource/m2f8-22s6.json";
+    var STATES = ["ALABAMA", "ALASKA", "ARIZONA", "ARKANSAS", "CALIFORNIA", "COLORADO", "CONNECTICUT", "DELAWARE", "DISTRICT OF COLUMBIA", "FLORIDA", "GEORGIA", "HAWAII", "IDAHO",
+      "ILLINOIS", "INDIANA", "IOWA", "KANSAS", "KENTUCKY", "LOUISIANA", "MAINE", "MARYLAND", "MASSACHUSETTS", "MICHIGAN", "MINNESOTA", "MISSISSIPPI", "MISSOURI", "MONTANA",
+      "NEBRASKA", "NEVADA", "NEW HAMPSHIRE", "NEW JERSEY", "NEW MEXICO", "NEW YORK", "NORTH CAROLINA", "NORTH DAKOTA", "OHIO", "OKLAHOMA", "OREGON", "PENNSYLVANIA", "RHODE ISLAND",
+      "SOUTH CAROLINA", "SOUTH DAKOTA", "TENNESSEE", "TEXAS", "UTAH", "VERMONT", "VIRGINIA", "WASHINGTON", "WEST VIRGINIA", "WISCONSIN", "WYOMING"];
+    var title = function (s) { return String(s || "").toLowerCase().replace(/\b\w/g, function (c) { return c.toUpperCase(); }); };
+    box.innerHTML = '<form class="otx-find"><label><span>State</span><select class="otx-state"><option value="">Choose a state</option>' +
+      STATES.map(function (s) { return "<option value=\"" + s + "\">" + esc(title(s)) + "</option>"; }).join("") + "</select></label>" +
+      '<label class="otx-city"><span>City or town</span><input type="text" placeholder="e.g. Madison" autocomplete="off"></label>' +
+      '<label class="otx-pub"><input type="checkbox" checked> Public road crossings only</label>' +
+      '<button class="btn" type="submit">Find crossings</button>' + (navigator.geolocation ? '<button class="btn otx-near" type="button">Near me</button>' : "") + "</form>" +
+      '<p class="otx-count" aria-live="polite"></p><div class="otx-list"></div>';
+    var count = $(".otx-count", box), list = $(".otx-list", box);
+    function q(where, limit) {
+      var pub = $(".otx-pub input", box).checked ? " AND crossingtype='Public'" : "";
+      var u = API + "?$limit=" + (limit || 300) + "&$order=railroadname,crossingid&$where=" + encodeURIComponent("crossingclosed='No' AND crossingposition='At Grade' AND latitude IS NOT NULL" + pub + " AND " + where);
+      count.textContent = "Asking the Federal Railroad Administration…"; list.innerHTML = "";
+      return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+    }
+    function n(v) { return +v || 0; }
+    function devices(c) {
+      var d = [];
+      if (n(c.countroadwaygatearms)) d.push(n(c.countroadwaygatearms) + " gate arm" + (n(c.countroadwaygatearms) > 1 ? "s" : ""));
+      if (n(c.countflashinglightpair)) d.push(n(c.countflashinglightpair) + " flashing-light pair" + (n(c.countflashinglightpair) > 1 ? "s" : ""));
+      if (n(c.countcantileveroverlane) + n(c.countcantilevernolane)) d.push("cantilevered lights");
+      if (n(c.numberofbells)) d.push("bell");
+      if (c.highwaytrafficsignal === "Yes") d.push("traffic signal");
+      if (!d.length && n(c.numbercrossbuckassemblies)) d.push("crossbucks (signs only)");
+      if (!d.length && n(c.numberstopsigns)) d.push("stop signs");
+      return d.join(", ") || "none recorded";
+    }
+    function phone(p) { p = String(p || "").replace(/\D/g, ""); return p.length === 10 ? p.slice(0, 3) + "-" + p.slice(3, 6) + "-" + p.slice(6) : p; }
+    function draw(rows, where) {
+      count.textContent = rows.length ? rows.length + (rows.length === 300 ? "+" : "") + " open grade crossings " + where + (rows.length === 300 ? " (the first 300; narrow the search for more)" : "") + "." : "No open grade crossings found " + where + ".";
+      list.innerHTML = rows.map(function (c) {
+        var trains = n(c.totaldaylightthrutrains) + n(c.totalnighttimethrutrains), sw = n(c.totalswitchingtrains), pax = n(c.numberpassengertrainperday);
+        var road = c.street || c.highwayname || "Unnamed road";
+        return '<article class="otx-item"><p class="otx-id">Crossing ' + esc(c.crossingid) + " · " + esc(c.crossingtype || "") + "</p><h3>" + esc(title(road)) + "</h3>" +
+          '<p class="otx-where">' + esc(title(c.cityname)) + ", " + esc(title(c.countyname)) + " County · " + esc(c.railroadname || "") + "</p>" +
+          "<dl><div><dt>Trains a day</dt><dd>" + (trains || sw ? trains + " through" + (sw ? ", " + sw + " switching" : "") + (pax ? " (" + pax + " passenger)" : "") : "none reported") + "</dd></div>" +
+          "<div><dt>Top timetable speed</dt><dd>" + (n(c.maximumtimetablespeed) ? n(c.maximumtimetablespeed) + " mph" : "not reported") + "</dd></div>" +
+          "<div><dt>Warning devices</dt><dd>" + esc(devices(c)) + "</dd></div>" +
+          (c.whistleban === "Yes" ? "<div><dt>Quiet zone</dt><dd>Yes (no routine horn)</dd></div>" : "") +
+          (c.emergencytelephonenumber ? "<div><dt>Emergency number</dt><dd><a href=\"tel:" + esc(String(c.emergencytelephonenumber).replace(/\D/g, "")) + "\">" + esc(phone(c.emergencytelephonenumber)) + "</a> (the blue sign at the crossing)</dd></div>" : "") + "</dl>" +
+          '<p class="otx-links"><a href="https://www.openstreetmap.org/?mlat=' + esc(c.latitude) + "&mlon=" + esc(c.longitude) + "#map=17/" + esc(c.latitude) + "/" + esc(c.longitude) + '" target="_blank" rel="noopener">Map</a>' +
+          (c.url && c.url.url ? ' · <a href="' + esc(c.url.url) + '" target="_blank" rel="noopener">FRA record</a>' : "") +
+          (c.revisiondate ? ' · <small>record updated ' + esc(c.revisiondate.slice(0, 10)) + "</small>" : "") + "</p></article>";
+      }).join("");
+    }
+    function fail() { count.textContent = "The FRA data service didn’t answer. Please try again in a moment."; }
+    $(".otx-find", box).addEventListener("submit", function (e) {
+      e.preventDefault();
+      var st = $(".otx-state", box).value, city = $(".otx-city input", box).value.trim().toUpperCase().replace(/'/g, "''");
+      if (!st) { count.textContent = "Choose a state first."; return; }
+      q("statename='" + st + "'" + (city ? " AND upper(cityname) like '" + city + "%'" : "")).then(function (r) { draw(r, "in " + (city ? title(city) + ", " : "") + title(st)); }).catch(fail);
+    });
+    var near = $(".otx-near", box);
+    if (near) near.addEventListener("click", function () {
+      count.textContent = "Finding you…";
+      navigator.geolocation.getCurrentPosition(function (p) {
+        var la = p.coords.latitude, lo = p.coords.longitude, d = 0.06;
+        // the inventory keeps coordinates as text, so match the 0.1-degree prefixes around you and measure distance here
+        var bins = function (v) { var out = []; [v - d, v, v + d].forEach(function (x) { var t = (Math.trunc(x * 10) / 10).toFixed(1); if (out.indexOf(t) < 0) out.push(t); }); return out; };
+        var like = function (col, v) { return "(" + bins(v).map(function (b) { return col + " like '" + b + "%'"; }).join(" OR ") + ")"; };
+        q(like("latitude", la) + " AND " + like("longitude", lo), 1000)
+          .then(function (r) {
+            r = r.filter(function (c) { return Math.abs(+c.latitude - la) <= d && Math.abs(+c.longitude - lo) <= d; });
+            r.sort(function (a, b) { return Math.hypot(+a.latitude - la, +a.longitude - lo) - Math.hypot(+b.latitude - la, +b.longitude - lo); });
+            draw(r.slice(0, 300), "within about 4 miles of you");
+          }).catch(fail);
+      }, function () { count.textContent = "Your location isn’t available. Choose a state instead."; });
+    });
   })();
 })();

@@ -48,6 +48,11 @@
   await merge("style.css", await raw("cms/features.css"), "/* OT-FEATURES START */", "/* OT-FEATURES END */");
   say("template: features added");
 
+  // 1b. the site's security policy lets the pages read the FRA's data service
+  { const sec = await api("GET", "/api/sites/" + sid + "/security"); const st = sec.settings || sec;
+    const hosts = [...new Set((st.extra_hosts || []).concat(["data.transportation.gov"]))];
+    await api("PUT", "/api/sites/" + sid + "/security", { extra_hosts: hosts, report_only: !!st.report_only }); say("security: " + hosts.join(", ")); }
+
   // 2. content types: new fields, added after the ones already there
   const ct = JSON.parse((await doc("/sites/" + sid + "/content")).querySelector("#ct-data").textContent).types;
   const typeBy = (name) => ct.find((t) => t.name === name);
@@ -185,6 +190,11 @@
       "Throw the right switch before the head car reaches it. The timetable tightens as you go, and express cuts run faster. Three wrong sidings and the shift is over.</p>" }),
     nb("html", { html: '<div class="ot-yard"><p>The game needs JavaScript.</p></div>' }),
   ], { seo_description: "A switching puzzle: route each cut of cars to its siding before the timetable catches you." });
+  await page("crossings", "Crossings", [
+    nb("text", { heading: "Grade crossings", body: "<p>Every open public and private crossing where a road meets the track at grade, from the Federal Railroad Administration's crossing inventory: the railroad, how many trains a day, the top timetable speed, the warning devices, and the railroad's emergency number. Find crossings in a town, or near you.</p>" }),
+    nb("html", { html: '<div class="ot-xing"><p>The crossing search needs JavaScript. The data: <a href="https://data.transportation.gov/d/m2f8-22s6">FRA Crossing Inventory</a>.</p></div>' }),
+    nb("text", { heading: "Stuck or see a problem?", body: "<p>If a vehicle is stuck on the tracks, get everyone out and away first, then call the number on the blue Emergency Notification System sign at the crossing (it names the crossing number too) and 911. If gates or lights are broken, call the same number.</p><p><small>Source: <a href=\"https://data.transportation.gov/d/m2f8-22s6\">FRA Crossing Inventory Data (Form 71), current</a>, U.S. Department of Transportation, public domain, read live. Train counts and speeds are what the railroads and states last reported; they change, and a train can come at any time from either direction.</small></p>" }),
+  ], { seo_description: "Every U.S. grade crossing: railroad, trains a day, speed, warning devices and the emergency number, from the FRA crossing inventory." });
   say("pages ready");
 
   // 7. the home page's compact live map starts in the night view; the footer links the new pages
@@ -196,7 +206,7 @@
   }
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   const cols = (ch.footer && ch.footer.columns) || [];
-  const tools = [{ label: "Train radio", link: "train-radio" }, { label: "Light planner", link: "light-planner" }, { label: "Switchyard game", link: "switchyard" }];
+  const tools = [{ label: "Grade crossings", link: "crossings" }, { label: "Train radio", link: "train-radio" }, { label: "Light planner", link: "light-planner" }, { label: "Switchyard game", link: "switchyard" }];
   let col = cols.find((c) => c.heading === "Tools");
   if (!col) { col = { heading: "Tools", links: [] }; cols.splice(Math.min(1, cols.length), 0, col); }
   for (const t of tools) if (!col.links.some((l) => l.link === t.link)) col.links.push(t);
