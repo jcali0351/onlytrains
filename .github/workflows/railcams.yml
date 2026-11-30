@@ -18,5 +18,5 @@ jobs:
       - name: Commit if changed
         run: |
           git config user.name "only-trains-bot"; git config user.email "actions@users.noreply.github.com"
-          git add data/railcams.json
+          git add data/railcams.json data/railcams-geo.json
           git diff --cached --quiet || (git commit -m "Railcams: today's live cameras" && git pull --rebase && git push)

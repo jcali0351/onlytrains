@@ -1,0 +1,425 @@
+{
+"AU|South Yarra": [
+-37.8378,
+144.9919
+],
+"AU|Sunshine": [
+-37.7893,
+144.8343
+],
+"CA|Ingersoll, Ontario": [
+43.0377,
+-80.8821
+],
+"CA|Revelstoke, British Columbia": [
+50.998,
+-118.1957
+],
+"CZ|Oustecké nádraží": null,
+"CZ|Prague Main": [
+50.083,
+14.4361
+],
+"CZ|Čerčany": [
+49.8529,
+14.703
+],
+"DE|Hannover": [
+52.3745,
+9.7386
+],
+"DE|Mittelrheintal": [
+50.1599,
+7.7272
+],
+"DE|REs, Freight Trains": null,
+"ES|Girona Centre": [
+41.7874,
+3.0289
+],
+"FI|Railcam Tampere, Finland": null,
+"FI|Tampere": [
+61.4978,
+23.7616
+],
+"GB|ELR-Bury-Bolton Street-C7 North": null,
+"GB|Kidderminster": [
+52.3881,
+-2.2479
+],
+"GB|Swanage": [
+50.6087,
+-1.9572
+],
+"GB|West Somerset Railway, Somerset": [
+51.2071,
+-3.4697
+],
+"IT|Savona": [
+44.2334,
+8.2526
+],
+"JP|Kanazawa Station Live Webcam Ishikawa, Japan": null,
+"JP|Live Camera Sapporo Station, Hokkaido": null,
+"JP|Nagoya Station, Japan": [
+35.1706,
+136.881
+],
+"JP|Osaka": [
+34.6938,
+135.5015
+],
+"JP|Saitama City, Japan": [
+35.8428,
+139.8544
+],
+"JP|Tokyo Shinjuku JR": [
+35.6945,
+139.755
+],
+"JP|Tokyo Shinjuku JR Cam東京 新宿 鉄道 ライブカメラ OmoideYokocho 2024": null,
+"JP|Train LIVE CAM from Tajimi Station, Japan": null,
+"JP|の箱の笠寺駅": null,
+"JP|北向き LIVECAM OSAKA 東海道本線 JR京都線 ・おおさか東線 梅田貨物線 ライブカメラ 4KUHD": null,
+"JP|名古屋駅": [
+35.1726,
+136.8821
+],
+"JP|多治見駅": [
+35.3361,
+137.1219
+],
+"JP|大阪環状線・梅田貨物線ライブカメラ Osaka": null,
+"JP|大阪環状線・梅田貨物線ライブカメラ Osaka, JAPAN": null,
+"JP|小田原駅": [
+35.2558,
+139.1567
+],
+"JP|広島駅": [
+34.3978,
+132.4756
+],
+"JP|新宿": [
+35.6906,
+139.6991
+],
+"JP|新橋駅": [
+35.666,
+139.7601
+],
+"JP|春日居町": [
+35.6735,
+138.6591
+],
+"JP|本八幡駅": [
+35.7207,
+139.9277
+],
+"JP|札幌駅": [
+43.0687,
+141.3508
+],
+"JP|東京新幹線車両センター周辺の鉄道風景 ライブカメラ": null,
+"JP|東京駅": [
+35.6812,
+139.7679
+],
+"JP|東北新幹線 郡山 REC ライブカメラ 鉄道 320km/h Shinkansen TOHOKU Japan": null,
+"JP|河口湖駅": [
+35.4986,
+138.7683
+],
+"JP|浜松町駅": [
+35.6551,
+139.7571
+],
+"JP|福井県": [
+35.9264,
+136.6068
+],
+"JP|福島駅": [
+34.695,
+135.4874
+],
+"JP|郡山": [
+37.3985,
+140.3888
+],
+"JP|金沢駅": [
+36.5785,
+136.6495
+],
+"JP|鉄の箱の笠寺駅ライブカメラ‼ 貨物列車と新幹線いろいろいっぱい‼ メンバーシップ様以外のスクショを厳重にお断りします‼": null,
+"JP|鉄道立体交差ライブカメラ 東京": null,
+"JP|長野駅": [
+36.6437,
+138.1883
+],
+"JP|静岡駅": [
+34.9718,
+138.3892
+],
+"NL|Amersfoort": [
+52.1638,
+5.4089
+],
+"NL|LIVE RailCam Twello, Netherlands": null,
+"NL|Station Amsterdam Centraal": [
+52.3789,
+4.9006
+],
+"NL|Twello": [
+52.2383,
+6.1007
+],
+"NL|Zandvoort": [
+52.372,
+4.5302
+],
+"NL|Zuidwestboog Meteren": [
+51.8513,
+5.2574
+],
+"US|Anchorage, Alaska": [
+61.2163,
+-149.8949
+],
+"US|Ashland, Virginia": [
+37.7594,
+-77.4807
+],
+"US|BNSF Railway Yard in Belen, New Mexico": null,
+"US|Barrett, MN": [
+45.9105,
+-95.8903
+],
+"US|Barstow, CA": [
+34.8986,
+-117.0244
+],
+"US|Belen": [
+34.6627,
+-106.7762
+],
+"US|Big 10 Curve at Arvada": null,
+"US|Big 10 Curve at Arvada, Colorado, USA": null,
+"US|Blue Island, Illinois": [
+41.6573,
+-87.6799
+],
+"US|Cajon Pass California": [
+34.3253,
+-117.4287
+],
+"US|Cajon Pass California, Summit": null,
+"US|Calmar, IA": [
+43.1828,
+-91.8648
+],
+"US|Chesterton, Indiana": [
+41.6107,
+-87.0523
+],
+"US|Cheyenne, Wyoming": [
+41.14,
+-104.8202
+],
+"US|City of Fruitland, Iowa Live": null,
+"US|City of Guttenberg, IA": [
+37.7111,
+-122.4436
+],
+"US|Clinton, IA": [
+41.9055,
+-90.56
+],
+"US|Cresson, Pennsylvania": [
+40.4598,
+-78.5917
+],
+"US|Curve at Arvada, Colorado": null,
+"US|Dragoon, AZ": [
+32.0281,
+-110.0387
+],
+"US|Dubuque, IA": [
+42.5006,
+-90.6648
+],
+"US|Dundas": [
+44.4294,
+-93.2021
+],
+"US|Dundas, Minnesota Live": null,
+"US|Edison": [
+40.5005,
+-74.3984
+],
+"US|Elkhart, Indiana": [
+41.6013,
+-85.8591
+],
+"US|Essex, Montana": [
+48.2753,
+-113.6102
+],
+"US|Flagstaff, Arizona": [
+35.1988,
+-111.6518
+],
+"US|Folkston, Georgia": [
+30.8306,
+-82.0098
+],
+"US|Fond du Lac, WI": [
+43.7533,
+-88.4494
+],
+"US|Fort Madison, Iowa": [
+40.6311,
+-91.3084
+],
+"US|Fruitland, IA": [
+41.3559,
+-91.1294
+],
+"US|Galesburg, Illinois": [
+40.9476,
+-90.3712
+],
+"US|Granby, CO": [
+40.0861,
+-105.9395
+],
+"US|Greeley, Colorado": [
+40.4233,
+-104.7091
+],
+"US|Indio, CA": [
+33.7193,
+-116.2188
+],
+"US|Jesup, Georgia": [
+31.6074,
+-81.8854
+],
+"US|Kearney, Nebraska": [
+40.4906,
+-98.9472
+],
+"US|La Plata, Missouri": [
+40.0234,
+-92.4916
+],
+"US|Muncie, Indiana": [
+40.1937,
+-85.3865
+],
+"US|Muscatine, IA": [
+41.4776,
+-91.121
+],
+"US|Neenah, WI": [
+44.1858,
+-88.4626
+],
+"US|Newport, MN": [
+44.8735,
+-93.0004
+],
+"US|North Platte, NE": [
+41.1368,
+-100.7613
+],
+"US|Olympia-Lacey, Washington": [
+46.9914,
+-122.7939
+],
+"US|Ottumwa, IA": [
+41.0196,
+-92.4117
+],
+"US|Plant City, Florida": [
+28.0163,
+-82.1235
+],
+"US|Princeton, Indiana": [
+38.3554,
+-87.5678
+],
+"US|Quanah, Texas": [
+34.2937,
+-99.7424
+],
+"US|Richville, MN": [
+46.5066,
+-95.6256
+],
+"US|Rochelle, Illinois": [
+41.9239,
+-89.0687
+],
+"US|Rockwood, Tennessee": [
+35.8656,
+-84.6849
+],
+"US|Saint Louis, Missouri": [
+38.6254,
+-90.19
+],
+"US|Saint Marys, West Virginia": [
+39.3917,
+-81.2051
+],
+"US|Salt Lake City, Utah": [
+40.7596,
+-111.8868
+],
+"US|San Juan Capistrano": [
+33.5017,
+-117.6626
+],
+"US|Seattle, Washington": [
+47.6038,
+-122.3301
+],
+"US|Skykomish, Washington": [
+47.7093,
+-121.3606
+],
+"US|Spokane, Washington": [
+47.6572,
+-117.4235
+],
+"US|Trains in the Street at La Grange, Kentucky": null,
+"US|Truckee, California": [
+39.3279,
+-120.1836
+],
+"US|Tucson, Arizona": [
+32.2229,
+-110.9748
+],
+"US|Waupaca, WI": [
+44.4928,
+-88.965
+],
+"US|Wauwatosa, WI": [
+43.0494,
+-88.0079
+],
+"US|Waycross, Georgia": [
+31.2136,
+-82.354
+],
+"US|Wichita, Kansas": [
+37.6922,
+-97.3375
+],
+"US|Wisconsin Dells, WI": [
+43.6256,
+-89.7716
+],
+"US|the Street at La Grange": null,
+"US|the Street at La Grange, Kentucky, USA": null
+}

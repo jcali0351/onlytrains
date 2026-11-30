@@ -571,6 +571,8 @@
         var cd = e.target.closest(".otc-card"); if (cd) play(cd.getAttribute("data-v"));
       });
       draw();
+      var hv = (/[#&]v=([\w-]{6,20})/.exec(location.hash) || [])[1];      // railcams.html#v=<video>, from a pin on the live map
+      if (hv) play(hv);
     }).catch(function () { box.innerHTML = '<p class="otc-count">The camera list didn’t load. Please refresh the page.</p>'; });
   })();
 
@@ -726,6 +728,50 @@
     if (h) h.parentNode.insertBefore(fig, h.nextSibling); else e.insertBefore(fig, e.firstChild);
     var row = a.closest("div"); if (row && row.querySelector("dt")) row.hidden = true;
     if (credit && credit.parentNode) credit.parentNode.hidden = true;
+  })();
+
+  // ---------------------------------------------------------------- 15. structured data for search engines (schema.org JSON-LD)
+  // Record pages say what they are: railways as organisations, stations as places with coordinates, heritage railways and
+  // museums as tourist attractions, trains as things; every page gets a breadcrumb trail. Facts are read from the page.
+  (function () {
+    if (window.self !== window.top) return;
+    var file = location.pathname.split("/").pop() || "index.html", site = location.origin + "/";
+    var data = [];
+    var crumbs = [{ "@type": "ListItem", position: 1, name: "Only Trains", item: site }];
+    var e = $(".tw-entry");
+    var h = e ? $("h1", e) : ($(".otb-title") || $("main h1, main h2"));
+    var name = h ? h.textContent.trim() : document.title.split(/\s+[|·—]\s+/)[0];
+    var KINDS = [["railroads-", "Organization", "Railroads", "railroads.html"], ["world-railway-", "Organization", "World railways", "world-trains.html#set=railways"],
+      ["stations-", "TrainStation", "Stations", "stations.html"], ["world-station-", "TrainStation", "World stations", "world-trains.html#set=stations"],
+      ["heritage-railways-", "TouristAttraction", "Heritage railways", "heritage-railways.html"], ["museums-", "Museum", "Museums", "museums.html"],
+      ["spotting-", "Place", "Spotting locations", "spotting.html"], ["locomotives-", "Thing", "Locomotives", "locomotives.html"],
+      ["world-train-", "Thing", "World trains", "world-trains.html"], ["railways-of-", "", "Trains by country", "world-countries.html"], ["trains-in-", "", "Browse by state", "by-state.html"]];
+    var k = KINDS.filter(function (x) { return file.indexOf(x[0]) === 0; })[0];
+    if (k) crumbs.push({ "@type": "ListItem", position: 2, name: k[2], item: site + k[3] });
+    if (file !== "index.html") crumbs.push({ "@type": "ListItem", position: crumbs.length + 1, name: name, item: location.href.split("#")[0] });
+    if (crumbs.length > 1) data.push({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs });
+    if (e && k && k[1]) {
+      var facts = {}; [].forEach.call(e.querySelectorAll("dt"), function (dt) { var dd = dt.nextElementSibling; if (dd) facts[dt.textContent.trim().replace(/:$/, "")] = dd.textContent.trim(); });
+      [].forEach.call(e.querySelectorAll("li strong"), function (s) { var t = s.parentNode.textContent.replace(s.textContent, "").trim(); facts[s.textContent.trim().replace(/:$/, "")] = facts[s.textContent.trim().replace(/:$/, "")] || t; });
+      var desc = ($("meta[name=description]") || {}).content || "";
+      var img = ($(".ot-world-photo img", e) || $(".tw-entry img", document) || {}).src || "";
+      var wd = e.querySelector("a[href*='wikidata.org/wiki/Q']"), wp = e.querySelector("a[href*='wikipedia.org/wiki/']");
+      var o = { "@context": "https://schema.org", "@type": k[1], name: name, url: location.href.split("#")[0] };
+      if (desc) o.description = desc; if (img) o.image = img;
+      var same = [wd && wd.href, wp && wp.href].filter(Boolean); if (same.length) o.sameAs = same;
+      var lat = parseFloat(facts.Latitude), lon = parseFloat(facts.Longitude);
+      var osm = e.querySelector("a[href*='openstreetmap.org/?mlat=']");
+      if (osm && isNaN(lat)) { var m = /mlat=([-\d.]+)&mlon=([-\d.]+)/.exec(osm.getAttribute("href").replace(/&amp;/g, "&")); if (m) { lat = +m[1]; lon = +m[2]; } }
+      if (!isNaN(lat) && !isNaN(lon) && k[1] !== "Organization" && k[1] !== "Thing") o.geo = { "@type": "GeoCoordinates", latitude: lat, longitude: lon };
+      if (k[1] === "Organization") {
+        var f = facts.Founded || facts.Year; if (f && /^\d{4}$/.test(f)) o.foundingDate = f;
+        if (facts.Ended && /^\d{4}$/.test(facts.Ended)) o.dissolutionDate = facts.Ended;
+        if (facts.Headquarters) o.location = facts.Headquarters;
+      }
+      if (facts.Country || facts.State) { o.address = { "@type": "PostalAddress" }; if (facts.Country) o.address.addressCountry = facts.Country; if (facts.State) o.address.addressRegion = facts.State; }
+      data.push(o);
+    }
+    data.forEach(function (d) { var s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(d); document.head.appendChild(s); });
   })();
 
   // ---------------------------------------------------------------- 7. record pages: no repeated facts

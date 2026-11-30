@@ -85,7 +85,8 @@
   const withNordic = (r) => [...new Set(String(r || "amtrak,brightline,via,mbta,lirr,mnr,septa").split(",").map((x) => x.trim()).filter(Boolean).concat(["finland", "norway"]))].join(",");
   if (pages["live-map"]) {
     const bd = JSON.parse((await doc("/sites/" + sid + "/builder/" + pages["live-map"])).querySelector("#builder-data").textContent);
-    for (const b of bd.blocks) if (b.type === "train_map") b.data = Object.assign({}, b.data, { line_color: OTW.line, railroads: withNordic(b.data.railroads) });
+    for (const b of bd.blocks) if (b.type === "train_map") b.data = Object.assign({}, b.data, { line_color: OTW.line, railroads: withNordic(b.data.railroads), atlas: true,
+      places_url: b.data.places_url || "rail-places.json", cams_url: "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/railcams.json", cams_page: "railcams" });
     await api("PATCH", "/api/pages/" + pages["live-map"], { blocks: bd.blocks });
     say("live map: lines " + OTW.line);
   }
