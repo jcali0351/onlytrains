@@ -113,3 +113,8 @@ body .tw-cl-cards .tw-cl-item img[src*="-logo-"] { object-fit: contain; backgrou
 .otu-item dl { display: grid; gap: 3px; margin: 0; }
 .otu-item dl div { display: grid; grid-template-columns: 130px 1fr; gap: 6px; }
 .otu-item dt { color: #6B6F75; } .otu-item dd { margin: 0; font-weight: 600; }
+
+/* train maps run the full width of the window; heading and intro stay on the page's text edge */
+body .tw-train-map .tm-outer { width: 100%; max-width: none; margin: 0; padding: 0 !important; }
+body .tw-train-map .tm-live { border-radius: 0; border-left: 0; border-right: 0; }
+body .tw-train-map .tm-intro { width: min(1160px, 100% - 40px); margin-inline: auto; padding: 0 0 14px; }
