@@ -1,0 +1,10 @@
+
+/* ===================== ONLY TRAINS: ONE LEFT EDGE =====================
+   Every section starts at the same left edge as the logo (the 1160px .wrap). Text blocks keep a readable line length
+   (780px) but sit on that edge instead of in a narrower centred column; the live map's frame matches the wrap too. */
+.wrap.narrow { width: min(1160px, 100% - 40px); }
+.wrap.narrow > h2, .wrap.narrow > .prose, .wrap.narrow > p, .wrap.narrow > ul, .wrap.narrow > ol { max-width: 780px; margin-left: 0; margin-right: auto; }
+.text-block .wrap.narrow, .text-block .prose { text-align: left; }
+.tw-train-map .tm-outer { max-width: none; width: min(1160px, 100% - 40px); margin-inline: auto; padding: 0; }
+.tw-train-map .tm-intro { padding: 0; }
+.tw-train-map .tm-intro > * { max-width: 780px; }
