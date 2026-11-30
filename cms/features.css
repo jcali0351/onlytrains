@@ -118,3 +118,10 @@ body .tw-cl-cards .tw-cl-item img[src*="-logo-"] { object-fit: contain; backgrou
 body .tw-train-map .tm-outer { width: 100%; max-width: none; margin: 0; padding: 0 !important; }
 body .tw-train-map .tm-live { border-radius: 0; border-left: 0; border-right: 0; }
 body .tw-train-map .tm-intro { width: min(1160px, 100% - 40px); margin-inline: auto; padding: 0 0 14px; }
+
+/* per-state pages, family trees */
+.ot-state h3 { margin-top: 22px; } .ot-state ul { columns: 2 320px; padding-left: 1.1em; } .ot-state li { break-inside: avoid; margin: 2px 0; }
+.ot-states { list-style: none; padding: 0; columns: 3 260px; } .ot-states li { padding: 4px 0; break-inside: avoid; } .ot-states small, .ot-state small { color: #6B6F75; }
+.ot-family ul { border-left: 2px solid #E5DCC8; margin: 4px 0 4px 6px; padding-left: 16px; list-style: none; }
+.ot-family li { margin: 3px 0; } .ot-family small { color: #6B6F75; }
+.tw-cl-long ul ul { border-left: 2px solid #E5DCC8; margin-left: 4px; padding-left: 14px; list-style: none; }
