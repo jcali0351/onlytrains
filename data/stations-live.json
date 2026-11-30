@@ -1,0 +1,7141 @@
+[
+ {
+  "slug": "chicago-union-station",
+  "title": "Chicago Union Station",
+  "place": "Chicago",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak's busiest station outside the Northeast and the hub of its long-distance network, opened in 1925, with a Beaux-Arts Great Hall.",
+   "Type": "Union station",
+   "Town or place": "Chicago",
+   "State": "Illinois",
+   "Services": "Amtrak, Metra",
+   "Opened": "1925",
+   "Status": "In use",
+   "Era built": "1920s"
+  }
+ },
+ {
+  "slug": "washington-union-station",
+  "title": "Washington Union Station",
+  "place": "Washington",
+  "state": "District of Columbia",
+  "meta": {
+   "Summary": "Daniel Burnham's 1907 Beaux-Arts station near the Capitol, the southern end of the Northeast Corridor.",
+   "Type": "Union station",
+   "Town or place": "Washington",
+   "State": "District of Columbia",
+   "Services": "Amtrak, MARC, VRE",
+   "Opened": "1907",
+   "Status": "In use",
+   "Era built": "1900s"
+  }
+ },
+ {
+  "slug": "los-angeles-union-station",
+  "title": "Los Angeles Union Station",
+  "place": "Los Angeles",
+  "state": "California",
+  "meta": {
+   "Summary": "Opened in 1939, the last of the great American union stations, blending Mission Revival, Spanish Colonial and Art Deco.",
+   "Type": "Union station",
+   "Town or place": "Los Angeles",
+   "State": "California",
+   "Services": "Amtrak, Metrolink, Metro",
+   "Opened": "1939",
+   "Status": "In use",
+   "Era built": "1930s"
+  }
+ },
+ {
+  "slug": "purcell-oklahoma-pur",
+  "title": "Purcell (Oklahoma)",
+  "place": "",
+  "state": "Oklahoma",
+  "meta": {
+   "Summary": "Train station in Purcell, Oklahoma.",
+   "Type": "Passenger station",
+   "State": "Oklahoma",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-ontario-two",
+  "title": "Union Station (Ontario)",
+  "place": "Ontario",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Toronto, Ontario, Canada, Ontario.",
+   "Type": "Union station",
+   "Town or place": "Ontario",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "niagara-falls-railway-station-ontario-nfs",
+  "title": "Niagara Falls railway station (Ontario)",
+  "place": "Ontario",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Niagara Falls, Canada, Ontario.",
+   "Type": "Passenger station",
+   "Town or place": "Ontario",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gilman-illinois-glm",
+  "title": "Gilman (Illinois)",
+  "place": "",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-indianapolis-ind",
+  "title": "Union Station (Indianapolis)",
+  "place": "Indianapolis",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Historic train station in Indianapolis, Indiana, United States.",
+   "Type": "Union station",
+   "Town or place": "Indianapolis",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "miami-station-mia",
+  "title": "Miami station",
+  "place": "Miami",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Train station in Miami, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Miami",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "detroit-det",
+  "title": "Detroit",
+  "place": "Detroit",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak station in Detroit, Michigan, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Detroit",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rockville-rkv",
+  "title": "Rockville",
+  "place": "Rockville",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Rail station in Rockville, Maryland, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Rockville",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-denver-den",
+  "title": "Union Station (Denver)",
+  "place": "Denver",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Main railway station in Denver, Colorado, United States.",
+   "Type": "Union station",
+   "Town or place": "Denver",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "austin-aus",
+  "title": "Austin",
+  "place": "Austin",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Amtrak station, Austin, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Austin",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "schenectady-sdy",
+  "title": "Schenectady",
+  "place": "Schenectady",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Schenectady, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Schenectady",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "solana-beach-station-sol",
+  "title": "Solana Beach station",
+  "place": "Solana Beach",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Solana Beach, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Solana Beach",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "burbank-airport-south-station-bur",
+  "title": "Burbank Airport–South station",
+  "place": "Burbank",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Burbank, California.",
+   "Type": "Passenger station",
+   "Town or place": "Burbank",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "meriden-transit-center-mdn",
+  "title": "Meriden Transit Center",
+  "place": "Meriden",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Meriden, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Meriden",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "birmingham-bhm",
+  "title": "Birmingham",
+  "place": "Birmingham",
+  "state": "Alabama",
+  "meta": {
+   "Summary": "Amtrak station in Birmingham, Alabama, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Birmingham",
+   "State": "Alabama",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "saint-lambert-slq",
+  "title": "Saint-Lambert",
+  "place": "Saint-Lambert",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Saint-Lambert, Canada, Saint-Lambert.",
+   "Type": "Passenger station",
+   "Town or place": "Saint-Lambert",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fort-lauderdale-station-ftl",
+  "title": "Fort Lauderdale station",
+  "place": "Fort Lauderdale",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Train station in Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Fort Lauderdale",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "altoona-transportation-center-alt",
+  "title": "Altoona Transportation Center",
+  "place": "Altoona",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Intermodal station in Altoona, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Altoona",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "provo-pro",
+  "title": "Provo",
+  "place": "Provo",
+  "state": "Utah",
+  "meta": {
+   "Summary": "Amtrak station in Provo, Utah, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Provo",
+   "State": "Utah",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cleveland-lakefront-station-cle",
+  "title": "Cleveland Lakefront station",
+  "place": "Cleveland",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Railway station in Cleveland, Cleveland, Ohio.",
+   "Type": "Passenger station",
+   "Town or place": "Cleveland",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "berkeley-station-bky",
+  "title": "Berkeley station",
+  "place": "Berkeley",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Berkeley, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Berkeley",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "john-d-dingell-transit-center-dearborn-der",
+  "title": "John D. Dingell Transit Center (Dearborn)",
+  "place": "Dearborn",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Train station of the Amtrak system in Dearborn, Michigan, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Dearborn",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "omaha-oma",
+  "title": "Omaha",
+  "place": "Omaha",
+  "state": "Nebraska",
+  "meta": {
+   "Summary": "Amtrak station in Omaha, Nebraska.",
+   "Type": "Passenger station",
+   "Town or place": "Omaha",
+   "State": "Nebraska",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pacific-central-station-vancouver-vac",
+  "title": "Pacific Central Station (Vancouver)",
+  "place": "Vancouver",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Vancouver, Canada, Vancouver.",
+   "Type": "Passenger station",
+   "Town or place": "Vancouver",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "william-f-walsh-regional-transportation-center-syracuse-syr",
+  "title": "William F. Walsh Regional Transportation Center (Syracuse)",
+  "place": "Syracuse",
+  "state": "New York",
+  "meta": {
+   "Summary": "Rail and bus station in Syracuse, New York, US.",
+   "Type": "Passenger station",
+   "Town or place": "Syracuse",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lafayette-lft",
+  "title": "Lafayette",
+  "place": "Lafayette",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Train station in Lafayette, Louisiana.",
+   "Type": "Passenger station",
+   "Town or place": "Lafayette",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fullerton-transportation-center-ful",
+  "title": "Fullerton Transportation Center",
+  "place": "Fullerton",
+  "state": "California",
+  "meta": {
+   "Summary": "Rail and bus station in Fullerton, California, U.S.",
+   "Type": "Passenger station",
+   "Town or place": "Fullerton",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kalamazoo-transportation-center-kal",
+  "title": "Kalamazoo Transportation Center",
+  "place": "Kalamazoo",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Kalamazoo, the United States of America, Kalamazoo, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Kalamazoo",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "salem-station-slm",
+  "title": "Salem station",
+  "place": "Salem",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Train station in Salem, Oregon, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Salem",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "aldershot-go-station-ast",
+  "title": "Aldershot GO Station",
+  "place": "Aldershot",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Aldershot, Canada, Aldershot.",
+   "Type": "Passenger station",
+   "Town or place": "Aldershot",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "vernon-j-ehlers-station-grand-rapids-grr",
+  "title": "Vernon J. Ehlers Station (Grand Rapids)",
+  "place": "Grand Rapids",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak station in Grand Rapids, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Grand Rapids",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "manassas-station-mss",
+  "title": "Manassas station",
+  "place": "Manassas",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Rail station in Manassas, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Manassas",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rutland-station-rud",
+  "title": "Rutland station",
+  "place": "Rutland",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railroad station in Rutland, Vermont, US.",
+   "Type": "Passenger station",
+   "Town or place": "Rutland",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fargo-railway-station-far",
+  "title": "Fargo Railway Station",
+  "place": "Fargo",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Amtrak station in North Dakota, United States of America.",
+   "Type": "Passenger station",
+   "Town or place": "Fargo",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "brunswick-station-brk",
+  "title": "Brunswick station",
+  "place": "Brunswick",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Train station in Brunswick, Maine.",
+   "Type": "Passenger station",
+   "Town or place": "Brunswick",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "browning-south-browning-bro",
+  "title": "Browning (South Browning)",
+  "place": "South Browning",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Railway station in Montana, United States.",
+   "Type": "Passenger station",
+   "Town or place": "South Browning",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "poughkeepsie-station-pou",
+  "title": "Poughkeepsie station",
+  "place": "Poughkeepsie",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Poughkeepsie, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Poughkeepsie",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "portland-transportation-center-por",
+  "title": "Portland Transportation Center",
+  "place": "Portland",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Railway station in Portland, Maine, the United States of America.",
+   "Type": "Passenger station",
+   "Town or place": "Portland",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "joseph-scelsi-intermodal-transportation-center-pittsfield-pi",
+  "title": "Joseph Scelsi Intermodal Transportation Center (Pittsfield)",
+  "place": "Pittsfield",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Transit facility in Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Pittsfield",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "columbia-station-wenatchee-wen",
+  "title": "Columbia Station (Wenatchee)",
+  "place": "Wenatchee",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in Wenatchee, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Wenatchee",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hutchinson-station-hut",
+  "title": "Hutchinson station",
+  "place": "Hutchinson",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Railway station in Hutchinson, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Hutchinson",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cumberland-station-cum",
+  "title": "Cumberland station",
+  "place": "Cumberland",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Amtrak rail station in Cumberland, Maryland, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Cumberland",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "alpine-alp",
+  "title": "Alpine",
+  "place": "Alpine",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Amtrak station, Alpine, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Alpine",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "portage-pog",
+  "title": "Portage",
+  "place": "Portage",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Train station in Portage, Wisconsin.",
+   "Type": "Passenger station",
+   "Town or place": "Portage",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "metropark-station-woodbridge-township-met",
+  "title": "Metropark station (Woodbridge Township)",
+  "place": "Woodbridge Township",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "NJ Transit rail station in Iselin, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Woodbridge Township",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kirkwood-station-kwd",
+  "title": "Kirkwood station",
+  "place": "Kirkwood",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Amtrak station in Kirkwood, Missouri, US.",
+   "Type": "Passenger station",
+   "Town or place": "Kirkwood",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "la-grange-road-lag",
+  "title": "La Grange Road",
+  "place": "La Grange",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in La Grange, Illinois, USA.",
+   "Type": "Passenger station",
+   "Town or place": "La Grange",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "okeechobee-station-oke",
+  "title": "Okeechobee station",
+  "place": "Okeechobee",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Florida, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Okeechobee",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sandusky-station-sky",
+  "title": "Sandusky station",
+  "place": "Sandusky",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Railway station in Sandusky, Ohio, US.",
+   "Type": "Passenger station",
+   "Town or place": "Sandusky",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mattoon-mat",
+  "title": "Mattoon",
+  "place": "Mattoon",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "Town or place": "Mattoon",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-joaquin-street-station-stockton-skn",
+  "title": "San Joaquin Street station (Stockton)",
+  "place": "Stockton",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Stockton, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Stockton",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "norfolk-station-nfk",
+  "title": "Norfolk station",
+  "place": "Norfolk",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Norfolk, Virginia, US.",
+   "Type": "Passenger station",
+   "Town or place": "Norfolk",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "deming-dem",
+  "title": "Deming",
+  "place": "Deming",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Railway station in Deming, New Mexico, United States of America.",
+   "Type": "Passenger station",
+   "Town or place": "Deming",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "framingham-station-fra",
+  "title": "Framingham station",
+  "place": "Framingham",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "MBTA and Amtrak station in Framingham, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Framingham",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lodi-station-lod",
+  "title": "Lodi station",
+  "place": "Lodi",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Lodi, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Lodi",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "middletown-mid",
+  "title": "Middletown",
+  "place": "Middletown",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak rail station in Middletown, Pennsylvania, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Middletown",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "plattsburgh-station-plb",
+  "title": "Plattsburgh station",
+  "place": "Plattsburgh",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Plattsburgh, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Plattsburgh",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "anaheim-regional-transportation-intermodal-center-ana",
+  "title": "Anaheim Regional Transportation Intermodal Center",
+  "place": "Anaheim",
+  "state": "California",
+  "meta": {
+   "Summary": "Train and bus station in Anaheim, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Anaheim",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pascagoula-station-pag",
+  "title": "Pascagoula station",
+  "place": "Pascagoula",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Train station in Pascagoula, Mississippi, USA serving Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Pascagoula",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "laurel-station-lau",
+  "title": "Laurel station",
+  "place": "Laurel",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Amtrak station in downtown Laurel, Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Laurel",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "holland-hom",
+  "title": "Holland",
+  "place": "Holland",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Train station in Michigan, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Holland",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gastonia-gas",
+  "title": "Gastonia",
+  "place": "Gastonia",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Gastonia, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Gastonia",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "saratoga-springs-station-sar",
+  "title": "Saratoga Springs station",
+  "place": "Saratoga Springs",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Saratoga Springs, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Saratoga Springs",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hammond-hmd",
+  "title": "Hammond",
+  "place": "Hammond",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Amtrak station in Hammond, Louisiana.",
+   "Type": "Passenger station",
+   "Town or place": "Hammond",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bryan-byn",
+  "title": "Bryan",
+  "place": "Bryan",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Amtrak train station in Bryan, Ohio.",
+   "Type": "Passenger station",
+   "Town or place": "Bryan",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "battle-creek-transportation-center-btl",
+  "title": "Battle Creek Transportation Center",
+  "place": "Battle Creek",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station, Battle Creek, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Battle Creek",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bay-st-louis-station-bas",
+  "title": "Bay St. Louis station",
+  "place": "Bay St. Louis",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Train station in Bay St. Louis, Mississippi, US.",
+   "Type": "Passenger station",
+   "Town or place": "Bay St. Louis",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tukwila-station-tuk",
+  "title": "Tukwila station",
+  "place": "Tukwila",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Tukwila, Washington, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Tukwila",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "elko-elk",
+  "title": "Elko",
+  "place": "Elko",
+  "state": "Nevada",
+  "meta": {
+   "Summary": "Amtrak station in Elko, Nevada, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Elko",
+   "State": "Nevada",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "la-plata-lap",
+  "title": "La Plata",
+  "place": "La Plata",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Train station in La Plata, Missouri, United States.",
+   "Type": "Passenger station",
+   "Town or place": "La Plata",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "havre-station-hav",
+  "title": "Havre station",
+  "place": "Havre",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Railway station in Montana, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Havre",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hinton-station-hin",
+  "title": "Hinton station",
+  "place": "Hinton",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Railway station in West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Hinton",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "durham-unh-station-dhm",
+  "title": "Durham–UNH station",
+  "place": "Durham",
+  "state": "New Hampshire",
+  "meta": {
+   "Summary": "Railroad station in Durham, New Hampshire.",
+   "Type": "Passenger station",
+   "Town or place": "Durham",
+   "State": "New Hampshire",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "palatka-station-pak",
+  "title": "Palatka station",
+  "place": "Palatka",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Historic Atlantic Coast Line Railroad depot in Palatka, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Palatka",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "libby-lib",
+  "title": "Libby",
+  "place": "Libby",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Station in Libby, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Libby",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "turlock-denair-station-trk",
+  "title": "Turlock–Denair station",
+  "place": "Denair",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Denair, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Denair",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bangor-bam",
+  "title": "Bangor",
+  "place": "Bangor",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Bangor, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Bangor",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fulton-ftn",
+  "title": "Fulton",
+  "place": "Fulton",
+  "state": "Kentucky",
+  "meta": {
+   "Summary": "Amtrak flag stop in the Kentucky city.",
+   "Type": "Passenger station",
+   "Town or place": "Fulton",
+   "State": "Kentucky",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sorrento-valley-station-san-diego-srb",
+  "title": "Sorrento Valley station (San Diego)",
+  "place": "San Diego",
+  "state": "California",
+  "meta": {
+   "Summary": "Commuter rail station in the Sorrento Valley neighborhood of San Diego, California.",
+   "Type": "Passenger station",
+   "Town or place": "San Diego",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-dallas-dal",
+  "title": "Union Station (Dallas)",
+  "place": "Dallas",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Main railway station at 400 S. Houston St., Dallas, Texas, United States.",
+   "Type": "Union station",
+   "Town or place": "Dallas",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "arkadelphia-station-ark",
+  "title": "Arkadelphia station",
+  "place": "Arkadelphia",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "American rail station, Arkadelphia, Arkansas.",
+   "Type": "Passenger station",
+   "Town or place": "Arkadelphia",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-new-haven-nhv",
+  "title": "Union Station (New Haven)",
+  "place": "New Haven",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Main railway station in New Haven, Connecticut, United States.",
+   "Type": "Union station",
+   "Town or place": "New Haven",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "charlotte-clt",
+  "title": "Charlotte",
+  "place": "Charlotte",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Amtrak Station in Charlotte, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Charlotte",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-ana-regional-transportation-center-sna",
+  "title": "Santa Ana Regional Transportation Center",
+  "place": "Santa Ana",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Santa Ana, the United States of America, Santa Ana, California.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Ana",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-jackson-jan",
+  "title": "Union Station (Jackson)",
+  "place": "Jackson",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Train station in Jackson, Mississippi.",
+   "Type": "Union station",
+   "Town or place": "Jackson",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "benson-station-ben",
+  "title": "Benson station",
+  "place": "Benson",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Train station in Benson, Arizona, US.",
+   "Type": "Passenger station",
+   "Town or place": "Benson",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "simi-valley-station-sim",
+  "title": "Simi Valley station",
+  "place": "Simi Valley",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Simi Valley, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Simi Valley",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kingston-station-south-kingstown-kin",
+  "title": "Kingston station (South Kingstown)",
+  "place": "South Kingstown",
+  "state": "Rhode Island",
+  "meta": {
+   "Summary": "Railway station in Kingston, Rhode Island.",
+   "Type": "Passenger station",
+   "Town or place": "South Kingstown",
+   "State": "Rhode Island",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rugby-station-rug",
+  "title": "Rugby station",
+  "place": "Rugby",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Train station in Rugby, North Dakota, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Rugby",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "baltimore-penn-station-bal",
+  "title": "Baltimore Penn Station",
+  "place": "Baltimore",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Passenger rail station in Baltimore, Maryland, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Baltimore",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "chico-station-cic",
+  "title": "Chico station",
+  "place": "Chico",
+  "state": "California",
+  "meta": {
+   "Summary": "Railroad station in Chico, California.",
+   "Type": "Passenger station",
+   "Town or place": "Chico",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ann-arbor-station-arb",
+  "title": "Ann Arbor station",
+  "place": "Ann Arbor",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Ann Arbor, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Ann Arbor",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "madera-madera-county-mdr",
+  "title": "Madera (Madera County)",
+  "place": "Madera County",
+  "state": "California",
+  "meta": {
+   "Summary": "Unstaffed train station near Madera, California, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Madera County",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "north-carolina-state-fair-station-raleigh-nsf",
+  "title": "North Carolina State Fair station (Raleigh)",
+  "place": "Raleigh",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station in Raleigh, North Carolina, US.",
+   "Type": "Passenger station",
+   "Town or place": "Raleigh",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "topeka-station-top",
+  "title": "Topeka station",
+  "place": "Topeka",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Rail station in Topeka, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Topeka",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "j-douglas-galyon-depot-greensboro-gro",
+  "title": "J. Douglas Galyon Depot (Greensboro)",
+  "place": "Greensboro",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Greensboro, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Greensboro",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fayetteville-fay",
+  "title": "Fayetteville",
+  "place": "Fayetteville",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station in Fayetteville, the United States of America, Fayetteville, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Fayetteville",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "huntington-station-hun",
+  "title": "Huntington station",
+  "place": "Huntington",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Train station in Huntington, West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Huntington",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "danville-dan",
+  "title": "Danville",
+  "place": "Danville",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Amtrak station in Danville, Virginia, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Danville",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "harrisburg-transportation-center-har",
+  "title": "Harrisburg Transportation Center",
+  "place": "Harrisburg",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Intermodal station in Harrisburg, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Harrisburg",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "helper-her",
+  "title": "Helper",
+  "place": "Helper",
+  "state": "Utah",
+  "meta": {
+   "Summary": "Amtrak station in Helper, Utah, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Helper",
+   "State": "Utah",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "vancouver-station-van",
+  "title": "Vancouver station",
+  "place": "Vancouver",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Vancouver, Washington, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Vancouver",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "barstow-harvey-house-bar",
+  "title": "Barstow Harvey House",
+  "place": "Barstow",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Barstow, California.",
+   "Type": "Passenger station",
+   "Town or place": "Barstow",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "staunton-station-sta",
+  "title": "Staunton station",
+  "place": "Staunton",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Staunton, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Staunton",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "berlin-station-ber",
+  "title": "Berlin station",
+  "place": "Berlin",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Berlin, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Berlin",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-brattleboro-bra",
+  "title": "Union Station (Brattleboro)",
+  "place": "Brattleboro",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Brattleboro, Vermont.",
+   "Type": "Union station",
+   "Town or place": "Brattleboro",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "elyria-station-ely",
+  "title": "Elyria station",
+  "place": "Elyria",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Rail station in Elyria, Ohio, US.",
+   "Type": "Passenger station",
+   "Town or place": "Elyria",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "grimsby-railway-station-gms",
+  "title": "Grimsby railway station",
+  "place": "Grimsby",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Grimsby, Canada, Grimsby.",
+   "Type": "Passenger station",
+   "Town or place": "Grimsby",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bellingham-station-bel",
+  "title": "Bellingham station",
+  "place": "Bellingham",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Amtrak station in the Washington city.",
+   "Type": "Passenger station",
+   "Town or place": "Bellingham",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "westerly-station-wly",
+  "title": "Westerly station",
+  "place": "Westerly",
+  "state": "Rhode Island",
+  "meta": {
+   "Summary": "Railway station in Westerly, Rhode Island.",
+   "Type": "Passenger station",
+   "Town or place": "Westerly",
+   "State": "Rhode Island",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "holyoke-hlk",
+  "title": "Holyoke",
+  "place": "Holyoke",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railroad station in Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Holyoke",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rome-station-rom",
+  "title": "Rome station",
+  "place": "Rome",
+  "state": "New York",
+  "meta": {
+   "Summary": "Amtrak rail station in Rome, New York, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Rome",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-fe-depot-san-diego-san",
+  "title": "Santa Fe Depot (San Diego)",
+  "place": "San Diego",
+  "state": "California",
+  "meta": {
+   "Summary": "Railroad station in San Diego, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "San Diego",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "port-henry-station-moriah-poh",
+  "title": "Port Henry station (Moriah)",
+  "place": "Moriah",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Port Henry, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Moriah",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "albion-station-ali",
+  "title": "Albion station",
+  "place": "Albion",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Albion, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Albion",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sacramento-valley-station-sac",
+  "title": "Sacramento Valley Station",
+  "place": "Sacramento",
+  "state": "California",
+  "meta": {
+   "Summary": "Main railroad and light rail station in Sacramento, California.",
+   "Type": "Passenger station",
+   "Town or place": "Sacramento",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hayward-station-hay",
+  "title": "Hayward station",
+  "place": "Hayward",
+  "state": "California",
+  "meta": {
+   "Summary": "Amtrak railway station in Hayward, California.",
+   "Type": "Passenger station",
+   "Town or place": "Hayward",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "robert-j-cabral-station-stockton-skt",
+  "title": "Robert J. Cabral Station (Stockton)",
+  "place": "Stockton",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Stockton, the United States of America, Stockton, California.",
+   "Type": "Passenger station",
+   "Town or place": "Stockton",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "jefferson-city-jef",
+  "title": "Jefferson City",
+  "place": "Jefferson City",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Railway station in Jefferson City, Missouri, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Jefferson City",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lees-summit-lee",
+  "title": "Lee's Summit",
+  "place": "Lee's Summit",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Railway station in Lee's Summit, the United States of America, Lee's Summit, Missouri.",
+   "Type": "Passenger station",
+   "Town or place": "Lee's Summit",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tucson-station-tus",
+  "title": "Tucson station",
+  "place": "Tucson",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Amtrak station in Tucson, Arizona.",
+   "Type": "Passenger station",
+   "Town or place": "Tucson",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dyer-station-dye",
+  "title": "Dyer station",
+  "place": "Dyer",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Railway station in Dyer, Indiana.",
+   "Type": "Passenger station",
+   "Town or place": "Dyer",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rensselaer-ren",
+  "title": "Rensselaer",
+  "place": "Rensselaer",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Train station in Indiana, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Rensselaer",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lincoln-lcn",
+  "title": "Lincoln",
+  "place": "Lincoln",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Lincoln, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Lincoln",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "redding-station-rdd",
+  "title": "Redding station",
+  "place": "Redding",
+  "state": "California",
+  "meta": {
+   "Summary": "Railroad station in Redding, California.",
+   "Type": "Passenger station",
+   "Town or place": "Redding",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "macomb-station-mac",
+  "title": "Macomb station",
+  "place": "Macomb",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Macomb, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Macomb",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "carbondale-cdl",
+  "title": "Carbondale",
+  "place": "Carbondale",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Carbondale, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Carbondale",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "florence-flo",
+  "title": "Florence",
+  "place": "Florence",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Train station in Florence, South Carolina, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Florence",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hamlet-ham",
+  "title": "Hamlet",
+  "place": "Hamlet",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Amtrak Station in Hamlet, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Hamlet",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tomah-toh",
+  "title": "Tomah",
+  "place": "Tomah",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Train station in Tomah, Wisconsin served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Tomah",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kannapolis-kan",
+  "title": "Kannapolis",
+  "place": "Kannapolis",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Kannapolis, North Carolina, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Kannapolis",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dunsmuir-station-dun",
+  "title": "Dunsmuir station",
+  "place": "Dunsmuir",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Dunsmuir, California.",
+   "Type": "Passenger station",
+   "Town or place": "Dunsmuir",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hastings-has",
+  "title": "Hastings",
+  "place": "Hastings",
+  "state": "Nebraska",
+  "meta": {
+   "Summary": "Amtrak station, Hastings, Nebraska.",
+   "Type": "Passenger station",
+   "Town or place": "Hastings",
+   "State": "Nebraska",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "exton-west-whiteland-township-ext",
+  "title": "Exton (West Whiteland Township)",
+  "place": "West Whiteland Township",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "West Whiteland Township",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cut-bank-cut",
+  "title": "Cut Bank",
+  "place": "Cut Bank",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Railway station in Cut Bank, the United States of America, Cut Bank, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Cut Bank",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gainesville-gle",
+  "title": "Gainesville",
+  "place": "Gainesville",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Rail station in Gainesville, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Gainesville",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "colfax-station-cox",
+  "title": "Colfax station",
+  "place": "Colfax",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Colfax, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Colfax",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "madison-mdo",
+  "title": "Madison",
+  "place": "Madison",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak train station in Madison, Florida, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Madison",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ashland-station-asd",
+  "title": "Ashland station",
+  "place": "Ashland",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Train station in Ashland, Virginia, US.",
+   "Type": "Passenger station",
+   "Town or place": "Ashland",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "las-vegas-station-lsv",
+  "title": "Las Vegas station",
+  "place": "Las Vegas",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Amtrak train station in Las Vegas, New Mexico.",
+   "Type": "Passenger station",
+   "Town or place": "Las Vegas",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wallingford-station-wfd",
+  "title": "Wallingford station",
+  "place": "Wallingford",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Wallingford, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Wallingford",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sebring-sbg",
+  "title": "Sebring",
+  "place": "Sebring",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Train station in Sebring, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Sebring",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "yazoo-city-yaz",
+  "title": "Yazoo City",
+  "place": "Yazoo City",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Amtrak train station in Yazoo City, Mississippi, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Yazoo City",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sanderson-snd",
+  "title": "Sanderson",
+  "place": "Sanderson",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Railway station in Sanderson, the United States of America; Amtrak's least used station, Sanderson, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Sanderson",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winona-station-win",
+  "title": "Winona station",
+  "place": "Winona",
+  "state": "Minnesota",
+  "meta": {
+   "Summary": "Train station in Winona, Minnesota, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Winona",
+   "State": "Minnesota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lake-city-lec",
+  "title": "Lake City",
+  "place": "Lake City",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak station, Lake City, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Lake City",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "granby-gra",
+  "title": "Granby",
+  "place": "Granby",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Train station in Granby, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "Granby",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "raton-rat",
+  "title": "Raton",
+  "place": "Raton",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Train station in Raton, New Mexico.",
+   "Type": "Passenger station",
+   "Town or place": "Raton",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hazlehurst-station-haz",
+  "title": "Hazlehurst station",
+  "place": "Hazlehurst",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Train station in Mississippi, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Hazlehurst",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lordsburg-ldb",
+  "title": "Lordsburg",
+  "place": "Lordsburg",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Amtrak railway station in New Mexico, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Lordsburg",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "camden-cam",
+  "title": "Camden",
+  "place": "Camden",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Amtrak station in Camden, South Carolina, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Camden",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "coatesville-cot",
+  "title": "Coatesville",
+  "place": "Coatesville",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Pennsylvania, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Coatesville",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rantoul-rtl",
+  "title": "Rantoul",
+  "place": "Rantoul",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "Town or place": "Rantoul",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "freeport-station-fre",
+  "title": "Freeport station",
+  "place": "Freeport",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Train station in Freeport, Maine.",
+   "Type": "Passenger station",
+   "Town or place": "Freeport",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lorton-station-lor",
+  "title": "Lorton station",
+  "place": "Lorton",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Amtrak Auto Train station in Lorton, Virginia, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Lorton",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "north-station-boston-bon",
+  "title": "North Station (Boston)",
+  "place": "Boston",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Train station in Boston, Boston, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Boston",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "empire-expo-center-new-york-nyf",
+  "title": "Empire Expo Center (New York)",
+  "place": "",
+  "state": "New York",
+  "meta": {
+   "Summary": "Exposition ground in New York.",
+   "Type": "Passenger station",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-antonio-station-sas",
+  "title": "San Antonio Station",
+  "place": "San Antonio",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Amtrak station in San Antonio, Texas, United States.",
+   "Type": "Passenger station",
+   "Town or place": "San Antonio",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "king-street-station-seattle-sea",
+  "title": "King Street Station (Seattle)",
+  "place": "Seattle",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Seattle, Washington, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Seattle",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "south-station-boston-bos",
+  "title": "South Station (Boston)",
+  "place": "Boston",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Train station in Boston, Boston, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Boston",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "salt-lake-city-intermodal-hub-slb",
+  "title": "Salt Lake City Intermodal Hub",
+  "place": "Salt Lake City",
+  "state": "Utah",
+  "meta": {
+   "Summary": "Intermodal transit center in Salt Lake City, Utah, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Salt Lake City",
+   "State": "Utah",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-portland-pdx",
+  "title": "Union Station (Portland)",
+  "place": "Portland",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Railroad station in Portland, Oregon, USA.",
+   "Type": "Union station",
+   "Town or place": "Portland",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "trenton-transit-center-tre",
+  "title": "Trenton Transit Center",
+  "place": "Trenton",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Intercity and regional rail station in Trenton, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Trenton",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "springfield-spi",
+  "title": "Springfield",
+  "place": "Springfield",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "C&A train station on Washington St., Springfield, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Springfield",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "saint-paul-union-depot-msp",
+  "title": "Saint Paul Union Depot",
+  "place": "Saint Paul",
+  "state": "Minnesota",
+  "meta": {
+   "Summary": "Train station in Saint Paul, Minnesota.",
+   "Type": "Union station",
+   "Town or place": "Saint Paul",
+   "State": "Minnesota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hope-hop",
+  "title": "Hope",
+  "place": "Hope",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "Train station in Hope, Arkansas.",
+   "Type": "Passenger station",
+   "Town or place": "Hope",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wilmington-station-wil",
+  "title": "Wilmington station",
+  "place": "Wilmington",
+  "state": "Delaware",
+  "meta": {
+   "Summary": "Railway station in Wilmington, Delaware.",
+   "Type": "Passenger station",
+   "Town or place": "Wilmington",
+   "State": "Delaware",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "modesto-station-mod",
+  "title": "Modesto station",
+  "place": "Modesto",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Modesto, California.",
+   "Type": "Passenger station",
+   "Town or place": "Modesto",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "milwaukee-airport-railroad-station-mka",
+  "title": "Milwaukee Airport Railroad Station",
+  "place": "Milwaukee",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Railway station in Milwaukee, Wisconsin.",
+   "Type": "Passenger station",
+   "Town or place": "Milwaukee",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-meridian-mei",
+  "title": "Union Station (Meridian)",
+  "place": "Meridian",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Meridian, Mississippi, United States.",
+   "Type": "Union station",
+   "Town or place": "Meridian",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lompoc-surf-station-santa-barbara-county-lps",
+  "title": "Lompoc–Surf station (Santa Barbara County)",
+  "place": "Santa Barbara County",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Surf, California.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Barbara County",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-erie-eri",
+  "title": "Union Station (Erie)",
+  "place": "Erie",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Main railway station in Erie, Pennsylvania, United States.",
+   "Type": "Union station",
+   "Town or place": "Erie",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "montreal-central-station-ville-marie-mtr",
+  "title": "Montreal Central Station (Ville-Marie)",
+  "place": "Ville-Marie",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Montreal, Quebec, Canada, Ville-Marie.",
+   "Type": "Passenger station",
+   "Town or place": "Ville-Marie",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "south-bend-station-sob",
+  "title": "South Bend station",
+  "place": "South Bend",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Railway station in South Bend, Indiana.",
+   "Type": "Passenger station",
+   "Town or place": "South Bend",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "maysville-station-may",
+  "title": "Maysville station",
+  "place": "Maysville",
+  "state": "Kentucky",
+  "meta": {
+   "Summary": "Train station in Maysville, Kentucky.",
+   "Type": "Passenger station",
+   "Town or place": "Maysville",
+   "State": "Kentucky",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "minot-station-mot",
+  "title": "Minot station",
+  "place": "Minot",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Train station in Minot, North Dakota, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Minot",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "st-catharines-railway-station-sca",
+  "title": "St. Catharines railway station",
+  "place": "St. Catharines",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in St. Catharines, Canada, St. Catharines.",
+   "Type": "Passenger station",
+   "Town or place": "St. Catharines",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mobile-moe",
+  "title": "Mobile",
+  "place": "Mobile",
+  "state": "Alabama",
+  "meta": {
+   "Summary": "Alabama railway station.",
+   "Type": "Passenger station",
+   "Town or place": "Mobile",
+   "State": "Alabama",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hollywood-station-hol",
+  "title": "Hollywood station",
+  "place": "Hollywood",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Train station in Hollywood, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Hollywood",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "buffalo-exchange-street-bfx",
+  "title": "Buffalo–Exchange Street",
+  "place": "Buffalo",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Buffalo, NY, Buffalo, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Buffalo",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "niagara-falls-station-and-customhouse-interpretive-center-nf",
+  "title": "Niagara Falls Station and Customhouse Interpretive Center",
+  "place": "Niagara Falls",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train Station and Custom House in Niagara Falls, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Niagara Falls",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "creston-crn",
+  "title": "Creston",
+  "place": "Creston",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Railway station in Creston, Iowa.",
+   "Type": "Passenger station",
+   "Town or place": "Creston",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "charleston-chw",
+  "title": "Charleston",
+  "place": "Charleston",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Train station in Charleston, West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Charleston",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "astoria-transit-center-art",
+  "title": "Astoria Transit Center",
+  "place": "Astoria",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Bus station in Astoria, Oregon.",
+   "Type": "Passenger station",
+   "Town or place": "Astoria",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ontario-station-ontario-california-ona",
+  "title": "Ontario station (Ontario, California)",
+  "place": "Ontario, California",
+  "state": "California",
+  "meta": {
+   "Summary": "Rail station in Ontario, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Ontario, California",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "slidell-sdl",
+  "title": "Slidell",
+  "place": "Slidell",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Amtrak rail station in Slidell, Louisiana, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Slidell",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wasco-station-wac",
+  "title": "Wasco station",
+  "place": "Wasco",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Wasco, California.",
+   "Type": "Passenger station",
+   "Town or place": "Wasco",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-clara-transit-center-scc",
+  "title": "Santa Clara Transit Center",
+  "place": "Santa Clara",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Santa Clara, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Clara",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cary-station-cyn",
+  "title": "Cary station",
+  "place": "Cary",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Amtrak station in Cary, North Carolina, US.",
+   "Type": "Passenger station",
+   "Town or place": "Cary",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mccomb-station-mcb",
+  "title": "McComb Station",
+  "place": "McComb",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Mississippi, United States.",
+   "Type": "Passenger station",
+   "Town or place": "McComb",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dover-transportation-center-dov",
+  "title": "Dover Transportation Center",
+  "place": "Dover",
+  "state": "New Hampshire",
+  "meta": {
+   "Summary": "Train station in Dover, New Hampshire served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Dover",
+   "State": "New Hampshire",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "roseville-station-rsv",
+  "title": "Roseville station",
+  "place": "Roseville",
+  "state": "California",
+  "meta": {
+   "Summary": "Passenger train station in Roseville, California, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Roseville",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newton-station-new",
+  "title": "Newton station",
+  "place": "Newton",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Train station in Newton, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Newton",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "edmonds-station-edm",
+  "title": "Edmonds station",
+  "place": "Edmonds",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Edmonds, Washington, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Edmonds",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "st-albans-station-saint-albans-sab",
+  "title": "St. Albans station (Saint Albans)",
+  "place": "Saint Albans",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Amtrak station in St. Albans, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Saint Albans",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sturtevant-svt",
+  "title": "Sturtevant",
+  "place": "Sturtevant",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Amtrak railway station in Sturtevant, Wisconsin.",
+   "Type": "Passenger station",
+   "Town or place": "Sturtevant",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "burke-centre-bcv",
+  "title": "Burke Centre",
+  "place": "Burke",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Rail station in Burke, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Burke",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "skagit-transportation-center-mount-vernon-mvw",
+  "title": "Skagit Transportation Center (Mount Vernon)",
+  "place": "Mount Vernon",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Transport hub in Mount Vernon, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Mount Vernon",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "martinez-station-mtz",
+  "title": "Martinez station",
+  "place": "Martinez",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Martinez, California.",
+   "Type": "Passenger station",
+   "Town or place": "Martinez",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "merced-station-mcd",
+  "title": "Merced station",
+  "place": "Merced",
+  "state": "California",
+  "meta": {
+   "Summary": "Railroad station in Merced, California.",
+   "Type": "Passenger station",
+   "Town or place": "Merced",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hermann-hem",
+  "title": "Hermann",
+  "place": "Hermann",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Amtrak railway station in Hermann, Missouri.",
+   "Type": "Passenger station",
+   "Town or place": "Hermann",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "malta-mal",
+  "title": "Malta",
+  "place": "Malta",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak station in Malta, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Malta",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rockland-ferry-terminal-rod",
+  "title": "Rockland Ferry Terminal",
+  "place": "Rockland",
+  "state": "Maine",
+  "meta": {
+   "Summary": "State ferry terminal in Rockland, Maine.",
+   "Type": "Passenger station",
+   "Town or place": "Rockland",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "salisbury-sal",
+  "title": "Salisbury",
+  "place": "Salisbury",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station in North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Salisbury",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bakersfield-bfd",
+  "title": "Bakersfield",
+  "place": "Bakersfield",
+  "state": "California",
+  "meta": {
+   "Summary": "Amtrak train station in Bakersfield, California.",
+   "Type": "Passenger station",
+   "Town or place": "Bakersfield",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "royal-oak-station-roy",
+  "title": "Royal Oak station",
+  "place": "Royal Oak",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak station in Royal Oak, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Royal Oak",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "schriever-sch",
+  "title": "Schriever",
+  "place": "Schriever",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Railway station in Schriever, the United States of America, Schriever, Louisiana.",
+   "Type": "Passenger station",
+   "Town or place": "Schriever",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dowagiac-station-doa",
+  "title": "Dowagiac station",
+  "place": "Dowagiac",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Dowagiac, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Dowagiac",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "summit-smt",
+  "title": "Summit",
+  "place": "Summit",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Summit, Illinois, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Summit",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "holdrege-station-hld",
+  "title": "Holdrege station",
+  "place": "Holdrege",
+  "state": "Nebraska",
+  "meta": {
+   "Summary": "Railway station, Holdrege, Nebraska.",
+   "Type": "Passenger station",
+   "Town or place": "Holdrege",
+   "State": "Nebraska",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "picayune-pic",
+  "title": "Picayune",
+  "place": "Picayune",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Picayune, the United States of America, Picayune, Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Picayune",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "denmark-dnk",
+  "title": "Denmark",
+  "place": "Denmark",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Amtrak station, Denmark, South Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Denmark",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "du-quoin-dqn",
+  "title": "Du Quoin",
+  "place": "Du Quoin",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "Town or place": "Du Quoin",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "centralia-cen",
+  "title": "Centralia",
+  "place": "Centralia",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "Town or place": "Centralia",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "louise-m-slaughter-rochester-station-roc",
+  "title": "Louise M. Slaughter Rochester Station",
+  "place": "Rochester",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Rochester, New York, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Rochester",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ardmore-lower-merion-township-ard",
+  "title": "Ardmore (Lower Merion Township)",
+  "place": "Lower Merion Township",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Lower Merion Township",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "westport-station-wsp",
+  "title": "Westport station",
+  "place": "Westport",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Westport, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Westport",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rouses-point-station-rsp",
+  "title": "Rouses Point station",
+  "place": "Rouses Point",
+  "state": "New York",
+  "meta": {
+   "Summary": "Amtrak intercity train station in Rouses Point, New York, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Rouses Point",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "burlington-station-brl",
+  "title": "Burlington station",
+  "place": "Burlington",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Train station in Burlington, Iowa, US.",
+   "Type": "Passenger station",
+   "Town or place": "Burlington",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "effingham-efg",
+  "title": "Effingham",
+  "place": "Effingham",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "Town or place": "Effingham",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "moorpark-mpk",
+  "title": "Moorpark",
+  "place": "Moorpark",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Moorpark, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Moorpark",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "goleta-station-gta",
+  "title": "Goleta station",
+  "place": "Goleta",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Goleta, California.",
+   "Type": "Passenger station",
+   "Town or place": "Goleta",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sedalia-sed",
+  "title": "Sedalia",
+  "place": "Sedalia",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Amtrak railway station in Sedalia, Missouri.",
+   "Type": "Passenger station",
+   "Town or place": "Sedalia",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dodge-city-station-ddg",
+  "title": "Dodge City station",
+  "place": "Dodge City",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Train station in Dodge City, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Dodge City",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "parkesburg-par",
+  "title": "Parkesburg",
+  "place": "Parkesburg",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Parkesburg, the United States of America, Parkesburg, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Parkesburg",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "latrobe-station-lab",
+  "title": "Latrobe station",
+  "place": "Latrobe",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Latrobe, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Latrobe",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "davis-station-dav",
+  "title": "Davis station",
+  "place": "Davis",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Davis, California.",
+   "Type": "Passenger station",
+   "Town or place": "Davis",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "marshall-mhl",
+  "title": "Marshall",
+  "place": "Marshall",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Historic place in Abilene, Taylor County, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Marshall",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "warrensburg-war",
+  "title": "Warrensburg",
+  "place": "Warrensburg",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Train station in Missouri, U.S.",
+   "Type": "Passenger station",
+   "Town or place": "Warrensburg",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "trinidad-tri",
+  "title": "Trinidad",
+  "place": "Trinidad",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Train station in Trinidad, Colorado, United States served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Trinidad",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "atmore-station-atr",
+  "title": "Atmore station",
+  "place": "Atmore",
+  "state": "Alabama",
+  "meta": {
+   "Summary": "Former train station in Atmore, Alabama.",
+   "Type": "Passenger station",
+   "Town or place": "Atmore",
+   "State": "Alabama",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "del-rio-drt",
+  "title": "Del Rio",
+  "place": "Del Rio",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Intermodal transportation center, Del Rio, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Del Rio",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mineola-min",
+  "title": "Mineola",
+  "place": "Mineola",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in Mineola, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Mineola",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rocklin-station-rln",
+  "title": "Rocklin station",
+  "place": "Rocklin",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Rocklin, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Rocklin",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kankakee-illinois-kki",
+  "title": "Kankakee (Illinois)",
+  "place": "",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in the Illinois city.",
+   "Type": "Passenger station",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-depot-el-paso-elp",
+  "title": "Union Depot (El Paso)",
+  "place": "El Paso",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Historic place in El Paso, El Paso County, Texas.",
+   "Type": "Union station",
+   "Town or place": "El Paso",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-alexandria-alx",
+  "title": "Union Station (Alexandria)",
+  "place": "Alexandria",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Historic train station in Alexandria, Virginia, United States.",
+   "Type": "Union station",
+   "Town or place": "Alexandria",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "burlington-union-station-btn",
+  "title": "Burlington Union Station",
+  "place": "Burlington",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Rail station and office building in Burlington, Vermont, United States.",
+   "Type": "Union station",
+   "Town or place": "Burlington",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "richmond-main-street-station-rvm",
+  "title": "Richmond Main Street Station",
+  "place": "Richmond",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Richmond VA, Richmond, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Richmond",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cincinnati-museum-center-at-union-terminal-cin",
+  "title": "Cincinnati Museum Center at Union Terminal",
+  "place": "Cincinnati",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Museum center in Cincinnati, Ohio.",
+   "Type": "Union station",
+   "Town or place": "Cincinnati",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "martin-luther-king-jr-plaza-toledo-tol",
+  "title": "Martin Luther King, Jr. Plaza (Toledo)",
+  "place": "Toledo",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Transit center in Toledo, Ohio.",
+   "Type": "Passenger station",
+   "Town or place": "Toledo",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lexington-station-lex",
+  "title": "Lexington station",
+  "place": "Lexington",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Lexington, North Carolina, US.",
+   "Type": "Passenger station",
+   "Town or place": "Lexington",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-haven-state-street-station-sts",
+  "title": "New Haven State Street station",
+  "place": "New Haven",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in New Haven, Connecticut.",
+   "Type": "Passenger station",
+   "Town or place": "New Haven",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "raleigh-union-station-rgh",
+  "title": "Raleigh Union Station",
+  "place": "Raleigh",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Intermodal transit station in Raleigh, North Carolina.",
+   "Type": "Union station",
+   "Town or place": "Raleigh",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tuscaloosa-meridian-tcl",
+  "title": "Tuscaloosa (Meridian)",
+  "place": "Meridian",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station, Meridian, Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Meridian",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-brunswick-station-nbk",
+  "title": "New Brunswick station",
+  "place": "New Brunswick",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "NJ Transit and Amtrak train station, New Brunswick, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "New Brunswick",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fremont-station-fmt",
+  "title": "Fremont station",
+  "place": "Fremont",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Fremont, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Fremont",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mount-pleasant-mtp",
+  "title": "Mount Pleasant",
+  "place": "Mount Pleasant",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Amtrak station in Iowa.",
+   "Type": "Passenger station",
+   "Town or place": "Mount Pleasant",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "paso-robles-station-prb",
+  "title": "Paso Robles station",
+  "place": "Paso Robles",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Paso Robles, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Paso Robles",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "amsterdam-station-ams",
+  "title": "Amsterdam station",
+  "place": "Amsterdam",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Amsterdam, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Amsterdam",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "old-orchard-beach-orb",
+  "title": "Old Orchard Beach",
+  "place": "Old Orchard Beach",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Train station in Old Orchard Beach, Maine, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Old Orchard Beach",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "greensburg-station-gnb",
+  "title": "Greensburg station",
+  "place": "Greensburg",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Greensburg",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-buffalo-nbu",
+  "title": "New Buffalo",
+  "place": "New Buffalo",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak rail station in New Buffalo, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "New Buffalo",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kingman-kng",
+  "title": "Kingman",
+  "place": "Kingman",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Train station in Kingman, Arizona, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Kingman",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winslow-wlo",
+  "title": "Winslow",
+  "place": "Winslow",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Amtrak train station in Winslow, Arizona, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Winslow",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kelso-multimodal-transportation-center-kel",
+  "title": "Kelso Multimodal Transportation Center",
+  "place": "Kelso",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train and bus station in Kelso, Washington, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Kelso",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fredericksburg-station-fbg",
+  "title": "Fredericksburg station",
+  "place": "Fredericksburg",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Fredericksburg, Virginia, US.",
+   "Type": "Passenger station",
+   "Town or place": "Fredericksburg",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lawrence-station-lrc",
+  "title": "Lawrence station",
+  "place": "Lawrence",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Rail station in Lawrence, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Lawrence",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-juan-capistrano-station-snc",
+  "title": "San Juan Capistrano station",
+  "place": "San Juan Capistrano",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in California, US.",
+   "Type": "Passenger station",
+   "Town or place": "San Juan Capistrano",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "red-wing-station-rdw",
+  "title": "Red Wing station",
+  "place": "Red Wing",
+  "state": "Minnesota",
+  "meta": {
+   "Summary": "Railway station in Red Wing, Minnesota, US.",
+   "Type": "Passenger station",
+   "Town or place": "Red Wing",
+   "State": "Minnesota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "white-sulphur-springs-station-wss",
+  "title": "White Sulphur Springs station",
+  "place": "White Sulphur Springs",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Railway station in West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "White Sulphur Springs",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dwight-dwt",
+  "title": "Dwight",
+  "place": "Dwight",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Passenger train station in Dwight, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Dwight",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "auburn-station-arn",
+  "title": "Auburn station",
+  "place": "Auburn",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Auburn, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Auburn",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "galesburg-station-gbb",
+  "title": "Galesburg station",
+  "place": "Galesburg",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Galesburg, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Galesburg",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-clemente-pier-station-snp",
+  "title": "San Clemente Pier station",
+  "place": "San Clemente",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in San Clemente, California.",
+   "Type": "Passenger station",
+   "Town or place": "San Clemente",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "glendale-transportation-center-gdl",
+  "title": "Glendale Transportation Center",
+  "place": "Glendale",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station, Glendale, California.",
+   "Type": "Passenger station",
+   "Town or place": "Glendale",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lancaster-station-lnc",
+  "title": "Lancaster station",
+  "place": "Lancaster",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak rail station in Lancaster, Pennsylvania, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Lancaster",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "suisun-fairfield-station-suisun-city-sui",
+  "title": "Suisun–Fairfield station (Suisun City)",
+  "place": "Suisun City",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Suisun City, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Suisun City",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "montgomery-mng",
+  "title": "Montgomery",
+  "place": "Montgomery",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Railway station in Montgomery, the United States of America, Montgomery, West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Montgomery",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "toccoa-tca",
+  "title": "Toccoa",
+  "place": "Toccoa",
+  "state": "Georgia",
+  "meta": {
+   "Summary": "Railway station in Toccoa, the United States of America, Toccoa, Georgia.",
+   "Type": "Passenger station",
+   "Town or place": "Toccoa",
+   "State": "Georgia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "richmond-transit-center-ric",
+  "title": "Richmond Transit Center",
+  "place": "Richmond",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station complex in Richmond, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Richmond",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-carrollton-ncr",
+  "title": "New Carrollton",
+  "place": "New Carrollton",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Transit station in New Carrollton, Maryland, US.",
+   "Type": "Passenger station",
+   "Town or place": "New Carrollton",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pasco-intermodal-train-station-psc",
+  "title": "Pasco Intermodal Train Station",
+  "place": "Pasco",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in Pasco, the United States of America, Pasco, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Pasco",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pensacola-pns",
+  "title": "Pensacola",
+  "place": "Pensacola",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak station in Pensacola, Florida, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Pensacola",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "thurmond-thn",
+  "title": "Thurmond",
+  "place": "Thurmond",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Amtrak station in West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Thurmond",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "jesup-jsp",
+  "title": "Jesup",
+  "place": "Jesup",
+  "state": "Georgia",
+  "meta": {
+   "Summary": "Railway station in Jesup, the United States of America, Jesup, Georgia.",
+   "Type": "Passenger station",
+   "Town or place": "Jesup",
+   "State": "Georgia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "croton-harmon-station-croton-on-hudson-crt",
+  "title": "Croton–Harmon station (Croton-on-Hudson)",
+  "place": "Croton-on-Hudson",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Croton–Harmon, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Croton-on-Hudson",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "buffalo-depew-station-buf",
+  "title": "Buffalo–Depew station",
+  "place": "Depew",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Depew, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Depew",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fort-morgan-fmg",
+  "title": "Fort Morgan",
+  "place": "Fort Morgan",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Railway station in Fort Morgan, the United States of America, Fort Morgan, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "Fort Morgan",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "poplar-bluff-pbf",
+  "title": "Poplar Bluff",
+  "place": "Poplar Bluff",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Train station in Poplar Bluff, Missouri, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Poplar Bluff",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sanford-station-sfa",
+  "title": "Sanford station",
+  "place": "Sanford",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak Auto Train station in Sanford, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Sanford",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "middlebury-station-mby",
+  "title": "Middlebury station",
+  "place": "Middlebury",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Middlebury, Vermont, US.",
+   "Type": "Passenger station",
+   "Town or place": "Middlebury",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "albany-rensselaer-alb",
+  "title": "Albany–Rensselaer",
+  "place": "Rensselaer",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Rensselaer, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Rensselaer",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tyrone-station-tyr",
+  "title": "Tyrone station",
+  "place": "Tyrone",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak train station in Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Tyrone",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "chatsworth-station-cwt",
+  "title": "Chatsworth station",
+  "place": "Chatsworth",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station and bus rapid transit station in Chatsworth, California.",
+   "Type": "Passenger station",
+   "Town or place": "Chatsworth",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mystic-station-mys",
+  "title": "Mystic station",
+  "place": "Mystic",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Mystic, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Mystic",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wolf-point-wpt",
+  "title": "Wolf Point",
+  "place": "Wolf Point",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak station in Wolf Point, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Wolf Point",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "oregon-city-station-orc",
+  "title": "Oregon City station",
+  "place": "Oregon City",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Amtrak station in Oregon City, Oregon, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Oregon City",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "chemult-cmo",
+  "title": "Chemult",
+  "place": "Chemult",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Railway station in Chemult, Oregon, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Chemult",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "greenville-station-grv",
+  "title": "Greenville station",
+  "place": "Greenville",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Railway station in Greenville, South Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Greenville",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "klamath-falls-station-kfs",
+  "title": "Klamath Falls station",
+  "place": "Klamath Falls",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Amtrak station in Klamath Falls, Oregon.",
+   "Type": "Passenger station",
+   "Town or place": "Klamath Falls",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lindenwold-ldw",
+  "title": "Lindenwold",
+  "place": "Lindenwold",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Train station in Lindenwold, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Lindenwold",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newbern-dyersburg-nbn",
+  "title": "Newbern–Dyersburg",
+  "place": "Newbern",
+  "state": "Tennessee",
+  "meta": {
+   "Summary": "Railway station in Newbern, Tennessee.",
+   "Type": "Passenger station",
+   "Town or place": "Newbern",
+   "State": "Tennessee",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "princeton-junction-station-west-windsor-township-pjc",
+  "title": "Princeton Junction station (West Windsor Township)",
+  "place": "West Windsor Township",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Train station in Princeton Junction, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "West Windsor Township",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "camarillo-station-cml",
+  "title": "Camarillo station",
+  "place": "Camarillo",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Camarillo, California.",
+   "Type": "Passenger station",
+   "Town or place": "Camarillo",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hudson-hud",
+  "title": "Hudson",
+  "place": "Hudson",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Hudson, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Hudson",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "salinas-station-sns",
+  "title": "Salinas station",
+  "place": "Salinas",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Salinas, California.",
+   "Type": "Passenger station",
+   "Town or place": "Salinas",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "essex-flathead-county-esm",
+  "title": "Essex (Flathead County)",
+  "place": "Flathead County",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak railway station in Essex, Montana, United States of America.",
+   "Type": "Passenger station",
+   "Town or place": "Flathead County",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "palm-springs-station-psn",
+  "title": "Palm Springs station",
+  "place": "Palm Springs",
+  "state": "California",
+  "meta": {
+   "Summary": "Railroad station in Palm Springs, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Palm Springs",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "emeryville-station-emy",
+  "title": "Emeryville station",
+  "place": "Emeryville",
+  "state": "California",
+  "meta": {
+   "Summary": "Amtrak station in Emeryville, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Emeryville",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "longview-lvw",
+  "title": "Longview",
+  "place": "Longview",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in Longview, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Longview",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winter-park-resort-wpr",
+  "title": "Winter Park Resort",
+  "place": "Winter Park",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Train station in Winter Park, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "Winter Park",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "east-greenwich-station-etg",
+  "title": "East Greenwich station",
+  "place": "East Greenwich",
+  "state": "Rhode Island",
+  "meta": {
+   "Summary": "Former train station in Rhode Island, US.",
+   "Type": "Passenger station",
+   "Town or place": "East Greenwich",
+   "State": "Rhode Island",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "route-128-station-westwood-rte",
+  "title": "Route 128 station (Westwood)",
+  "place": "Westwood",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Rail station in Westwood, Massachusetts, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Westwood",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-york-state-fair-geddes-nyf",
+  "title": "New York State Fair (Geddes)",
+  "place": "Geddes",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Geddes, New York, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Geddes",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ventura-station-vec",
+  "title": "Ventura station",
+  "place": "Ventura",
+  "state": "California",
+  "meta": {
+   "Summary": "Rail station in Ventura, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Ventura",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "stanley-station-stn",
+  "title": "Stanley station",
+  "place": "Stanley",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Rail station in Stanley, North Dakota.",
+   "Type": "Passenger station",
+   "Town or place": "Stanley",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "windsor-station-wnd",
+  "title": "Windsor station",
+  "place": "Windsor",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Windsor, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Windsor",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wishram-wih",
+  "title": "Wishram",
+  "place": "Wishram",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in Washington State, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Wishram",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ferrisburgh-vergennes-vrn",
+  "title": "Ferrisburgh–Vergennes",
+  "place": "Ferrisburgh",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Ferrisburgh, Vermont, US.",
+   "Type": "Passenger station",
+   "Town or place": "Ferrisburgh",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "jacksonville-jax",
+  "title": "Jacksonville",
+  "place": "",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Jacksonville, Florida.",
+   "Type": "Passenger station",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "beech-grove-shops-indiana-bee",
+  "title": "Beech Grove Shops (Indiana)",
+  "place": "",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Railroad maintenance facility in Beech Grove, Indiana, U.S.",
+   "Type": "Passenger station",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "savannah-train-station-georgia-sav",
+  "title": "Savannah train station (Georgia)",
+  "place": "",
+  "state": "Georgia",
+  "meta": {
+   "Summary": "Amtrak station in Georgia USA.",
+   "Type": "Passenger station",
+   "State": "Georgia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "back-bay-station-boston-bby",
+  "title": "Back Bay station (Boston)",
+  "place": "Boston",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railway station in Boston, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Boston",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gateway-transportation-center-st-louis-stl",
+  "title": "Gateway Transportation Center (St. Louis)",
+  "place": "St. Louis",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Rail and bus terminal in St. Louis, Missouri.",
+   "Type": "Passenger station",
+   "Town or place": "St. Louis",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "central-station-memphis-mem",
+  "title": "Central Station (Memphis)",
+  "place": "Memphis",
+  "state": "Tennessee",
+  "meta": {
+   "Summary": "Railway station in Memphis, Tennessee.",
+   "Type": "Passenger station",
+   "Town or place": "Memphis",
+   "State": "Tennessee",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "providence-station-pvd",
+  "title": "Providence station",
+  "place": "Providence",
+  "state": "Rhode Island",
+  "meta": {
+   "Summary": "Railway station in Providence, Rhode Island, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Providence",
+   "State": "Rhode Island",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "whitefish-station-wfh",
+  "title": "Whitefish station",
+  "place": "Whitefish",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Railway station in Whitefish, the United States of America, Whitefish, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Whitefish",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "peachtree-station-atlanta-atl",
+  "title": "Peachtree Station (Atlanta)",
+  "place": "Atlanta",
+  "state": "Georgia",
+  "meta": {
+   "Summary": "Railway station in Atlanta, the United States of America, Atlanta, Georgia.",
+   "Type": "Passenger station",
+   "Town or place": "Atlanta",
+   "State": "Georgia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-fe-depot-oklahoma-city-okc",
+  "title": "Santa Fe Depot (Oklahoma City)",
+  "place": "Oklahoma City",
+  "state": "Oklahoma",
+  "meta": {
+   "Summary": "Train station in Oklahoma City, Oklahoma, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Oklahoma City",
+   "State": "Oklahoma",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hartford-union-station-hfd",
+  "title": "Hartford Union Station",
+  "place": "Hartford",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Hartford, Connecticut.",
+   "Type": "Union station",
+   "Town or place": "Hartford",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tallahassee-tlh",
+  "title": "Tallahassee",
+  "place": "Tallahassee",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Tallahassee, the United States of America, Tallahassee, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Tallahassee",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-tampa-tpa",
+  "title": "Union Station (Tampa)",
+  "place": "Tampa",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Main railway station in Tampa, Florida, United States.",
+   "Type": "Union station",
+   "Town or place": "Tampa",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "stamford-transportation-center-stm",
+  "title": "Stamford Transportation Center",
+  "place": "Stamford",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Stamford, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Stamford",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-bernardino-santa-fe-depot-snb",
+  "title": "San Bernardino Santa Fe Depot",
+  "place": "San Bernardino",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in San Bernardino, the United States of America, San Bernardino, California.",
+   "Type": "Passenger station",
+   "Town or place": "San Bernardino",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "riverside-downtown-riv",
+  "title": "Riverside–Downtown",
+  "place": "Riverside",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station served by Amtrak, Riverside, California.",
+   "Type": "Passenger station",
+   "Town or place": "Riverside",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "biloxi-station-bix",
+  "title": "Biloxi station",
+  "place": "Biloxi",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Biloxi, the United States of America, Biloxi, Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Biloxi",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gulfport-station-guf",
+  "title": "Gulfport station",
+  "place": "Gulfport",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Gulfport, Mississippi, US.",
+   "Type": "Passenger station",
+   "Town or place": "Gulfport",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "temple-tpl",
+  "title": "Temple",
+  "place": "Temple",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in Temple, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Temple",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "spokane-intermodal-center-spk",
+  "title": "Spokane Intermodal Center",
+  "place": "Spokane",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in Spokane, the United States of America, Spokane, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Spokane",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "allensworth-station-tulare-county-cnl",
+  "title": "Allensworth station (Tulare County)",
+  "place": "Tulare County",
+  "state": "California",
+  "meta": {
+   "Summary": "Amtrak flag stop on the San Joaquins train service in California.",
+   "Type": "Passenger station",
+   "Town or place": "Tulare County",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "truckee-station-tru",
+  "title": "Truckee station",
+  "place": "Truckee",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Truckee, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Truckee",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "carlsbad-village-station-cbv",
+  "title": "Carlsbad Village station",
+  "place": "Carlsbad",
+  "state": "California",
+  "meta": {
+   "Summary": "Commuter rail station in Carlsbad, California.",
+   "Type": "Passenger station",
+   "Town or place": "Carlsbad",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lackawanna-transit-center-scranton-srn",
+  "title": "Lackawanna Transit Center (Scranton)",
+  "place": "Scranton",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Bus station and proposed train station in Scranton, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Scranton",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "illinois-terminal-champaign-chm",
+  "title": "Illinois Terminal (Champaign)",
+  "place": "Champaign",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Main intercity transport center in Champaign-Urbana, Champaign, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Champaign",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ardmore-adm",
+  "title": "Ardmore",
+  "place": "Ardmore",
+  "state": "Oklahoma",
+  "meta": {
+   "Summary": "Train station in Oklahoma.",
+   "Type": "Passenger station",
+   "Town or place": "Ardmore",
+   "State": "Oklahoma",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "connersville-station-coi",
+  "title": "Connersville station",
+  "place": "Connersville",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Railway station in Connersville, Indiana.",
+   "Type": "Passenger station",
+   "Town or place": "Connersville",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cleburne-cbr",
+  "title": "Cleburne",
+  "place": "Cleburne",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in Cleburne, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Cleburne",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "aberdeen-station-abe",
+  "title": "Aberdeen station",
+  "place": "Aberdeen",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Train station in Aberdeen, Maryland, US.",
+   "Type": "Passenger station",
+   "Town or place": "Aberdeen",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "sandpoint-station-spt",
+  "title": "Sandpoint station",
+  "place": "Sandpoint",
+  "state": "Idaho",
+  "meta": {
+   "Summary": "Railway station in Idaho.",
+   "Type": "Passenger station",
+   "Town or place": "Sandpoint",
+   "State": "Idaho",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "glenwood-springs-gsc",
+  "title": "Glenwood Springs",
+  "place": "Glenwood Springs",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Railway station in Glenwood Springs, Colorado, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Glenwood Springs",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hawthorne-intermodal-center-bend-bnd",
+  "title": "Hawthorne Intermodal Center (Bend)",
+  "place": "Bend",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Bus station in Bend, Oregon.",
+   "Type": "Passenger station",
+   "Town or place": "Bend",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "high-point-hpt",
+  "title": "High Point",
+  "place": "High Point",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in High Point, North Carolina., United States.",
+   "Type": "Passenger station",
+   "Town or place": "High Point",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kewanee-station-kee",
+  "title": "Kewanee station",
+  "place": "Kewanee",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Kewanee, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Kewanee",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "carlinville-crv",
+  "title": "Carlinville",
+  "place": "Carlinville",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Carlinville",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "princeton-station-pct",
+  "title": "Princeton station",
+  "place": "Princeton",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Princeton, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Princeton",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "washington-station-wah",
+  "title": "Washington station",
+  "place": "Washington",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Train station in Washington, Missouri, US.",
+   "Type": "Passenger station",
+   "Town or place": "Washington",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "st-cloud-scd",
+  "title": "St. Cloud",
+  "place": "St. Cloud",
+  "state": "Minnesota",
+  "meta": {
+   "Summary": "Train station in St. Cloud, Minnesota, United States.",
+   "Type": "Passenger station",
+   "Town or place": "St. Cloud",
+   "State": "Minnesota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "arcadia-valley-station-acd",
+  "title": "Arcadia Valley station",
+  "place": "Arcadia",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Rail station in Arcadia, Missouri, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Arcadia",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "taylor-tay",
+  "title": "Taylor",
+  "place": "Taylor",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Amtrak station, Taylor, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Taylor",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "claremont-cla",
+  "title": "Claremont",
+  "place": "Claremont",
+  "state": "New Hampshire",
+  "meta": {
+   "Summary": "Railway station in New Hampshire, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Claremont",
+   "State": "New Hampshire",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cloverdale-station-clv",
+  "title": "Cloverdale station",
+  "place": "Cloverdale",
+  "state": "California",
+  "meta": {
+   "Summary": "Bus station and proposed railway station in Cloverdale, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Cloverdale",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "johnstown-station-jst",
+  "title": "Johnstown station",
+  "place": "Johnstown",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Johnstown, Pennsylvania, US.",
+   "Type": "Passenger station",
+   "Town or place": "Johnstown",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "troy-transit-center-trm",
+  "title": "Troy Transit Center",
+  "place": "Troy",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Train station, Troy, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Troy",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pontiac-transportation-center-pnt",
+  "title": "Pontiac Transportation Center",
+  "place": "Pontiac",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Bus and train station in Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Pontiac",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "culpeper-station-clp",
+  "title": "Culpeper station",
+  "place": "Culpeper",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Culpeper, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Culpeper",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "north-charleston-intermodal-transportation-center-chs",
+  "title": "North Charleston Intermodal Transportation Center",
+  "place": "North Charleston",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Train station located in North Charleston, South Carolina, United States.",
+   "Type": "Passenger station",
+   "Town or place": "North Charleston",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "old-saybrook-station-osb",
+  "title": "Old Saybrook station",
+  "place": "Old Saybrook",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Old Saybrook, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Old Saybrook",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "staples-spl",
+  "title": "Staples",
+  "place": "Staples",
+  "state": "Minnesota",
+  "meta": {
+   "Summary": "Amtrak station in Staples, Minnesota.",
+   "Type": "Passenger station",
+   "Town or place": "Staples",
+   "State": "Minnesota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "waterbury-wab",
+  "title": "Waterbury",
+  "place": "Waterbury",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Amtrak station in Waterbury, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Waterbury",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "crestview-csv",
+  "title": "Crestview",
+  "place": "Crestview",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Crestview, the United States of America, Crestview, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Crestview",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "petersburg-station-ettrick-ptb",
+  "title": "Petersburg station (Ettrick)",
+  "place": "Ettrick",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Virginia, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Ettrick",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "woodbridge-station-wdb",
+  "title": "Woodbridge station",
+  "place": "Woodbridge",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Train station in Woodbridge, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Woodbridge",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "alliance-alc",
+  "title": "Alliance",
+  "place": "Alliance",
+  "state": "Ohio",
+  "meta": {
+   "Summary": "Amtrak station in Alliance, Ohio, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Alliance",
+   "State": "Ohio",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "clifton-forge-clf",
+  "title": "Clifton Forge",
+  "place": "Clifton Forge",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Clifton Forge, the United States of America, Clifton Forge, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Clifton Forge",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ocean-springs-station-osm",
+  "title": "Ocean Springs station",
+  "place": "Ocean Springs",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Special event Amtrak station in Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Ocean Springs",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fort-madison-station-fmd",
+  "title": "Fort Madison station",
+  "place": "Fort Madison",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Train station in Fort Madison, Iowa.",
+   "Type": "Passenger station",
+   "Town or place": "Fort Madison",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "huntingdon-hgd",
+  "title": "Huntingdon",
+  "place": "Huntingdon",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Huntingdon, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Huntingdon",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-iberia-nib",
+  "title": "New Iberia",
+  "place": "New Iberia",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Train station located at New Iberia, Louisiana.",
+   "Type": "Passenger station",
+   "Town or place": "New Iberia",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "saco-transportation-center-sao",
+  "title": "Saco Transportation Center",
+  "place": "Saco",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Railway station in Saco, the United States of America, Saco, Maine.",
+   "Type": "Passenger station",
+   "Town or place": "Saco",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "southern-pines-sop",
+  "title": "Southern Pines",
+  "place": "Southern Pines",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station in Southern Pines, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Southern Pines",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ontario-ont",
+  "title": "Ontario",
+  "place": "Ontario",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Bus stop in Ontario, Oregon.",
+   "Type": "Passenger station",
+   "Town or place": "Ontario",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "downingtown-dow",
+  "title": "Downingtown",
+  "place": "Downingtown",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Rail station in Downingtown, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Downingtown",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "homewood-hmw",
+  "title": "Homewood",
+  "place": "Homewood",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Homewood",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-marcos-station-smc",
+  "title": "San Marcos Station",
+  "place": "San Marcos",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Railway station in San Marcos, the United States of America, San Marcos, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "San Marcos",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "crawfordsville-crf",
+  "title": "Crawfordsville",
+  "place": "Crawfordsville",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Railway station in Crawfordsville, the United States of America, Crawfordsville, Indiana.",
+   "Type": "Passenger station",
+   "Town or place": "Crawfordsville",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winter-park-wpk",
+  "title": "Winter Park",
+  "place": "Winter Park",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak railway station, Winter Park, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Winter Park",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "columbus-cbs",
+  "title": "Columbus",
+  "place": "Columbus",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Train station served by Amtrak in Columbus, Wisconsin, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Columbus",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "south-portsmouth-south-shore-station-spm",
+  "title": "South Portsmouth–South Shore station",
+  "place": "South Shore",
+  "state": "Kentucky",
+  "meta": {
+   "Summary": "Railway station in South Shore, Kentucky.",
+   "Type": "Passenger station",
+   "Town or place": "South Shore",
+   "State": "Kentucky",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "brookings-bko",
+  "title": "Brookings",
+  "place": "Brookings",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Bus stop in Brookings, Oregon.",
+   "Type": "Passenger station",
+   "Town or place": "Brookings",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "dillon-dil",
+  "title": "Dillon",
+  "place": "Dillon",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Train station in Dillon, South Carolina, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Dillon",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kingstree-ktr",
+  "title": "Kingstree",
+  "place": "Kingstree",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Railway station in Kingstree, the United States of America, Kingstree, South Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Kingstree",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "stanwood-station-stw",
+  "title": "Stanwood station",
+  "place": "Stanwood",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Stanwood, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Stanwood",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "prince-prc",
+  "title": "Prince",
+  "place": "Prince",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Amtrak station, Prince, West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Prince",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "whitehall-station-whl",
+  "title": "Whitehall station",
+  "place": "Whitehall",
+  "state": "New York",
+  "meta": {
+   "Summary": "Train station in Whitehall, New York, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Whitehall",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "university-of-oregon-euo",
+  "title": "University of Oregon",
+  "place": "",
+  "state": "",
+  "meta": {
+   "Summary": "Bus stop in Eugene, Oregon.",
+   "Type": "Passenger station",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "grant-street-transportation-center-pittsburgh-pgb",
+  "title": "Grant Street Transportation Center (Pittsburgh)",
+  "place": "Pittsburgh",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Bus station in Pittsburgh, Pittsburgh, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Pittsburgh",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "texarkana-union-station-txa",
+  "title": "Texarkana Union Station",
+  "place": "Texarkana",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "Railway station in Texarkana, the United States of America, Texarkana, Arkansas.",
+   "Type": "Union station",
+   "Town or place": "Texarkana",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "little-rock-union-station-lrk",
+  "title": "Little Rock Union Station",
+  "place": "Little Rock",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "Train station in Little Rock, Arkansas.",
+   "Type": "Union station",
+   "Town or place": "Little Rock",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "30th-street-station-philadelphia-phl",
+  "title": "30th Street Station (Philadelphia)",
+  "place": "Philadelphia",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Philadelphia, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Philadelphia",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "north-philadelphia-station-phn",
+  "title": "North Philadelphia station",
+  "place": "Philadelphia",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Intercity and regional rail station in Philadelphia, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Philadelphia",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-worcester-wor",
+  "title": "Union Station (Worcester)",
+  "place": "Worcester",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railway station in Worcester, Massachusetts, United States.",
+   "Type": "Union station",
+   "Town or place": "Worcester",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "malvern-station-mvn",
+  "title": "Malvern station",
+  "place": "Malvern",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "Train station in Malvern, Arkansas.",
+   "Type": "Passenger station",
+   "Town or place": "Malvern",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "walnut-ridge-wnr",
+  "title": "Walnut Ridge",
+  "place": "Walnut Ridge",
+  "state": "Arkansas",
+  "meta": {
+   "Summary": "Railway station in Walnut Ridge, the United States of America, Walnut Ridge, Arkansas.",
+   "Type": "Passenger station",
+   "Town or place": "Walnut Ridge",
+   "State": "Arkansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "haverhill-station-hhl",
+  "title": "Haverhill station",
+  "place": "Haverhill",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railway station in Haverhill, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Haverhill",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "eugene-springfield-eug",
+  "title": "Eugene–Springfield",
+  "place": "Eugene",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Train station in Eugene, Oregon, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Eugene",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fairfield-vacaville-station-ffv",
+  "title": "Fairfield–Vacaville station",
+  "place": "Fairfield",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Fairfield, California.",
+   "Type": "Passenger station",
+   "Town or place": "Fairfield",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mcgregor-mcg",
+  "title": "McGregor",
+  "place": "McGregor",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in McGregor, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "McGregor",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "michigan-city-station-mci",
+  "title": "Michigan City station",
+  "place": "Michigan City",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Former railway station in Michigan City, Indiana, US.",
+   "Type": "Passenger station",
+   "Town or place": "Michigan City",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newport-news-station-npn",
+  "title": "Newport News station",
+  "place": "Newport News",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Newport News, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Newport News",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pennsylvania-station-manhattan-nyp",
+  "title": "Pennsylvania Station (Manhattan)",
+  "place": "Manhattan",
+  "state": "New York",
+  "meta": {
+   "Summary": "Major rail hub in Manhattan, New York City, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Manhattan",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "anderson-regional-transportation-center-woburn-wob",
+  "title": "Anderson Regional Transportation Center (Woburn)",
+  "place": "Woburn",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railway and bus station in Woburn, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Woburn",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "durham-north-carolina-dnc",
+  "title": "Durham (North Carolina)",
+  "place": "",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station, North Carolina.",
+   "Type": "Passenger station",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "irvine-transportation-center-irv",
+  "title": "Irvine Transportation Center",
+  "place": "Irvine",
+  "state": "California",
+  "meta": {
+   "Summary": "Rail and bus terminal in Irvine, California.",
+   "Type": "Passenger station",
+   "Town or place": "Irvine",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "grand-forks-gfk",
+  "title": "Grand Forks",
+  "place": "Grand Forks",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Railway station in the United States of America, Grand Forks, North Dakota.",
+   "Type": "Passenger station",
+   "Town or place": "Grand Forks",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "beaumont-station-bmt",
+  "title": "Beaumont station",
+  "place": "Beaumont",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Train station in Beaumont, Texas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Beaumont",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "yuma-yum",
+  "title": "Yuma",
+  "place": "Yuma",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Railway station in Arizona.",
+   "Type": "Passenger station",
+   "Town or place": "Yuma",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "everett-station-evr",
+  "title": "Everett Station",
+  "place": "Everett",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Amtrak and commuter rail station, Everett, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Everett",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "richmond-staples-mill-road-station-henrico-county-rvr",
+  "title": "Richmond Staples Mill Road station (Henrico County)",
+  "place": "Henrico County",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway station in Richmond, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Henrico County",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "atlantic-city-rail-terminal-acy",
+  "title": "Atlantic City Rail Terminal",
+  "place": "Atlantic City",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Train station in Atlantic City, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Atlantic City",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "oceanside-transit-center-osd",
+  "title": "Oceanside Transit Center",
+  "place": "Oceanside",
+  "state": "California",
+  "meta": {
+   "Summary": "Commuter interchange station in Oceanside California.",
+   "Type": "Passenger station",
+   "Town or place": "Oceanside",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bwi-rail-station-anne-arundel-county-bwi",
+  "title": "BWI Rail Station (Anne Arundel County)",
+  "place": "Anne Arundel County",
+  "state": "Maryland",
+  "meta": {
+   "Summary": "Railway station near Baltimore-Washington International Airport, Anne Arundel County, Maryland.",
+   "Type": "Passenger station",
+   "Town or place": "Anne Arundel County",
+   "State": "Maryland",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "reno-rno",
+  "title": "Reno",
+  "place": "Reno",
+  "state": "Nevada",
+  "meta": {
+   "Summary": "Railway station in Reno, Nevada, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Reno",
+   "State": "Nevada",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mendota-lasalle-county-mdt",
+  "title": "Mendota (LaSalle County)",
+  "place": "LaSalle County",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Illinois, United States.",
+   "Type": "Passenger station",
+   "Town or place": "LaSalle County",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "quincy-station-qcy",
+  "title": "Quincy station",
+  "place": "Quincy",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in Quincy, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Quincy",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lamar-station-lmr",
+  "title": "Lamar station",
+  "place": "Lamar",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Railway station in Lamar, the United States of America, Lamar, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "Lamar",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "albany-station-aly",
+  "title": "Albany station",
+  "place": "Albany",
+  "state": "Oregon",
+  "meta": {
+   "Summary": "Train station in Albany, Oregon, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Albany",
+   "State": "Oregon",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "antioch-pittsburg-station-aca",
+  "title": "Antioch–Pittsburg station",
+  "place": "Antioch",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Antioch, California.",
+   "Type": "Passenger station",
+   "Town or place": "Antioch",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "cornwells-heights-station-bensalem-township-cwh",
+  "title": "Cornwells Heights station (Bensalem Township)",
+  "place": "Bensalem Township",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Rail station in Bensalem Township, Pennsylvania, US.",
+   "Type": "Passenger station",
+   "Town or place": "Bensalem Township",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "gallup-station-glp",
+  "title": "Gallup station",
+  "place": "Gallup",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Amtrak train station at 201 East Highway 66 in downtown Gallup, Gallup, New Mexico.",
+   "Type": "Passenger station",
+   "Town or place": "Gallup",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lapeer-station-lpe",
+  "title": "Lapeer station",
+  "place": "Lapeer",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Lapeer",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "leavenworth-lwa",
+  "title": "Leavenworth",
+  "place": "Leavenworth",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in Leavenworth, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Leavenworth",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "john-w-olver-transit-center-greenfield-gfd",
+  "title": "John W. Olver Transit Center (Greenfield)",
+  "place": "Greenfield",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Intermodal transit hub in Franklin County, Massachusetts.",
+   "Type": "Passenger station",
+   "Town or place": "Greenfield",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "port-huron-station-pth",
+  "title": "Port Huron station",
+  "place": "Port Huron",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak rail station in Port Huron, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Port Huron",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "oakville-go-station-okl",
+  "title": "Oakville GO Station",
+  "place": "Oakville",
+  "state": "",
+  "meta": {
+   "Summary": "Railway station in Oakville, Canada, Oakville.",
+   "Type": "Passenger station",
+   "Town or place": "Oakville",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newark-penn-station-nwk",
+  "title": "Newark Penn Station",
+  "place": "Newark",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Railway station in Newark, New Jersey, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Newark",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lynchburg-kemper-street-station-lyh",
+  "title": "Lynchburg Kemper Street station",
+  "place": "Lynchburg",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Train and bus station in Lynchburg, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Lynchburg",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wilson-wln",
+  "title": "Wilson",
+  "place": "Wilson",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Wilson, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Wilson",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ashland-transportation-center-aky",
+  "title": "Ashland Transportation Center",
+  "place": "Ashland",
+  "state": "Kentucky",
+  "meta": {
+   "Summary": "Amtrak Station in Ashland, Kentucky, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Ashland",
+   "State": "Kentucky",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "la-junta-laj",
+  "title": "La Junta",
+  "place": "La Junta",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Railway station in La Junta, the United States of America, La Junta, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "La Junta",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bingen-white-salmon-bng",
+  "title": "Bingen – White Salmon",
+  "place": "Bingen",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Railway station in the United States of America, Bingen, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Bingen",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "east-lansing-station-lns",
+  "title": "East Lansing station",
+  "place": "East Lansing",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Intermodal station in Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "East Lansing",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "randolph-station-rph",
+  "title": "Randolph station",
+  "place": "Randolph",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Randolph, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Randolph",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "elizabethtown-station-elt",
+  "title": "Elizabethtown station",
+  "place": "Elizabethtown",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak station in Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Elizabethtown",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "windsor-locks-station-wnl",
+  "title": "Windsor Locks station",
+  "place": "Windsor Locks",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Windsor Locks, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Windsor Locks",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "van-nuys-station-vnc",
+  "title": "Van Nuys station",
+  "place": "Van Nuys",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Los Angeles, United States, Van Nuys, California.",
+   "Type": "Passenger station",
+   "Town or place": "Van Nuys",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "white-river-junction-wrj",
+  "title": "White River Junction",
+  "place": "White River Junction",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Amtrak station in Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "White River Junction",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "williston-wtn",
+  "title": "Williston",
+  "place": "Williston",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Amtrak station in North Dakota.",
+   "Type": "Passenger station",
+   "Town or place": "Williston",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wisconsin-dells-wdl",
+  "title": "Wisconsin Dells",
+  "place": "Wisconsin Dells",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Amtrak train station, Wisconsin Dells, Wisconsin.",
+   "Type": "Passenger station",
+   "Town or place": "Wisconsin Dells",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "glasgow-ggw",
+  "title": "Glasgow",
+  "place": "Glasgow",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak station in Glasgow, Montana, United States of America.",
+   "Type": "Passenger station",
+   "Town or place": "Glasgow",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "yemassee-yem",
+  "title": "Yemassee",
+  "place": "Yemassee",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Railway station in Yemassee, South Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Yemassee",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ephrata-eph",
+  "title": "Ephrata",
+  "place": "Ephrata",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Ephrata, Washington, U.S.",
+   "Type": "Passenger station",
+   "Town or place": "Ephrata",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "devils-lake-station-dvl",
+  "title": "Devils Lake station",
+  "place": "Devils Lake",
+  "state": "North Dakota",
+  "meta": {
+   "Summary": "Rail station in Devils Lake, North Dakota, US.",
+   "Type": "Passenger station",
+   "Town or place": "Devils Lake",
+   "State": "North Dakota",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mccook-station-mck",
+  "title": "McCook station",
+  "place": "McCook",
+  "state": "Nebraska",
+  "meta": {
+   "Summary": "Railway station in McCook, Nebraska, US.",
+   "Type": "Passenger station",
+   "Town or place": "McCook",
+   "State": "Nebraska",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "east-glacier-park-east-glacier-park-village-gpk",
+  "title": "East Glacier Park (East Glacier Park Village)",
+  "place": "East Glacier Park Village",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Railway station, East Glacier Park Village, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "East Glacier Park Village",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winnemucca-station-wnn",
+  "title": "Winnemucca station",
+  "place": "Winnemucca",
+  "state": "Nevada",
+  "meta": {
+   "Summary": "Railway station in Winnemucca, Nevada, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Winnemucca",
+   "State": "Nevada",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "shelby-sby",
+  "title": "Shelby",
+  "place": "Shelby",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak station in Montana.",
+   "Type": "Passenger station",
+   "Town or place": "Shelby",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "oakland-jack-london-square-station-okj",
+  "title": "Oakland–Jack London Square station",
+  "place": "Oakland",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Oakland, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Oakland",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "garden-city-station-gck",
+  "title": "Garden City station",
+  "place": "Garden City",
+  "state": "Kansas",
+  "meta": {
+   "Summary": "Train station in Garden City, Kansas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Garden City",
+   "State": "Kansas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "harpers-ferry-station-hfy",
+  "title": "Harpers Ferry station",
+  "place": "Harpers Ferry",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Rail station in Harpers Ferry, West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Harpers Ferry",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "grand-junction-gjt",
+  "title": "Grand Junction",
+  "place": "Grand Junction",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Amtrak station in Grand Junction, Colorado, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Grand Junction",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "winter-haven-wth",
+  "title": "Winter Haven",
+  "place": "Winter Haven",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Winter Haven, the United States of America, Winter Haven, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Winter Haven",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "montpelier-mpr",
+  "title": "Montpelier",
+  "place": "Montpelier",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Montpelier, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Montpelier",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bridgeport-station-brp",
+  "title": "Bridgeport station",
+  "place": "Bridgeport",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in Bridgeport, Connecticut, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Bridgeport",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "paoli-station-tredyffrin-township-pao",
+  "title": "Paoli station (Tredyffrin Township)",
+  "place": "Tredyffrin Township",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Paoli, Pennsylvania, US.",
+   "Type": "Passenger station",
+   "Town or place": "Tredyffrin Township",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "elkhart-station-ekh",
+  "title": "Elkhart station",
+  "place": "Elkhart",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Train station in Indiana, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Elkhart",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "alderson-ald",
+  "title": "Alderson",
+  "place": "Alderson",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "Amtrak rail station in West Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Alderson",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "selma-smithfield-ssm",
+  "title": "Selma–Smithfield",
+  "place": "Selma",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Train station in Selma, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Selma",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fort-worth-central-station-ftw",
+  "title": "Fort Worth Central Station",
+  "place": "Fort Worth",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Intermodal station in Fort Worth, Texas.",
+   "Type": "Passenger station",
+   "Town or place": "Fort Worth",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "waterloo-wti",
+  "title": "Waterloo",
+  "place": "Waterloo",
+  "state": "Indiana",
+  "meta": {
+   "Summary": "Train station in Waterloo, Indiana served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Waterloo",
+   "State": "Indiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "st-joseph-sjm",
+  "title": "St. Joseph",
+  "place": "St. Joseph",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Amtrak station in Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "St. Joseph",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "durand-union-station-drd",
+  "title": "Durand Union Station",
+  "place": "Durand",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Train station in Durand, Michigan, USA.",
+   "Type": "Union station",
+   "Town or place": "Durand",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "west-glacier-station-wgl",
+  "title": "West Glacier station",
+  "place": "West Glacier",
+  "state": "Montana",
+  "meta": {
+   "Summary": "Amtrak station, West Glacier, Montana.",
+   "Type": "Passenger station",
+   "Town or place": "West Glacier",
+   "State": "Montana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pauls-valley-station-oklahoma-pvl",
+  "title": "Pauls Valley station (Oklahoma)",
+  "place": "",
+  "state": "Oklahoma",
+  "meta": {
+   "Summary": "Train station in Pauls Valley, Oklahoma, US.",
+   "Type": "Passenger station",
+   "State": "Oklahoma",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-pittsburgh-pgh",
+  "title": "Union Station (Pittsburgh)",
+  "place": "Pittsburgh",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Railway station in Pittsburgh, Pennsylvania, United States.",
+   "Type": "Union station",
+   "Town or place": "Pittsburgh",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "old-town-transit-center-san-diego-olt",
+  "title": "Old Town Transit Center (San Diego)",
+  "place": "San Diego",
+  "state": "California",
+  "meta": {
+   "Summary": "Intermodal transportation station located in the Old Town neighborhood of San Diego, California, United States.",
+   "Type": "Passenger station",
+   "Town or place": "San Diego",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "alvarado-transportation-center-albuquerque-abq",
+  "title": "Alvarado Transportation Center (Albuquerque)",
+  "place": "Albuquerque",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Multimodal transit hub in Albuquerque, New Mexico, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Albuquerque",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "independence-idp",
+  "title": "Independence",
+  "place": "Independence",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Train station in Independence, Missouri, United States served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Independence",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "milwaukee-intermodal-station-mke",
+  "title": "Milwaukee Intermodal Station",
+  "place": "Milwaukee",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Intercity bus and train station in Wisconsin.",
+   "Type": "Passenger station",
+   "Town or place": "Milwaukee",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newark-liberty-international-airport-ewr",
+  "title": "Newark Liberty International Airport",
+  "place": "Newark",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "NJ Transit rail station, Newark, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Newark",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "norman-station-nor",
+  "title": "Norman station",
+  "place": "Norman",
+  "state": "Oklahoma",
+  "meta": {
+   "Summary": "Railway station in Norman, Oklahoma, US.",
+   "Type": "Passenger station",
+   "Town or place": "Norman",
+   "State": "Oklahoma",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-london-union-station-nlc",
+  "title": "New London Union Station",
+  "place": "New London",
+  "state": "Connecticut",
+  "meta": {
+   "Summary": "Railway station in New London, Connecticut, United States.",
+   "Type": "Union station",
+   "Town or place": "New London",
+   "State": "Connecticut",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-kansas-city-kcy",
+  "title": "Union Station (Kansas City)",
+  "place": "Kansas City",
+  "state": "Missouri",
+  "meta": {
+   "Summary": "Main railway station in Kansas City, Missouri, United States.",
+   "Type": "Union station",
+   "Town or place": "Kansas City",
+   "State": "Missouri",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "houston-station-hos",
+  "title": "Houston station",
+  "place": "Houston",
+  "state": "Texas",
+  "meta": {
+   "Summary": "Amtrak station in Houston, Texas, US.",
+   "Type": "Passenger station",
+   "Town or place": "Houston",
+   "State": "Texas",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "orlando-health-amtrak-orl",
+  "title": "Orlando Health/Amtrak",
+  "place": "Orlando",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Orlando, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Orlando",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-northampton-nht",
+  "title": "Union Station (Northampton)",
+  "place": "Northampton",
+  "state": "Massachusetts",
+  "meta": {
+   "Summary": "Railway station in Northampton, Massachusetts.",
+   "Type": "Union station",
+   "Town or place": "Northampton",
+   "State": "Massachusetts",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-orleans-union-passenger-terminal-nol",
+  "title": "New Orleans Union Passenger Terminal",
+  "place": "New Orleans",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Rail station in New Orleans, Louisiana.",
+   "Type": "Union station",
+   "Town or place": "New Orleans",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "flint-station-fln",
+  "title": "Flint station",
+  "place": "Flint",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Flint",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pomona-station-pos",
+  "title": "Pomona station",
+  "place": "Pomona",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Pomona, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Pomona",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "williamsburg-transportation-center-wbg",
+  "title": "Williamsburg Transportation Center",
+  "place": "Williamsburg",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Railway and bus station in Williamsburg, Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Williamsburg",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fresno-station-fno",
+  "title": "Fresno station",
+  "place": "Fresno",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in Fresno, California.",
+   "Type": "Passenger station",
+   "Town or place": "Fresno",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "yonkers-station-yny",
+  "title": "Yonkers station",
+  "place": "Yonkers",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Yonkers, New York, with Amtrak and Metro-North trains.",
+   "Type": "Passenger station",
+   "Town or place": "Yonkers",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-clara-great-america-station-gac",
+  "title": "Santa Clara – Great America station",
+  "place": "Santa Clara",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Santa Clara, California.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Clara",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "brookhaven-brh",
+  "title": "Brookhaven",
+  "place": "Brookhaven",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Amtrak station in Mississippi, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Brookhaven",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "carpinteria-station-cpn",
+  "title": "Carpinteria station",
+  "place": "Carpinteria",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Carpinteria, California.",
+   "Type": "Passenger station",
+   "Town or place": "Carpinteria",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "guadalupe-station-santa-barbara-county-gua",
+  "title": "Guadalupe station (Santa Barbara County)",
+  "place": "Santa Barbara County",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Guadalupe, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Barbara County",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "santa-barbara-santa-barbara-county-sba",
+  "title": "Santa Barbara (Santa Barbara County)",
+  "place": "Santa Barbara County",
+  "state": "California",
+  "meta": {
+   "Summary": "Train station in California listed on National Register of Historic Places.",
+   "Type": "Passenger station",
+   "Town or place": "Santa Barbara County",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "anniston-station-atn",
+  "title": "Anniston Station",
+  "place": "Anniston",
+  "state": "Alabama",
+  "meta": {
+   "Summary": "Railway station in Anniston, the United States of America, Anniston, Alabama.",
+   "Type": "Passenger station",
+   "Town or place": "Anniston",
+   "State": "Alabama",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "flagstaff-station-flg",
+  "title": "Flagstaff station",
+  "place": "Flagstaff",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Historic railroad station in Coconino County, Arizona.",
+   "Type": "Passenger station",
+   "Town or place": "Flagstaff",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "san-luis-obispo-station-slo",
+  "title": "San Luis Obispo station",
+  "place": "San Luis Obispo",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in San Luis Obispo, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "San Luis Obispo",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "victor-valley-transportation-center-victorville-vrv",
+  "title": "Victor Valley Transportation Center (Victorville)",
+  "place": "Victorville",
+  "state": "California",
+  "meta": {
+   "Summary": "Intermodal transit center in Victorville, California.",
+   "Type": "Passenger station",
+   "Town or place": "Victorville",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lakeland-station-lak",
+  "title": "Lakeland station",
+  "place": "Lakeland",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Lakeland, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Lakeland",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "quantico-station-qan",
+  "title": "Quantico station",
+  "place": "Quantico",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Train station in Quantico, Virginia, US.",
+   "Type": "Passenger station",
+   "Town or place": "Quantico",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "la-crosse-station-lse",
+  "title": "La Crosse station",
+  "place": "La Crosse",
+  "state": "Wisconsin",
+  "meta": {
+   "Summary": "Train station in La Crosse, Wisconsin, US.",
+   "Type": "Passenger station",
+   "Town or place": "La Crosse",
+   "State": "Wisconsin",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fort-edward-station-fed",
+  "title": "Fort Edward station",
+  "place": "Fort Edward",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Fort Edward, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Fort Edward",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "essex-junction-station-esx",
+  "title": "Essex Junction station",
+  "place": "Essex Junction",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railway station in Essex, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Essex Junction",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "new-rochelle-station-nro",
+  "title": "New Rochelle station",
+  "place": "New Rochelle",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in New Rochelle, New York.",
+   "Type": "Passenger station",
+   "Town or place": "New Rochelle",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "west-palm-beach-station-wpb",
+  "title": "West Palm Beach station",
+  "place": "West Palm Beach",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in West Palm Beach, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "West Palm Beach",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "tacoma-dome-station-tac",
+  "title": "Tacoma Dome Station",
+  "place": "Tacoma",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Amtrak and Sounder station in Tacoma, Washington.",
+   "Type": "Passenger station",
+   "Town or place": "Tacoma",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "maricopa-mrc",
+  "title": "Maricopa",
+  "place": "Maricopa",
+  "state": "Arizona",
+  "meta": {
+   "Summary": "Train station in Maricopa, Pinal County, Arizona.",
+   "Type": "Passenger station",
+   "Town or place": "Maricopa",
+   "State": "Arizona",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "naperville-npv",
+  "title": "Naperville",
+  "place": "Naperville",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Naperville, Illinois, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Naperville",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "jackson-station-jxn",
+  "title": "Jackson station",
+  "place": "Jackson",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Jackson, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Jackson",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "centennial-station-lacey-olw",
+  "title": "Centennial Station (Lacey)",
+  "place": "Lacey",
+  "state": "Washington",
+  "meta": {
+   "Summary": "Train station in Lacey, Washington, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Lacey",
+   "State": "Washington",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "pontiac-pon",
+  "title": "Pontiac",
+  "place": "Pontiac",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Pontiac, Illinois, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Pontiac",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "plano-plo",
+  "title": "Plano",
+  "place": "Plano",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Plano, Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Plano",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "spartanburg-union-station-spb",
+  "title": "Spartanburg Union Station",
+  "place": "Spartanburg",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Amtrak train station in Spartanburg, South Carolina, U.S.A.",
+   "Type": "Union station",
+   "Town or place": "Spartanburg",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "greenwood-gwd",
+  "title": "Greenwood",
+  "place": "Greenwood",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Amtrak station in Greenwood, Mississippi, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Greenwood",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "kissimmee-kis",
+  "title": "Kissimmee",
+  "place": "Kissimmee",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Amtrak station, Kissimmee, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Kissimmee",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "uptown-station-normal-bnl",
+  "title": "Uptown Station (Normal)",
+  "place": "Normal",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Amtrak station in Illinois.",
+   "Type": "Passenger station",
+   "Town or place": "Normal",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hanford-station-hnf",
+  "title": "Hanford station",
+  "place": "Hanford",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Hanford, California served by Amtrak.",
+   "Type": "Passenger station",
+   "Town or place": "Hanford",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "absecon-abn",
+  "title": "Absecon",
+  "place": "Absecon",
+  "state": "New Jersey",
+  "meta": {
+   "Summary": "Railway station in Absecon, New Jersey.",
+   "Type": "Passenger station",
+   "Town or place": "Absecon",
+   "State": "New Jersey",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "union-station-utica-uca",
+  "title": "Union Station (Utica)",
+  "place": "Utica",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Utica, New York, United States.",
+   "Type": "Union station",
+   "Town or place": "Utica",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ticonderoga-station-ftc",
+  "title": "Ticonderoga station",
+  "place": "Ticonderoga",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Ticonderoga, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Ticonderoga",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "newark-nrk",
+  "title": "Newark",
+  "place": "Newark",
+  "state": "Delaware",
+  "meta": {
+   "Summary": "Train station in Newark, Delaware.",
+   "Type": "Passenger station",
+   "Town or place": "Newark",
+   "State": "Delaware",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "deland-station-dld",
+  "title": "DeLand station",
+  "place": "DeLand",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Train station in DeLand, Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "DeLand",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "grover-beach-station-gvb",
+  "title": "Grover Beach station",
+  "place": "Grover Beach",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Grover Beach, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Grover Beach",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "alton-regional-multimodal-transportation-center-aln",
+  "title": "Alton Regional Multimodal Transportation Center",
+  "place": "Alton",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Railway station in Alton, Illinois, US.",
+   "Type": "Passenger station",
+   "Town or place": "Alton",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "hattiesburg-station-hbg",
+  "title": "Hattiesburg station",
+  "place": "Hattiesburg",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Amtrak station in Hattiesburg, Mississippi, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Hattiesburg",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "martinsburg-station-mrb",
+  "title": "Martinsburg station",
+  "place": "Martinsburg",
+  "state": "West Virginia",
+  "meta": {
+   "Summary": "MARC and Amtrak rail station in Martinsburg, West Virginia, US.",
+   "Type": "Passenger station",
+   "Town or place": "Martinsburg",
+   "State": "West Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "exeter-station-exr",
+  "title": "Exeter station",
+  "place": "Exeter",
+  "state": "New Hampshire",
+  "meta": {
+   "Summary": "Amtrak rail station in Exeter, New Hampshire, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Exeter",
+   "State": "New Hampshire",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "ottumwa-station-otm",
+  "title": "Ottumwa station",
+  "place": "Ottumwa",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Railway station in Ottumwa, Iowa.",
+   "Type": "Passenger station",
+   "Town or place": "Ottumwa",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rhinecliff-station-rhi",
+  "title": "Rhinecliff station",
+  "place": "Rhinecliff",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railway station in Rhinecliff, New York, US.",
+   "Type": "Passenger station",
+   "Town or place": "Rhinecliff",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "port-kent-station-chesterfield-prk",
+  "title": "Port Kent station (Chesterfield)",
+  "place": "Chesterfield",
+  "state": "New York",
+  "meta": {
+   "Summary": "Railroad station in Port Kent, New York.",
+   "Type": "Passenger station",
+   "Town or place": "Chesterfield",
+   "State": "New York",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "deerfield-beach-station-dfb",
+  "title": "Deerfield Beach station",
+  "place": "Deerfield Beach",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Deerfield Beach",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "green-river-gri",
+  "title": "Green River",
+  "place": "Green River",
+  "state": "Utah",
+  "meta": {
+   "Summary": "Amtrak station in Green River, Utah, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Green River",
+   "State": "Utah",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lewistown-granville-township-lew",
+  "title": "Lewistown (Granville Township)",
+  "place": "Granville Township",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak railway station near Harrisburg, Pennsylvania, United States.",
+   "Type": "Passenger station",
+   "Town or place": "Granville Township",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "rocky-mount-rmt",
+  "title": "Rocky Mount",
+  "place": "Rocky Mount",
+  "state": "North Carolina",
+  "meta": {
+   "Summary": "Railway station in Rocky Mount, North Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Rocky Mount",
+   "State": "North Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "clemson-csn",
+  "title": "Clemson",
+  "place": "Clemson",
+  "state": "South Carolina",
+  "meta": {
+   "Summary": "Railway station in Clemson, the United States of America, Clemson, South Carolina.",
+   "Type": "Passenger station",
+   "Town or place": "Clemson",
+   "State": "South Carolina",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lamy-station-lmy",
+  "title": "Lamy station",
+  "place": "Lamy",
+  "state": "New Mexico",
+  "meta": {
+   "Summary": "Railway station, Lamy, New Mexico.",
+   "Type": "Passenger station",
+   "Town or place": "Lamy",
+   "State": "New Mexico",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "castleton-cnv",
+  "title": "Castleton",
+  "place": "Castleton",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railroad station in Castleton, Vermont.",
+   "Type": "Passenger station",
+   "Town or place": "Castleton",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "osceola-station-osc",
+  "title": "Osceola station",
+  "place": "Osceola",
+  "state": "Iowa",
+  "meta": {
+   "Summary": "Railway station in Osceola, Iowa, US.",
+   "Type": "Passenger station",
+   "Town or place": "Osceola",
+   "State": "Iowa",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "corcoran-station-coc",
+  "title": "Corcoran station",
+  "place": "Corcoran",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Corcoran, California.",
+   "Type": "Passenger station",
+   "Town or place": "Corcoran",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "lake-charles-lch",
+  "title": "Lake Charles",
+  "place": "Lake Charles",
+  "state": "Louisiana",
+  "meta": {
+   "Summary": "Train station in Lake Charles, Louisiana.",
+   "Type": "Passenger station",
+   "Town or place": "Lake Charles",
+   "State": "Louisiana",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "connellsville-station-cov",
+  "title": "Connellsville station",
+  "place": "Connellsville",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Train station in Connellsville, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Connellsville",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "glenview-station-gln",
+  "title": "Glenview station",
+  "place": "Glenview",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Glenview, Illinois, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Glenview",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "delray-beach-station-dlb",
+  "title": "Delray Beach station",
+  "place": "Delray Beach",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Florida, US.",
+   "Type": "Passenger station",
+   "Town or place": "Delray Beach",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "bellows-falls-station-blf",
+  "title": "Bellows Falls station",
+  "place": "Bellows Falls",
+  "state": "Vermont",
+  "meta": {
+   "Summary": "Railroad station in Bellows Falls, Vermont, US.",
+   "Type": "Passenger station",
+   "Town or place": "Bellows Falls",
+   "State": "Vermont",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "el-garces-intermodal-transportation-facility-needles-ndl",
+  "title": "El Garces Intermodal Transportation Facility (Needles)",
+  "place": "Needles",
+  "state": "California",
+  "meta": {
+   "Summary": "Railway station in Needles, California.",
+   "Type": "Passenger station",
+   "Town or place": "Needles",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "chipley-cip",
+  "title": "Chipley",
+  "place": "Chipley",
+  "state": "Florida",
+  "meta": {
+   "Summary": "Railway station in Chipley, the United States of America, Chipley, Florida.",
+   "Type": "Passenger station",
+   "Town or place": "Chipley",
+   "State": "Florida",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "fraser-winter-park-wip",
+  "title": "Fraser–Winter Park",
+  "place": "Fraser",
+  "state": "Colorado",
+  "meta": {
+   "Summary": "Intercity rail station in Fraser, Colorado.",
+   "Type": "Passenger station",
+   "Town or place": "Fraser",
+   "State": "Colorado",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "wells-regional-transportation-center-wem",
+  "title": "Wells Regional Transportation Center",
+  "place": "Wells",
+  "state": "Maine",
+  "meta": {
+   "Summary": "Train station in Wells, Maine, United States, which uses the code WEM.",
+   "Type": "Passenger station",
+   "Town or place": "Wells",
+   "State": "Maine",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "niles-station-nls",
+  "title": "Niles station",
+  "place": "Niles",
+  "state": "Michigan",
+  "meta": {
+   "Summary": "Railway station in Niles, Michigan.",
+   "Type": "Passenger station",
+   "Town or place": "Niles",
+   "State": "Michigan",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "oxnard-transit-center-oxn",
+  "title": "Oxnard Transit Center",
+  "place": "Oxnard",
+  "state": "California",
+  "meta": {
+   "Summary": "Transit center in Oxnard, California, US.",
+   "Type": "Passenger station",
+   "Town or place": "Oxnard",
+   "State": "California",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "joliet-jol",
+  "title": "Joliet",
+  "place": "Joliet",
+  "state": "Illinois",
+  "meta": {
+   "Summary": "Train station in Joliet, Illinois, USA.",
+   "Type": "Passenger station",
+   "Town or place": "Joliet",
+   "State": "Illinois",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "roanoke-rnk",
+  "title": "Roanoke",
+  "place": "Roanoke",
+  "state": "Virginia",
+  "meta": {
+   "Summary": "Train station in Virginia.",
+   "Type": "Passenger station",
+   "Town or place": "Roanoke",
+   "State": "Virginia",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "marks-mks",
+  "title": "Marks",
+  "place": "Marks",
+  "state": "Mississippi",
+  "meta": {
+   "Summary": "Railway station in Marks, Mississippi.",
+   "Type": "Passenger station",
+   "Town or place": "Marks",
+   "State": "Mississippi",
+   "Services": "Amtrak"
+  }
+ },
+ {
+  "slug": "mount-joy-mjy",
+  "title": "Mount Joy",
+  "place": "Mount Joy",
+  "state": "Pennsylvania",
+  "meta": {
+   "Summary": "Amtrak station in Mount Joy, Pennsylvania.",
+   "Type": "Passenger station",
+   "Town or place": "Mount Joy",
+   "State": "Pennsylvania",
+   "Services": "Amtrak"
+  }
+ }
+]
