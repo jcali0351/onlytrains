@@ -9,7 +9,7 @@
 .ot-scrolled .top { box-shadow: 0 10px 30px -18px rgba(0,0,0,.6); }
 .ot-scrolled .top-in { min-height: 60px; }
 .ot-scrolled .menu a { padding-top: 21px; padding-bottom: 21px; }
-.menu a { position: relative; transition: color .25s, padding .3s, opacity .4s, transform .4s; }
+.menu a { white-space: nowrap; position: relative; transition: color .25s, padding .3s, opacity .4s, transform .4s; }
 .ot-menu-ready .menu a { opacity: 0; transform: translateY(-8px); }
 .ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 55ms); }
 .style-bold .menu a:hover, .style-bold .menu a[aria-current="page"], .menu a.ot-hot { color: #fff; }
