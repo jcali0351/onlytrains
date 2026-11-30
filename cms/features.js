@@ -384,4 +384,12 @@
     var t = null; inp.addEventListener("input", function () { clearTimeout(t); t = setTimeout(run, 250); });
     fetch(URL_).then(function (r) { return r.json(); }).then(function (d) { U = d; run(); }).catch(function () { count.textContent = "The roster didn’t load. Please refresh the page."; });
   })();
+
+  // ---------------------------------------------------------------- 6. a Search link in the header, before the Live map button
+  (function () {
+    var menu = $(".tc-header .menu"); if (!menu || $(".ot-hsearch", menu)) return;
+    var a = document.createElement("a"); a.href = "search.html"; a.className = "ot-hsearch"; a.setAttribute("aria-label", "Search Only Trains");
+    a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Search</span>';
+    var cta = $(".tc-cta, .btn", menu); menu.insertBefore(a, cta || null);
+  })();
 })();

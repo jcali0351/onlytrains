@@ -125,3 +125,7 @@ body .tw-train-map .tm-intro { width: min(1160px, 100% - 40px); margin-inline: a
 .ot-family ul { border-left: 2px solid #E5DCC8; margin: 4px 0 4px 6px; padding-left: 16px; list-style: none; }
 .ot-family li { margin: 3px 0; } .ot-family small { color: #6B6F75; }
 .tw-cl-long ul ul { border-left: 2px solid #E5DCC8; margin-left: 4px; padding-left: 14px; list-style: none; }
+
+/* header search link */
+body .tc-header .menu a.ot-hsearch { display: inline-flex; align-items: center; gap: 6px; }
+@media (min-width: 1101px) { body .tc-header .menu a.ot-hsearch span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
