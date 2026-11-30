@@ -655,6 +655,30 @@
     }).catch(function () { /* no banner without the photo list */ });
   })();
 
+  // ---------------------------------------------------------------- 12. On this day (.ot-today): railway anniversaries
+  // data/world/onthisday/<MM>.json (tools/wd_onthisday.py): what entered service, opened, first ran or closed on this
+  // date in past years, from the World Trains Database. Opens the record in the database.
+  (function () {
+    var box = $(".ot-today"); if (!box) return;
+    var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
+    var d = new Date(), mm = ("0" + (d.getMonth() + 1)).slice(-2), dd = ("0" + d.getDate()).slice(-2);
+    var day = d.toLocaleDateString("en-US", { month: "long", day: "numeric" });
+    var SETNAME = { stock: "Train class", locos: "Locomotive", services: "Named train", railways: "Railway", stations: "Station", places: "Heritage line or museum" };
+    function hide() { var s = box.closest("section"); if (!s) return; s.hidden = true; var h = s.previousElementSibling; if (h && /On this day/.test(h.textContent.slice(0, 80))) h.hidden = true; }
+    fetch(BASE + "onthisday/" + mm + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (M) {
+      var list = M[dd] || []; if (!list.length) { hide(); return; }
+      var pick = list.slice(0, 40), seed = +(mm + dd), shown = [];
+      for (var i = 0; i < pick.length && shown.length < 6; i++) { var e = pick[(i * 7 + seed) % pick.length]; if (shown.indexOf(e) < 0) shown.push(e); }   // the same six for everyone today
+      shown.sort(function (a, b) { return a[3] - b[3]; });
+      box.innerHTML = '<p class="ott-date"><b>' + esc(day) + "</b> in railway history</p><ol class=\"ott-list\">" + shown.map(function (e) {
+        var f = e[5] ? e[5].split("/").slice(2).join("/") : "";
+        return '<li><a href="world-trains.html#set=' + e[1] + "&amp;q=" + encodeURIComponent(e[2]) + '">' +
+          (f ? '<img loading="lazy" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=330">' : '<span class="ott-nopic" aria-hidden="true"></span>') +
+          '<span class="ott-year">' + e[3] + '</span><span class="ott-what"><b>' + esc(e[2]) + "</b> " + esc(e[4]) + "</span><small>" + esc(SETNAME[e[1]] || "") + "</small></a></li>";
+      }).join("") + "</ol>" + (list.length > shown.length ? '<p class="ott-more">' + list.length + ' anniversaries today in the <a href="world-trains.html">World Trains Database</a>.</p>' : "");
+    }).catch(hide);
+  })();
+
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
   (function () {
     var e = $(".tw-entry"); if (!e) return;

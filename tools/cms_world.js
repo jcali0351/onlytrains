@@ -118,6 +118,11 @@
         "</strong> named trains, <strong>" + fmt(meta.sets.railways || 0) + "</strong> railway companies and <strong>" + fmt(meta.sets.stations || 0) + "</strong> major stations from " + nc + " countries, from the Flying Scotsman to the Shinkansen.</p>" +
         '<p><a class="btn" href="world-trains.html">Explore the World Trains Database</a> <a class="btn" href="railcams.html">Watch live railcams</a> <a href="world-countries.html">Browse by country</a></p>' }));
     }
+    if (!bd.blocks.some((b) => b.type === "html" && /ot-today/.test(b.data.html || ""))) {
+      const at = bd.blocks.findIndex((b) => b.data && b.data.heading === "Around the world");
+      bd.blocks.splice(at + 1, 0, nb("text", { heading: "On this day", body: "<p>Trains that entered service, railways that opened and famous trains that first ran on today's date, from the World Trains Database.</p>" }),
+        nb("html", { html: '<div class="ot-today"></div>' }));
+    }
     const pg = bd.page || {};
     const opts = { blocks: bd.blocks };
     if ((pg.seo_title || "").indexOf("American Railways") >= 0) opts.seo_title = pg.seo_title.replace("American Railways", "the World's Railways");
