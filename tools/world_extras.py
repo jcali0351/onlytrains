@@ -26,6 +26,11 @@ for s in SETS:
     for f in (W.OUT / s).glob("*.json"):
         for q, d in json.loads(f.read_text(encoding="utf-8")).items(): shard[q] = d
 print(len(rows), "records", flush=True)
+# the site shows only records with a photo (a picture, or a logo for railways): everything below uses those
+pic = lambda q: bool(rows[q][1][5])
+meta["pics"] = {s: sum(1 for q, (ss, r) in rows.items() if ss == s and r[5]) for s in SETS}
+(W.OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+print("with a photo:", meta["pics"], flush=True)
 link = lambda s, name: "world-trains.html#set=" + s + "&q=" + urllib.parse.quote(name)
 
 
@@ -74,14 +79,14 @@ for g, qs in famous.items():
 pm = []
 for q, (s, r) in rows.items():
     d = shard.get(q, {})
-    if s in ("stations", "places") and d.get("ll"):
+    if s in ("stations", "places") and d.get("ll") and pic(q):
         kind = "Station" if s == "stations" else (d["f"].get("Type") or "Heritage railway")
         pm.append([kind, r[1], d["ll"][0], d["ll"][1], (page.get(q) or link(s, r[1])), r[2].split("|")[0]])
 (W.OUT / "places-map.json").write_text(json.dumps(pm, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print("map places:", len(pm), flush=True)
 
 # 2. names for the search: [name, set index, qid, first country, own page or ""]
-(W.OUT / "names.json").write_text(json.dumps([[r[1], SETS.index(s), q, r[2].split("|")[0], page.get(q, "")] for q, (s, r) in rows.items()], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+(W.OUT / "names.json").write_text(json.dumps([[r[1], SETS.index(s), q, r[2].split("|")[0], page.get(q, "")] for q, (s, r) in rows.items() if r[5]], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 cname = {c: v[0] for c, v in meta["countries"].items()}
 out = {}
@@ -97,6 +102,7 @@ for g, qs in famous.items():
 # 5. countries: counts and their best-known records in each set
 by = defaultdict(lambda: defaultdict(list))
 for q, (s, r) in rows.items():
+    if not r[5]: continue
     for c in r[2].split("|"): by[c][s].append(q)
 countries = {}
 for c, sets in by.items():

@@ -434,17 +434,17 @@
     load("meta.json").then(function (meta) {
       if (cbox) countries(meta, cbox);
       if (!box) return;
-      var total = 0; Object.keys(meta.sets).forEach(function (k) { total += meta.sets[k]; });
+      var counts = meta.pics || meta.sets, total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });      // only records with a photo are shown
       var cn = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ"; }).sort(function (a, b) { return meta.countries[a][0].localeCompare(meta.countries[b][0]); });
       box.innerHTML =
         '<p class="otw-total"><b>' + nf(total) + "</b> " + L("records from") + " <b>" + nf(cn.length) + "</b> " + L("countries") + "</p>" +
-        '<div class="otw-tabs" role="tablist">' + SETS.map(function (s) { return '<button type="button" role="tab" data-set="' + s[0] + '" aria-selected="false">' + esc(s[1]) + " <small>" + nf(meta.sets[s[0]] || 0) + "</small></button>"; }).join("") + "</div>" +
+        '<div class="otw-tabs" role="tablist">' + SETS.map(function (s) { return '<button type="button" role="tab" data-set="' + s[0] + '" aria-selected="false">' + esc(s[1]) + " <small>" + nf(counts[s[0]] || 0) + "</small></button>"; }).join("") + "</div>" +
         '<form class="otw-bar" role="search"><input type="search" class="otw-q" placeholder="' + esc(L("Search by name, e.g. Shinkansen, Flying Scotsman, Class 66")) + '" aria-label="Search">' +
         '<select class="otw-c" aria-label="Country"><option value="">' + L("Every country") + '</option>' + cn.map(function (c) { return '<option value="' + c + '">' + flag(c) + " " + esc(meta.countries[c][0]) + "</option>"; }).join("") + "</select>" +
         '<select class="otw-t" aria-label="Type"><option value="">' + L("Every type") + '</option></select>' +
         '<select class="otw-e" aria-label="Era"><option value="">' + L("Any era") + '</option><option value="0-1849">' + L("Before 1850") + '</option><option value="1850-1899">' + L("1850 to 1899") + '</option><option value="1900-1944">' + L("1900 to 1944") + '</option><option value="1945-1979">' + L("1945 to 1979") + '</option><option value="1980-1999">' + L("1980 to 1999") + '</option><option value="2000-2999">' + L("2000 and later") + '</option></select>' +
         '<select class="otw-s" aria-label="Sort"><option value="az">' + L("A to Z") + '</option><option value="old">' + L("Oldest first") + '</option><option value="new">' + L("Newest first") + '</option></select>' +
-        '<label class="otw-ph"><input type="checkbox" class="otw-p"> ' + L("With a photo") + '</label></form>' +
+        '</form>' +
         '<p class="otw-count" aria-live="polite"></p><div class="otw-grid"></div><p class="otw-more-wrap"><button type="button" class="btn otw-more" hidden>Show more</button></p>' +
         '<p class="otw-credit">Facts: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0). Photos: Wikimedia Commons, credited on each record. Updated ' + esc(meta.built) + ".</p>" +
         '<dialog class="otw-dlg" aria-label="Record"><div class="otw-dlg-in"></div></dialog>';
@@ -496,7 +496,7 @@
         st.set = s; st.n = 48;
         box.querySelectorAll(".otw-tabs button").forEach(function (b) { b.setAttribute("aria-selected", String(b.getAttribute("data-set") === s)); });
         count.textContent = "Loading " + SETNAME[s].toLowerCase() + "…"; grid.innerHTML = ""; more.hidden = true;
-        return load(s + ".json").then(function (d) { if (st.set !== s) return; rows = d; types(); run(); })
+        return load(s + ".json").then(function (d) { if (st.set !== s) return; rows = d.filter(function (r) { return r[5]; }); types(); run(); })
           .catch(function () { count.textContent = "This list didn’t load. Please refresh the page."; });
       }
       function shut() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
@@ -534,7 +534,6 @@
       $(".otw-t", box).addEventListener("change", function (e) { st.t = e.target.value; st.n = 48; run(); });
       $(".otw-e", box).addEventListener("change", function (e) { st.e = e.target.value; st.n = 48; run(); });
       $(".otw-s", box).addEventListener("change", function (e) { st.s = e.target.value; run(); });
-      $(".otw-p", box).addEventListener("change", function (e) { st.p = e.target.checked; st.n = 48; run(); });
       window.addEventListener("hashchange", function () { var s = st.set; readHash(); if (st.set !== s) pick(st.set); else { types(); run(); } });
       readHash(); pick(st.set);
     }).catch(function () { (box || cbox).textContent = "The World Trains Database didn’t load. Please refresh the page."; });
@@ -676,7 +675,7 @@
     var SETNAME = { stock: "Train class", locos: "Locomotive", services: "Named train", railways: "Railway", stations: "Station", places: "Heritage line or museum" };
     function hide() { var s = box.closest("section"); if (!s) return; s.hidden = true; var h = s.previousElementSibling; if (h && /On this day/.test(h.textContent.slice(0, 80))) h.hidden = true; }
     fetch(BASE + "onthisday/" + mm + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (M) {
-      var list = M[dd] || []; if (!list.length) { hide(); return; }
+      var list = (M[dd] || []).filter(function (e) { return e[5]; }); if (!list.length) { hide(); return; }
       var pick = list.slice(0, 40), seed = +(mm + dd), shown = [];
       for (var i = 0; i < pick.length && shown.length < 6; i++) { var e = pick[(i * 7 + seed) % pick.length]; if (shown.indexOf(e) < 0) shown.push(e); }   // the same six for everyone today
       shown.sort(function (a, b) { return a[3] - b[3]; });
@@ -897,7 +896,7 @@
       return '<div class="otc2-side" data-side="' + k + '"><label>' + L(k === "a" ? "Train one" : "Train two") + '<input type="search" autocomplete="off" placeholder="e.g. Shinkansen N700, Class 66, Big Boy"></label><ul class="otc2-sug" role="listbox"></ul></div>';
     }).join('<span class="otc2-vs" aria-hidden="true">vs</span>') + '</div><div class="otc2-out" aria-live="polite"><p class="otc2-hint">Loading the train list…</p></div>';
     Promise.all([J("meta.json"), J("stock.json")]).then(function (r) {
-      meta = r[0]; rows = r[1];
+      meta = r[0]; rows = r[1].filter(function (x) { return x[5]; });
       $(".otc2-hint", box).textContent = L("Choose two trains to compare.");
       var h = new URLSearchParams(location.hash.slice(1));
       ["a", "b"].forEach(function (k) { var q = h.get(k), row = q && rows.filter(function (x) { return x[0] === q; })[0]; if (row) choose(k, row); });
@@ -1143,6 +1142,7 @@
   (function () {
     var box = $(".ot-timeline"); if (!box) return;
     fetch(WROOT + "timeline.json").then(function (r) { return r.json(); }).then(function (T) {
+      T = T.filter(function (t) { return t[5]; });
       var by = {}; T.forEach(function (t) { var d = Math.floor(t[0] / 10) * 10; (by[d] = by[d] || []).push(t); });
       var decs = Object.keys(by).sort();
       box.innerHTML = '<nav class="ott2-nav" aria-label="Decades">' + decs.map(function (d) { return '<a href="#d' + d + '">' + d + "s</a>"; }).join("") + '</nav><ol class="ott2">' + decs.map(function (d) {
@@ -1159,7 +1159,7 @@
     var box = $(".ot-journeys"); if (!box) return;
     box.innerHTML = '<div class="otj-map" role="region" aria-label="Map of the journeys"></div><div class="otj-list"></div>';
     Promise.all([fetch(WROOT + "journeys.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
-      var J = res[0], map = baseMap($(".otj-map", box)).setView([25, 10], 2), layers = {};
+      var J = res[0].filter(function (j) { return j.img; }), map = baseMap($(".otj-map", box)).setView([25, 10], 2), layers = {};
       J.forEach(function (j, i) {
         var col = j.scenic ? "#F47F00" : "#1C2B3A", g = window.L.featureGroup();
         if (j.line) j.line.forEach(function (part) { window.L.polyline(part.map(function (c) { return [c[1], c[0]]; }), { color: col, weight: 4, opacity: .9 }).addTo(g); });
@@ -1195,7 +1195,7 @@
     var box = $(".ot-wherenow"); if (!box) return;
     box.innerHTML = '<form class="otw2-find" role="search"><input type="search" placeholder="Find a locomotive or a museum, e.g. Flying Scotsman, Big Boy" aria-label="Find a locomotive or a museum"></form><div class="otj-map otw2-map" role="region" aria-label="Map of preserved locomotives"></div><p class="otw2-count" aria-live="polite"></p><ul class="otw2-list"></ul>';
     Promise.all([fetch(WROOT + "where-now.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
-      var W = res[0], map = baseMap($(".otw2-map", box)).setView([35, 0], 2), marks = [];
+      var W = res[0].filter(function (w) { return w[7]; }), map = baseMap($(".otw2-map", box)).setView([35, 0], 2), marks = [];
       W.forEach(function (w) {
         var m = window.L.circleMarker([w[3], w[4]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#F47F00", fillOpacity: .95 });
         m.bindPopup((w[7] ? '<img alt="" src="' + esc(cpic(w[7], 330)) + '" style="width:220px;display:block;margin-bottom:6px">' : "") + "<b>" + esc(w[1]) + "</b><br>" + flagOf(w[2]) + " " + esc(w[5] || "") +
