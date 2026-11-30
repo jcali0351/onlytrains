@@ -247,3 +247,28 @@ body .tc-header .menu a.ot-hsearch { display: inline-flex; align-items: center; 
 .ott-list small { color: #6B7280; font-size: .78rem; }
 .ott-more { margin-top: 12px; font-size: .9rem; }
 @media (prefers-reduced-motion: reduce) { .ott-list a { transition: none; } .ott-list a:hover { transform: none; } }
+
+/* 13. site search: Around the world */
+.ot-se-world { margin-top: 22px; }
+.ot-se-world h3 { margin: 0 0 8px; }
+.ot-se-world h3 small { font-weight: 400; font-size: .85rem; color: #6B7280; margin-left: 6px; }
+.ot-se-world ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 18px; }
+.ot-se-world li { padding: 6px 0; border-bottom: 1px solid #EDE8DC; }
+.ot-se-world li small { color: #6B7280; }
+
+/* 14. world record pages: the photo */
+.ot-world-photo { margin: 12px 0 18px; background: #111; border-radius: 8px; overflow: hidden; }
+.ot-world-photo img { display: block; width: 100%; max-height: 70vh; object-fit: contain; }
+.ot-world-photo figcaption { padding: 6px 12px; font-size: .78rem; color: #C9CED6; }
+.ot-world-photo figcaption a { color: #FFB35C; }
+
+/* country pages (tools/cms_world.js step 7) */
+.ot-cpage { list-style: none; padding: 0; margin: 10px 0 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.ot-cpage a { display: flex; flex-direction: column; height: 100%; border: 1px solid #DDD8CC; border-radius: 8px; overflow: hidden; background: #fff; color: #1C2B3A; text-decoration: none; transition: border-color .15s, transform .15s; }
+.ot-cpage a:hover, .ot-cpage a:focus-visible { border-color: #F47F00; transform: translateY(-2px); }
+.ot-cpage img, .ot-cpage a > span { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: linear-gradient(160deg, #2A2F36, #15181C); }
+.ot-cpage b { padding: 8px 10px 0; font-size: .92rem; line-height: 1.25; }
+.ot-cpage small { padding: 2px 10px 10px; color: #6B7280; font-size: .8rem; }
+.ot-cpage + p { margin-bottom: 28px; }
+h2 small { font-weight: 400; font-size: .6em; color: #6B7280; }
+@media (prefers-reduced-motion: reduce) { .ot-cpage a { transition: none; } .ot-cpage a:hover { transform: none; } }

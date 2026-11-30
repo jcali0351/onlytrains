@@ -679,6 +679,55 @@
     }).catch(hide);
   })();
 
+  // ---------------------------------------------------------------- 13. site search: "Around the world" results
+  // Under the site search's own results, names from the World Trains Database (data/world/names.json, loaded on the first
+  // search): a record's own page where it has one, otherwise the explorer opened on it.
+  (function () {
+    var form = $("form.tw-se-form"); if (!form) return;
+    var inp = $("input[name=q]", form), res = $(".tw-se-results") || form; if (!inp) return;
+    var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
+    var SETS = ["stock", "locos", "services", "railways", "stations", "places"];
+    var LABEL = ["Train class", "Locomotive", "Named train", "Railway", "Station", "Heritage line or museum"];
+    var box = document.createElement("div"); box.className = "ot-se-world"; box.setAttribute("aria-live", "polite");
+    res.parentNode.insertBefore(box, res.nextSibling);
+    var N = null, loading = null, tm = null;
+    function flag(cc) { return /^[A-Z]{2}$/.test(cc || "") && cc !== "ZZ" ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
+    function run() {
+      var q = inp.value.trim().toLowerCase(); if (q.length < 2) { box.innerHTML = ""; return; }
+      if (!N) { loading = loading || fetch(BASE + "names.json").then(function (r) { return r.json(); }).then(function (d) { N = d; run(); }).catch(function () {}); return; }
+      var hits = [];
+      for (var i = 0; i < N.length && hits.length < 400; i++) { var k = N[i][0].toLowerCase().indexOf(q); if (k >= 0) hits.push([k === 0 ? 0 : 1, N[i][4] ? 0 : 1, N[i]]); }
+      hits.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1] || a[2][0].length - b[2][0].length; });
+      if (!hits.length) { box.innerHTML = ""; return; }
+      box.innerHTML = "<h3>Around the world <small>" + (hits.length >= 400 ? "400+" : hits.length) + " in the World Trains Database</small></h3><ul>" + hits.slice(0, 24).map(function (h) {
+        var r = h[2], href = r[4] || "world-trains.html#set=" + SETS[r[1]] + "&q=" + encodeURIComponent(r[0]);
+        return '<li><a href="' + esc(href) + '">' + esc(r[0]) + "</a> <small>" + flag(r[3]) + " " + esc(LABEL[r[1]]) + "</small></li>";
+      }).join("") + '</ul><p><a href="world-trains.html#q=' + encodeURIComponent(inp.value.trim()) + '">Search the World Trains Database</a></p>';
+    }
+    inp.addEventListener("input", function () { clearTimeout(tm); tm = setTimeout(run, 250); });
+    var q0 = new URLSearchParams(location.search).get("q"); if (q0 && !inp.value) inp.value = q0;
+    if (inp.value) setTimeout(run, 300);
+  })();
+
+  // ---------------------------------------------------------------- 14. world record pages: the Commons photo
+  // World train, railway and station pages keep their photo as a link to its Wikimedia Commons page (field "Photo") and
+  // its credit (field "Photo credit"); show the photo under the title with the credit, and hide the two raw fields.
+  (function () {
+    var e = $(".tw-entry"); if (!e || !/^world-(train|railway|station)-/.test(location.pathname.split("/").pop())) return;
+    var a = e.querySelector("a[href*='commons.wikimedia.org/wiki/File:']"); if (!a) return;
+    var file = decodeURIComponent(a.getAttribute("href").split("/wiki/File:")[1] || ""); if (!file) return;
+    var credit = [].filter.call(e.querySelectorAll("dt"), function (d) { return d.textContent.trim() === "Photo credit"; })[0];
+    var fig = document.createElement("figure"); fig.className = "ot-world-photo";
+    fig.innerHTML = '<img alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file) + '?width=1280"><figcaption>Photo: <a target="_blank" rel="noopener"></a></figcaption>';
+    var h = $("h1", e);
+    $("img", fig).alt = h ? h.textContent.trim() : "";
+    var fa = $("figcaption a", fig); fa.href = a.getAttribute("href");
+    fa.textContent = credit && credit.nextElementSibling ? credit.nextElementSibling.textContent.trim() : "Wikimedia Commons";
+    if (h) h.parentNode.insertBefore(fig, h.nextSibling); else e.insertBefore(fig, e.firstChild);
+    var row = a.closest("div"); if (row && row.querySelector("dt")) row.hidden = true;
+    if (credit && credit.parentNode) credit.parentNode.hidden = true;
+  })();
+
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
   (function () {
     var e = $(".tw-entry"); if (!e) return;

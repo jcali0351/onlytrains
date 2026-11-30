@@ -131,7 +131,108 @@
     say("homepage: worldwide wording and Around the world");
   }
 
-  // 6. footer
+  // 6. pages of their own for the best-known world records (data/world/famous.json from tools/world_extras.py):
+  //    three collections, at most 2,000 entries each (the CMS limit), whose text search engines can read
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  async function pool(items, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; try { await fn(items[k]); } catch (e) { say("error: " + e.message); } } })); }
+  const famous = JSON.parse(await raw("data/world/famous.json"));
+  const ERAS = ["Before 1850", "1850s", "1860s", "1870s", "1880s", "1890s", "1900s", "1910s", "1920s", "1930s", "1940s", "1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"];
+  const era = (y) => !y ? "" : y < 1850 ? "Before 1850" : (Math.floor(y / 10) * 10) + "s";
+  const KINDS = { stock: "Train or locomotive class", locos: "Locomotive", services: "Named train" };
+  const GROUPS = [["trains", "World trains", "World train", "world-train"], ["railways", "World railways", "World railway", "world-railway"], ["stations", "World stations", "World station", "world-station"]];
+  let ct = JSON.parse((await doc("/sites/" + sid + "/content")).querySelector("#ct-data").textContent).types;
+  const typeSlug = {};
+  for (const [g, name, singular, slug] of GROUPS) {
+    const list = famous[g] || []; if (!list.length) continue;
+    const countries = [...new Set(list.map((x) => x.country.split(", ")[0]).filter(Boolean))].sort();
+    const FIELDS = [
+      { name: "photo", label: "Photo", type: "link", show: false },
+      { name: "photo_credit", label: "Photo credit", type: "text", show: false },
+      { name: "country", label: "Country", type: "select", options: countries, filter: true, show: true },
+      ...(g === "trains" ? [{ name: "kind", label: "What it is", type: "select", options: Object.values(KINDS), filter: true, show: true }] : []),
+      { name: "type", label: "Type", type: "text", show: true },
+      { name: "year", label: g === "railways" ? "Founded" : g === "stations" ? "Opened" : "Year", type: "text", show: true },
+      { name: "era", label: "Era", type: "select", options: ERAS, filter: true, show: false },
+      { name: "summary", label: "Summary", type: "textarea", show: false, required: true },
+      { name: "about", label: "About", type: "rich", show: false },
+      { name: "facts", label: "Facts", type: "rich", show: false },
+      { name: "links", label: "Links", type: "rich", show: false },
+      { name: "sources", label: "Sources", type: "rich", show: false },
+    ];
+    let T = ct.find((t) => t.name === name);
+    const body = { name, singular, slug, detail_pages: true, fields: FIELDS };
+    const saved = T ? await api("PUT", "/api/content-types/" + T.id, body) : await api("POST", "/api/sites/" + sid + "/content-types", body);
+    const typeId = saved.id || T.id; typeSlug[g] = slug;
+    const have = {};
+    for (const e of JSON.parse((await doc("/sites/" + sid + "/content/" + typeId)).querySelector("#en-data").textContent).entries || []) have[e.slug] = e;
+    let n = 0;
+    await pool(list, 4, async (x) => {
+      const f = x.facts || {}, file = x.img ? x.img.p.split("/").slice(2).join("/") : "";
+      const lead = x.lead ? x.lead.split(/\n+/).filter(Boolean).map((p) => "<p>" + esc(p) + "</p>").join("") +
+        '<p><small>From the Wikipedia article <a href="' + esc(x.w) + '">' + esc(decodeURIComponent(x.w.split("/wiki/")[1] || "").replace(/_/g, " ")) + '</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></p>' : "";
+      const d = {
+        photo: file ? "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_")) : "",
+        photo_credit: x.img ? [x.img.a, x.img.l].filter(Boolean).join(", ") + " via Wikimedia Commons" : "",
+        country: x.country.split(", ")[0] || "", type: x.type || "", year: x.year ? String(x.year) : "", era: era(x.year),
+        summary: ((x.lead || "").split(/(?<=\.)\s+(?=[A-Z])/)[0] || (x.desc ? x.desc.charAt(0).toUpperCase() + x.desc.slice(1) + "." : x.name + ".")).slice(0, 400),
+        about: lead,
+        facts: Object.keys(f).length ? "<ul>" + Object.keys(f).map((k) => "<li><strong>" + esc(k) + ":</strong> " + esc(f[k]) + "</li>").join("") + (x.country ? "<li><strong>Country:</strong> " + esc(x.country) + "</li>" : "") + "</ul>" : "",
+        links: "<ul>" + (x.w ? '<li><a href="' + esc(x.w) + '">Wikipedia</a></li>' : "") + (x.web ? '<li><a href="' + esc(x.web) + '" rel="nofollow">Official website</a></li>' : "") +
+          (x.ll ? '<li><a href="https://www.openstreetmap.org/?mlat=' + x.ll[0] + "&amp;mlon=" + x.ll[1] + "#map=15/" + x.ll[0] + "/" + x.ll[1] + '">On the map</a></li>' : "") +
+          '<li><a href="world-trains.html#set=' + x.set + "&amp;c=" + esc(x.cc[0]) + '">More from ' + esc(x.country.split(", ")[0] || "this country") + " in the World Trains Database</a></li></ul>",
+        sources: '<ul><li><a href="https://www.wikidata.org/wiki/' + x.qid + '">Wikidata ' + x.qid + "</a> (CC0): the facts.</li>" + (x.lead ? '<li><a href="' + esc(x.w) + '">Wikipedia</a> (CC BY-SA 4.0): the text under About.</li>' : "") + (file ? "<li>Photo: Wikimedia Commons, credited above.</li>" : "") + "</ul>",
+      };
+      if (g === "trains") d.kind = KINDS[x.set] || "";
+      const b = { title: x.name, slug: x.slug, data: d, status: "published" };
+      if (have[x.slug]) await api("PUT", "/api/entries/" + have[x.slug].id, b); else await api("POST", "/api/content-types/" + typeId + "/entries", b);
+      if (++n % 250 === 0) say(name + ": " + n);
+    });
+    say(name + ": " + n + " pages");
+  }
+
+  // 7. a page for every country with at least 15 records, and the country index linking to them (plain HTML: search engines read it)
+  const C = JSON.parse(await raw("data/world/countries.json"));
+  const SETLABEL = { stock: "Train and locomotive classes", locos: "Locomotives", services: "Named trains", railways: "Railways", stations: "Major stations", places: "Heritage railways and museums" };
+  const cslug = (n) => "railways-of-" + n.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const flag = (cc) => /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : "";
+  const big = Object.entries(C).filter(([, v]) => Object.values(v.counts).reduce((a, b) => a + b, 0) >= 15).sort((a, b) => a[1].name.localeCompare(b[1].name));
+  let cp = 0;
+  await pool(big, 3, async ([cc, v]) => {
+    const total = Object.values(v.counts).reduce((a, b) => a + b, 0);
+    const parts = Object.keys(SETLABEL).filter((s) => v.top[s] && v.top[s].length).map((s) =>
+      "<h2>" + esc(SETLABEL[s]) + " <small>(" + fmt(v.counts[s]) + ")</small></h2><ul class=\"ot-cpage\">" + v.top[s].map((r) => {
+        const href = r[4] || "world-trains.html#set=" + s + "&amp;q=" + encodeURIComponent(r[1]);
+        const f = r[3] ? r[3].split("/").slice(2).join("/") : "";
+        return '<li><a href="' + href + '">' + (f ? '<img loading="lazy" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=330">' : "<span></span>") +
+          "<b>" + esc(r[1]) + "</b>" + (r[2] ? "<small>" + r[2] + "</small>" : "") + "</a></li>";
+      }).join("") + "</ul>" + (v.counts[s] > v.top[s].length ? '<p><a href="world-trains.html#set=' + s + "&amp;c=" + cc + '">All ' + fmt(v.counts[s]) + " " + esc(SETLABEL[s].toLowerCase()) + " in " + esc(v.name) + "</a></p>" : "")).join("");
+    await page(cslug(v.name), "Trains and railways of " + v.name, [
+      nb("text", { heading: "Trains and railways of " + v.name, body: "<p>" + fmt(total) + " records from " + esc(v.name) + " in the World Trains Database: " +
+        Object.keys(SETLABEL).filter((s) => v.counts[s]).map((s) => fmt(v.counts[s]) + " " + SETLABEL[s].toLowerCase()).join(", ") + ". The best known come first; open any for its facts and photo.</p>" }),
+      nb("html", { html: parts }),
+    ], { in_menu: false, seo_description: "Trains, locomotives, railways, stations and heritage lines of " + v.name + ": " + fmt(total) + " records with facts and photos." });
+    cp++;
+  });
+  const small = Object.entries(C).filter(([cc]) => !big.some(([b]) => b === cc)).sort((a, b) => a[1].name.localeCompare(b[1].name));
+  await page("world-countries", "Trains by country", [
+    nb("text", { heading: "Trains by country", body: "<p>The railways of " + nc + " countries. Pick one for its trains, railways, stations and heritage lines. For the United States there is more: <a href=\"by-state.html\">browse by state</a>.</p>" }),
+    nb("html", { html: '<ul class="otw-cn">' + big.map(([cc, v]) => '<li><a href="' + cslug(v.name) + '.html"><span aria-hidden="true">' + flag(cc) + "</span> " + esc(v.name) + " <small>" + fmt(Object.values(v.counts).reduce((a, b) => a + b, 0)) + "</small></a></li>").join("") +
+      small.map(([cc, v]) => '<li><a href="world-trains.html#c=' + cc + '"><span aria-hidden="true">' + flag(cc) + "</span> " + esc(v.name) + " <small>" + fmt(Object.values(v.counts).reduce((a, b) => a + b, 0)) + "</small></a></li>").join("") + "</ul>" }),
+  ], { in_menu: false, seo_description: "Railways, trains and stations of every country." });
+  say("country pages: " + cp);
+
+  // 8. the live map's Places layer: the world's stations, heritage railways and museums too (US places stay from the US records)
+  {
+    const ta = (await doc("/templates/" + OTW.tpl + "?file=rail-places.json")).querySelector("textarea");
+    const rp = ta && ta.value ? JSON.parse(ta.value) : { places: [], marks: {} };
+    const usOnly = (rp.places || []).filter((p) => !p[5]);
+    const world = JSON.parse(await raw("data/world/places-map.json")).filter((p) => p[5] !== "US");
+    rp.places = usOnly.concat(world);
+    await api("PUT", "/api/templates/" + OTW.tpl + "/file", { path: "rail-places.json", text: JSON.stringify(rp) });
+    say("map places: " + usOnly.length + " US + " + world.length + " world");
+  }
+
+  // 9. footer
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   if (ch.footer && /free, open database of American railways/.test(ch.footer.about || "")) ch.footer.about = ch.footer.about.replace("free, open database of American railways", "free, open database of the world's railways, with live railcams");
   const col = (ch.footer.columns || []).find((c) => c.heading === "Tools") || (ch.footer.columns || [])[0];
