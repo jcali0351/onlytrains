@@ -432,3 +432,12 @@ body .cta, body .cta h2, body .cta p { color: #111; }
 .otk-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px; margin-bottom: 6px; }
 .otk-ann { padding-left: 18px; }
 .otk-ann li { margin: 4px 0; }
+
+/* header: the language switcher floats in the top corner, so the bar is exactly the logo row and the logo and menu
+   links sit in the middle of the glossy background */
+body .tc-header { position: sticky; }
+body .tc-header .top-in { align-items: center; }
+body .tc-header .tc-brand, body .tc-header .menu > a, body .tc-header .menu > li > a { align-self: center; }
+body .tc-header .tw-langs { position: absolute; top: 3px; right: 14px; z-index: 6; margin: 0; padding: 0; height: auto; min-height: 0; background: none; border: 0; font-size: .7rem; line-height: 1.2; opacity: .85; }
+body .tc-header .tw-langs a, body .tc-header .tw-langs span { padding: 1px 5px; }
+@media (max-width: 860px) { body .tc-header .tw-langs { top: 2px; right: 10px; font-size: .66rem; } }
