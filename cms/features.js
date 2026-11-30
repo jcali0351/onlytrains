@@ -1055,7 +1055,7 @@
     if (h0) { sel.value = h0[1]; showPicks(); run(decodeURIComponent(h0[2])); } else { showPicks(); run(PICKS[sel.value][0]); }
   })();
 
-  // ---------------------------------------------------------------- shared: a Leaflet map (vendor/leaflet.js in the template; CARTO light tiles)
+  // ---------------------------------------------------------------- shared: a Leaflet map (vendor/leaflet.js in the template; OpenStreetMap tiles)
   var WROOT = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
   function siteRoot() { var sj = [].filter.call(document.scripts, function (s) { return /site\.js(\?|$)/.test(s.src); })[0]; return sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : ""; }
   var leafletReady = null;
@@ -1068,8 +1068,8 @@
   }
   function baseMap(el, opts) {
     var map = window.L.map(el, Object.assign({ worldCopyJump: true, preferCanvas: true, scrollWheelZoom: false }, opts || {}));
-    window.L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { subdomains: "abcd", maxZoom: 18,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>' }).addTo(map);
+    window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
     map.on("focus", function () { map.scrollWheelZoom.enable(); }); map.on("blur", function () { map.scrollWheelZoom.disable(); });
     return map;
   }
