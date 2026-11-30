@@ -253,8 +253,12 @@
   // 9. footer
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   if (ch.footer && /free, open database of American railways/.test(ch.footer.about || "")) ch.footer.about = ch.footer.about.replace("free, open database of American railways", "free, open database of the world's railways, with live railcams");
-  const col = (ch.footer.columns || []).find((c) => c.heading === "Tools") || (ch.footer.columns || [])[0];
-  for (const [label, l] of [["Sounds", "sounds"], ["Compare trains", "compare"], ["My trains", "my-trains"], ["Railcams", "railcams"], ["Trains by country", "world-countries"], ["World trains", "world-trains"]]) if (!col.links.some((x) => x.link === l)) col.links.unshift({ label, link: l });
+  // a column of its own (a footer column holds at most 10 links)
+  const WORLD = [["World trains", "world-trains"], ["Trains by country", "world-countries"], ["Railcams", "railcams"], ["Compare trains", "compare"], ["Sounds", "sounds"], ["My trains", "my-trains"]];
+  for (const c of ch.footer.columns || []) c.links = c.links.filter((x) => !WORLD.some((w) => w[1] === x.link));
+  let col = (ch.footer.columns || []).find((c) => c.heading === "Around the world");
+  if (!col) { col = { heading: "Around the world", links: [] }; ch.footer.columns.splice(1, 0, col); }
+  col.links = WORLD.map(([label, link]) => ({ label, link }));
   await api("PUT", "/api/sites/" + sid + "/chrome", ch);
   say("footer links");
   if (OTW.deploy) { const d = await api("POST", "/api/sites/" + sid + "/deploy", { note: "Worldwide: the World Trains Database, trains by country, live railcams, orange rail lines" }); say("deployed: " + (d.build && d.build.status)); }
