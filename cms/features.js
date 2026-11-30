@@ -970,7 +970,8 @@
   (function () {
     var FI = null;
     function J(u, o) { return fetch(u, o).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
-    function hm(t) { var d = new Date(t); return isNaN(d) ? "" : ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); }
+    var TZ = { FI: "Europe/Helsinki", NO: "Europe/Oslo", CH: "Europe/Zurich" };          // boards show the station's own time
+    function hm(t, tz) { var d = new Date(t); if (isNaN(d)) return ""; try { return d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: tz }); } catch (e) { return ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); } }
     function mins(a, b) { var x = Math.round((new Date(a) - new Date(b)) / 60000); return isNaN(x) ? 0 : x; }
     var STATUS = { en: ["On time", "min late", "Cancelled"], de: ["Pünktlich", "Min. später", "Fällt aus"], ja: ["定刻", "分遅れ", "運休"] }[LANG] || ["On time", "min late", "Cancelled"];
     var HEAD = { en: ["Time", "Train", "To", "Platform", ""], de: ["Zeit", "Zug", "Nach", "Gleis", ""], ja: ["時刻", "列車", "行先", "番線", ""] }[LANG] || ["Time", "Train", "To", "Platform", ""];
@@ -1021,10 +1022,10 @@
       el.innerHTML = '<p class="otd-wait">…</p>';
       var go = function () {
         load[cc](name, ll).then(function (b) {
-          el.innerHTML = '<div class="otd-board"><p class="otd-st"><b>' + esc(b.station) + '</b><span class="otd-now">' + hm(new Date()) + "</span></p>" +
+          el.innerHTML = '<div class="otd-board"><p class="otd-st"><b>' + esc(b.station) + '</b><span class="otd-now">' + hm(new Date(), TZ[cc]) + " local</span></p>" +
             (b.rows.length ? '<table><thead><tr>' + HEAD.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" + b.rows.map(function (r) {
               var st = r.off ? '<span class="otd-off">' + STATUS[2] + "</span>" : r.late > 0 ? '<span class="otd-late">+' + r.late + " " + STATUS[1] + "</span>" : '<span class="otd-ok">' + STATUS[0] + "</span>";
-              return "<tr" + (r.off ? ' class="off"' : "") + "><td>" + hm(r.t) + "</td><td><b>" + esc(r.train) + "</b></td><td>" + esc(r.to || "") + "</td><td>" + esc(r.pl) + "</td><td>" + st + "</td></tr>";
+              return "<tr" + (r.off ? ' class="off"' : "") + "><td>" + hm(r.t, TZ[cc]) + "</td><td><b>" + esc(r.train) + "</b></td><td>" + esc(r.to || "") + "</td><td>" + esc(r.pl) + "</td><td>" + st + "</td></tr>";
             }).join("") + "</tbody></table>" : '<p class="otd-wait">—</p>') +
             '<p class="otd-src">' + ({ FI: "Fintraffic Digitraffic (CC BY 4.0)", NO: "Entur (NLOD)", CH: "opentransportdata.swiss via transport.opendata.ch" })[cc] + "</p></div>";
         }).catch(function () { el.innerHTML = '<p class="otd-wait">No live departures found for ' + esc(name) + ".</p>"; });
