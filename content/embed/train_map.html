@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live train map · Only Trains</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../widgets/train_map/maplibre-gl.css">
+<link rel="stylesheet" href="../widgets/train_map/train-map.css">
+<style>
+  html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .embed { position: relative; height: 100%; display: flex; flex-direction: column; }
+  .embed .live { flex: 1; --tm-h: 100%; }
+  .embed .lv-mapwrap, .embed .lv-map { height: 100%; }
+  .credit { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 10px; background: #111; color: #fff; font-size: 13px; }
+  .credit a { color: #FFB35C; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="embed">
+  <!-- the same markup the Live train map block draws (compact), so the widget's own script runs it -->
+  <div class="live tm-live tm-compact" data-live data-mini="1" data-ops="amtrak,brightline,via,mbta,lirr,mnr,septa,finland,norway" data-rails="1" data-line="#F47F00" data-night="0" data-at="" data-full="">
+    <div class="lv-mapwrap"><div class="lv-map" role="region" aria-label="Live map of passenger trains"></div>
+      <div class="lv-banner">&#9888; Watch trains from public places only. Tracks and yards are private property and dangerous.</div>
+      <div class="lv-fallback"><div><p><b>The live map couldn't load.</b></p><p>Check your connection and reload the page.</p></div></div></div>
+    <p class="tm-badge"><span class="live-dot" aria-hidden="true"></span><b class="lv-count">…</b> trains live</p>
+  </div>
+  <p class="credit"><span>Live trains from the railways' public feeds</span><a href="https://onlytrains.tenshisystems.com/live-map.html" target="_blank" rel="noopener">Only Trains: open the full map ↗</a></p>
+</div>
+<script src="../widgets/train_map/maplibre-gl.js"></script>
+<script src="../widgets/train_map/train-map.js"></script>
+</body>
+</html>

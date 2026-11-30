@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live railcam · Only Trains</title>
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { height: 100%; display: flex; flex-direction: column; }
+  .wrap iframe { flex: 1; width: 100%; border: 0; }
+  .credit { display: flex; justify-content: space-between; gap: 8px; padding: 6px 10px; background: #111; color: #fff; font-size: 13px; margin: 0; }
+  .credit a { color: #FFB35C; font-weight: 700; text-decoration: none; }
+  .none { color: #fff; padding: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap" id="w"><p class="none">Loading the railcam…</p></div>
+<script>
+  // embed/railcam.html?v=<YouTube video id> plays that camera; without one, the first camera on Only Trains' list
+  (function () {
+    var w = document.getElementById("w"), v = (new URLSearchParams(location.search).get("v") || "").replace(/[^\w-]/g, "").slice(0, 20);
+    function play(id, title) {
+      w.innerHTML = '<iframe allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="Live railcam"></iframe>' +
+        '<p class="credit"><span></span><a href="https://onlytrains.tenshisystems.com/railcams.html#v=' + id + '" target="_blank" rel="noopener">More railcams on Only Trains ↗</a></p>';
+      w.querySelector("iframe").src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&mute=1&playsinline=1&rel=0";
+      w.querySelector(".credit span").textContent = title || "Live railcam";
+    }
+    fetch("https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/railcams.json").then(function (r) { return r.json(); }).then(function (d) {
+      var c = (d.cams || []).filter(function (x) { return x.v === v; })[0] || (!v && (d.cams || [])[0]);
+      if (c) play(c.v, c.t); else if (v) play(v, ""); else w.innerHTML = '<p class="none">No railcam chosen.</p>';
+    }).catch(function () { if (v) play(v, ""); });
+  })();
+</script>
+</body>
+</html>

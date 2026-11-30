@@ -964,6 +964,333 @@
     }).catch(function () { box.innerHTML = "<p>The sounds didn’t load. Please refresh the page.</p>"; });
   })();
 
+  // ---------------------------------------------------------------- 19. live departure boards (.ot-departures, and Finnish, Norwegian
+  // and Swiss station pages): Finland from Fintraffic Digitraffic (CC BY 4.0), Norway from Entur (NLOD), Switzerland from
+  // transport.opendata.ch (Swiss open transport data). Read by the browser, refreshed every minute.
+  (function () {
+    var FI = null;
+    function J(u, o) { return fetch(u, o).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+    function hm(t) { var d = new Date(t); return isNaN(d) ? "" : ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); }
+    function mins(a, b) { var x = Math.round((new Date(a) - new Date(b)) / 60000); return isNaN(x) ? 0 : x; }
+    var STATUS = { en: ["On time", "min late", "Cancelled"], de: ["Pünktlich", "Min. später", "Fällt aus"], ja: ["定刻", "分遅れ", "運休"] }[LANG] || ["On time", "min late", "Cancelled"];
+    var HEAD = { en: ["Time", "Train", "To", "Platform", ""], de: ["Zeit", "Zug", "Nach", "Gleis", ""], ja: ["時刻", "列車", "行先", "番線", ""] }[LANG] || ["Time", "Train", "To", "Platform", ""];
+    function fiStations() { return FI || (FI = J("https://rata.digitraffic.fi/api/v1/metadata/stations", { headers: { "Digitraffic-User": "OnlyTrains/1.0" } })); }
+    var clean = function (s) { return String(s || "").toLowerCase().replace(/\s+(asema|station|railway station|rautatieasema|järnvägsstation|stasjon|bahnhof)$/i, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim(); };
+    var load = {
+      CH: function (name) {
+        return J("https://transport.opendata.ch/v1/stationboard?limit=15&station=" + encodeURIComponent(name)).then(function (d) {
+          return { station: (d.station || {}).name || name, rows: (d.stationboard || []).map(function (x) {
+            var s = x.stop || {}; return { t: s.departure, train: (x.category || "") + " " + (x.number || ""), to: x.to, pl: s.platform || "", late: s.delay || 0, off: !!x.cancelled };
+          }) };
+        });
+      },
+      NO: function (name) {
+        var H = { "Content-Type": "application/json", "ET-Client-Name": "tenshisystems-onlytrains" };
+        return J("https://api.entur.io/geocoder/v1/autocomplete?layers=venue&size=1&text=" + encodeURIComponent(name), { headers: H }).then(function (g) {
+          var f = (g.features || [])[0]; if (!f) throw new Error("no station");
+          var q = '{ stopPlace(id: "' + f.properties.id + '") { name estimatedCalls(numberOfDepartures: 15, whiteListedModes: [rail]) { aimedDepartureTime expectedDepartureTime cancellation destinationDisplay { frontText } quay { publicCode } serviceJourney { line { publicCode } } } } }';
+          return J("https://api.entur.io/journey-planner/v3/graphql", { method: "POST", headers: H, body: JSON.stringify({ query: q }) }).then(function (d) {
+            var sp = ((d || {}).data || {}).stopPlace || {};
+            return { station: sp.name || f.properties.label, rows: (sp.estimatedCalls || []).map(function (c) {
+              return { t: c.aimedDepartureTime, train: ((c.serviceJourney || {}).line || {}).publicCode || "", to: (c.destinationDisplay || {}).frontText, pl: (c.quay || {}).publicCode || "", late: mins(c.expectedDepartureTime, c.aimedDepartureTime), off: !!c.cancellation };
+            }) };
+          });
+        });
+      },
+      FI: function (name) {
+        return fiStations().then(function (S) {
+          var want = clean(name), st = S.filter(function (s) { return s.passengerTraffic && clean(s.stationName) === want; })[0] || S.filter(function (s) { return s.passengerTraffic && clean(s.stationName).indexOf(want) === 0; })[0];
+          if (!st) throw new Error("no station");
+          var nameOf = {}; S.forEach(function (s) { nameOf[s.stationShortCode] = s.stationName.replace(/ asema$/, ""); });
+          return J("https://rata.digitraffic.fi/api/v1/live-trains/station/" + st.stationShortCode + "?arrived_trains=0&arriving_trains=0&departed_trains=0&departing_trains=15&include_nonstopping=false", { headers: { "Digitraffic-User": "OnlyTrains/1.0" } }).then(function (T) {
+            var rows = T.map(function (tr) {
+              var r = tr.timeTableRows.filter(function (x) { return x.stationShortCode === st.stationShortCode && x.type === "DEPARTURE"; })[0]; if (!r) return null;
+              var last = tr.timeTableRows[tr.timeTableRows.length - 1];
+              return { t: r.scheduledTime, train: tr.commuterLineID || (tr.trainType + " " + tr.trainNumber), to: nameOf[last.stationShortCode] || last.stationShortCode, pl: r.commercialTrack || "", late: r.differenceInMinutes || (r.liveEstimateTime ? mins(r.liveEstimateTime, r.scheduledTime) : 0), off: !!(tr.cancelled || r.cancelled) };
+            }).filter(Boolean).sort(function (a, b) { return new Date(a.t) - new Date(b.t); });
+            return { station: st.stationName.replace(/ asema$/, ""), rows: rows };
+          });
+        });
+      },
+    };
+    function draw(el, cc, name) {
+      el.innerHTML = '<p class="otd-wait">…</p>';
+      var go = function () {
+        load[cc](name).then(function (b) {
+          el.innerHTML = '<div class="otd-board"><p class="otd-st"><b>' + esc(b.station) + '</b><span class="otd-now">' + hm(new Date()) + "</span></p>" +
+            (b.rows.length ? '<table><thead><tr>' + HEAD.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" + b.rows.map(function (r) {
+              var st = r.off ? '<span class="otd-off">' + STATUS[2] + "</span>" : r.late > 0 ? '<span class="otd-late">+' + r.late + " " + STATUS[1] + "</span>" : '<span class="otd-ok">' + STATUS[0] + "</span>";
+              return "<tr" + (r.off ? ' class="off"' : "") + "><td>" + hm(r.t) + "</td><td><b>" + esc(r.train) + "</b></td><td>" + esc(r.to || "") + "</td><td>" + esc(r.pl) + "</td><td>" + st + "</td></tr>";
+            }).join("") + "</tbody></table>" : '<p class="otd-wait">—</p>') +
+            '<p class="otd-src">' + ({ FI: "Fintraffic Digitraffic (CC BY 4.0)", NO: "Entur (NLOD)", CH: "opentransportdata.swiss via transport.opendata.ch" })[cc] + "</p></div>";
+        }).catch(function () { el.innerHTML = '<p class="otd-wait">No live departures found for ' + esc(name) + ".</p>"; });
+      };
+      go(); clearInterval(el._t); el._t = setInterval(function () { if (!document.hidden) go(); }, 60000);
+    }
+    // on Finnish, Norwegian and Swiss station pages
+    var e = $(".tw-entry"), file = location.pathname.split("/").pop();
+    if (e && /^world-station-/.test(file)) {
+      var m = /[?&#]c=([A-Z]{2})|&amp;c=([A-Z]{2})/.exec([].map.call(e.querySelectorAll("a[href*='c=']"), function (a) { return a.getAttribute("href"); }).join(" "));
+      var cc = m && (m[1] || m[2]);
+      if (cc && load[cc]) {
+        var h = $("h1", e), sec = document.createElement("section"); sec.className = "otd-onpage";
+        sec.innerHTML = "<h2>" + esc({ en: "Live departures", de: "Abfahrten live", ja: "リアルタイム発車案内" }[LANG] || "Live departures") + "</h2><div></div>";
+        var fig = $(".ot-world-photo", e); (fig || h).parentNode.insertBefore(sec, (fig || h).nextSibling);
+        draw($("div", sec), cc, h ? h.textContent.trim() : "");
+      }
+    }
+    // the Departures page
+    var box = $(".ot-departures"); if (!box) return;
+    var PICKS = { FI: ["Helsinki", "Tampere", "Turku", "Oulu", "Rovaniemi"], NO: ["Oslo S", "Bergen stasjon", "Trondheim S", "Stavanger stasjon", "Flåm stasjon"], CH: ["Zürich HB", "Bern", "Genève", "Basel SBB", "Luzern", "Zermatt"] };
+    var NAMES = { FI: "Finland", NO: "Norway", CH: "Switzerland" };
+    box.innerHTML = '<form class="otd-form"><label>Country<select>' + Object.keys(PICKS).map(function (k) { return '<option value="' + k + '">' + NAMES[k] + "</option>"; }).join("") + '</select></label>' +
+      '<label>Station<input type="search" placeholder="e.g. Helsinki" autocomplete="off"></label><button class="btn" type="submit">Show departures</button></form><p class="otd-picks"></p><div class="otd-out"></div>';
+    var sel = $("select", box), inp = $("input", box), out = $(".otd-out", box), picks = $(".otd-picks", box);
+    function showPicks() { picks.innerHTML = PICKS[sel.value].map(function (s) { return '<button type="button" data-s="' + esc(s) + '">' + esc(s) + "</button>"; }).join(""); }
+    function run(s) { if (!s) return; inp.value = s; history.replaceState(null, "", "#" + sel.value + "=" + encodeURIComponent(s)); draw(out, sel.value, s); }
+    sel.addEventListener("change", function () { showPicks(); run(PICKS[sel.value][0]); });
+    picks.addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) run(b.getAttribute("data-s")); });
+    $("form", box).addEventListener("submit", function (ev) { ev.preventDefault(); run(inp.value.trim()); });
+    var h0 = /^#(FI|NO|CH)=(.+)$/.exec(location.hash);
+    if (h0) { sel.value = h0[1]; showPicks(); run(decodeURIComponent(h0[2])); } else { showPicks(); run(PICKS[sel.value][0]); }
+  })();
+
+  // ---------------------------------------------------------------- shared: a Leaflet map (vendor/leaflet.js in the template; CARTO light tiles)
+  var WROOT = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
+  function siteRoot() { var sj = [].filter.call(document.scripts, function (s) { return /site\.js(\?|$)/.test(s.src); })[0]; return sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : ""; }
+  var leafletReady = null;
+  function leaflet() {
+    if (leafletReady) return leafletReady;
+    return (leafletReady = new Promise(function (ok, no) {
+      var css = document.createElement("link"); css.rel = "stylesheet"; css.href = siteRoot() + "vendor/leaflet.css"; document.head.appendChild(css);
+      var s = document.createElement("script"); s.src = siteRoot() + "vendor/leaflet.js"; s.onload = function () { ok(window.L); }; s.onerror = no; document.head.appendChild(s);
+    }));
+  }
+  function baseMap(el, opts) {
+    var map = L.map(el, Object.assign({ worldCopyJump: true, preferCanvas: true, scrollWheelZoom: false }, opts || {}));
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { subdomains: "abcd", maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>' }).addTo(map);
+    map.on("focus", function () { map.scrollWheelZoom.enable(); }); map.on("blur", function () { map.scrollWheelZoom.disable(); });
+    return map;
+  }
+  function cpic(p, w) { return p ? "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(p.split("/").slice(2).join("/")) + "?width=" + w : ""; }
+  function flagOf(cc) { return /^[A-Z]{2}$/.test(cc || "") && cc !== "ZZ" ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
+
+  // ---------------------------------------------------------------- 20. Quiz (.ot-quiz): guess the train, guess the country, the daily five
+  (function () {
+    var box = $(".ot-quiz"); if (!box) return;
+    box.innerHTML = '<p class="otq-wait">Loading the trains…</p>';
+    J2(WROOT + "countries.json").then(function (C) {
+      var pool = [];
+      Object.keys(C).forEach(function (cc) { ["stock", "locos", "services"].forEach(function (s) { (C[cc].top[s] || []).forEach(function (r) { if (r[3]) pool.push({ q: r[0], n: r[1], y: r[2], p: r[3], page: r[4], cc: cc, cn: C[cc].name }); }); }); });
+      var seen = {}; pool = pool.filter(function (x) { if (seen[x.q]) return false; seen[x.q] = 1; return true; });
+      var countries = Object.keys(C).filter(function (c) { return C[c].top.stock || C[c].top.locos; });
+      function rnd(seed) { var s = seed || Math.floor(Math.random() * 1e9); return function () { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; }; }
+      function shuffle(a, r) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+      function question(kind, r) {
+        var x = pool[Math.floor(r() * pool.length)];
+        if (kind === "country") {
+          var opts = shuffle([x.cc].concat(shuffle(countries.filter(function (c) { return c !== x.cc; }), r).slice(0, 3)), r);
+          return { x: x, ask: "Which country is this train from?", opts: opts.map(function (c) { return { v: c, t: flagOf(c) + " " + C[c].name }; }), ok: x.cc };
+        }
+        var same = pool.filter(function (o) { return o.cc === x.cc && o.q !== x.q; });
+        var others = shuffle(same.length >= 3 ? same : pool.filter(function (o) { return o.q !== x.q; }), r).slice(0, 3);
+        return { x: x, ask: "Which train is this?", opts: shuffle([x].concat(others), r).map(function (o) { return { v: o.q, t: o.n }; }), ok: x.q };
+      }
+      var state = null;
+      var day = new Date(), seed = +(day.getFullYear() + ("0" + (day.getMonth() + 1)).slice(-2) + ("0" + day.getDate()).slice(-2));
+      function start(mode) {
+        var r = mode === "daily" ? rnd(seed) : rnd();
+        var qs = []; for (var i = 0; i < (mode === "daily" ? 5 : 10); i++) qs.push(question(mode === "country" ? "country" : mode === "train" ? "train" : (i % 2 ? "country" : "train"), r));
+        state = { mode: mode, qs: qs, i: 0, score: 0, marks: [] }; ask();
+      }
+      function ask() {
+        var q = state.qs[state.i];
+        box.innerHTML = '<div class="otq-card"><p class="otq-n">' + (state.i + 1) + " / " + state.qs.length + ' · score ' + state.score + '</p><img alt="A train to identify" src="' + esc(cpic(q.x.p, 960)) + '"><h3>' + esc(q.ask) + '</h3><div class="otq-opts">' +
+          q.opts.map(function (o) { return '<button type="button" data-v="' + esc(o.v) + '">' + esc(o.t) + "</button>"; }).join("") + '</div><p class="otq-after" aria-live="polite"></p></div>';
+      }
+      box.addEventListener("click", function (ev) {
+        var b = ev.target.closest(".otq-opts button"), m = ev.target.closest("[data-mode]"), nx = ev.target.closest(".otq-next");
+        if (m) { start(m.getAttribute("data-mode")); return; }
+        if (nx) { state.i++; if (state.i < state.qs.length) ask(); else finish(); return; }
+        if (!b || !state || box.querySelector(".otq-opts button[disabled]")) return;
+        var q = state.qs[state.i], right = b.getAttribute("data-v") === String(q.ok);
+        if (right) state.score++; state.marks.push(right ? "🟩" : "🟥");
+        box.querySelectorAll(".otq-opts button").forEach(function (x) { x.disabled = true; if (x.getAttribute("data-v") === String(q.ok)) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+        $(".otq-after", box).innerHTML = (right ? "<b>Right!</b> " : "<b>Not quite.</b> ") + "It’s " + (q.x.page ? '<a href="' + esc(q.x.page) + '">' + esc(q.x.n) + "</a>" : esc(q.x.n)) + " (" + flagOf(q.x.cc) + " " + esc(q.x.cn) + (q.x.y ? ", " + q.x.y : "") + ').<br><button type="button" class="btn otq-next">' + (state.i + 1 < state.qs.length ? "Next" : "See my score") + "</button>";
+      });
+      function finish() {
+        var txt = "Only Trains " + (state.mode === "daily" ? "daily quiz " + day.toISOString().slice(0, 10) : "quiz") + ": " + state.score + "/" + state.qs.length + " " + state.marks.join("");
+        box.innerHTML = '<div class="otq-card otq-end"><h3>' + state.score + " out of " + state.qs.length + '</h3><p class="otq-marks">' + state.marks.join("") + "</p>" +
+          '<p><button type="button" class="btn otq-share">Copy my result</button></p>' + menu() + "</div>";
+        $(".otq-share", box).addEventListener("click", function () { (navigator.clipboard ? navigator.clipboard.writeText(txt + " " + location.href.split("#")[0]) : Promise.reject()).then(function () { $(".otq-share", box).textContent = "Copied!"; }).catch(function () { prompt("Copy this:", txt); }); });
+      }
+      function menu() {
+        return '<div class="otq-menu"><button type="button" class="btn" data-mode="daily">Today’s five</button><button type="button" class="btn" data-mode="train">Guess the train (10)</button><button type="button" class="btn" data-mode="country">Which country? (10)</button></div>';
+      }
+      box.innerHTML = '<div class="otq-card otq-start"><p>' + pool.length.toLocaleString("en-US") + " trains with photos from " + countries.length + " countries. The daily five is the same for everyone today.</p>" + menu() + "</div>";
+    }).catch(function () { box.innerHTML = "<p>The quiz didn’t load. Please refresh the page.</p>"; });
+    function J2(u) { return fetch(u).then(function (r) { return r.json(); }); }
+  })();
+
+  // ---------------------------------------------------------------- 21. Timeline (.ot-timeline): railway history decade by decade
+  (function () {
+    var box = $(".ot-timeline"); if (!box) return;
+    fetch(WROOT + "timeline.json").then(function (r) { return r.json(); }).then(function (T) {
+      var by = {}; T.forEach(function (t) { var d = Math.floor(t[0] / 10) * 10; (by[d] = by[d] || []).push(t); });
+      var decs = Object.keys(by).sort();
+      box.innerHTML = '<nav class="ott2-nav" aria-label="Decades">' + decs.map(function (d) { return '<a href="#d' + d + '">' + d + "s</a>"; }).join("") + '</nav><ol class="ott2">' + decs.map(function (d) {
+        return '<li class="ott2-dec" id="d' + d + '"><h2>' + d + "s</h2><ul>" + by[d].map(function (t) {
+          var href = t[6] || "world-trains.html#set=" + t[3] + "&q=" + encodeURIComponent(t[1]);
+          return '<li><a href="' + esc(href) + '">' + (t[5] ? '<img loading="lazy" alt="" src="' + esc(cpic(t[5], 330)) + '">' : '<span class="ott2-dot"></span>') + '<span class="ott2-y">' + t[0] + "</span><span><b>" + esc(t[1]) + "</b> " + esc(t[2]) + "</span></a></li>";
+        }).join("") + "</ul></li>";
+      }).join("") + "</ol>";
+    }).catch(function () { box.innerHTML = "<p>The timeline didn’t load. Please refresh the page.</p>"; });
+  })();
+
+  // ---------------------------------------------------------------- 22. Great rail journeys (.ot-journeys)
+  (function () {
+    var box = $(".ot-journeys"); if (!box) return;
+    box.innerHTML = '<div class="otj-map" role="region" aria-label="Map of the journeys"></div><div class="otj-list"></div>';
+    Promise.all([fetch(WROOT + "journeys.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+      var J = res[0], map = baseMap($(".otj-map", box)).setView([25, 10], 2), layers = {};
+      J.forEach(function (j, i) {
+        var col = j.scenic ? "#F47F00" : "#1C2B3A", g = L.featureGroup();
+        if (j.line) j.line.forEach(function (part) { L.polyline(part.map(function (c) { return [c[1], c[0]]; }), { color: col, weight: 4, opacity: .9 }).addTo(g); });
+        else if (j.a && j.b) L.polyline([j.a, j.b], { color: col, weight: 3, opacity: .85, dashArray: "6 6" }).addTo(g);
+        [j.a, j.b].forEach(function (p) { if (p) L.circleMarker(p, { radius: 5, color: "#fff", weight: 2, fillColor: col, fillOpacity: 1 }).addTo(g); });
+        g.bindPopup("<b>" + esc(j.name) + "</b>" + (j.from && j.to ? "<br>" + esc(j.from) + " → " + esc(j.to) : "") + '<br><a href="#j' + i + '">Read more</a>');
+        g.addTo(map); layers[i] = g;
+      });
+      var card = function (j, i) {
+        var dir = j.from && j.to ? esc(j.from) + " → " + esc(j.to) : "";
+        return '<article class="otj-card' + (j.scenic ? " scenic" : "") + '" id="j' + i + '">' + (j.img ? '<img loading="lazy" alt="" src="' + esc(cpic(j.img.p, 500)) + '">' : "") +
+          '<div><h3>' + esc(j.name) + "</h3>" + (dir ? '<p class="otj-dir">' + dir + "</p>" : "") + (j.why ? '<p class="otj-why">' + esc(j.why) + "</p>" : "") +
+          (j.lead ? "<p>" + esc(j.lead) + "</p>" : "") + '<p class="otj-links"><button type="button" class="otj-show" data-i="' + i + '">Show on the map</button>' +
+          (j.book ? ' <a class="btn" href="' + esc(j.book) + '" target="_blank" rel="noopener nofollow">Tickets' + (j.operator ? " (" + esc(j.operator) + ")" : "") + "</a>" : "") +
+          (j.page ? ' <a href="' + esc(j.page) + '">Full page</a>' : "") + (j.w ? ' <a href="' + esc(j.w) + '" target="_blank" rel="noopener">Wikipedia</a>' : "") + "</p>" +
+          (j.img && (j.img.a || j.img.l) ? '<p class="otj-credit">Photo: ' + esc(j.img.a || "Wikimedia Commons") + (j.img.l ? ", " + esc(j.img.l) : "") + "</p>" : "") + "</div></article>";
+      };
+      var sc = J.filter(function (j) { return j.scenic; }).length;
+      $(".otj-list", box).innerHTML = "<h2>Scenic journeys</h2>" + J.map(function (j, i) { return j.scenic ? card(j, i) : ""; }).join("") +
+        (J.length > sc ? "<h2>More named trains</h2>" + J.map(function (j, i) { return j.scenic ? "" : card(j, i); }).join("") : "") +
+        '<p class="otj-note">Orange: scenic journeys; solid lines follow the route where Wikidata has it, dashed lines just join the two ends. Only Trains sells no tickets: the Tickets button goes to the operator’s own website.</p>';
+      box.addEventListener("click", function (ev) {
+        var b = ev.target.closest(".otj-show"); if (!b) return;
+        var g = layers[b.getAttribute("data-i")]; if (!g) return;
+        $(".otj-map", box).scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
+        map.fitBounds(g.getBounds().pad(.3), { maxZoom: 9 }); g.openPopup();
+      });
+    }).catch(function () { box.innerHTML = "<p>The journeys didn’t load. Please refresh the page.</p>"; });
+  })();
+
+  // ---------------------------------------------------------------- 23. Where is it now? (.ot-wherenow): preserved locomotives on a map
+  (function () {
+    var box = $(".ot-wherenow"); if (!box) return;
+    box.innerHTML = '<form class="otw2-find" role="search"><input type="search" placeholder="Find a locomotive or a museum, e.g. Flying Scotsman, Big Boy" aria-label="Find a locomotive or a museum"></form><div class="otj-map otw2-map" role="region" aria-label="Map of preserved locomotives"></div><p class="otw2-count" aria-live="polite"></p><ul class="otw2-list"></ul>';
+    Promise.all([fetch(WROOT + "where-now.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+      var W = res[0], map = baseMap($(".otw2-map", box)).setView([35, 0], 2), marks = [];
+      W.forEach(function (w) {
+        var m = L.circleMarker([w[3], w[4]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#F47F00", fillOpacity: .95 });
+        m.bindPopup((w[7] ? '<img alt="" src="' + esc(cpic(w[7], 330)) + '" style="width:220px;display:block;margin-bottom:6px">' : "") + "<b>" + esc(w[1]) + "</b><br>" + flagOf(w[2]) + " " + esc(w[5] || "") +
+          (w[6] ? "<br>Built " + w[6] : "") + "<br>" + (w[8] ? '<a href="' + esc(w[8]) + '">Full page</a> · ' : "") + '<a href="world-trains.html#set=locos&q=' + encodeURIComponent(w[1]) + '">In the database</a>');
+        m.addTo(map); marks.push([w, m]);
+      });
+      var inp = $("input", box), cnt = $(".otw2-count", box), list = $(".otw2-list", box);
+      function run() {
+        var q = inp.value.trim().toLowerCase();
+        var hits = q.length < 2 ? [] : marks.filter(function (x) { return (x[0][1] + " " + x[0][5]).toLowerCase().indexOf(q) >= 0; }).slice(0, 30);
+        cnt.textContent = q.length < 2 ? W.length.toLocaleString("en-US") + " preserved locomotives and trains with a known home. Search, or click a dot." : hits.length ? hits.length + (hits.length === 30 ? "+" : "") + " found." : "None found.";
+        list.innerHTML = hits.map(function (x, i) { return '<li><button type="button" data-i="' + marks.indexOf(x) + '"><b>' + esc(x[0][1]) + "</b> " + flagOf(x[0][2]) + " " + esc(x[0][5] || "") + "</button></li>"; }).join("");
+      }
+      list.addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (!b) return; var x = marks[+b.getAttribute("data-i")]; map.setView(x[1].getLatLng(), 11); x[1].openPopup(); });
+      inp.addEventListener("input", run); $("form", box).addEventListener("submit", function (ev) { ev.preventDefault(); var b = list.querySelector("button"); if (b) b.click(); });
+      run();
+    }).catch(function () { box.innerHTML = "<p>The map didn’t load. Please refresh the page.</p>"; });
+  })();
+
+  // ---------------------------------------------------------------- 24. Embed builder (.ot-embed): a live map or a railcam for other websites
+  (function () {
+    var box = $(".ot-embed"); if (!box) return;
+    var site = location.origin + "/";
+    var AREAS = [["The whole map", ""], ["Northeast US (Boston to Washington)", "40.6,-74.3,6"], ["California", "36.5,-119.5,5.5"], ["Chicago", "41.88,-87.63,8"],
+      ["Philadelphia", "39.95,-75.17,9"], ["Finland", "63.5,25.5,4.6"], ["Southern Norway", "60.5,9.5,5.5"], ["Oslo", "59.91,10.75,9"], ["Helsinki", "60.2,24.94,9"]];
+    box.innerHTML = '<div class="ote-form"><label>What to embed<select class="ote-kind"><option value="map">Live train map</option><option value="cam">A railcam</option></select></label>' +
+      '<label class="ote-area">Area<select>' + AREAS.map(function (a, i) { return '<option value="' + i + '">' + esc(a[0]) + "</option>"; }).join("") + '</select></label>' +
+      '<label class="ote-cam" hidden>Camera<select><option>Loading…</option></select></label>' +
+      '<label>Height<select class="ote-h"><option>360</option><option selected>480</option><option>600</option></select></label></div>' +
+      '<label class="ote-code-l">Copy this code into your page<textarea class="ote-code" rows="4" readonly></textarea></label><p><button type="button" class="btn ote-copy">Copy code</button></p>' +
+      '<div class="ote-prev"></div><p class="ote-note">Free to use on any website, with the Only Trains credit link left in. The map shows passenger trains from the railways’ public feeds; railcams play in YouTube’s player and belong to their owners.</p>';
+    var cams = [];
+    fetch("https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/railcams.json").then(function (r) { return r.json(); }).then(function (d) {
+      cams = d.cams || []; $(".ote-cam select", box).innerHTML = cams.map(function (c) { return '<option value="' + esc(c.v) + '">' + esc(c.country + ": " + c.t.slice(0, 70)) + "</option>"; }).join(""); update();
+    }).catch(function () {});
+    function update() {
+      var kind = $(".ote-kind", box).value, h = $(".ote-h", box).value;
+      $(".ote-area", box).hidden = kind !== "map"; $(".ote-cam", box).hidden = kind !== "cam";
+      var src = kind === "map" ? site + "embed/train_map.html" + (AREAS[$(".ote-area select", box).value][1] ? "?at=" + AREAS[$(".ote-area select", box).value][1] : "")
+        : site + "embed/railcam.html?v=" + encodeURIComponent($(".ote-cam select", box).value || "");
+      var code = '<iframe src="' + src + '" width="100%" height="' + h + '" style="border:0;max-width:100%" loading="lazy" allow="autoplay; fullscreen" allowfullscreen title="' + (kind === "map" ? "Live train map" : "Live railcam") + ' from Only Trains"></iframe>';
+      $(".ote-code", box).value = code; $(".ote-prev", box).innerHTML = code;
+    }
+    box.addEventListener("change", update);
+    $(".ote-copy", box).addEventListener("click", function () { var t = $(".ote-code", box); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(function () { $(".ote-copy", box).textContent = "Copied!"; }).catch(function () { document.execCommand && document.execCommand("copy"); }); });
+    update();
+  })();
+
+  // ---------------------------------------------------------------- 25. Rail news (.ot-news, and each country page): headlines from data/news.json
+  (function () {
+    var box = $(".ot-news"), file = location.pathname.split("/").pop();
+    var onCountry = /^railways-of-/.test(file) && !box;
+    if (!box && !onCountry) return;
+    var NROOT = (window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/");
+    fetch(NROOT + "news.json").then(function (r) { return r.json(); }).then(function (d) {
+      var items = d.items || [];
+      var day = function (s) { return new Date(s * 1000).toLocaleDateString(LANG === "en" ? "en-US" : LANG, { month: "short", day: "numeric" }); };
+      var li = function (x) { return '<li><a href="' + esc(x.link) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a> <small>' + esc(x.source) + (x.official ? " · official" : "") + " · " + day(x.at) + " " + x.cc.map(flagOf).join("") + "</small></li>"; };
+      if (onCountry) {
+        var m = /[?&#]c=([A-Z]{2})/.exec([].map.call(document.querySelectorAll("main a[href*='c=']"), function (a) { return a.getAttribute("href"); }).join(" "));
+        var cc = m && m[1], mine = items.filter(function (x) { return x.cc.indexOf(cc) >= 0; }).slice(0, 8);
+        if (!cc || !mine.length) return;
+        var sec = document.createElement("section"); sec.className = "band ot-news-here";
+        sec.innerHTML = '<div class="wrap"><h2>Latest rail news</h2><ul class="otn-list">' + mine.map(li).join("") + '</ul><p><a href="rail-news.html#' + cc + '">More rail news</a></p></div>';
+        var main = $("main"); main.insertBefore(sec, main.children[2] || null); return;
+      }
+      var ccs = {}; items.forEach(function (x) { x.cc.forEach(function (c) { ccs[c] = (ccs[c] || 0) + 1; }); });
+      var opts = Object.keys(ccs).sort(function (a, b) { return ccs[b] - ccs[a]; });
+      box.innerHTML = '<p class="otn-bar"><label>Country <select><option value="">Everywhere</option>' + opts.map(function (c) { return '<option value="' + c + '">' + flagOf(c) + " " + c + " (" + ccs[c] + ")</option>"; }).join("") +
+        '</select></label> <label><input type="checkbox" class="otn-off"> Official sources only</label></p><ul class="otn-list"></ul><p class="otn-note">Headlines from railways’, agencies’ and the trade press’s own news feeds, updated daily (' + esc(d.checked || "") + "). Each links to its source.</p>";
+      var sel = $("select", box), off = $(".otn-off", box);
+      function draw() { var c = sel.value, o = off.checked; $(".otn-list", box).innerHTML = items.filter(function (x) { return (!c || x.cc.indexOf(c) >= 0) && (!o || x.official); }).slice(0, 120).map(li).join("") || "<li>No headlines.</li>"; history.replaceState(null, "", c ? "#" + c : location.pathname); }
+      sel.addEventListener("change", draw); off.addEventListener("change", draw);
+      var h = location.hash.slice(1); if (/^[A-Z]{2}$/.test(h)) sel.value = h;
+      draw();
+    }).catch(function () { if (box) box.innerHTML = "<p>The news didn’t load. Please refresh the page.</p>"; });
+  })();
+
+  // ---------------------------------------------------------------- 26. This week on Only Trains (.ot-week)
+  (function () {
+    var box = $(".ot-week"); if (!box) return;
+    var NROOT = (window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/");
+    var now = new Date(), months = {}, days = [];
+    for (var i = 0; i < 7; i++) { var d = new Date(now.getTime() + i * 864e5); var mm = ("0" + (d.getMonth() + 1)).slice(-2); months[mm] = 1; days.push([mm, ("0" + d.getDate()).slice(-2), d]); }
+    var week = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / 6048e5);
+    Promise.all([Promise.all(Object.keys(months).map(function (m) { return fetch(WROOT + "onthisday/" + m + ".json").then(function (r) { return r.json(); }).then(function (j) { return [m, j]; }); })),
+      fetch(WROOT + "countries.json").then(function (r) { return r.json(); }), fetch(NROOT + "news.json").then(function (r) { return r.json(); }), fetch(NROOT + "railcams.json").then(function (r) { return r.json(); })]).then(function (R) {
+      var OTD = {}; R[0].forEach(function (p) { OTD[p[0]] = p[1]; });
+      var C = R[1], news = (R[2].items || []).slice(0, 8), cams = R[3].cams || [];
+      var pool = []; Object.keys(C).forEach(function (cc) { (C[cc].top.locos || []).forEach(function (r) { if (r[3] && r[4]) pool.push([r, cc]); }); });
+      var feat = pool.length ? pool[(week * 7919) % pool.length] : null;
+      var ann = days.map(function (x) { var l = ((OTD[x[0]] || {})[x[1]] || []).filter(function (e) { return e[5]; }); return [x[2], l[0]]; }).filter(function (x) { return x[1]; });
+      var cam = cams[week % Math.max(1, cams.length)];
+      box.innerHTML = '<div class="otk-grid">' +
+        (feat ? '<article class="otk-card"><h2>Locomotive of the week</h2><a href="' + esc(feat[0][4]) + '"><img alt="" src="' + esc(cpic(feat[0][3], 640)) + '"><b>' + esc(feat[0][1]) + "</b></a><p>" + flagOf(feat[1]) + " " + esc(C[feat[1]].name) + (feat[0][2] ? " · " + feat[0][2] : "") + "</p></article>" : "") +
+        (cam ? '<article class="otk-card"><h2>Railcam of the week</h2><a href="railcams.html#v=' + esc(cam.v) + '"><img alt="" src="https://i.ytimg.com/vi/' + esc(cam.v) + '/mqdefault.jpg"><b>' + esc(cam.t) + "</b></a><p>" + flagOf(cam.cc) + " " + esc(cam.country) + " · " + cams.length + " cameras live</p></article>" : "") +
+        "</div><h2>Anniversaries this week</h2><ul class=\"otk-ann\">" + ann.map(function (x) { var e = x[1]; return "<li><b>" + x[0].toLocaleDateString(LANG === "en" ? "en-US" : LANG, { weekday: "short", month: "short", day: "numeric" }) + "</b>: " + esc(e[2]) + " " + esc(e[4]) + " (" + e[3] + ")</li>"; }).join("") + "</ul>" +
+        '<h2>Rail news</h2><ul class="otn-list">' + news.map(function (x) { return '<li><a href="' + esc(x.link) + '" target="_blank" rel="noopener">' + esc(x.t) + "</a> <small>" + esc(x.source) + "</small></li>"; }).join("") + '</ul><p><a href="rail-news.html">All the news</a></p>';
+    }).catch(function () { box.innerHTML = "<p>This week’s page didn’t load. Please refresh the page.</p>"; });
+  })();
+
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
   (function () {
     var e = $(".tw-entry"); if (!e) return;
