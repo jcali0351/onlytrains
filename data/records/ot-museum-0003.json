@@ -1,0 +1,37 @@
+{
+  "id": "ot-museum-0003",
+  "slug": "railroad-museum-of-pennsylvania",
+  "category": "museums",
+  "type": "Railroad museum",
+  "title": "Railroad Museum of Pennsylvania",
+  "summary": "A state museum in Lancaster County holding one of the largest collections of historic locomotives and cars in the country.",
+  "description": "Operated by the Pennsylvania Historical and Museum Commission, the museum's collection includes the GG1 prototype No. 4800. It sits across the road from the Strasburg Rail Road.",
+  "locality": "Strasburg",
+  "state": "PA",
+  "location_public": {
+    "lat": 40.05,
+    "lng": -76.15
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "collection": "Pennsylvania Railroad locomotives and cars, including GG1 No. 4800",
+    "operated_by": "Pennsylvania Historical and Museum Commission",
+    "founded": 1975,
+    "website": "https://www.rrmuseumpa.org/"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Railroad Museum of Pennsylvania",
+      "url": "https://en.wikipedia.org/wiki/Railroad_Museum_of_Pennsylvania"
+    },
+    {
+      "title": "Railroad Museum of Pennsylvania",
+      "url": "https://www.rrmuseumpa.org/"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

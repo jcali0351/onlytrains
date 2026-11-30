@@ -1,0 +1,45 @@
+<!--{"title":"Open data","description":"Download every published Only Trains record as JSON under the Open Database License, with a schema, dated snapshots and checksums.","nav":"data","scripts":["js/data.js"]}-->
+<section class="band-hero plain"><div class="wrap">
+  <p class="kicker">{{icon:download}} Open data</p>
+  <h1>Open data</h1>
+  <p class="lead">Every published record, free to download and reuse, with a written license and a documented schema. Updated {{updated}}.</p>
+</div></section>
+<div class="wrap narrow prose">
+  <h2>Downloads</h2>
+  <ul>
+    <li><a href="data/latest.json"><b>data/latest.json</b></a> — every published record ({{count}} today), with photo credits.</li>
+    <li><a href="data/schema.json">data/schema.json</a> — the JSON Schema for a record.</li>
+    <li><a href="data/categories.json">data/categories.json</a> — the eight categories, their types and fields.</li>
+    <li>Each record page also has its own <code>.json</code> link.</li>
+  </ul>
+  <h2>Dated snapshots</h2>
+  <p>A new snapshot is written whenever the published records change. The checksum lets you confirm a copy is unaltered.</p>
+  <table id="d-snaps"><thead><tr><th>File</th><th>Records</th><th>SHA-256</th></tr></thead><tbody><tr><td colspan="3">Loading…</td></tr></tbody></table>
+
+  <h2>Fields</h2>
+  <table>
+    <thead><tr><th>Field</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><code>id</code></td><td>Stable record id, like <code>ot-stock-0001</code>.</td></tr>
+      <tr><td><code>category</code>, <code>type</code></td><td>One of the eight categories, and a type within it.</td></tr>
+      <tr><td><code>title</code>, <code>summary</code>, <code>description</code></td><td>Plain text.</td></tr>
+      <tr><td><code>attributes</code></td><td>The category's own fields (builder, class, year, status, gauge, length and so on), as defined in <code>categories.json</code>.</td></tr>
+      <tr><td><code>locality</code>, <code>state</code></td><td>Town or place, and two-letter state code.</td></tr>
+      <tr><td><code>location_public</code></td><td>Latitude and longitude rounded to two decimals (about 1 km).</td></tr>
+      <tr><td><code>location_precision</code></td><td><code>public_site</code> (a station, museum, park or visitor center) or <code>approximate</code> (a town or representative point).</td></tr>
+      <tr><td><code>sources</code></td><td>Where the facts come from: title and link.</td></tr>
+      <tr><td><code>photos</code></td><td>Photo URLs with photographer, license and source page.</td></tr>
+      <tr><td><code>license</code>, <code>published_at</code>, <code>contributor</code></td><td>Record metadata.</td></tr>
+    </tbody>
+  </table>
+  <p>Records never include contributors' email addresses or phone numbers, or exact locations of private property.</p>
+
+  <h2 id="license">License</h2>
+  <ul>
+    <li><b>The database</b> (the collection of public records): <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>. Share-alike: if you publish a database built on it, publish it under the same terms.</li>
+    <li><b>Original text and photos owned by contributors:</b> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> unless a record says otherwise.</li>
+    <li><b>Photos from elsewhere</b> keep their own licenses, listed with each photo.</li>
+    <li><b>U.S. government works</b> (BTS, FRA) remain public as each source states.</li>
+  </ul>
+  <p>Please credit “Only Trains” and the contributor, with a link to the record. The live train positions are not part of the database: they belong to the railroads' feeds listed on <a href="sources.html#live">Data sources</a>.</p>
+</div>

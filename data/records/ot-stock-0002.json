@@ -1,0 +1,41 @@
+{
+  "id": "ot-stock-0002",
+  "slug": "southern-pacific-4449",
+  "category": "stock",
+  "type": "Steam locomotive",
+  "title": "Southern Pacific 4449",
+  "summary": "A Southern Pacific GS-4 “Daylight” 4-8-4 built by Lima in 1941, kept in running order in Portland, Oregon.",
+  "description": "No. 4449 pulled Southern Pacific's streamlined Daylight trains along the California coast. Retired in 1957 and displayed in a Portland park, it was restored to pull the American Freedom Train in 1975–76.\n\nIt is owned by the City of Portland and housed at the Oregon Rail Heritage Center, which is open to the public.",
+  "locality": "Portland",
+  "state": "OR",
+  "location_public": {
+    "lat": 45.51,
+    "lng": -122.66
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "builder": "Lima Locomotive Works",
+    "class": "GS-4",
+    "road_number": "4449",
+    "wheel_arrangement": "4-8-4",
+    "year": 1941,
+    "status": "Operational (excursion)",
+    "home": "Oregon Rail Heritage Center, Portland, Oregon",
+    "owner": "City of Portland"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Southern Pacific 4449",
+      "url": "https://en.wikipedia.org/wiki/Southern_Pacific_4449"
+    },
+    {
+      "title": "Oregon Rail Heritage Center",
+      "url": "https://orhf.org/"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

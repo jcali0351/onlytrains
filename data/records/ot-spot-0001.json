@@ -1,0 +1,38 @@
+{
+  "id": "ot-spot-0001",
+  "slug": "horseshoe-curve-national-historic-landmark",
+  "category": "spotting",
+  "type": "Official overlook",
+  "title": "Horseshoe Curve National Historic Landmark",
+  "summary": "The Pennsylvania Railroad's 1854 curve around a mountain valley west of Altoona, watched from an official visitor center and park.",
+  "description": "The curve lets the main line climb toward the summit of the Allegheny Mountains. It is still a busy freight route, now Norfolk Southern's Pittsburgh Line, and Amtrak's Pennsylvanian passes daily.\n\nVisitors watch from the landmark's park in the middle of the curve, reached from the visitor center. Stay in the park and on its paths: the tracks themselves are private property.",
+  "locality": "Altoona",
+  "state": "PA",
+  "location_public": {
+    "lat": 40.5,
+    "lng": -78.48
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "access_class": "Official public site",
+    "what_you_see": "Norfolk Southern freight trains and Amtrak's Pennsylvanian rounding the curve",
+    "line": "Norfolk Southern Pittsburgh Line (former Pennsylvania Railroad main line)",
+    "facilities": "Visitor center, funicular, park",
+    "managed_by": "Railroaders Memorial Museum"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Horseshoe Curve",
+      "url": "https://en.wikipedia.org/wiki/Horseshoe_Curve_(Pennsylvania)"
+    },
+    {
+      "title": "Railroaders Memorial Museum",
+      "url": "https://www.railroadcity.org/"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

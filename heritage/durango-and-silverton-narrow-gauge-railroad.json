@@ -1,0 +1,62 @@
+{
+  "id": "ot-heritage-0002",
+  "slug": "durango-and-silverton-narrow-gauge-railroad",
+  "category": "heritage",
+  "type": "Narrow-gauge railway",
+  "title": "Durango & Silverton Narrow Gauge Railroad",
+  "summary": "A 45-mile, three-foot-gauge line through the San Juan Mountains, opened by the Denver & Rio Grande in 1882 and still steam-hauled.",
+  "description": "The line was built to carry silver and gold ore out of the mining camp at Silverton. It follows the Animas River canyon and has run continuously since 1882; today it carries visitors between Durango and Silverton.",
+  "locality": "Durango",
+  "state": "CO",
+  "location_public": {
+    "lat": 37.27,
+    "lng": -107.88
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "route": "Durango to Silverton, Colorado",
+    "length_miles": 45,
+    "gauge": "Narrow (3 ft)",
+    "motive_power": "Steam and diesel",
+    "opened": 1882,
+    "website": "https://www.durangotrain.com/"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Durango and Silverton Narrow Gauge Railroad",
+      "url": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad"
+    },
+    {
+      "title": "Durango & Silverton",
+      "url": "https://www.durangotrain.com/"
+    }
+  ],
+  "photos": [
+    {
+      "id": "durango-silverton-train-on-the-highline-above-animas-river",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-train-on-the-highline-above-animas-river.webp",
+      "credit": "Carol M. Highsmith",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_proceeds_along_the_rocky_\"Highline\"_ridge_high_above_the_Animas_River_Valley_in_La_Plata_County,_Colorado_LCCN2015632667.tif"
+    },
+    {
+      "id": "durango-silverton-train-chugging-north-from-durango",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-train-chugging-north-from-durango.webp",
+      "credit": "Carol M. Highsmith",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_chugs_northward_from_Durango_through_La_Plata_County,_Colorado_LCCN2015632664.tif"
+    },
+    {
+      "id": "durango-silverton-steam-locomotive-at-silverton",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-steam-locomotive-at-silverton.webp",
+      "credit": "Carol M. Highsmith",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_and_tender_of_a_Durango_&_Silverton_Narrow_Gauge_Railroad_train_at_its_northern_terminus_in_Silverton,_high_in_Colorado's_San_Juan_Mountains_LCCN2015632276.tif"
+    }
+  ],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/heritage/durango-and-silverton-narrow-gauge-railroad.html"
+}

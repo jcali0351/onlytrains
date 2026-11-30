@@ -1,0 +1,36 @@
+<!--{"title":"Contact","description":"Write to Only Trains: report a record, ask about the data or the live map, suggest a source, or publish records as a museum or heritage railway.","nav":"","scripts":["js/contact.js"]}-->
+<section class="band-hero plain"><div class="wrap">
+  <p class="kicker">{{icon:mail}} Contact</p>
+  <h1>Contact</h1>
+  <p class="lead">Questions, corrections, data, and reports of unsafe or wrong records. A person reads every message.</p>
+</div></section>
+<div class="wrap narrow prose">
+  <form class="of-form" data-form="contact" novalidate>
+    <label>What is it about? <span class="req">*</span>
+      <select id="c-topic" name="topic" data-label="Topic" required>
+        <option value="">Choose one</option>
+        <option value="flag">Report a record (unsafe advice, trespassing, privacy, wrong details)</option>
+        <option value="correction">A correction with a source</option>
+        <option value="live">The live train map</option>
+        <option value="organization">Publish records as a museum, railway or society</option>
+        <option value="data">Data, license or schema question</option>
+        <option value="press">Press</option>
+        <option value="other">Something else</option>
+      </select></label>
+    <label>Record id, if this is about a record<input id="c-record" name="record" data-label="Record" placeholder="For example: ot-stock-0001" maxlength="40"></label>
+    <div class="grid2">
+      <label>Your name <span class="req">*</span><input name="name" data-label="Name" required autocomplete="name"></label>
+      <label>Your email <span class="req">*</span><input name="email" type="email" data-label="Email" required autocomplete="email"></label>
+    </div>
+    <label>Message <span class="req">*</span><textarea name="message" data-label="Message" rows="7" required></textarea></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="form-actions"><button class="btn brass" type="submit">{{icon:mail}} Send message</button><span class="small">Goes privately to the project inbox. We reply by email.</span></div>
+    <p class="form-status" role="status"></p>
+  </form>
+  <h2>Before you write</h2>
+  <ul>
+    <li><b>Train late or cancelled?</b> Only Trains is not a railroad. For tickets, refunds, service alerts and lost property, contact the railroad itself.</li>
+    <li><b>Someone on the tracks, or a crossing problem?</b> In an emergency, call 911. Every public crossing has a blue and white Emergency Notification System sign with a phone number and crossing ID: call it to report a stuck vehicle or a broken gate.</li>
+    <li><b>A record encourages trespassing or shows a private home?</b> Choose “Report a record”. Those reports are handled first.</li>
+  </ul>
+</div>

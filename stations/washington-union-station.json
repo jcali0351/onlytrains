@@ -1,0 +1,40 @@
+{
+  "id": "ot-station-0002",
+  "slug": "washington-union-station",
+  "category": "stations",
+  "type": "Union station",
+  "title": "Washington Union Station",
+  "summary": "Daniel Burnham's 1907 Beaux-Arts station near the Capitol, the southern end of the Northeast Corridor.",
+  "description": "Amtrak's headquarters is here, and the station serves Amtrak, MARC and VRE trains and the Metro Red Line.",
+  "locality": "Washington",
+  "state": "DC",
+  "location_public": {
+    "lat": 38.9,
+    "lng": -77.01
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "station_code": "WAS",
+    "services": "Amtrak, MARC, VRE",
+    "opened": 1907,
+    "architect": "Daniel Burnham",
+    "style": "Beaux-Arts",
+    "status": "In use"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Washington Union Station",
+      "url": "https://en.wikipedia.org/wiki/Washington_Union_Station"
+    },
+    {
+      "title": "Amtrak: Washington Union Station",
+      "url": "https://www.amtrak.com/stations/was"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/stations/washington-union-station.html"
+}

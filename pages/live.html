@@ -1,0 +1,32 @@
+<!--{"title":"Live train map","description":"Watch Amtrak, Brightline, VIA Rail, MBTA Commuter Rail, Long Island Rail Road and Metro-North trains move across the map in real time, with speed, next stop and delays, from each railroad's public feed.","nav":"live","bodyClass":"live-page","footer":false,"head":"<link rel=\"stylesheet\" href=\"{{pre}}vendor/maplibre/maplibre-gl.css\">\n","scripts":["vendor/maplibre/maplibre-gl.js","js/live.js"]}-->
+<div class="live live-full" data-live data-view="map">
+  <aside class="lv-side" aria-label="Trains">
+    <div class="lv-head">
+      <h1><span class="live-dot" aria-hidden="true"></span>Live trains</h1>
+      <p class="lv-sum"><b class="lv-count">…</b> trains reporting · <b class="lv-moving">…</b> moving on the map</p>
+      <p class="lv-sum lv-updated" aria-live="polite">Connecting to the feeds…</p>
+    </div>
+    <div class="lv-tabs" role="group" aria-label="View">
+      <button type="button" data-lv-tab="list" aria-pressed="false">{{icon:list}} List</button>
+      <button type="button" data-lv-tab="map" aria-pressed="true">{{icon:map}} Map</button>
+    </div>
+    <div class="lv-body">
+      <div class="lv-ops" role="group" aria-label="Railroads to show"></div>
+      <div class="lv-tools">
+        <label class="hp" for="lv-q">Find a train</label>
+        <input id="lv-q" class="lv-q" type="search" placeholder="Find a train, route or station" autocomplete="off">
+        <div class="lv-row"><span class="lv-listcount" aria-live="polite"></span><label><input type="checkbox" class="lv-inview"> Only trains in view</label></div>
+      </div>
+      <ul class="lv-list" aria-label="Train list"></ul>
+      <div class="lv-detail" aria-live="polite"></div>
+      <p class="lv-note">Passenger trains only: U.S. freight railroads don't publish train positions. Positions come from each railroad's public feed and can lag a few minutes. <a href="sources.html#live">About the data</a> · <a href="index.html">Only Trains home</a></p>
+    </div>
+  </aside>
+  <div class="lv-mapwrap">
+    <div class="lv-map" role="region" aria-label="Live map of passenger trains. The train list is the keyboard alternative."></div>
+    <div class="lv-banner">{{icon:alert}} Watch trains from public places only. Tracks and yards are private property and dangerous. <a href="safety.html">Safety</a></div>
+    <div class="lv-mapbtns"><button type="button" class="lv-rails" aria-pressed="true" title="Show or hide every railroad line (OpenRailwayMap)">{{icon:rail}} Rail lines</button></div>
+    <div class="lv-fallback"><div><p><b>The map couldn't load.</b></p><p>Check your connection and reload. The train list still works.</p></div></div>
+  </div>
+</div>
+<noscript><div class="wrap prose"><p>The live map needs JavaScript. Everything else on Only Trains works without it.</p></div></noscript>

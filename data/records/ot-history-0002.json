@@ -1,0 +1,32 @@
+{
+  "id": "ot-history-0002",
+  "slug": "pennsylvania-railroad",
+  "category": "histories",
+  "type": "Railroad company",
+  "title": "Pennsylvania Railroad",
+  "summary": "Founded in 1846 and for decades the largest railroad in the United States by traffic and revenue, the “Standard Railroad of the World.”",
+  "description": "The PRR built the Horseshoe Curve, electrified the line between New York and Washington, and ran the GG1. It merged with the New York Central in 1968 to form Penn Central, whose bankruptcy in 1970 led to the creation of Conrail and, for passengers, Amtrak.",
+  "locality": "Philadelphia",
+  "state": "PA",
+  "location_public": {
+    "lat": 39.95,
+    "lng": -75.17
+  },
+  "location_precision": "approximate",
+  "attributes": {
+    "years": "1846–1968",
+    "successor": "Penn Central (1968), later Conrail",
+    "headquarters": "Philadelphia, Pennsylvania"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Pennsylvania Railroad",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Railroad"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ot-line-0001",
+  "slug": "northeast-corridor",
+  "category": "lines",
+  "type": "Electrified corridor",
+  "title": "Northeast Corridor",
+  "summary": "The electrified main line between Washington, Philadelphia, New York and Boston: about 457 miles and the busiest passenger railroad in the country.",
+  "description": "Amtrak owns most of the corridor and runs Acela and Northeast Regional trains over it; commuter railroads including MARC, SEPTA, NJ Transit, Metro-North, Shore Line East and the MBTA share parts of it, along with freight. The map point is New York Penn Station, near the middle.",
+  "locality": "Washington to Boston",
+  "state": "NY",
+  "location_public": {
+    "lat": 40.75,
+    "lng": -73.99
+  },
+  "location_precision": "approximate",
+  "attributes": {
+    "status": "Active",
+    "operator": "Amtrak and commuter railroads",
+    "owner": "Mostly Amtrak; some sections owned by states and agencies",
+    "length_miles": 457,
+    "endpoints": "Washington, DC to Boston, MA",
+    "gauge": "Standard",
+    "electrification": "Overhead catenary, various systems"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Northeast Corridor",
+      "url": "https://en.wikipedia.org/wiki/Northeast_Corridor"
+    },
+    {
+      "title": "Northeast Corridor Commission",
+      "url": "https://nec.amtrak.com/"
+    }
+  ],
+  "photos": [
+    "acela-express-amtrak-at-newark-penn-station",
+    "northeast-corridor-train-at-newark-penn-station",
+    "acela-2014"
+  ],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ot-stock-0003",
+  "slug": "pennsylvania-railroad-gg1-4800",
+  "category": "stock",
+  "type": "Electric locomotive",
+  "title": "Pennsylvania Railroad GG1 4800 “Old Rivets”",
+  "summary": "The first of the Pennsylvania Railroad's GG1 electric locomotives, built in 1934 and preserved at the Railroad Museum of Pennsylvania.",
+  "description": "The GG1s ran on the Pennsylvania Railroad's electrified lines between New York, Philadelphia and Washington for almost fifty years. No. 4800 was the prototype, and its riveted body (later units were welded) earned it the nickname “Old Rivets.”\n\nIt is on display at the Railroad Museum of Pennsylvania in Strasburg.",
+  "locality": "Strasburg",
+  "state": "PA",
+  "location_public": {
+    "lat": 40.05,
+    "lng": -76.15
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "builder": "General Electric",
+    "class": "GG1",
+    "road_number": "4800",
+    "wheel_arrangement": "2-C+C-2",
+    "year": 1934,
+    "status": "Preserved (static)",
+    "home": "Railroad Museum of Pennsylvania, Strasburg, Pennsylvania"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: PRR GG1",
+      "url": "https://en.wikipedia.org/wiki/PRR_GG1"
+    },
+    {
+      "title": "Railroad Museum of Pennsylvania",
+      "url": "https://www.rrmuseumpa.org/"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

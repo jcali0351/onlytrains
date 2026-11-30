@@ -1,0 +1,122 @@
+{
+  "lines": {
+    "title": "Lines",
+    "singular": "Line record",
+    "icon": "rail",
+    "blurb": "Active and abandoned railway lines and passenger routes, with the operator or owner when a source says so, and a clear note when an old grade has become a public rail-trail.",
+    "types": ["Main line", "Passenger route", "Branch line", "Abandoned line", "Electrified corridor"],
+    "attributes": [
+      {"key": "status", "label": "Status", "type": "enum", "options": ["Active", "Abandoned", "Rail-trail (official)", "Out of service"], "required": true, "filter": true},
+      {"key": "operator", "label": "Operator", "type": "text", "filter": true},
+      {"key": "owner", "label": "Owner", "type": "text"},
+      {"key": "length_miles", "label": "Length", "type": "number", "unit": "mi"},
+      {"key": "endpoints", "label": "Endpoints", "type": "text"},
+      {"key": "gauge", "label": "Gauge", "type": "text"},
+      {"key": "electrification", "label": "Electrification", "type": "text"},
+      {"key": "opened", "label": "Opened", "type": "number"}
+    ]
+  },
+  "stations": {
+    "title": "Stations",
+    "singular": "Station record",
+    "icon": "station",
+    "blurb": "Passenger stations and public rail facilities, with the services that call there and the history of the building. Not an invitation to enter yards or closed areas.",
+    "types": ["Passenger station", "Union station", "Historic depot", "Junction", "Terminal"],
+    "attributes": [
+      {"key": "station_code", "label": "Station code", "type": "text"},
+      {"key": "services", "label": "Services", "type": "text", "filter": true},
+      {"key": "opened", "label": "Opened", "type": "number", "filter": true},
+      {"key": "architect", "label": "Architect", "type": "text"},
+      {"key": "style", "label": "Architectural style", "type": "text"},
+      {"key": "status", "label": "Status", "type": "enum", "options": ["In use", "Museum or other use", "Closed"], "filter": true}
+    ]
+  },
+  "stock": {
+    "title": "Locomotives and rolling stock",
+    "singular": "Rolling-stock record",
+    "icon": "loco",
+    "blurb": "Locomotives, cars and trainsets by type, builder, class and year, with their status and, when preserved, the museum or railway that keeps them.",
+    "types": ["Steam locomotive", "Diesel locomotive", "Electric locomotive", "Passenger car", "Freight car", "Trainset"],
+    "attributes": [
+      {"key": "builder", "label": "Builder", "type": "text", "required": true, "filter": true},
+      {"key": "class", "label": "Class", "type": "text", "filter": true},
+      {"key": "road_number", "label": "Road number", "type": "text"},
+      {"key": "wheel_arrangement", "label": "Wheel arrangement", "type": "text"},
+      {"key": "year", "label": "Built", "type": "number", "filter": true},
+      {"key": "status", "label": "Status", "type": "enum", "options": ["In service", "Operational (excursion)", "Preserved (static)", "Stored", "Scrapped"], "required": true, "filter": true},
+      {"key": "home", "label": "Where it lives", "type": "text"},
+      {"key": "owner", "label": "Owner", "type": "text"}
+    ]
+  },
+  "heritage": {
+    "title": "Heritage railways",
+    "singular": "Heritage railway record",
+    "icon": "steam",
+    "blurb": "Tourist, heritage and excursion railways that run trains for the public. Schedules and fares belong to the railway: check its own site before you go.",
+    "types": ["Heritage railway", "Tourist railroad", "Narrow-gauge railway", "Dinner or excursion train"],
+    "attributes": [
+      {"key": "route", "label": "Route", "type": "text"},
+      {"key": "length_miles", "label": "Length", "type": "number", "unit": "mi"},
+      {"key": "gauge", "label": "Gauge", "type": "text", "filter": true},
+      {"key": "motive_power", "label": "Motive power", "type": "text"},
+      {"key": "season", "label": "Season (as published by the railway)", "type": "text"},
+      {"key": "opened", "label": "Line opened", "type": "number"},
+      {"key": "website", "label": "Official website", "type": "url"}
+    ]
+  },
+  "museums": {
+    "title": "Museums",
+    "singular": "Museum record",
+    "icon": "museum",
+    "blurb": "Railroad museums, historical societies and archives open to the public.",
+    "types": ["Railroad museum", "Historical society", "Archive or library", "Historic site"],
+    "attributes": [
+      {"key": "collection", "label": "Collection highlights", "type": "text"},
+      {"key": "operated_by", "label": "Operated by", "type": "text"},
+      {"key": "founded", "label": "Founded", "type": "number"},
+      {"key": "website", "label": "Official website", "type": "url"}
+    ]
+  },
+  "trails": {
+    "title": "Rail-trails",
+    "singular": "Rail-trail record",
+    "icon": "trail",
+    "blurb": "Officially open public trails built on former railroad grades. An abandoned grade is never listed as a walking route unless it is an official, open trail.",
+    "types": ["Rail-trail", "Rail-with-trail", "State park trail"],
+    "attributes": [
+      {"key": "length_miles", "label": "Length", "type": "number", "unit": "mi", "required": true},
+      {"key": "former_railroad", "label": "Former railroad", "type": "text", "filter": true},
+      {"key": "surface", "label": "Surface", "type": "text"},
+      {"key": "managed_by", "label": "Managed by", "type": "text"},
+      {"key": "endpoints", "label": "Endpoints", "type": "text"},
+      {"key": "website", "label": "Official website", "type": "url"}
+    ]
+  },
+  "spotting": {
+    "title": "Spotting locations",
+    "singular": "Spotting location",
+    "icon": "eye",
+    "blurb": "Legal public places to watch trains: parks, official overlooks, public roads and platforms open to the public. Never a guide to walking the track.",
+    "types": ["Official overlook", "Public park", "Station platform", "Public road or bridge"],
+    "attributes": [
+      {"key": "access_class", "label": "Access", "type": "enum", "options": ["Official public site", "Public park", "Public road or sidewalk", "Public station platform"], "required": true, "filter": true},
+      {"key": "what_you_see", "label": "What you can see", "type": "text", "required": true},
+      {"key": "line", "label": "Line", "type": "text"},
+      {"key": "facilities", "label": "Facilities", "type": "text"},
+      {"key": "managed_by", "label": "Managed by", "type": "text"}
+    ]
+  },
+  "histories": {
+    "title": "Histories",
+    "singular": "History record",
+    "icon": "book",
+    "blurb": "Historical railroads, companies and events, with their sources.",
+    "types": ["Railroad company", "Historic event", "Historic line"],
+    "attributes": [
+      {"key": "years", "label": "Years", "type": "text", "filter": true},
+      {"key": "successor", "label": "Successor", "type": "text"},
+      {"key": "headquarters", "label": "Headquarters", "type": "text"},
+      {"key": "site", "label": "Public historic site", "type": "text"}
+    ]
+  }
+}

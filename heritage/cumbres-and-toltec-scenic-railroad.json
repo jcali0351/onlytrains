@@ -1,0 +1,48 @@
+{
+  "id": "ot-heritage-0003",
+  "slug": "cumbres-and-toltec-scenic-railroad",
+  "category": "heritage",
+  "type": "Narrow-gauge railway",
+  "title": "Cumbres & Toltec Scenic Railroad",
+  "summary": "A 64-mile steam railroad between Chama, New Mexico, and Antonito, Colorado, over Cumbres Pass, owned jointly by the two states.",
+  "description": "Built by the Denver & Rio Grande in 1880 as part of its San Juan Extension, the line crosses the Colorado–New Mexico border repeatedly. The states of Colorado and New Mexico bought it in 1970 to keep it running as a heritage railroad.",
+  "locality": "Chama",
+  "state": "NM",
+  "location_public": {
+    "lat": 36.9,
+    "lng": -106.58
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "route": "Chama, NM to Antonito, CO",
+    "length_miles": 64,
+    "gauge": "Narrow (3 ft)",
+    "motive_power": "Steam",
+    "opened": 1880,
+    "website": "https://cumbrestoltec.com/"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Cumbres and Toltec Scenic Railroad",
+      "url": "https://en.wikipedia.org/wiki/Cumbres_and_Toltec_Scenic_Railroad"
+    },
+    {
+      "title": "Cumbres & Toltec",
+      "url": "https://cumbrestoltec.com/"
+    }
+  ],
+  "photos": [
+    {
+      "id": "cumbres-toltec-scenic-railroad-excursion-train-headed-by-locomotive-484-in-2015",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/cumbres-toltec-scenic-railroad-excursion-train-headed-by-locomotive-484-in-2015.webp",
+      "credit": "Drew Jacksich",
+      "license": "CC BY 2.0 (attribution required)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumbres_&_Toltec_Scenic_Railroad_excursion_train_headed_by_locomotive_484_in_2015.jpg"
+    }
+  ],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/heritage/cumbres-and-toltec-scenic-railroad.html"
+}

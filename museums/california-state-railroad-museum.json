@@ -1,0 +1,38 @@
+{
+  "id": "ot-museum-0001",
+  "slug": "california-state-railroad-museum",
+  "category": "museums",
+  "type": "Railroad museum",
+  "title": "California State Railroad Museum",
+  "summary": "A state park museum in Old Sacramento, near where the Central Pacific began building east in 1863.",
+  "description": "Run by California State Parks, the museum holds restored locomotives and cars, among them Central Pacific No. 1, the “Gov. Stanford.” It also runs the Sacramento Southern excursion trains along the river in season.",
+  "locality": "Sacramento",
+  "state": "CA",
+  "location_public": {
+    "lat": 38.58,
+    "lng": -121.5
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "collection": "Central Pacific No. 1 “Gov. Stanford”; restored locomotives and cars",
+    "operated_by": "California State Parks",
+    "founded": 1976,
+    "website": "https://www.californiarailroad.museum/"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: California State Railroad Museum",
+      "url": "https://en.wikipedia.org/wiki/California_State_Railroad_Museum"
+    },
+    {
+      "title": "California State Railroad Museum",
+      "url": "https://www.californiarailroad.museum/"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/museums/california-state-railroad-museum.html"
+}

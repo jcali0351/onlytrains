@@ -1,0 +1,93 @@
+<!--{"title":"","description":"Only Trains is a free, open database of American railways — with a live map of Amtrak, Brightline and commuter trains moving right now, plus locomotives, stations, heritage railways, museums, rail-trails and legal places to watch trains.","nav":"","head":"<link rel=\"stylesheet\" href=\"{{pre}}vendor/maplibre/maplibre-gl.css\">\n","scripts":["vendor/maplibre/maplibre-gl.js","js/live.js"]}-->
+<section class="hero">
+  {{photo:amtrak-empire-builder-at-west-glacier-station:bg}}
+  <div class="wrap">
+    <p class="kicker" style="color:var(--gold-2)">{{icon:signal}} The open database of American railways</p>
+    <h1>Only Trains</h1>
+    <p class="tagline">Lines, locomotives, stations, heritage railways, and the public places they can be seen — plus every passenger train we can see moving, live.</p>
+    <form class="hero-search" action="browse.html" role="search">
+      <label class="hp" for="h-q">Search</label>
+      <input id="h-q" name="q" type="search" placeholder="Search by line, locomotive, station or town" autocomplete="off">
+      <label class="hp" for="h-c">Category</label>
+      <select id="h-c" name="c"><option value="">All categories</option><option value="lines">Lines</option><option value="stations">Stations</option><option value="stock">Locomotives and rolling stock</option><option value="heritage">Heritage railways</option><option value="museums">Museums</option><option value="trails">Rail-trails</option><option value="spotting">Spotting locations</option><option value="histories">Histories</option></select>
+      <button class="btn brass" type="submit">{{icon:search}} Search</button>
+    </form>
+    <p class="hero-links"><a href="live.html"><span class="live-dot" aria-hidden="true"></span>Live train map</a> <a href="browse.html">Browse the map</a> <a href="submit.html">Submit a record</a> <a href="data.html">Download the data</a> <a href="safety.html">Safety</a></p>
+  </div>
+  <p class="credit">{{credit:amtrak-empire-builder-at-west-glacier-station}}</p>
+</section>
+
+<section class="band-dark">
+  <div class="wrap sect live-teaser">
+    <div>
+      <p class="kicker" style="color:var(--gold-2)"><span class="live-dot" aria-hidden="true"></span> Right now</p>
+      <h2>Trains moving across America</h2>
+      <div class="live-stats" data-live-stats>
+        <div><b class="bignum lv-count-mirror">…</b><span>passenger trains reporting</span></div>
+      </div>
+      <p>Amtrak, Brightline, VIA Rail, MBTA Commuter Rail, the Long Island Rail Road and Metro-North, drawn from each railroad's public feed and refreshed every 30 to 60 seconds. Click a train to see where it's headed and whether it's on time.</p>
+      <p><a class="btn brass" href="live.html">{{icon:live}} Open the live map</a></p>
+      <p class="small" style="color:#A9B4BD">Freight railroads don't publish where their trains are, so only passenger trains appear.</p>
+    </div>
+    <div class="live" data-live data-mini="1" data-full="live.html">
+      <div class="lv-map" role="region" aria-label="Live map of passenger trains. The full live map has a list of every train."></div>
+      <span class="lv-count" hidden></span>
+      <div class="lv-banner">{{icon:alert}} Watch from public places only. Tracks are private property.</div>
+      <div class="lv-fallback"><div><p><b>The live map couldn't load here.</b></p><p><a href="live.html">Try the full live map</a></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="wrap">
+    <div class="sect-head"><h2>What's in the record</h2><p>{{count}} published records in eight categories, and growing.</p></div>
+    {{categories}}
+  </div>
+</section>
+
+<section class="sect band">
+  <div class="wrap">
+    <h2>How the database works</h2>
+    <ol class="steps">
+      <li><h3>{{icon:search}} Browse</h3><p>Search by place and category. Open any published record. No account is needed to look.</p></li>
+      <li><h3>{{icon:upload}} Submit</h3><p>Railfans, museums, heritage railways and historians can add a record with a source. New records are reviewed, and spotting locations are checked for lawful public access before they go up.</p></li>
+      <li><h3>{{icon:download}} Download</h3><p>Published records are open data, with a written license and a documented schema. Official FRA, BTS and OpenStreetMap sources are credited, not relabeled as ours.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="wrap">
+    <div class="sect-head"><h2>From the record</h2><a class="btn ghost" href="browse.html">{{icon:map}} Browse everything</a></div>
+    {{records:all:6}}
+  </div>
+</section>
+
+<section class="sect band-dark">
+  <div class="wrap trust">
+    {{icon:alert}}
+    <p>{{safety}} <a href="safety.html">Read Safety and access</a>.</p>
+  </div>
+</section>
+
+<section class="sect">
+  <div class="wrap two">
+    <div>
+      <h2>Built on public sources</h2>
+      <p>Reference maps draw on public sources, including the USDOT Bureau of Transportation Statistics National Transportation Atlas Database (North American Rail Network), Federal Railroad Administration geospatial data, and OpenStreetMap and OpenRailwayMap. Live positions come straight from the railroads' own public feeds.</p>
+      <p><a href="sources.html">See every source and its license {{icon:arrow}}</a></p>
+      <div class="callout" style="margin-top:28px">
+        <div><h3>Know something that belongs here?</h3><p>A locomotive, a heritage railway, a station history, or a legal public viewpoint. Submit it and we'll review it.</p></div>
+        <a class="btn brass" href="submit.html">{{icon:upload}} Submit a record</a>
+      </div>
+    </div>
+    <figure>{{photo:durango-silverton-train-on-the-highline-above-animas-river}}<figcaption>Durango &amp; Silverton on the High Line above the Animas River. {{credit:durango-silverton-train-on-the-highline-above-animas-river}}</figcaption></figure>
+  </div>
+</section>
+
+<section class="sect band">
+  <div class="wrap trust">
+    {{icon:shield}}
+    <p>Only Trains is a free public project from Tenshi Systems. It is a database and a directory — not a railroad, not a ticket office, and not a substitute for official maps or operating information.</p>
+  </div>
+</section>

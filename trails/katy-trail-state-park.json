@@ -1,0 +1,40 @@
+{
+  "id": "ot-trail-0001",
+  "slug": "katy-trail-state-park",
+  "category": "trails",
+  "type": "State park trail",
+  "title": "Katy Trail State Park",
+  "summary": "About 240 miles of trail across Missouri on the former Missouri–Kansas–Texas Railroad, much of it along the Missouri River.",
+  "description": "The Katy stopped running on this line in 1986, and Missouri State Parks opened the trail in stages from 1990. It runs between Clinton and Machens; the map point is Rocheport, near the trail's tunnel on the river bluffs.",
+  "locality": "Rocheport",
+  "state": "MO",
+  "location_public": {
+    "lat": 38.98,
+    "lng": -92.56
+  },
+  "location_precision": "approximate",
+  "attributes": {
+    "length_miles": 240,
+    "former_railroad": "Missouri–Kansas–Texas Railroad (the Katy)",
+    "surface": "Crushed limestone",
+    "managed_by": "Missouri State Parks",
+    "endpoints": "Clinton to Machens, Missouri",
+    "website": "https://mostateparks.com/park/katy-trail-state-park"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Katy Trail State Park",
+      "url": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park"
+    },
+    {
+      "title": "Missouri State Parks",
+      "url": "https://mostateparks.com/park/katy-trail-state-park"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/trails/katy-trail-state-park.html"
+}

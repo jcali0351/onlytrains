@@ -1,0 +1,57 @@
+{
+  "id": "ot-stock-0001",
+  "slug": "union-pacific-4014-big-boy",
+  "category": "stock",
+  "type": "Steam locomotive",
+  "title": "Union Pacific 4014 “Big Boy”",
+  "summary": "One of the 25 Big Boy 4-8-8-4 articulated steam locomotives built for Union Pacific, and the only one restored to running order.",
+  "description": "Built by the American Locomotive Company in 1941 to haul freight over the Wasatch Range, No. 4014 was retired in 1961 and displayed at the RailGiants Train Museum in Pomona, California. Union Pacific reacquired it in 2013 and returned it to service in May 2019, in time for the 150th anniversary of the first transcontinental railroad.\n\nIt is based at Union Pacific's steam shop in Cheyenne, a working railroad facility that is not open to the public; the point on the map is the city. Union Pacific announces public displays and excursions on its own steam program pages.",
+  "locality": "Cheyenne",
+  "state": "WY",
+  "location_public": {
+    "lat": 41.13,
+    "lng": -104.81
+  },
+  "location_precision": "approximate",
+  "attributes": {
+    "builder": "American Locomotive Company (ALCO)",
+    "class": "4000 (Big Boy)",
+    "road_number": "4014",
+    "wheel_arrangement": "4-8-8-4",
+    "year": 1941,
+    "status": "Operational (excursion)",
+    "home": "Union Pacific Steam Shop, Cheyenne, Wyoming",
+    "owner": "Union Pacific Railroad"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Union Pacific 4014",
+      "url": "https://en.wikipedia.org/wiki/Union_Pacific_4014"
+    },
+    {
+      "title": "Union Pacific: Steam program",
+      "url": "https://www.up.com/heritage/steam"
+    }
+  ],
+  "photos": [
+    {
+      "id": "union-pacific-4014",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/union-pacific-4014.webp",
+      "credit": "ACLR3",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_4014.jpg"
+    },
+    {
+      "id": "union-pacific-big-boy-4014-in-ogden-utah",
+      "url": "https://onlytrains.tenshisystems.com/img/photos/union-pacific-big-boy-4014-in-ogden-utah.webp",
+      "credit": "Rockclaw1030",
+      "license": "CC0 1.0 Universal (Public Domain Dedication)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_in_Oden,_Utah.jpg"
+    }
+  ],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/stock/union-pacific-4014-big-boy.html"
+}

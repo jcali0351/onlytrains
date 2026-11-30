@@ -1,0 +1,38 @@
+<!--{"title":"Browse + map","description":"Search and map every published Only Trains record — lines, stations, locomotives, heritage railways, museums, rail-trails, spotting locations and histories. Every filter is in the link, so you can share a search.","nav":"browse","bodyClass":"browse-page","head":"<link rel=\"stylesheet\" href=\"{{pre}}vendor/maplibre/maplibre-gl.css\">\n","scripts":["vendor/maplibre/maplibre-gl.js","js/browse.js"]}-->
+<section class="browse-head">
+  <div class="wrap">
+    <h1>Browse + map</h1>
+    <form class="browse-bar" id="bf-top" role="search" onsubmit="return false">
+      <label class="hp" for="f-q">Search</label>
+      <input id="f-q" name="q" type="search" placeholder="Search by line, locomotive, builder, station or town" autocomplete="off">
+      <label class="hp" for="f-c">Category</label>
+      <select id="f-c" name="c"><option value="">All categories</option><option value="lines">Lines</option><option value="stations">Stations</option><option value="stock">Locomotives and rolling stock</option><option value="heritage">Heritage railways</option><option value="museums">Museums</option><option value="trails">Rail-trails</option><option value="spotting">Spotting locations</option><option value="histories">Histories</option></select>
+      <label class="hp" for="f-state">State</label>
+      <select id="f-state" name="state"><option value="">Any state</option>{{states}}</select>
+      <button class="btn brass" type="button" id="f-reset">Clear</button>
+    </form>
+  </div>
+</section>
+<div class="view-tabs" role="group" aria-label="View">
+  <button type="button" data-view="list" aria-pressed="true">{{icon:list}} List</button>
+  <button type="button" data-view="map" aria-pressed="false">{{icon:map}} Map</button>
+</div>
+<div class="browse" data-view="list">
+  <aside class="filters">
+    <details open>
+      <summary>Filters <span aria-hidden="true">▾</span></summary>
+      <div id="f-extra"></div>
+      <p class="small">Points mark public sites (stations, museums, parks, visitor centers) or a town, rounded to about a kilometre. For trains moving right now, open the <a href="live.html">live map</a>.</p>
+    </details>
+  </aside>
+  <section class="results" aria-live="polite">
+    <div class="results-head"><p id="r-count">Loading records…</p></div>
+    <div class="rgrid" id="r-list"></div>
+  </section>
+  <div class="mapbox">
+    <div id="map" role="region" aria-label="Map of records. The list is the keyboard alternative."></div>
+    <div class="lv-banner" style="top:10px">{{icon:alert}} Railroad property is private. This map is not permission to enter it.</div>
+    <div class="map-fallback" id="map-fallback" hidden><div><p><b>The map could not load.</b></p><p>The list has every record.</p></div></div>
+    <div class="legend" aria-hidden="true"><span><i style="background:#1C2B3A"></i>Lines</span><span><i style="background:#234A6E"></i>Stations</span><span><i style="background:#4E5962"></i>Stock</span><span><i style="background:#2E6B4F"></i>Heritage</span><span><i style="background:#8E7333"></i>Museums</span><span><i style="background:#5B7F3A"></i>Trails</span><span><i style="background:#B11226"></i>Spotting</span><span><i style="background:#6B4E8E"></i>History</span></div>
+  </div>
+</div>

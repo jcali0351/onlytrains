@@ -1,0 +1,58 @@
+<!--{"title":"Submit a record","description":"Add a locomotive, station, heritage railway, museum, rail-trail, legal spotting location, line or railroad history to Only Trains. Every record is reviewed before it is published.","nav":"submit","scripts":["js/submit.js"]}-->
+<section class="band-hero plain"><div class="wrap">
+  <p class="kicker">{{icon:upload}} Take part</p>
+  <h1>Submit a record</h1>
+  <p class="lead">Know something that belongs in the public record? Tell us about it, with a source if you have one. A person reviews every submission before it is published.</p>
+</div></section>
+<div class="wrap narrow prose">
+  <div class="notice safety" role="note">{{icon:alert}}<div><b>Safety first.</b> We never publish directions that leave public property, photos taken from the track or through a fence, or exact locations of private homes. Spotting locations must be a public road, park, platform or official overlook.</div></div>
+  <form class="of-form" id="submit-form" data-form="submit" novalidate>
+    <fieldset>
+      <legend>What are you adding?</legend>
+      <div class="chiprow" role="radiogroup" aria-label="Category">
+        <label><input type="radio" name="category" value="stock" data-label="Category" checked><span>{{icon:loco}} Locomotive or car</span></label>
+        <label><input type="radio" name="category" value="stations" data-label="Category"><span>{{icon:station}} Station</span></label>
+        <label><input type="radio" name="category" value="heritage" data-label="Category"><span>{{icon:steam}} Heritage railway</span></label>
+        <label><input type="radio" name="category" value="museums" data-label="Category"><span>{{icon:museum}} Museum</span></label>
+        <label><input type="radio" name="category" value="trails" data-label="Category"><span>{{icon:trail}} Rail-trail</span></label>
+        <label><input type="radio" name="category" value="spotting" data-label="Category"><span>{{icon:eye}} Spotting location</span></label>
+        <label><input type="radio" name="category" value="lines" data-label="Category"><span>{{icon:rail}} Line or route</span></label>
+        <label><input type="radio" name="category" value="histories" data-label="Category"><span>{{icon:book}} History</span></label>
+      </div>
+      <label style="margin-top:16px">Type <span class="req">*</span><select id="s-type" name="type" data-label="Type" required><option value="">Choose a category first</option></select></label>
+    </fieldset>
+    <fieldset>
+      <legend>The record</legend>
+      <label>Title <span class="req">*</span><input name="title" data-label="Title" required maxlength="120" placeholder="For example: Union Pacific 4014 “Big Boy”"></label>
+      <label>One-sentence summary <span class="req">*</span><input name="summary" data-label="Summary" required maxlength="280"></label>
+      <label>Description<textarea name="description" data-label="Description" rows="6" maxlength="4000"></textarea><span class="hint">History, what makes it notable, what visitors can see. Facts only, please: no invented dates or histories.</span></label>
+      <div id="s-attrs"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Where</legend>
+      <div class="grid2">
+        <label>Town or place <span class="req">*</span><input name="locality" data-label="Town or place" required maxlength="80"></label>
+        <label>State <span class="req">*</span><select name="state" data-label="State" required><option value="">Choose</option>{{states}}</select></label>
+      </div>
+      <p class="small">We publish the public site (a station, museum, park or visitor center) or the town, rounded to about a kilometre. Never a private home or a yard.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Sources and photos</legend>
+      <label>Sources<textarea name="sources" data-label="Sources" rows="3" placeholder="Paste links, one per line: the museum's page, a Wikipedia article, an official site"></textarea><span class="hint">Records with a source are published faster.</span></label>
+      <label>Photo links<textarea name="photos" data-label="Photo links" rows="2" placeholder="Links to photos you took, or to openly licensed photos"></textarea><span class="hint">Only photos you own or that carry an open license, taken from public places. We'll ask before using them.</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>About you</legend>
+      <div class="grid2">
+        <label>Name to credit<input name="display_name" data-label="Credit as" maxlength="80" autocomplete="nickname"><span class="hint">Shown on the record. Leave blank to be credited as “Contributor”.</span></label>
+        <label>Your email <span class="req">*</span><input name="email" type="email" data-label="Email (private)" required autocomplete="email"><span class="hint">Private. Only for questions about this record.</span></label>
+      </div>
+      <label class="check"><input type="checkbox" name="rights" data-label="Confirms accuracy" value="yes" required> <span>This is accurate to the best of my knowledge, and I agree that the record's public fields join the database under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> and my text under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <span class="req">*</span></span></label>
+      <label class="check" id="s-spotting" hidden><input type="checkbox" name="spot_ok" data-label="Spotting: public access confirmed" value="yes"> <span>This place is a public road, park, public platform or official overlook, and nothing here asks anyone to enter railroad property. <span class="req">*</span></span></label>
+    </fieldset>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="form-actions"><button class="btn brass" type="submit">{{icon:upload}} Send for review</button><span class="small">Goes privately to the Only Trains editors.</span></div>
+    <p class="form-status" role="status"></p>
+  </form>
+  <p class="small">Comfortable with GitHub? You can also propose a record as a pull request: add a file to <code>data/records/</code> in the <a href="https://github.com/jcali0351/onlytrains">project repository</a>, following <a href="data/schema.json">the schema</a> and the <a href="guidelines.html">guidelines</a>.</p>
+</div>

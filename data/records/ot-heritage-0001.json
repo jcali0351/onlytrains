@@ -1,0 +1,41 @@
+{
+  "id": "ot-heritage-0001",
+  "slug": "strasburg-rail-road",
+  "category": "heritage",
+  "type": "Heritage railway",
+  "title": "Strasburg Rail Road",
+  "summary": "A steam railroad through Lancaster County farmland, chartered in 1832 and still carrying passengers between Strasburg and Leaman Place.",
+  "description": "The Strasburg Rail Road describes itself as the oldest continuously operating standard-gauge railroad in the United States. It runs steam-hauled passenger trains about 4.5 miles from its station east of Strasburg to a junction with Amtrak's Keystone line at Leaman Place, and its shops restore steam locomotives for other railways.\n\nThe Railroad Museum of Pennsylvania is across the road.",
+  "locality": "Strasburg",
+  "state": "PA",
+  "location_public": {
+    "lat": 40.05,
+    "lng": -76.16
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "route": "Strasburg to Leaman Place Junction",
+    "length_miles": 4.5,
+    "gauge": "Standard (4 ft 8½ in)",
+    "motive_power": "Steam",
+    "opened": 1832,
+    "website": "https://www.strasburgrailroad.com/"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Strasburg Rail Road",
+      "url": "https://en.wikipedia.org/wiki/Strasburg_Rail_Road"
+    },
+    {
+      "title": "Strasburg Rail Road",
+      "url": "https://www.strasburgrailroad.com/"
+    }
+  ],
+  "photos": [
+    "n-w-475-steaming-on-the-strasburg-railroad-april-2021"
+  ],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30"
+}

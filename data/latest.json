@@ -1,0 +1,768 @@
+{
+  "name": "Only Trains",
+  "description": "The Open Database of American Railways",
+  "license": "ODbL-1.0 (database); CC BY 4.0 (original text and photos unless a record says otherwise); photos keep their own licenses",
+  "schema": "https://onlytrains.tenshisystems.com/data/schema.json",
+  "generated": "2026-11-30",
+  "record_count": 17,
+  "records": [
+    {
+      "id": "ot-heritage-0001",
+      "slug": "strasburg-rail-road",
+      "category": "heritage",
+      "type": "Heritage railway",
+      "title": "Strasburg Rail Road",
+      "summary": "A steam railroad through Lancaster County farmland, chartered in 1832 and still carrying passengers between Strasburg and Leaman Place.",
+      "description": "The Strasburg Rail Road describes itself as the oldest continuously operating standard-gauge railroad in the United States. It runs steam-hauled passenger trains about 4.5 miles from its station east of Strasburg to a junction with Amtrak's Keystone line at Leaman Place, and its shops restore steam locomotives for other railways.\n\nThe Railroad Museum of Pennsylvania is across the road.",
+      "locality": "Strasburg",
+      "state": "PA",
+      "location_public": {
+        "lat": 40.05,
+        "lng": -76.16
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "route": "Strasburg to Leaman Place Junction",
+        "length_miles": 4.5,
+        "gauge": "Standard (4 ft 8½ in)",
+        "motive_power": "Steam",
+        "opened": 1832,
+        "website": "https://www.strasburgrailroad.com/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Strasburg Rail Road",
+          "url": "https://en.wikipedia.org/wiki/Strasburg_Rail_Road"
+        },
+        {
+          "title": "Strasburg Rail Road",
+          "url": "https://www.strasburgrailroad.com/"
+        }
+      ],
+      "photos": [
+        {
+          "id": "n-w-475-steaming-on-the-strasburg-railroad-april-2021",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/n-w-475-steaming-on-the-strasburg-railroad-april-2021.webp",
+          "credit": "Eli Christman",
+          "license": "CC BY 2.0 (attribution required)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:N&W_475_steaming_on_the_Strasburg_Railroad_-_April_2021.jpg"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/heritage/strasburg-rail-road.html"
+    },
+    {
+      "id": "ot-heritage-0002",
+      "slug": "durango-and-silverton-narrow-gauge-railroad",
+      "category": "heritage",
+      "type": "Narrow-gauge railway",
+      "title": "Durango & Silverton Narrow Gauge Railroad",
+      "summary": "A 45-mile, three-foot-gauge line through the San Juan Mountains, opened by the Denver & Rio Grande in 1882 and still steam-hauled.",
+      "description": "The line was built to carry silver and gold ore out of the mining camp at Silverton. It follows the Animas River canyon and has run continuously since 1882; today it carries visitors between Durango and Silverton.",
+      "locality": "Durango",
+      "state": "CO",
+      "location_public": {
+        "lat": 37.27,
+        "lng": -107.88
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "route": "Durango to Silverton, Colorado",
+        "length_miles": 45,
+        "gauge": "Narrow (3 ft)",
+        "motive_power": "Steam and diesel",
+        "opened": 1882,
+        "website": "https://www.durangotrain.com/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Durango and Silverton Narrow Gauge Railroad",
+          "url": "https://en.wikipedia.org/wiki/Durango_and_Silverton_Narrow_Gauge_Railroad"
+        },
+        {
+          "title": "Durango & Silverton",
+          "url": "https://www.durangotrain.com/"
+        }
+      ],
+      "photos": [
+        {
+          "id": "durango-silverton-train-on-the-highline-above-animas-river",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-train-on-the-highline-above-animas-river.webp",
+          "credit": "Carol M. Highsmith",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_proceeds_along_the_rocky_\"Highline\"_ridge_high_above_the_Animas_River_Valley_in_La_Plata_County,_Colorado_LCCN2015632667.tif"
+        },
+        {
+          "id": "durango-silverton-train-chugging-north-from-durango",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-train-chugging-north-from-durango.webp",
+          "credit": "Carol M. Highsmith",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_chugs_northward_from_Durango_through_La_Plata_County,_Colorado_LCCN2015632664.tif"
+        },
+        {
+          "id": "durango-silverton-steam-locomotive-at-silverton",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/durango-silverton-steam-locomotive-at-silverton.webp",
+          "credit": "Carol M. Highsmith",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_and_tender_of_a_Durango_&_Silverton_Narrow_Gauge_Railroad_train_at_its_northern_terminus_in_Silverton,_high_in_Colorado's_San_Juan_Mountains_LCCN2015632276.tif"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/heritage/durango-and-silverton-narrow-gauge-railroad.html"
+    },
+    {
+      "id": "ot-heritage-0003",
+      "slug": "cumbres-and-toltec-scenic-railroad",
+      "category": "heritage",
+      "type": "Narrow-gauge railway",
+      "title": "Cumbres & Toltec Scenic Railroad",
+      "summary": "A 64-mile steam railroad between Chama, New Mexico, and Antonito, Colorado, over Cumbres Pass, owned jointly by the two states.",
+      "description": "Built by the Denver & Rio Grande in 1880 as part of its San Juan Extension, the line crosses the Colorado–New Mexico border repeatedly. The states of Colorado and New Mexico bought it in 1970 to keep it running as a heritage railroad.",
+      "locality": "Chama",
+      "state": "NM",
+      "location_public": {
+        "lat": 36.9,
+        "lng": -106.58
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "route": "Chama, NM to Antonito, CO",
+        "length_miles": 64,
+        "gauge": "Narrow (3 ft)",
+        "motive_power": "Steam",
+        "opened": 1880,
+        "website": "https://cumbrestoltec.com/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Cumbres and Toltec Scenic Railroad",
+          "url": "https://en.wikipedia.org/wiki/Cumbres_and_Toltec_Scenic_Railroad"
+        },
+        {
+          "title": "Cumbres & Toltec",
+          "url": "https://cumbrestoltec.com/"
+        }
+      ],
+      "photos": [
+        {
+          "id": "cumbres-toltec-scenic-railroad-excursion-train-headed-by-locomotive-484-in-2015",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/cumbres-toltec-scenic-railroad-excursion-train-headed-by-locomotive-484-in-2015.webp",
+          "credit": "Drew Jacksich",
+          "license": "CC BY 2.0 (attribution required)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Cumbres_&_Toltec_Scenic_Railroad_excursion_train_headed_by_locomotive_484_in_2015.jpg"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/heritage/cumbres-and-toltec-scenic-railroad.html"
+    },
+    {
+      "id": "ot-history-0001",
+      "slug": "first-transcontinental-railroad",
+      "category": "histories",
+      "type": "Historic event",
+      "title": "The first transcontinental railroad",
+      "summary": "On May 10, 1869, the Central Pacific and the Union Pacific met at Promontory Summit, Utah, joining the railroad networks of the East and the West.",
+      "description": "The Central Pacific built east from Sacramento, much of it by Chinese workers, and the Union Pacific built west from Council Bluffs. The meeting place is preserved as Golden Spike National Historical Park, run by the National Park Service, where replica locomotives re-enact the ceremony.",
+      "locality": "Promontory Summit",
+      "state": "UT",
+      "location_public": {
+        "lat": 41.62,
+        "lng": -112.55
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "years": "1863–1869",
+        "site": "Golden Spike National Historical Park (National Park Service)"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: First transcontinental railroad",
+          "url": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+        },
+        {
+          "title": "National Park Service: Golden Spike",
+          "url": "https://www.nps.gov/gosp/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/histories/first-transcontinental-railroad.html"
+    },
+    {
+      "id": "ot-history-0002",
+      "slug": "pennsylvania-railroad",
+      "category": "histories",
+      "type": "Railroad company",
+      "title": "Pennsylvania Railroad",
+      "summary": "Founded in 1846 and for decades the largest railroad in the United States by traffic and revenue, the “Standard Railroad of the World.”",
+      "description": "The PRR built the Horseshoe Curve, electrified the line between New York and Washington, and ran the GG1. It merged with the New York Central in 1968 to form Penn Central, whose bankruptcy in 1970 led to the creation of Conrail and, for passengers, Amtrak.",
+      "locality": "Philadelphia",
+      "state": "PA",
+      "location_public": {
+        "lat": 39.95,
+        "lng": -75.17
+      },
+      "location_precision": "approximate",
+      "attributes": {
+        "years": "1846–1968",
+        "successor": "Penn Central (1968), later Conrail",
+        "headquarters": "Philadelphia, Pennsylvania"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Pennsylvania Railroad",
+          "url": "https://en.wikipedia.org/wiki/Pennsylvania_Railroad"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/histories/pennsylvania-railroad.html"
+    },
+    {
+      "id": "ot-line-0001",
+      "slug": "northeast-corridor",
+      "category": "lines",
+      "type": "Electrified corridor",
+      "title": "Northeast Corridor",
+      "summary": "The electrified main line between Washington, Philadelphia, New York and Boston: about 457 miles and the busiest passenger railroad in the country.",
+      "description": "Amtrak owns most of the corridor and runs Acela and Northeast Regional trains over it; commuter railroads including MARC, SEPTA, NJ Transit, Metro-North, Shore Line East and the MBTA share parts of it, along with freight. The map point is New York Penn Station, near the middle.",
+      "locality": "Washington to Boston",
+      "state": "NY",
+      "location_public": {
+        "lat": 40.75,
+        "lng": -73.99
+      },
+      "location_precision": "approximate",
+      "attributes": {
+        "status": "Active",
+        "operator": "Amtrak and commuter railroads",
+        "owner": "Mostly Amtrak; some sections owned by states and agencies",
+        "length_miles": 457,
+        "endpoints": "Washington, DC to Boston, MA",
+        "gauge": "Standard",
+        "electrification": "Overhead catenary, various systems"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Northeast Corridor",
+          "url": "https://en.wikipedia.org/wiki/Northeast_Corridor"
+        },
+        {
+          "title": "Northeast Corridor Commission",
+          "url": "https://nec.amtrak.com/"
+        }
+      ],
+      "photos": [
+        {
+          "id": "acela-express-amtrak-at-newark-penn-station",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/acela-express-amtrak-at-newark-penn-station.webp",
+          "credit": "Bonnachoven",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Acela_Express_Amtrak_at_Newark_Penn_Station.jpg"
+        },
+        {
+          "id": "northeast-corridor-train-at-newark-penn-station",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/northeast-corridor-train-at-newark-penn-station.webp",
+          "credit": "Bonnachoven",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Northeast_Corridor_train_in_Newark_Penn_Station_during_COVID-19_crisis.jpg"
+        },
+        {
+          "id": "acela-2014",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/acela-2014.webp",
+          "credit": "Gary Todd",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:ACELA_2014_(10567691876).jpg"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/lines/northeast-corridor.html"
+    },
+    {
+      "id": "ot-museum-0001",
+      "slug": "california-state-railroad-museum",
+      "category": "museums",
+      "type": "Railroad museum",
+      "title": "California State Railroad Museum",
+      "summary": "A state park museum in Old Sacramento, near where the Central Pacific began building east in 1863.",
+      "description": "Run by California State Parks, the museum holds restored locomotives and cars, among them Central Pacific No. 1, the “Gov. Stanford.” It also runs the Sacramento Southern excursion trains along the river in season.",
+      "locality": "Sacramento",
+      "state": "CA",
+      "location_public": {
+        "lat": 38.58,
+        "lng": -121.5
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "collection": "Central Pacific No. 1 “Gov. Stanford”; restored locomotives and cars",
+        "operated_by": "California State Parks",
+        "founded": 1976,
+        "website": "https://www.californiarailroad.museum/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: California State Railroad Museum",
+          "url": "https://en.wikipedia.org/wiki/California_State_Railroad_Museum"
+        },
+        {
+          "title": "California State Railroad Museum",
+          "url": "https://www.californiarailroad.museum/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/museums/california-state-railroad-museum.html"
+    },
+    {
+      "id": "ot-museum-0002",
+      "slug": "b-and-o-railroad-museum",
+      "category": "museums",
+      "type": "Railroad museum",
+      "title": "B&O Railroad Museum",
+      "summary": "A museum at the Baltimore & Ohio's Mount Clare shops, where the first mile of the B&O began, with its 1884 roundhouse.",
+      "description": "The B&O was chartered in 1827, and Mount Clare was its first station and shop. The museum's collection fills the roundhouse and the yards around it.",
+      "locality": "Baltimore",
+      "state": "MD",
+      "location_public": {
+        "lat": 39.28,
+        "lng": -76.63
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "collection": "The 1884 passenger car roundhouse and an extensive collection of locomotives and cars",
+        "operated_by": "B&O Railroad Museum",
+        "founded": 1953,
+        "website": "https://www.borail.org/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: B&O Railroad Museum",
+          "url": "https://en.wikipedia.org/wiki/B%26O_Railroad_Museum"
+        },
+        {
+          "title": "B&O Railroad Museum",
+          "url": "https://www.borail.org/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/museums/b-and-o-railroad-museum.html"
+    },
+    {
+      "id": "ot-museum-0003",
+      "slug": "railroad-museum-of-pennsylvania",
+      "category": "museums",
+      "type": "Railroad museum",
+      "title": "Railroad Museum of Pennsylvania",
+      "summary": "A state museum in Lancaster County holding one of the largest collections of historic locomotives and cars in the country.",
+      "description": "Operated by the Pennsylvania Historical and Museum Commission, the museum's collection includes the GG1 prototype No. 4800. It sits across the road from the Strasburg Rail Road.",
+      "locality": "Strasburg",
+      "state": "PA",
+      "location_public": {
+        "lat": 40.05,
+        "lng": -76.15
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "collection": "Pennsylvania Railroad locomotives and cars, including GG1 No. 4800",
+        "operated_by": "Pennsylvania Historical and Museum Commission",
+        "founded": 1975,
+        "website": "https://www.rrmuseumpa.org/"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Railroad Museum of Pennsylvania",
+          "url": "https://en.wikipedia.org/wiki/Railroad_Museum_of_Pennsylvania"
+        },
+        {
+          "title": "Railroad Museum of Pennsylvania",
+          "url": "https://www.rrmuseumpa.org/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/museums/railroad-museum-of-pennsylvania.html"
+    },
+    {
+      "id": "ot-spot-0001",
+      "slug": "horseshoe-curve-national-historic-landmark",
+      "category": "spotting",
+      "type": "Official overlook",
+      "title": "Horseshoe Curve National Historic Landmark",
+      "summary": "The Pennsylvania Railroad's 1854 curve around a mountain valley west of Altoona, watched from an official visitor center and park.",
+      "description": "The curve lets the main line climb toward the summit of the Allegheny Mountains. It is still a busy freight route, now Norfolk Southern's Pittsburgh Line, and Amtrak's Pennsylvanian passes daily.\n\nVisitors watch from the landmark's park in the middle of the curve, reached from the visitor center. Stay in the park and on its paths: the tracks themselves are private property.",
+      "locality": "Altoona",
+      "state": "PA",
+      "location_public": {
+        "lat": 40.5,
+        "lng": -78.48
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "access_class": "Official public site",
+        "what_you_see": "Norfolk Southern freight trains and Amtrak's Pennsylvanian rounding the curve",
+        "line": "Norfolk Southern Pittsburgh Line (former Pennsylvania Railroad main line)",
+        "facilities": "Visitor center, funicular, park",
+        "managed_by": "Railroaders Memorial Museum"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Horseshoe Curve",
+          "url": "https://en.wikipedia.org/wiki/Horseshoe_Curve_(Pennsylvania)"
+        },
+        {
+          "title": "Railroaders Memorial Museum",
+          "url": "https://www.railroadcity.org/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/spotting/horseshoe-curve-national-historic-landmark.html"
+    },
+    {
+      "id": "ot-station-0001",
+      "slug": "chicago-union-station",
+      "category": "stations",
+      "type": "Union station",
+      "title": "Chicago Union Station",
+      "summary": "Amtrak's busiest station outside the Northeast and the hub of its long-distance network, opened in 1925, with a Beaux-Arts Great Hall.",
+      "description": "Designed by Graham, Anderson, Probst & White after plans begun by Daniel Burnham, the station serves Amtrak's long-distance and Midwest trains and Metra commuter lines.",
+      "locality": "Chicago",
+      "state": "IL",
+      "location_public": {
+        "lat": 41.88,
+        "lng": -87.64
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "station_code": "CHI",
+        "services": "Amtrak, Metra",
+        "opened": 1925,
+        "architect": "Graham, Anderson, Probst & White",
+        "style": "Beaux-Arts",
+        "status": "In use"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Chicago Union Station",
+          "url": "https://en.wikipedia.org/wiki/Chicago_Union_Station"
+        },
+        {
+          "title": "Amtrak: Chicago Union Station",
+          "url": "https://www.amtrak.com/stations/chi"
+        }
+      ],
+      "photos": [
+        {
+          "id": "chicago-union-station-adams-street-entrance",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/chicago-union-station-adams-street-entrance.webp",
+          "credit": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:ChicagoUnionStationAdamsStreetEntrance.jpg"
+        },
+        {
+          "id": "amtrak-california-zephyr-departing-chicago-union-station",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/amtrak-california-zephyr-departing-chicago-union-station.webp",
+          "credit": "GP FullFrame",
+          "license": "Public domain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:See_Zephyr?_Think_Amtrak!_(Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025).jpg"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stations/chicago-union-station.html"
+    },
+    {
+      "id": "ot-station-0002",
+      "slug": "washington-union-station",
+      "category": "stations",
+      "type": "Union station",
+      "title": "Washington Union Station",
+      "summary": "Daniel Burnham's 1907 Beaux-Arts station near the Capitol, the southern end of the Northeast Corridor.",
+      "description": "Amtrak's headquarters is here, and the station serves Amtrak, MARC and VRE trains and the Metro Red Line.",
+      "locality": "Washington",
+      "state": "DC",
+      "location_public": {
+        "lat": 38.9,
+        "lng": -77.01
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "station_code": "WAS",
+        "services": "Amtrak, MARC, VRE",
+        "opened": 1907,
+        "architect": "Daniel Burnham",
+        "style": "Beaux-Arts",
+        "status": "In use"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Washington Union Station",
+          "url": "https://en.wikipedia.org/wiki/Washington_Union_Station"
+        },
+        {
+          "title": "Amtrak: Washington Union Station",
+          "url": "https://www.amtrak.com/stations/was"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stations/washington-union-station.html"
+    },
+    {
+      "id": "ot-station-0003",
+      "slug": "los-angeles-union-station",
+      "category": "stations",
+      "type": "Union station",
+      "title": "Los Angeles Union Station",
+      "summary": "Opened in 1939, the last of the great American union stations, blending Mission Revival, Spanish Colonial and Art Deco.",
+      "description": "Designed by John and Donald Parkinson, the station serves Amtrak, Metrolink commuter trains and Los Angeles Metro.",
+      "locality": "Los Angeles",
+      "state": "CA",
+      "location_public": {
+        "lat": 34.06,
+        "lng": -118.24
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "station_code": "LAX",
+        "services": "Amtrak, Metrolink, Metro",
+        "opened": 1939,
+        "architect": "John and Donald Parkinson",
+        "style": "Mission Revival, Art Deco and Streamline Moderne",
+        "status": "In use"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Los Angeles Union Station",
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station"
+        },
+        {
+          "title": "Amtrak: Los Angeles Union Station",
+          "url": "https://www.amtrak.com/stations/lax"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stations/los-angeles-union-station.html"
+    },
+    {
+      "id": "ot-stock-0001",
+      "slug": "union-pacific-4014-big-boy",
+      "category": "stock",
+      "type": "Steam locomotive",
+      "title": "Union Pacific 4014 “Big Boy”",
+      "summary": "One of the 25 Big Boy 4-8-8-4 articulated steam locomotives built for Union Pacific, and the only one restored to running order.",
+      "description": "Built by the American Locomotive Company in 1941 to haul freight over the Wasatch Range, No. 4014 was retired in 1961 and displayed at the RailGiants Train Museum in Pomona, California. Union Pacific reacquired it in 2013 and returned it to service in May 2019, in time for the 150th anniversary of the first transcontinental railroad.\n\nIt is based at Union Pacific's steam shop in Cheyenne, a working railroad facility that is not open to the public; the point on the map is the city. Union Pacific announces public displays and excursions on its own steam program pages.",
+      "locality": "Cheyenne",
+      "state": "WY",
+      "location_public": {
+        "lat": 41.13,
+        "lng": -104.81
+      },
+      "location_precision": "approximate",
+      "attributes": {
+        "builder": "American Locomotive Company (ALCO)",
+        "class": "4000 (Big Boy)",
+        "road_number": "4014",
+        "wheel_arrangement": "4-8-8-4",
+        "year": 1941,
+        "status": "Operational (excursion)",
+        "home": "Union Pacific Steam Shop, Cheyenne, Wyoming",
+        "owner": "Union Pacific Railroad"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Union Pacific 4014",
+          "url": "https://en.wikipedia.org/wiki/Union_Pacific_4014"
+        },
+        {
+          "title": "Union Pacific: Steam program",
+          "url": "https://www.up.com/heritage/steam"
+        }
+      ],
+      "photos": [
+        {
+          "id": "union-pacific-4014",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/union-pacific-4014.webp",
+          "credit": "ACLR3",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_4014.jpg"
+        },
+        {
+          "id": "union-pacific-big-boy-4014-in-ogden-utah",
+          "url": "https://onlytrains.tenshisystems.com/img/photos/union-pacific-big-boy-4014-in-ogden-utah.webp",
+          "credit": "Rockclaw1030",
+          "license": "CC0 1.0 Universal (Public Domain Dedication)",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_in_Oden,_Utah.jpg"
+        }
+      ],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stock/union-pacific-4014-big-boy.html"
+    },
+    {
+      "id": "ot-stock-0002",
+      "slug": "southern-pacific-4449",
+      "category": "stock",
+      "type": "Steam locomotive",
+      "title": "Southern Pacific 4449",
+      "summary": "A Southern Pacific GS-4 “Daylight” 4-8-4 built by Lima in 1941, kept in running order in Portland, Oregon.",
+      "description": "No. 4449 pulled Southern Pacific's streamlined Daylight trains along the California coast. Retired in 1957 and displayed in a Portland park, it was restored to pull the American Freedom Train in 1975–76.\n\nIt is owned by the City of Portland and housed at the Oregon Rail Heritage Center, which is open to the public.",
+      "locality": "Portland",
+      "state": "OR",
+      "location_public": {
+        "lat": 45.51,
+        "lng": -122.66
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "builder": "Lima Locomotive Works",
+        "class": "GS-4",
+        "road_number": "4449",
+        "wheel_arrangement": "4-8-4",
+        "year": 1941,
+        "status": "Operational (excursion)",
+        "home": "Oregon Rail Heritage Center, Portland, Oregon",
+        "owner": "City of Portland"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Southern Pacific 4449",
+          "url": "https://en.wikipedia.org/wiki/Southern_Pacific_4449"
+        },
+        {
+          "title": "Oregon Rail Heritage Center",
+          "url": "https://orhf.org/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stock/southern-pacific-4449.html"
+    },
+    {
+      "id": "ot-stock-0003",
+      "slug": "pennsylvania-railroad-gg1-4800",
+      "category": "stock",
+      "type": "Electric locomotive",
+      "title": "Pennsylvania Railroad GG1 4800 “Old Rivets”",
+      "summary": "The first of the Pennsylvania Railroad's GG1 electric locomotives, built in 1934 and preserved at the Railroad Museum of Pennsylvania.",
+      "description": "The GG1s ran on the Pennsylvania Railroad's electrified lines between New York, Philadelphia and Washington for almost fifty years. No. 4800 was the prototype, and its riveted body (later units were welded) earned it the nickname “Old Rivets.”\n\nIt is on display at the Railroad Museum of Pennsylvania in Strasburg.",
+      "locality": "Strasburg",
+      "state": "PA",
+      "location_public": {
+        "lat": 40.05,
+        "lng": -76.15
+      },
+      "location_precision": "public_site",
+      "attributes": {
+        "builder": "General Electric",
+        "class": "GG1",
+        "road_number": "4800",
+        "wheel_arrangement": "2-C+C-2",
+        "year": 1934,
+        "status": "Preserved (static)",
+        "home": "Railroad Museum of Pennsylvania, Strasburg, Pennsylvania"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: PRR GG1",
+          "url": "https://en.wikipedia.org/wiki/PRR_GG1"
+        },
+        {
+          "title": "Railroad Museum of Pennsylvania",
+          "url": "https://www.rrmuseumpa.org/"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/stock/pennsylvania-railroad-gg1-4800.html"
+    },
+    {
+      "id": "ot-trail-0001",
+      "slug": "katy-trail-state-park",
+      "category": "trails",
+      "type": "State park trail",
+      "title": "Katy Trail State Park",
+      "summary": "About 240 miles of trail across Missouri on the former Missouri–Kansas–Texas Railroad, much of it along the Missouri River.",
+      "description": "The Katy stopped running on this line in 1986, and Missouri State Parks opened the trail in stages from 1990. It runs between Clinton and Machens; the map point is Rocheport, near the trail's tunnel on the river bluffs.",
+      "locality": "Rocheport",
+      "state": "MO",
+      "location_public": {
+        "lat": 38.98,
+        "lng": -92.56
+      },
+      "location_precision": "approximate",
+      "attributes": {
+        "length_miles": 240,
+        "former_railroad": "Missouri–Kansas–Texas Railroad (the Katy)",
+        "surface": "Crushed limestone",
+        "managed_by": "Missouri State Parks",
+        "endpoints": "Clinton to Machens, Missouri",
+        "website": "https://mostateparks.com/park/katy-trail-state-park"
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Katy Trail State Park",
+          "url": "https://en.wikipedia.org/wiki/Katy_Trail_State_Park"
+        },
+        {
+          "title": "Missouri State Parks",
+          "url": "https://mostateparks.com/park/katy-trail-state-park"
+        }
+      ],
+      "photos": [],
+      "contributor": "Only Trains editors",
+      "source": "editorial",
+      "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+      "published_at": "2026-11-30",
+      "url": "https://onlytrains.tenshisystems.com/trails/katy-trail-state-park.html"
+    }
+  ]
+}

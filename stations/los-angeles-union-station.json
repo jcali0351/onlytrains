@@ -1,0 +1,40 @@
+{
+  "id": "ot-station-0003",
+  "slug": "los-angeles-union-station",
+  "category": "stations",
+  "type": "Union station",
+  "title": "Los Angeles Union Station",
+  "summary": "Opened in 1939, the last of the great American union stations, blending Mission Revival, Spanish Colonial and Art Deco.",
+  "description": "Designed by John and Donald Parkinson, the station serves Amtrak, Metrolink commuter trains and Los Angeles Metro.",
+  "locality": "Los Angeles",
+  "state": "CA",
+  "location_public": {
+    "lat": 34.06,
+    "lng": -118.24
+  },
+  "location_precision": "public_site",
+  "attributes": {
+    "station_code": "LAX",
+    "services": "Amtrak, Metrolink, Metro",
+    "opened": 1939,
+    "architect": "John and Donald Parkinson",
+    "style": "Mission Revival, Art Deco and Streamline Moderne",
+    "status": "In use"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia: Los Angeles Union Station",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station"
+    },
+    {
+      "title": "Amtrak: Los Angeles Union Station",
+      "url": "https://www.amtrak.com/stations/lax"
+    }
+  ],
+  "photos": [],
+  "contributor": "Only Trains editors",
+  "source": "editorial",
+  "license": "ODbL-1.0 (record); CC BY 4.0 (text)",
+  "published_at": "2026-11-30",
+  "url": "https://onlytrains.tenshisystems.com/stations/los-angeles-union-station.html"
+}

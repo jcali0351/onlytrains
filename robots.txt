@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /pages/
+
+Sitemap: https://onlytrains.tenshisystems.com/sitemap.xml
