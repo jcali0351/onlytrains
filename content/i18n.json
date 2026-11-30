@@ -1,0 +1,139 @@
+{
+ "_about": "Translations of Only Trains' main pages, applied by tools/cms_i18n.js. Each page: title, SEO title and description, and per block index the fields to replace. 'en' entries update the English page itself.",
+ "index": {
+  "de": {
+   "title": "Startseite",
+   "seo_title": "Only Trains — Die offene Datenbank der Eisenbahnen der Welt",
+   "seo_description": "Züge, Lokomotiven, Bahnen und Bahnhöfe aus 150 Ländern entdecken, Live-Railcams ansehen und Züge auf einer Live-Karte verfolgen – jeder Eintrag mit Quellen.",
+   "blocks": {
+    "0": {"kicker": "Die offene Datenbank der Eisenbahnen der Welt", "button_text": "Zur Live-Zugkarte",
+          "text": "Alles einsteigen. Jedes Gleis, jede Epoche, jedes Land: von den Dampfriesen, die Güterzüge über die Rocky Mountains zogen, bis zum Shinkansen, der am Fuji vorbeirast – Only Trains zeigt die Eisenbahnen der Welt und die Züge, die gerade auf ihnen fahren. Entdecke 45.581 Züge, Bahnen und Bahnhöfe aus 150 Ländern, schau Live-Railcams und verfolge Personenzüge in Echtzeit auf der Karte."},
+    "2": {"heading": "Züge, die gerade fahren",
+          "intro": "Jeder Punkt auf dieser Karte ist ein Zug, der seine Position über den öffentlichen Datendienst seiner Bahn meldet: Amtrak, Brightline, VIA Rail, die Pendlerzüge von Boston, New York und Philadelphia sowie alle Züge in Finnland und Norwegen. Die Positionen werden alle 30 bis 60 Sekunden aktualisiert. Klicke auf einen Zug für Strecke, Tempo, nächsten Halt und Verspätung."},
+    "3": {"heading": "Rund um die Welt",
+          "body": "<p>Eisenbahnen gibt es überall – und Only Trains auch: <strong>17.745</strong> Zug- und Lokomotivbaureihen, <strong>10.977</strong> Zugläufe mit Namen, <strong>4.998</strong> Bahngesellschaften und <strong>6.278</strong> große Bahnhöfe aus 150 Ländern, vom Flying Scotsman bis zum Shinkansen.</p><p><a class=\"btn\" href=\"de-world-trains.html\">Zur Welt-Zugdatenbank</a> <a class=\"btn\" href=\"de-railcams.html\">Live-Railcams ansehen</a> <a href=\"de-world-countries.html\">Nach Land stöbern</a></p>"},
+    "4": {"heading": "Heute vor …", "body": "<p>Züge, die in Dienst gingen, Bahnen, die eröffnet wurden, und berühmte Züge, die an diesem Datum zum ersten Mal fuhren – aus der Welt-Zugdatenbank.</p>"},
+    "6": {"heading": "Foto der Woche", "intro": "Ein Leserfoto, ausgewählt aus dem Archiv."},
+    "7": {"heading": "Was in den Einträgen steht",
+          "body": "<p>Only Trains bringt zusammen, was sonst über Museumsseiten, Lexika, Fotoarchive und Behördenkarten verstreut ist – von Amerikas großen Bahnhöfen bis zu den Bahnen von 150 Ländern. Jeder Eintrag nennt seine Quellen.</p><ul><li><a href=\"de-world-trains.html\"><strong>Züge der Welt</strong></a>: 45.581 Baureihen, Lokomotiven, Zugläufe, Bahnen, Bahnhöfe und Museumsbahnen aus 150 Ländern, <a href=\"de-world-countries.html\">Land für Land</a>.</li><li><a href=\"de-railcams.html\"><strong>Railcams</strong></a>: Live-Kameras an Bahnstrecken in elf Ländern.</li><li><a href=\"de-compare.html\"><strong>Züge vergleichen</strong></a>: zwei Baureihen nebeneinander.</li><li><a href=\"de-sounds.html\"><strong>Klänge der Eisenbahn</strong></a>: Signalhörner, Dampf, Bahnübergänge und Durchsagen.</li><li><a href=\"locomotives.html\"><strong>Lokomotiven</strong></a>, <a href=\"stations.html\"><strong>Bahnhöfe</strong></a>, <a href=\"heritage-railways.html\"><strong>Museumsbahnen</strong></a> und <a href=\"museums.html\"><strong>Museen</strong></a> der USA (auf Englisch).</li></ul>"},
+    "8": {"heading": "Lokomotiven", "intro": "Union Pacifics Big Boy, Southern Pacifics Daylight und die GG1 der Pennsylvania Railroad: berühmte Lokomotiven mit Hersteller, Baureihe und heutigem Standort."},
+    "9": {"heading": "Museumsbahnen", "intro": "Strecken, auf denen man noch hinter Dampf fahren kann: durch das Lancaster County, den Animas River hinauf und über den Cumbres Pass."},
+    "10": {"heading": "Du weißt etwas, das hierher gehört?", "button_text": "Eintrag einsenden",
+           "text": "Ehrenamtliche in Museen, Personal von Museumsbahnen, Historiker und Eisenbahnfreunde kennen Details, die in keinem Lexikon stehen. Schick uns eine Lokomotive, die Geschichte eines Bahnhofs oder einen legalen, öffentlichen Ort zum Zügebeobachten – am besten mit Quelle. Eine Redaktion prüft jeden Vorschlag."},
+    "11": {"heading": "Nur von öffentlichem Grund aus",
+           "body": "<p>Gleise, Brücken, Tunnel und Bahnanlagen sind Privatgelände – und gefährlich. Jeder Ort auf Only Trains ist öffentlich: ein Bahnsteig, ein Museum, ein Park, ein offizieller Aussichtspunkt. Nichts auf dieser Website erlaubt, Gleise zu betreten oder auf einem Bahnübergang anzuhalten.</p><p>Züge sind leiser und schneller, als sie wirken, und ein Güterzug braucht über einen Kilometer zum Anhalten. Bleib hinter der Bahnsteigkante, überquere Gleise nur an Bahnübergängen bei geöffneten Schranken und lies <a href=\"de-safety.html\">Sicherheit</a>, bevor du mit der Kamera losziehst.</p>"}
+   }
+  },
+  "ja": {
+   "title": "ホーム",
+   "seo_title": "Only Trains — 世界の鉄道オープンデータベース",
+   "seo_description": "150か国の列車・機関車・鉄道会社・駅を探し、ライブ鉄道カメラを見て、ライブマップで列車を追跡。すべての記録に出典つき。",
+   "blocks": {
+    "0": {"kicker": "世界の鉄道オープンデータベース", "button_text": "ライブ列車マップを開く",
+          "text": "ご乗車ください。すべての線路、すべての時代、すべての国へ。ロッキー山脈を越えて貨物を引いた蒸気機関車の巨人から、富士山の前を駆け抜ける新幹線まで、Only Trains は世界の鉄道と、いま走っている列車を伝えます。150か国、45,581件の列車・鉄道・駅を探し、ライブ鉄道カメラを見て、旅客列車の動きをリアルタイムで地図上に追いかけましょう。"},
+    "2": {"heading": "いま走っている列車",
+          "intro": "地図上の点は、それぞれの鉄道会社の公開データで位置を知らせている列車です。アムトラック、ブライトライン、VIA鉄道、ボストン・ニューヨーク・フィラデルフィアの通勤列車、そしてフィンランドとノルウェーの全列車。位置は30〜60秒ごとに更新されます。列車をクリックすると、路線・速度・次の停車駅・遅れが表示されます。"},
+    "3": {"heading": "世界の鉄道",
+          "body": "<p>鉄道は世界中に、そして Only Trains も世界中に。150か国の車両形式<strong>17,745</strong>、愛称列車<strong>10,977</strong>、鉄道会社<strong>4,998</strong>、主要駅<strong>6,278</strong>。フライング・スコッツマンから新幹線まで。</p><p><a class=\"btn\" href=\"ja-world-trains.html\">世界の列車データベースへ</a> <a class=\"btn\" href=\"ja-railcams.html\">ライブ鉄道カメラを見る</a> <a href=\"ja-world-countries.html\">国別に見る</a></p>"},
+    "4": {"heading": "今日は何の日", "body": "<p>今日の日付に営業運転を始めた車両、開業した鉄道、初めて走った有名列車。世界の列車データベースより。</p>"},
+    "6": {"heading": "今週の一枚", "intro": "アーカイブから選んだ読者の写真です。"},
+    "7": {"heading": "データベースの中身",
+          "body": "<p>Only Trains は、博物館のサイト、百科事典、写真アーカイブ、行政の地図などに散らばっている鉄道の情報を一か所にまとめています。アメリカの大きな駅から150か国の鉄道まで、すべての記録に出典があります。</p><ul><li><a href=\"ja-world-trains.html\"><strong>世界の列車</strong></a>：150か国の車両形式・機関車・愛称列車・鉄道会社・駅・保存鉄道 45,581件。<a href=\"ja-world-countries.html\">国別</a>にも見られます。</li><li><a href=\"ja-railcams.html\"><strong>鉄道ライブカメラ</strong></a>：11か国の線路沿いのライブカメラ。</li><li><a href=\"ja-compare.html\"><strong>列車を比べる</strong></a>：2つの形式を並べて比較。</li><li><a href=\"ja-sounds.html\"><strong>鉄道の音</strong></a>：警笛、蒸気機関車、踏切、駅のアナウンス。</li><li>アメリカの<a href=\"locomotives.html\"><strong>機関車</strong></a>・<a href=\"stations.html\"><strong>駅</strong></a>・<a href=\"heritage-railways.html\"><strong>保存鉄道</strong></a>・<a href=\"museums.html\"><strong>博物館</strong></a>（英語）。</li></ul>"},
+    "8": {"heading": "機関車", "intro": "ユニオン・パシフィックのビッグボーイ、サザン・パシフィックのデイライト、ペンシルバニア鉄道のGG1。有名な機関車の製造者・形式・現在の展示場所。"},
+    "9": {"heading": "保存鉄道", "intro": "今も蒸気機関車に乗れる路線。ランカスター郡の農地、アニマス川の渓谷、カンブレス峠を越えて。"},
+    "10": {"heading": "ここに載せるべき情報をご存じですか？", "button_text": "情報を送る",
+           "text": "博物館のボランティア、保存鉄道のスタッフ、歴史家や鉄道ファンは、百科事典にない詳しいことを知っています。機関車、駅の歴史、合法的に列車を眺められる公共の場所を、できれば出典とともにお送りください。編集者が確認して掲載します。"},
+    "11": {"heading": "公共の場所から見よう",
+           "body": "<p>線路・橋・トンネル・車両基地は私有地で、危険です。Only Trains に載っている場所はすべて公共の場所です（駅のホーム、博物館、公園、公式の展望台）。このサイトの情報は、線路に立ち入ったり踏切内で止まったりしてよいという意味ではありません。</p><p>列車は見た目より静かで速く、貨物列車は止まるまでに1km以上かかることもあります。ホームでは線の内側に下がり、踏切は遮断機が上がっているときだけ渡ってください。カメラを持って出かける前に<a href=\"ja-safety.html\">安全のために</a>をお読みください。</p>"}
+   }
+  }
+ },
+ "live-map": {
+  "en": {
+   "seo_description": "A live map of passenger trains: Amtrak, Brightline, VIA Rail, SEPTA, MBTA, Long Island Rail Road, Metro-North and every train in Finland and Norway, with railway lines, live railcams and places.",
+   "blocks": {
+    "1": {"body": "<p>The map asks each railway's public data feed where its trains are, straight from your browser, and redraws them every 30 to 60 seconds. Amtrak, Brightline and VIA Rail come through the open-source Amtraker service; MBTA Commuter Rail from the MBTA's own API; the Long Island Rail Road and Metro-North from the MTA's realtime feeds; SEPTA Regional Rail through this site's relay of SEPTA's TrainView; Finland's trains from Fintraffic's Digitraffic and Norway's from Entur.</p><ul><li><strong>Colors</strong> show the railway: Amtrak blue, Brightline yellow, VIA maroon, MBTA purple, SEPTA slate, LIRR green, Metro-North teal, Finland green and Norway red.</li><li><strong>Arrows</strong> point the way a train is heading. A <strong>gray</strong> marker is a train that hasn't reported for a while: it may be standing at a station, out of mobile signal, or finished for the day.</li><li><strong>Delays</strong> compare the railway's estimate with the timetable. They are the railway's numbers, not ours.</li><li><strong>Rail lines</strong> (orange) are the railways on the OpenStreetMap base map, worldwide. <strong>Track owners</strong> and <strong>Crossings</strong> show who owns each US line and the grade crossings on it when you zoom in; <strong>Places</strong> adds stations, heritage railways and museums around the world; <strong>Railcams</strong> shows live railway cameras: click one to watch.</li></ul><p><strong>Why no freight trains?</strong> The big freight railroads, BNSF, Union Pacific, CSX, Norfolk Southern and the rest, do not publish where their trains are, so only passenger trains can appear. Positions can be a few minutes old: for tickets, connections and service alerts, always check the railway itself.</p>"}
+   }
+  },
+  "de": {
+   "title": "Live-Karte",
+   "seo_description": "Live-Karte der Personenzüge: Amtrak, Brightline, VIA Rail, SEPTA, MBTA, LIRR, Metro-North und alle Züge in Finnland und Norwegen – mit Strecken, Railcams und Orten.",
+   "blocks": {
+    "1": {"heading": "So funktioniert die Live-Karte",
+          "body": "<p>Die Karte fragt direkt aus deinem Browser die öffentlichen Datendienste der Bahnen ab, wo ihre Züge sind, und zeichnet sie alle 30 bis 60 Sekunden neu: Amtrak, Brightline und VIA Rail über den offenen Dienst Amtraker, MBTA, LIRR und Metro-North über ihre eigenen Echtzeitdaten, SEPTA über diese Website, Finnland über Fintraffic Digitraffic und Norwegen über Entur.</p><ul><li><strong>Farben</strong> zeigen die Bahn: Amtrak blau, Brightline gelb, VIA weinrot, MBTA lila, SEPTA schiefergrau, LIRR grün, Metro-North türkis, Finnland grün, Norwegen rot.</li><li><strong>Pfeile</strong> zeigen die Fahrtrichtung. Ein <strong>grauer</strong> Punkt ist ein Zug, der sich länger nicht gemeldet hat.</li><li><strong>Verspätungen</strong> sind die Angaben der Bahnen, nicht unsere.</li><li><strong>Strecken</strong> (orange) sind die Bahnlinien der OpenStreetMap-Karte, weltweit. <strong>Places</strong> zeigt Bahnhöfe, Museumsbahnen und Museen in aller Welt, <strong>Railcams</strong> Live-Kameras an Bahnstrecken: anklicken und zuschauen.</li></ul><p><strong>Warum keine Güterzüge?</strong> Die großen Güterbahnen veröffentlichen ihre Zugpositionen nicht. Positionen können einige Minuten alt sein: Für Fahrkarten, Anschlüsse und Störungen gilt immer die Auskunft der Bahn.</p>"}
+   }
+  },
+  "ja": {
+   "title": "ライブマップ",
+   "seo_description": "旅客列車のライブマップ：アムトラック、ブライトライン、VIA鉄道、SEPTA、MBTA、LIRR、メトロノース、そしてフィンランドとノルウェーの全列車。路線、鉄道カメラ、名所つき。",
+   "blocks": {
+    "1": {"heading": "ライブマップのしくみ",
+          "body": "<p>この地図は、あなたのブラウザから各鉄道会社の公開データに列車の位置を問い合わせ、30〜60秒ごとに描き直します。アムトラック・ブライトライン・VIA鉄道はオープンソースの Amtraker、MBTA・LIRR・メトロノースは各社のリアルタイムデータ、SEPTA は当サイト経由、フィンランドは Fintraffic の Digitraffic、ノルウェーは Entur から取得しています。</p><ul><li><strong>色</strong>は鉄道会社を表します（アムトラックは青、ブライトラインは黄、VIAはえんじ、MBTAは紫、SEPTAは灰青、LIRRは緑、メトロノースは青緑、フィンランドは緑、ノルウェーは赤）。</li><li><strong>矢印</strong>は進行方向です。<strong>灰色</strong>の印は、しばらく位置を知らせていない列車です。</li><li><strong>遅れ</strong>は各鉄道会社の発表値です。</li><li><strong>路線</strong>（オレンジ）は OpenStreetMap の鉄道線で、世界中を表示します。<strong>Places</strong> は世界の駅・保存鉄道・博物館、<strong>Railcams</strong> は線路沿いのライブカメラです。クリックすると見られます。</li></ul><p><strong>貨物列車が出ないのはなぜ？</strong> 大手の貨物鉄道は列車の位置を公開していません。位置は数分前のものの場合があります。きっぷ・乗り換え・運行情報は必ず各鉄道会社でご確認ください。</p>"}
+   }
+  }
+ },
+ "world-trains": {
+  "de": {"title": "Züge der Welt", "seo_description": "Alle Baureihen, Lokomotiven, Zugläufe, Bahngesellschaften, großen Bahnhöfe, Museumsbahnen und Eisenbahnmuseen der Welt, nach Ländern.",
+         "blocks": {"0": {"heading": "Die Welt-Zugdatenbank", "body": "<p>45.581 Züge, Lokomotiven, Zugläufe, Bahnen, Bahnhöfe, Museumsbahnen und Eisenbahnmuseen aus 150 Ländern. Suche nach Namen, wähle Land, Art oder Epoche und öffne einen Eintrag für Fakten und Foto. Jedes Land hat seine eigene Ansicht: <a href=\"de-world-countries.html\">nach Land stöbern</a>.</p>"}}},
+  "ja": {"title": "世界の列車", "seo_description": "世界中の車両形式・機関車・愛称列車・鉄道会社・主要駅・保存鉄道・鉄道博物館を国別に。",
+         "blocks": {"0": {"heading": "世界の列車データベース", "body": "<p>150か国の列車・機関車・愛称列車・鉄道会社・駅・保存鉄道・鉄道博物館、45,581件。名前で検索し、国・種類・年代で絞り込み、記録を開くと詳しい情報と写真が見られます。<a href=\"ja-world-countries.html\">国別に見る</a>こともできます。</p>"}}}
+ },
+ "world-countries": {
+  "de": {"title": "Züge nach Ländern", "seo_description": "Bahnen, Züge und Bahnhöfe aller Länder.",
+         "blocks": {"0": {"heading": "Züge nach Ländern", "body": "<p>Die Eisenbahnen von 150 Ländern. Wähle ein Land für seine Züge, Bahnen, Bahnhöfe und Museumsbahnen (die Länderseiten sind auf Englisch).</p>"}}},
+  "ja": {"title": "国別の鉄道", "seo_description": "世界各国の鉄道・列車・駅。",
+         "blocks": {"0": {"heading": "国別の鉄道", "body": "<p>150か国の鉄道。国を選ぶと、その国の列車・鉄道会社・駅・保存鉄道が見られます（各国のページは英語です）。</p>"}}}
+ },
+ "railcams": {
+  "de": {"title": "Railcams", "seo_description": "Live-Kameras an Bahnstrecken in aller Welt: Züge in Japan, den USA, Großbritannien, den Niederlanden und mehr.",
+         "blocks": {"0": {"heading": "Live-Railcams", "body": "<p>Kameras an Bahnstrecken, die gerade live senden: Shinkansen in Japan, Güterzüge quer durch Amerika, Dampf auf Großbritanniens Museumsbahnen, Bahnhöfe in den Niederlanden und Tschechien. Wähle ein Land und dann eine Kamera – sie spielt direkt hier, zunächst ohne Ton. Die Liste wird jeden Morgen erneuert.</p>"}}},
+  "ja": {"title": "鉄道ライブカメラ", "seo_description": "世界の鉄道ライブカメラ：日本、アメリカ、イギリス、オランダなどの列車を見よう。",
+         "blocks": {"0": {"heading": "鉄道ライブカメラ", "body": "<p>いまライブ配信中の線路沿いのカメラ：日本の新幹線、アメリカを横断する貨物列車、イギリスの保存鉄道の蒸気機関車、オランダやチェコの駅。国を選んでカメラを選ぶと、このページで再生されます（最初は消音）。リストは毎朝更新されます。</p>"}}}
+ },
+ "compare": {
+  "de": {"title": "Züge vergleichen", "seo_description": "Zwei Lokomotiven oder Baureihen vergleichen: Höchstgeschwindigkeit, Leistung, Stückzahl und Einsatzjahre.",
+         "blocks": {"0": {"heading": "Zwei Züge vergleichen", "body": "<p>Stelle zwei Zug- oder Lokomotivbaureihen nebeneinander: Höchstgeschwindigkeit, Leistung, Stückzahl und Einsatzzeit. Tippe einen Namen ein – 17.745 Baureihen aus aller Welt stehen zur Wahl.</p>"}}},
+  "ja": {"title": "列車を比べる", "seo_description": "2つの機関車・車両形式を比較：最高速度、出力、製造数、運用年。",
+         "blocks": {"0": {"heading": "2つの列車を比べる", "body": "<p>2つの車両形式を並べて比べましょう：最高速度、出力、製造数、運用期間。名前を入力してください。世界中の17,745形式から選べます。</p>"}}}
+ },
+ "sounds": {
+  "de": {"title": "Klänge der Eisenbahn", "seo_description": "Signalhörner, Dampflokomotiven, Bahnübergangsglocken und Bahnhofsdurchsagen: frei lizenzierte Eisenbahngeräusche zum Anhören.",
+         "blocks": {"0": {"heading": "Klänge der Eisenbahn", "body": "<p>85 Aufnahmen: Signalhörner, Dampflokomotiven bei der Arbeit, Bahnübergänge, Bahnhofsdurchsagen und das Geräusch der Fahrt. Alle frei lizenziert und mit Urheber angegeben, von Wikimedia Commons.</p>"}}},
+  "ja": {"title": "鉄道の音", "seo_description": "警笛、蒸気機関車、踏切の警報音、駅のアナウンス。自由に使えるライセンスの鉄道の音を聞こう。",
+         "blocks": {"0": {"heading": "鉄道の音", "body": "<p>85の録音：警笛、走る蒸気機関車、踏切、駅のアナウンス、そして車内の音。すべて自由なライセンスで、作者の名前とともに Wikimedia Commons から。</p>"}}}
+ },
+ "my-trains": {
+  "de": {"title": "Meine Züge", "seo_description": "Dein eigenes Zugbeobachtungs-Logbuch: Züge, Bahnhöfe und Bahnen abhaken und Abzeichen sammeln.",
+         "blocks": {"0": {"heading": "Meine Züge", "body": "<p>Dein Logbuch. Drücke bei einem Zug, einer Lokomotive, einem Bahnhof oder einer Bahn auf <b>Gesehen!</b> – hier oder in der <a href=\"de-world-trains.html\">Welt-Zugdatenbank</a> – und er landet hier, mit Abzeichen für Meilensteine und gesammelte Länder. Alles bleibt in diesem Browser; nichts wird irgendwohin gesendet.</p>"}}},
+  "ja": {"title": "マイトレイン", "seo_description": "自分だけの鉄道観察ログ：見た列車・駅・鉄道をチェックしてバッジを集めよう。",
+         "blocks": {"0": {"heading": "マイトレイン", "body": "<p>あなたの観察ログです。列車・機関車・駅・鉄道のページや<a href=\"ja-world-trains.html\">世界の列車データベース</a>で<b>見た！</b>を押すとここに記録され、達成した目標や集めた国に応じてバッジがもらえます。記録はこのブラウザの中だけに保存され、どこにも送信されません。</p>"}}}
+ },
+ "about": {
+  "en": {
+   "seo_description": "Only Trains is a free, open database of the world's railways with a live train map and live railcams: where its information comes from, and how to help.",
+   "blocks": {
+    "0": {"body": "<p>Only Trains is a free, open database of the world's railways, with a live map of the passenger trains running on them and live railway cameras. It began with the railways of the United States and a simple idea: the facts about locomotives, stations, heritage lines and museums are scattered across hundreds of websites, books and archives, and they deserve one place where anyone can find them, check where they came from and reuse them. It now covers 150 countries.</p><p>It is a public project from Tenshi Systems. It is not a railway, a ticket office or a substitute for official maps, schedules or safety information, and it takes no payments.</p><h3>Where the information comes from</h3><ul><li><strong>Live trains:</strong> Amtrak, Brightline and VIA Rail through the open <a href=\"https://amtraker.com/\">Amtraker</a> API; <a href=\"https://www.mbta.com/developers/v3-api\">MBTA</a> Commuter Rail; the Long Island Rail Road and Metro-North through the <a href=\"https://api.mta.info/\">MTA</a>'s realtime feeds; SEPTA's TrainView; Finland's trains from <a href=\"https://www.digitraffic.fi/en/railway-traffic/\">Fintraffic Digitraffic</a> (CC BY 4.0) and Norway's from <a href=\"https://developer.entur.org/\">Entur</a> (NLOD). Your browser asks most of those feeds directly, and nothing about you is sent to us.</li><li><strong>Maps:</strong> <a href=\"https://openfreemap.org/\">OpenFreeMap</a> with <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> data; US track owners from the BTS North American Rail Network and grade crossings from the FRA crossing inventory.</li><li><strong>Records:</strong> the World Trains Database and many US records come from <a href=\"https://www.wikidata.org/\">Wikidata</a> (CC0), with the opening lines of English Wikipedia articles (CC BY-SA 4.0, credited on each page), alongside official sites of museums, railways and agencies. Sources are listed on every record.</li><li><strong>Photographs and sounds:</strong> public domain and openly licensed files from <a href=\"https://commons.wikimedia.org/\">Wikimedia Commons</a>, each credited with its license; homepage photos from Pixabay.</li><li><strong>Railcams:</strong> live streams on YouTube, played in YouTube's own player; the cameras belong to their owners. Their map positions are looked up with <a href=\"https://nominatim.org/\">Nominatim</a>.</li></ul><h3>Open data</h3><p>The records are open data under the <a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License</a>, and the text is under CC BY 4.0 (Wikipedia extracts stay CC BY-SA 4.0). Download them from the <a href=\"https://github.com/jcali0351/onlytrains\">project repository</a>, and please credit Only Trains when you use them.</p><h3>Help build it</h3><p>Corrections and new records are welcome from anyone. <a href=\"submit.html\">Submit a record</a>, or <a href=\"contact.html\">get in touch</a> if you run a museum or railway and would like to publish your collection.</p>"}
+   }
+  },
+  "de": {"title": "Über uns", "seo_description": "Only Trains ist eine freie, offene Datenbank der Eisenbahnen der Welt mit Live-Zugkarte und Railcams: woher die Informationen stammen und wie du helfen kannst.",
+   "blocks": {"0": {"heading": "Über Only Trains", "body": "<p>Only Trains ist eine freie, offene Datenbank der Eisenbahnen der Welt, mit einer Live-Karte der Personenzüge und Live-Kameras an Bahnstrecken. Begonnen hat sie mit den Bahnen der USA und einer einfachen Idee: Die Fakten über Lokomotiven, Bahnhöfe, Museumsbahnen und Museen sind über Hunderte Websites, Bücher und Archive verstreut und verdienen einen Ort, an dem jeder sie findet, ihre Herkunft prüft und sie weiterverwendet. Heute umfasst sie 150 Länder.</p><p>Only Trains ist ein öffentliches Projekt von Tenshi Systems – keine Bahn, kein Fahrkartenschalter und kein Ersatz für offizielle Karten, Fahrpläne oder Sicherheitsinformationen. Es nimmt keine Zahlungen an.</p><h3>Woher die Informationen stammen</h3><ul><li><strong>Live-Züge:</strong> die offenen Datendienste der Bahnen (Amtraker, MBTA, MTA, SEPTA, Fintraffic Digitraffic, Entur).</li><li><strong>Karten:</strong> OpenFreeMap mit OpenStreetMap-Daten.</li><li><strong>Einträge:</strong> Wikidata (CC0) und die Einleitungen der englischen Wikipedia (CC BY-SA 4.0, auf jeder Seite angegeben). Die Quellen stehen bei jedem Eintrag.</li><li><strong>Fotos und Klänge:</strong> gemeinfreie und offen lizenzierte Dateien von Wikimedia Commons, jeweils mit Urheber und Lizenz.</li><li><strong>Railcams:</strong> Live-Streams auf YouTube im eigenen Player von YouTube; die Kameras gehören ihren Betreibern.</li></ul><h3>Offene Daten</h3><p>Die Einträge sind offene Daten unter der Open Database License, die Texte stehen unter CC BY 4.0. Herunterladen kannst du sie im <a href=\"https://github.com/jcali0351/onlytrains\">Projekt-Repository</a>.</p><h3>Mithelfen</h3><p>Korrekturen und neue Einträge sind willkommen: <a href=\"submit.html\">Eintrag einsenden</a> oder <a href=\"de-contact.html\">Kontakt aufnehmen</a>.</p>"}}},
+  "ja": {"title": "Only Trains について", "seo_description": "Only Trains は世界の鉄道の無料オープンデータベースです。ライブ列車マップと鉄道カメラも。情報の出典と協力のしかた。",
+   "blocks": {"0": {"heading": "Only Trains について", "body": "<p>Only Trains は、世界の鉄道の無料オープンデータベースです。旅客列車のライブマップと、線路沿いのライブカメラもあります。アメリカの鉄道と、ひとつの考えから始まりました。機関車・駅・保存鉄道・博物館の情報は何百ものサイトや本、アーカイブに散らばっています。だれもが見つけられ、出典を確かめ、再利用できる場所が一つあるべきだ、と。いまは150か国を扱っています。</p><p>Tenshi Systems による公共プロジェクトです。鉄道会社でもきっぷ売り場でもなく、公式の地図・時刻表・安全情報の代わりにはなりません。お金は受け取っていません。</p><h3>情報の出典</h3><ul><li><strong>ライブ列車：</strong>各鉄道の公開データ（Amtraker、MBTA、MTA、SEPTA、Fintraffic Digitraffic、Entur）。</li><li><strong>地図：</strong>OpenFreeMap と OpenStreetMap のデータ。</li><li><strong>記録：</strong>Wikidata（CC0）と英語版ウィキペディアの冒頭部分（CC BY-SA 4.0、各ページに明記）。出典は各記録に載っています。</li><li><strong>写真と音：</strong>Wikimedia Commons のパブリックドメインまたはオープンライセンスのファイル。作者とライセンスを明記しています。</li><li><strong>鉄道カメラ：</strong>YouTube のライブ配信を YouTube のプレーヤーで再生しています。カメラはそれぞれの所有者のものです。</li></ul><h3>オープンデータ</h3><p>記録は Open Database License のオープンデータで、文章は CC BY 4.0 です。<a href=\"https://github.com/jcali0351/onlytrains\">プロジェクトのリポジトリ</a>からダウンロードできます。</p><h3>協力する</h3><p>訂正や新しい記録はどなたからでも歓迎します。<a href=\"submit.html\">情報を送る</a>か、<a href=\"ja-contact.html\">お問い合わせ</a>ください。</p>"}}}
+ },
+ "safety": {
+  "de": {"title": "Sicherheit", "seo_description": "Züge sicher und legal beobachten: Gleise sind Privatgelände, Bahnübergänge, Bahnsteige und Notrufnummern.",
+   "blocks": {"0": {"heading": "Nur von öffentlichem Grund aus", "body": "<p><strong>Gleise, Brücken, Tunnel und Bahnanlagen sind Privatgelände – und gefährlich. Jeder Ort auf Only Trains ist öffentlich: ein Bahnsteig, ein Museum, ein Park, ein offizieller Aussichtspunkt. Nichts auf dieser Website erlaubt, Gleise zu betreten, in eine Anlage zu gehen oder auf einem Bahnübergang anzuhalten.</strong></p><h3>Warum das wichtig ist</h3><ul><li><strong>Gleise sind Privatgelände.</strong> Das Betreten ohne Erlaubnis ist verboten – und die häufigste Ursache für Unfälle an der Bahn.</li><li><strong>Züge können weder anhalten noch ausweichen.</strong> Ein schneller Güterzug braucht über einen Kilometer Bremsweg, und moderne Züge sind fast lautlos, bis sie da sind.</li><li><strong>Jederzeit kann ein Zug kommen,</strong> auf jedem Gleis, in jeder Richtung, zu jeder Stunde.</li><li><strong>Gleise nur an Bahnübergängen überqueren,</strong> und nur bei geöffneten Schranken und ausgeschalteten Lichtern. Nie auf den Gleisen anhalten.</li><li><strong>Am Bahnsteig</strong> hinter der Markierung bleiben, bis der Zug steht.</li></ul><h3>Die Live-Karte ist zum Zuschauen da</h3><p>Zugpositionen können einige Minuten alt sein. Nie beim Fahren auf die Karte schauen und sie nie nutzen, um einen Sprint über die Gleise zu planen.</p><p>Im Notfall: in Europa <strong>112</strong>, in den USA und Kanada <strong>911</strong>. Störungen an einem Bahnübergang meldest du über die Notrufnummer, die dort angeschlagen ist.</p>"}}},
+  "ja": {"title": "安全のために", "seo_description": "列車を安全に、ルールを守って見るために：線路は私有地、踏切、ホーム、緊急連絡先。",
+   "blocks": {"0": {"heading": "公共の場所から見よう", "body": "<p><strong>線路・橋・トンネル・車両基地は私有地で、危険です。Only Trains に載っている場所はすべて公共の場所です（駅のホーム、博物館、公園、公式の展望台）。このサイトの情報は、線路や車両基地に立ち入ったり、踏切内で止まったりしてよいという意味ではありません。</strong></p><h3>なぜ大切なのか</h3><ul><li><strong>線路は私有地です。</strong>許可なく立ち入ることは禁止されており、鉄道事故の大きな原因です。</li><li><strong>列車は急に止まれず、よけられません。</strong>速度の出た貨物列車は止まるまで1km以上かかり、最近の電車は近づくまでほとんど音がしません。</li><li><strong>列車はいつでも来ます。</strong>どの線路でも、どちらの向きでも、どの時間でも。</li><li><strong>線路は踏切でだけ渡りましょう。</strong>遮断機が上がり、警報が止まっているときだけ。線路の上で車を止めないでください。</li><li><strong>ホームでは</strong>列車が止まるまで線の内側にいてください。</li></ul><h3>ライブマップは「見る」ためのもの</h3><p>列車の位置は数分前のものの場合があります。運転中に地図を見たり、線路を走って渡るタイミングを計ったりしないでください。</p><p>緊急時は、日本では警察 <strong>110</strong>、消防・救急 <strong>119</strong>。踏切で異常を見つけたら、踏切の非常ボタンを押すか、踏切に表示された連絡先へ。アメリカ・カナダでは <strong>911</strong>、ヨーロッパでは <strong>112</strong>。</p>"}}}
+ },
+ "contact": {
+  "de": {"title": "Kontakt", "seo_description": "Kontakt zu Only Trains: Fragen zu Einträgen, Korrekturen, Ideen und Museen, die ihre Sammlung veröffentlichen möchten.",
+   "blocks": {"0": {"heading": "Kontakt", "body": "<p>Fragen zu einem Eintrag, Korrekturen mit Quelle, Ideen für die Live-Karte oder ein Museum bzw. eine Bahn, die ihre Sammlung veröffentlichen möchte: Jede Nachricht wird von einem Menschen gelesen. Gern auf Deutsch.</p><p><strong>Zug verspätet oder ausgefallen?</strong> Only Trains ist keine Bahn – wende dich wegen Fahrkarten, Erstattungen und Störungen direkt an die Bahn. <strong>Jemand auf den Gleisen?</strong> Ruf den Notruf an (112 in Europa).</p>"},
+              "1": {"heading": "Nachricht senden", "intro": "Schreib, worum es geht, und nenne den Namen des Eintrags, falls es um einen geht.", "button_text": "Nachricht senden",
+                    "consent_text": "Ich bin einverstanden, dass meine Angaben gespeichert werden, um meine Nachricht zu beantworten.", "success_message": "Danke! Deine Nachricht ist unterwegs, wir antworten per E-Mail."}}},
+  "ja": {"title": "お問い合わせ", "seo_description": "Only Trains へのお問い合わせ：記録についての質問、訂正、アイデア、コレクションを公開したい博物館の方へ。",
+   "blocks": {"0": {"heading": "お問い合わせ", "body": "<p>記録についての質問、出典つきの訂正、ライブマップへのアイデア、コレクションを公開したい博物館や鉄道会社の方。すべてのメッセージを人が読んでいます。日本語でどうぞ。</p><p><strong>列車の遅れや運休について：</strong>Only Trains は鉄道会社ではありません。きっぷ・払い戻し・運行については各鉄道会社へ。<strong>線路に人がいる、踏切で車が立ち往生している：</strong>踏切の非常ボタンを押すか、110番・119番へ。</p>"},
+              "1": {"heading": "メッセージを送る", "intro": "用件と、記録についての場合はその名前を書いてください。", "button_text": "送信する",
+                    "consent_text": "メッセージへの返信のために、入力した情報が保存されることに同意します。", "success_message": "ありがとうございます。メッセージを受け付けました。メールでお返事します。"}}}
+ }
+}
