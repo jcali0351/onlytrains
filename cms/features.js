@@ -646,7 +646,7 @@
         im.onload = im.onerror = function () {
           var d = el(i); void d.offsetWidth;
           els.forEach(function (x, k) { if (x) { x.classList.toggle("on", k === i); x.classList.toggle("was", k === cur && k !== i); } });
-          cap.textContent = order[i].cap ? "Photo: " + order[i].cap : ""; cur = i;
+          cap.textContent = order[i].cap ? "Photo: " + order[i].cap.replace(/^Photo:\s*/i, "").replace(/\s+—\s+https?:\/\/\S+$/, "") : ""; cur = i;
           if (!still) { clearTimeout(timer); timer = setTimeout(function () { if (document.hidden) { document.addEventListener("visibilitychange", function w() { document.removeEventListener("visibilitychange", w); show(cur + 1); }); } else show(cur + 1); }, 6500); }
         };
         im.src = root + order[i].src;
