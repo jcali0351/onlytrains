@@ -613,6 +613,48 @@
     });
   })();
 
+  // ---------------------------------------------------------------- 11. an animated photo banner on the inner pages
+  // The homepage hero's photos (media tagged "hero-slide", listed in hero-slides.json by tools/cms_world.js) cross-fade
+  // slowly behind the page's title. Not on the homepage (it has the full hero), record pages (they have their own photo),
+  // full-screen maps, or in the CMS editor's preview. Reduced motion: one still photo. Paused in hidden tabs.
+  (function () {
+    if (window.self !== window.top || $(".hero") || $(".tw-entry") || $(".live-full") || $(".ot-banner")) return;
+    var main = $("main"); if (!main) return;
+    var first = main.firstElementChild; if (!first) return;
+    var sj = Array.prototype.slice.call(document.scripts).filter(function (s) { return /site\.js(\?|$)/.test(s.src); })[0];
+    var root = sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "";
+    var h2 = first.querySelector("h1, h2");
+    var title = (h2 && h2.textContent.trim()) || document.title.split(/\s+[|·—]\s+/)[0];
+    fetch(root + "hero-slides.json").then(function (r) { return r.json(); }).then(function (S) {
+      if (!S || !S.length) return;
+      var start = Math.floor(Math.random() * S.length);          // each page opens on a different photo
+      var ban = document.createElement("section"); ban.className = "ot-banner"; ban.setAttribute("aria-label", title);
+      ban.innerHTML = '<div class="otb-slides" aria-hidden="true"></div><div class="otb-in wrap"><p class="otb-kicker">Only Trains</p><h1 class="otb-title"></h1></div><p class="otb-cap"></p>';
+      $(".otb-title", ban).textContent = title;
+      main.insertBefore(ban, first);
+      if (h2 && h2.textContent.trim() === title) { h2.classList.add("ot-dup-title"); }   // the banner says it; keep the page's own heading for screen readers
+      var box = $(".otb-slides", ban), cap = $(".otb-cap", ban), els = [], cur = -1, timer = null;
+      var order = S.map(function (s, i) { return S[(start + i) % S.length]; });
+      function el(i) {
+        if (els[i]) return els[i];
+        var d = document.createElement("div"); d.className = "otb-slide" + (i % 2 ? " alt" : "");
+        d.style.backgroundImage = "url('" + (root + order[i].src).replace(/'/g, "%27") + "')"; box.appendChild(d); return (els[i] = d);
+      }
+      function show(i) {
+        i = i % order.length;
+        var im = new Image();
+        im.onload = im.onerror = function () {
+          var d = el(i); void d.offsetWidth;
+          els.forEach(function (x, k) { if (x) { x.classList.toggle("on", k === i); x.classList.toggle("was", k === cur && k !== i); } });
+          cap.textContent = order[i].cap ? "Photo: " + order[i].cap : ""; cur = i;
+          if (!still) { clearTimeout(timer); timer = setTimeout(function () { if (document.hidden) { document.addEventListener("visibilitychange", function w() { document.removeEventListener("visibilitychange", w); show(cur + 1); }); } else show(cur + 1); }, 6500); }
+        };
+        im.src = root + order[i].src;
+      }
+      show(0);
+    }).catch(function () { /* no banner without the photo list */ });
+  })();
+
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
   (function () {
     var e = $(".tw-entry"); if (!e) return;

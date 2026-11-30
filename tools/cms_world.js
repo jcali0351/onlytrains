@@ -39,6 +39,11 @@
   await merge("site.js", await raw("cms/features.js"), "/* OT-FEATURES START */", "/* OT-FEATURES END */");
   await merge("style.css", await raw("cms/features.css"), "/* OT-FEATURES START */", "/* OT-FEATURES END */");
   say("template: features");
+  // the inner pages' photo banner (features.js section 11) shows the homepage hero's photos: media tagged "hero-slide"
+  const slides = (((await api("GET", "/api/sites/" + sid + "/media")).items) || []).filter((m) => /(^|,)\s*hero-slide\s*(,|$)/.test(m.tags || ""))
+    .map((m) => ({ src: "media/" + ((m.variants && m.variants["1600"]) || m.url).split("/").pop(), cap: m.caption || m.title || "" }));
+  await api("PUT", "/api/templates/" + OTW.tpl + "/file", { path: "hero-slides.json", text: JSON.stringify(slides) });
+  say("banner photos: " + slides.length);
 
   // 2. security: the data on GitHub, Commons pictures, YouTube's player and thumbnails
   const sec = await api("GET", "/api/sites/" + sid + "/security"); const st = sec.settings || sec;
