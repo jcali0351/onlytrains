@@ -2158,7 +2158,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/ballard-terminal-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Ballard_Terminal_Railroad_switcher.jpg",
+    "artist": "Takeshita kenji",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q4852949",
@@ -2460,7 +2467,14 @@
    "owner": "",
    "website": "https://www.gwrr.com/bayl/",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/bay-line-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:BAYL_2015_(GP38-2)_%26_MNA_509_(GP38-2)_on_October_22,_2020.png",
+    "artist": "Jalen Pugh",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q127127387",
@@ -4748,7 +4762,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/cape-cod-central-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_Cod_Central_Railroad_dinner_train_at_Farm_Lane_in_Barnstable_August_2026.jpg",
+    "artist": "4300streetcar",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q131740242",
@@ -4872,7 +4893,14 @@
    "owner": "",
    "website": "https://www.regional-rail.com/carolina-coastal-railway/",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/carolina-coastal-railway-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Carolina_Coastal_Railway_freight_train_2014-01-28.JPG",
+    "artist": "Mark Turner",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5044859",
@@ -5724,7 +5752,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/chelatchie-prairie-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Chelatchie_Prairie_Railroad_Passenger_Train.jpg",
+    "artist": "Callworth360",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5090046",
@@ -7490,7 +7525,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/colebrookdale-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Colebrookdale_Railroad_No._7580_at_West_Potts,_January_2014.jpg",
+    "artist": "Montgomery County Planning Commission",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5147063",
@@ -7659,7 +7701,14 @@
    "owner": "",
    "website": "http://www.cbrr.com",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/columbia-basin-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Columbia_Basin_Railroad_CBRW_2274_(GP9u),_166_(SD9),_1626_(GP9),_651_(SD19-1)_and_610_(SD9)_on_September_30,_2025.png",
+    "artist": "Voyager Ventures",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5149825",
@@ -10566,7 +10615,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/feather-river-railway-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Feather_River_Railway_No._1.jpg",
+    "artist": "Just an image guy",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5444565",
@@ -11607,8 +11663,7 @@
    "successors": [],
    "owner": "",
    "website": "https://www.gwrr.com/railroads/north_america/galveston_railroad",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q2386082",
@@ -13594,7 +13649,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/hobo-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Hobo_Railroad_Engine_105_-_October_2022_-_01.jpg",
+    "artist": "Dennis Jarvis",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q5875162",
@@ -14200,7 +14262,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/iowa-river-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:4_Iowa_River_Railroad_(IARR)_3802_(GP38M)_%26_4206_(GP38M)_6-6-24_(53794405288).jpg",
+    "artist": "Tyler Silvest",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q586941",
@@ -14968,8 +15037,7 @@
    "successors": [],
    "owner": "",
    "website": "https://www.watco.com/service/rail/kansas-and-oklahoma-railroad-ko/",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q24704012",
@@ -17923,8 +17991,7 @@
    "successors": [],
    "owner": "",
    "website": "",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q6842393",
@@ -18526,8 +18593,7 @@
    "successors": [],
    "owner": "",
    "website": "",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q127742896",
@@ -18547,8 +18613,7 @@
    ],
    "owner": "",
    "website": "",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q22061023",
@@ -19221,8 +19286,7 @@
    "successors": [],
    "owner": "",
    "website": "",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q833689",
@@ -19508,7 +19572,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/new-york-central-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_Central_Railroad_steam_locomotive_No._6894_at_Connersville_-_October_2011.jpg",
+    "artist": "NOYB #1",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q127693788",
@@ -19741,7 +19812,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/new-york-and-long-branch-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Pennsylvania_Railroad_GG-1_(New_York_and_Long_Branch_Railroad)_4932_uncoupling_from_Train_1111_at_South_Amboy,_NJ_on_September_3,_1965_(27162847385).jpg",
+    "artist": "railfan 44",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q7014895",
@@ -20433,7 +20511,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/north-shore-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Shore_Railroad_Engine.JPG",
+    "artist": "User:Ruhrfisch",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "desc": ""
+   }
   },
   {
    "qid": "Q127546757",
@@ -21631,7 +21716,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/oregon-pacific-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Oregon_Pacific_Railroad_passenger_train_in_2015.jpg",
+    "artist": "Steve Morgan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q7101292",
@@ -22150,7 +22242,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/palmetto-railway-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmetto_Railways_(ex-Port_Royal_Railroad)_SW1001_no._1001_(1).jpg",
+    "artist": "The ed17",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q7128462",
@@ -23799,7 +23898,14 @@
     "license": "Public domain",
     "license_url": ""
    },
-   "train": null
+   "train": {
+    "file": "img/railroads/port-manatee-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Locomotive_1011_at_Kinder_Morgan_on_the_Port_Manatee_Railroad,_April_2,_2014.jpg",
+    "artist": "Manatee County Government; see Manatee County",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q3398394",
@@ -23841,7 +23947,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/port-royal-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmetto_Railways_(ex-Port_Royal_Railroad)_SW1001_no._1001_(1).jpg",
+    "artist": "The ed17",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "desc": ""
+   }
   },
   {
    "qid": "Q7230912",
@@ -24036,7 +24149,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/portland-and-rochester-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:%27Onward%27_locomotive_of_Portland_and_Rochester_Railroad.JPG",
+    "artist": "Historic photograph before the locomotive was scrapped in 1905.",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q16983685",
@@ -24055,7 +24175,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/portland-and-rochester-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:%27Onward%27_locomotive_of_Portland_and_Rochester_Railroad.JPG",
+    "artist": "Historic photograph before the locomotive was scrapped in 1905.",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q7232090",
@@ -25583,7 +25710,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/sandy-river-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Sandy_River_Railroad%27s_2-foot_gauge_Forney_locomotive_No.1_at_Phillips,_Maine.jpg",
+    "artist": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q134525089",
@@ -27269,7 +27403,14 @@
    "owner": "",
    "website": "",
    "logo": null,
-   "train": null
+   "train": {
+    "file": "img/railroads/spokane-international-railroad-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Spokane_International_Railroad_Engine_No._104_Spokane,_Washington.jpg",
+    "artist": "Robert Graham",
+    "license": "Public domain",
+    "license_url": "",
+    "desc": ""
+   }
   },
   {
    "qid": "Q3493711",
@@ -31542,8 +31683,7 @@
    ],
    "owner": "",
    "website": "",
-   "logo": null,
-   "train": null
+   "logo": null
   },
   {
    "qid": "Q124005293",
@@ -31677,7 +31817,14 @@
     "license": "Public domain",
     "license_url": ""
    },
-   "train": null
+   "train": {
+    "file": "img/railroads/wheeling-and-lake-erie-railway-train.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Locomotive_WE_200_(July_8._2006,_outside_Monroeville,_Ohio).jpg",
+    "artist": "Zars at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "desc": ""
+   }
   },
   {
    "qid": "Q632324",

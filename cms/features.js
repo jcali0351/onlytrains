@@ -9,6 +9,10 @@
    3. .ot-yard     Switchyard: a dispatch puzzle.
    5. .ot-units    Unit lookup: road numbers, old numbers and builder's numbers (units.json, written by tools/cms_features.js).
    4. .ot-xing     Grade crossings: the FRA crossing inventory (data.transportation.gov, read live), by city or near you. Route each arriving cut of cars into the siding of its colour.
+   8. .ot-world    The World Trains Database: train classes, locomotives, named trains, railways, stations, heritage lines
+                   and museums of every country (data/world/ from tools/wd_world.py, read from GitHub; Commons photos).
+      .ot-world-countries  The country index linking into it (world-trains.html#c=JP).
+   9. .ot-cams     Railcams: live railway video from the cameras' own YouTube channels (youtube-nocookie embeds).
    Everything runs in the visitor's browser; nothing is sent anywhere. */
 (function () {
   "use strict";
@@ -391,6 +395,222 @@
     var a = document.createElement("a"); a.href = "search.html"; a.className = "ot-hsearch"; a.setAttribute("aria-label", "Search Only Trains");
     a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Search</span>';
     var cta = $(".tc-cta, .btn", menu); menu.insertBefore(a, cta || null);
+  })();
+
+  // ---------------------------------------------------------------- 8. the World Trains Database (.ot-world, .ot-world-countries)
+  // Lists and details from data/world/ in the onlytrains repository (tools/wd_world.py, Wikidata CC0), read from GitHub.
+  // Pictures come straight from Wikimedia Commons with their author and license.
+  (function () {
+    var box = $(".ot-world"), cbox = $(".ot-world-countries"); if (!box && !cbox) return;
+    var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
+    var SETS = [["stock", "Train and locomotive classes"], ["locos", "Individual locomotives"], ["services", "Named trains"],
+      ["railways", "Railway companies"], ["stations", "Major stations"], ["places", "Heritage railways and museums"]];
+    var SETNAME = {}; SETS.forEach(function (s) { SETNAME[s[0]] = s[1]; });
+    var json = {}; function load(u) { return json[u] || (json[u] = fetch(BASE + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); }
+    function flag(cc) { return cc && cc !== "ZZ" && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : "🌐"; }
+    function pic(p, w) { var f = p.split("/").slice(2).join("/"); return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=" + w; }
+    function filePage(p) { return "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(p.split("/").slice(2).join("/")); }
+    function nf(n) { return Number(n).toLocaleString("en-US"); }
+
+    function countries(meta, el) {
+      var list = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ"; }).map(function (c) {
+        var v = meta.countries[c], t = 0; Object.keys(v[1]).forEach(function (k) { t += v[1][k]; }); return [c, v[0], t];
+      }).sort(function (a, b) { return a[1].localeCompare(b[1]); });
+      var page = box ? "" : "world-trains.html";
+      el.innerHTML = '<p class="otw-cn-lead">' + nf(list.length) + " countries. Choose one to see its trains, railways, stations and heritage lines.</p>" +
+        '<input class="otw-cn-find" type="search" placeholder="Find a country" aria-label="Find a country"><ul class="otw-cn">' +
+        list.map(function (c) { return '<li data-n="' + esc(c[1].toLowerCase()) + '"><a href="' + page + "#c=" + c[0] + '"><span aria-hidden="true">' + flag(c[0]) + "</span> " + esc(c[1]) + " <small>" + nf(c[2]) + "</small></a></li>"; }).join("") + "</ul>";
+      $(".otw-cn-find", el).addEventListener("input", function (e) {
+        var q = e.target.value.trim().toLowerCase();
+        el.querySelectorAll(".otw-cn li").forEach(function (li) { li.hidden = !!q && li.getAttribute("data-n").indexOf(q) < 0; });
+      });
+    }
+
+    load("meta.json").then(function (meta) {
+      if (cbox) countries(meta, cbox);
+      if (!box) return;
+      var total = 0; Object.keys(meta.sets).forEach(function (k) { total += meta.sets[k]; });
+      var cn = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ"; }).sort(function (a, b) { return meta.countries[a][0].localeCompare(meta.countries[b][0]); });
+      box.innerHTML =
+        '<p class="otw-total"><b>' + nf(total) + "</b> records from <b>" + nf(cn.length) + "</b> countries</p>" +
+        '<div class="otw-tabs" role="tablist">' + SETS.map(function (s) { return '<button type="button" role="tab" data-set="' + s[0] + '" aria-selected="false">' + esc(s[1]) + " <small>" + nf(meta.sets[s[0]] || 0) + "</small></button>"; }).join("") + "</div>" +
+        '<form class="otw-bar" role="search"><input type="search" class="otw-q" placeholder="Search by name, e.g. Shinkansen, Flying Scotsman, Class 66" aria-label="Search">' +
+        '<select class="otw-c" aria-label="Country"><option value="">Every country</option>' + cn.map(function (c) { return '<option value="' + c + '">' + flag(c) + " " + esc(meta.countries[c][0]) + "</option>"; }).join("") + "</select>" +
+        '<select class="otw-t" aria-label="Type"><option value="">Every type</option></select>' +
+        '<select class="otw-e" aria-label="Era"><option value="">Any era</option><option value="0-1849">Before 1850</option><option value="1850-1899">1850 to 1899</option><option value="1900-1944">1900 to 1944</option><option value="1945-1979">1945 to 1979</option><option value="1980-1999">1980 to 1999</option><option value="2000-2999">2000 and later</option></select>' +
+        '<select class="otw-s" aria-label="Sort"><option value="az">A to Z</option><option value="old">Oldest first</option><option value="new">Newest first</option></select>' +
+        '<label class="otw-ph"><input type="checkbox" class="otw-p"> With a photo</label></form>' +
+        '<p class="otw-count" aria-live="polite"></p><div class="otw-grid"></div><p class="otw-more-wrap"><button type="button" class="btn otw-more" hidden>Show more</button></p>' +
+        '<p class="otw-credit">Facts: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0). Photos: Wikimedia Commons, credited on each record. Updated ' + esc(meta.built) + ".</p>" +
+        '<dialog class="otw-dlg" aria-label="Record"><div class="otw-dlg-in"></div></dialog>';
+      var st = { set: "stock", q: "", c: "", t: "", e: "", s: "az", p: false, n: 48 }, rows = [], shown = [];
+      var grid = $(".otw-grid", box), count = $(".otw-count", box), more = $(".otw-more", box), dlg = $(".otw-dlg", box);
+      function readHash() {
+        var h = new URLSearchParams(location.hash.slice(1));
+        if (h.get("set") && SETNAME[h.get("set")]) st.set = h.get("set");
+        st.c = (h.get("c") || "").toUpperCase(); if (!meta.countries[st.c]) st.c = "";
+        st.q = h.get("q") || ""; st.t = h.get("t") || "";
+        $(".otw-q", box).value = st.q; $(".otw-c", box).value = st.c;
+      }
+      function writeHash() {
+        var h = new URLSearchParams(); h.set("set", st.set); if (st.c) h.set("c", st.c); if (st.q) h.set("q", st.q); if (st.t) h.set("t", st.t);
+        history.replaceState(null, "", "#" + h.toString());
+      }
+      function types() {
+        var used = {}; rows.forEach(function (r) { if (!st.c || r[2].split("|").indexOf(st.c) >= 0) used[r[3]] = (used[r[3]] || 0) + 1; });
+        var T = meta.types[st.set] || [], sel = $(".otw-t", box);
+        if (st.t && !used[st.t]) st.t = "";
+        sel.innerHTML = '<option value="">Every type</option>' + Object.keys(used).sort(function (a, b) { return used[b] - used[a]; }).filter(function (i) { return T[i]; })
+          .map(function (i) { return '<option value="' + i + '"' + (String(i) === st.t ? " selected" : "") + ">" + esc(T[i]) + " (" + nf(used[i]) + ")</option>"; }).join("");
+      }
+      function run() {
+        var q = st.q.trim().toLowerCase(), era = st.e ? st.e.split("-").map(Number) : null;
+        shown = rows.filter(function (r) {
+          return (!st.c || r[2].split("|").indexOf(st.c) >= 0) && (st.t === "" || String(r[3]) === st.t) && (!st.p || r[5]) &&
+            (!era || (r[4] != null && r[4] >= era[0] && r[4] <= era[1])) && (!q || r[1].toLowerCase().indexOf(q) >= 0);
+        });
+        if (st.s !== "az") {
+          var none = st.s === "old" ? 1e5 : -1e5;
+          shown.sort(function (a, b) { var x = a[4] == null ? none : a[4], y = b[4] == null ? none : b[4]; return st.s === "old" ? x - y : y - x; });
+        }
+        var where = st.c ? " in " + meta.countries[st.c][0] : "";
+        count.textContent = shown.length ? nf(shown.length) + " " + SETNAME[st.set].toLowerCase() + where + "." : "Nothing matches" + where + ". Try another spelling, type or era.";
+        draw(); writeHash();
+      }
+      function card(r) {
+        var T = meta.types[st.set] || [], cc = r[2].split("|");
+        return '<button type="button" class="otw-card" data-q="' + r[0] + '" data-cc="' + esc(cc[0]) + '">' +
+          (r[5] ? '<img loading="lazy" alt="" src="' + esc(pic(r[5], 330)) + '">' : '<span class="otw-nopic" aria-hidden="true">' + flag(cc[0]) + "</span>") +
+          "<b>" + esc(r[1]) + "</b><span>" + cc.slice(0, 3).map(flag).join(" ") + " " + esc(T[r[3]] || "") + (r[4] ? " · " + r[4] : "") + "</span></button>";
+      }
+      function draw() {
+        grid.innerHTML = shown.slice(0, st.n).map(card).join("");
+        var left = shown.length - st.n; more.hidden = left <= 0; if (left > 0) more.textContent = "Show " + Math.min(48, left) + " more (" + nf(left) + " left)";
+      }
+      function pick(s) {
+        st.set = s; st.n = 48;
+        box.querySelectorAll(".otw-tabs button").forEach(function (b) { b.setAttribute("aria-selected", String(b.getAttribute("data-set") === s)); });
+        count.textContent = "Loading " + SETNAME[s].toLowerCase() + "…"; grid.innerHTML = ""; more.hidden = true;
+        return load(s + ".json").then(function (d) { if (st.set !== s) return; rows = d; types(); run(); })
+          .catch(function () { count.textContent = "This list didn’t load. Please refresh the page."; });
+      }
+      function shut() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
+      function open(q, cc) {
+        var r = rows.filter(function (x) { return x[0] === q; })[0]; if (!r) return;
+        var inner = $(".otw-dlg-in", dlg), X = '<button type="button" class="otw-x" aria-label="Close">×</button>';
+        inner.innerHTML = X + "<h2>" + esc(r[1]) + "</h2><p>Loading…</p>";
+        if (dlg.showModal && !dlg.open) dlg.showModal(); else dlg.setAttribute("open", "");
+        load(st.set + "/" + cc + ".json").then(function (d) {
+          var x = d[q] || { f: {} }, im = x.img || x.logo;
+          inner.innerHTML = X +
+            (im ? '<figure><img alt="' + esc(r[1]) + '" src="' + esc(pic(im.p, 960)) + '"><figcaption>Photo: <a href="' + esc(filePage(im.p)) + '" target="_blank" rel="noopener">' + esc(im.a || "Wikimedia Commons") + "</a>" + (im.l ? ", " + esc(im.l) : "") + "</figcaption></figure>" : "") +
+            "<h2>" + esc(r[1]) + "</h2>" + '<p class="otw-where">' + r[2].split("|").map(function (c) { return flag(c) + " " + esc((meta.countries[c] || ["Unknown country"])[0]); }).join(", ") + "</p>" +
+            (x.d ? '<p class="otw-desc">' + esc(x.d.charAt(0).toUpperCase() + x.d.slice(1)) + "</p>" : "") +
+            "<dl>" + Object.keys(x.f).map(function (k) { return "<div><dt>" + esc(k) + "</dt><dd>" + esc(x.f[k]) + "</dd></div>"; }).join("") + "</dl>" +
+            '<p class="otw-links">' + (x.page ? '<a class="btn" href="' + esc(x.page) + '">Full Only Trains page</a> ' : "") +
+            (x.w ? '<a href="' + esc(x.w) + '" target="_blank" rel="noopener">Wikipedia</a> ' : "") +
+            '<a href="https://www.wikidata.org/wiki/' + esc(q) + '" target="_blank" rel="noopener">Wikidata</a> ' +
+            (x.web ? '<a href="' + esc(x.web) + '" target="_blank" rel="noopener nofollow">Official site</a> ' : "") +
+            (x.ll ? '<a href="https://www.openstreetmap.org/?mlat=' + x.ll[0] + "&amp;mlon=" + x.ll[1] + "#map=15/" + x.ll[0] + "/" + x.ll[1] + '" target="_blank" rel="noopener">Map</a>' : "") + "</p>";
+        }).catch(function () { var p = $("p", inner); if (p) p.textContent = "The details didn’t load. Please try again."; });
+      }
+      box.addEventListener("click", function (e) {
+        var t = e.target.closest(".otw-tabs button"); if (t) { st.t = ""; pick(t.getAttribute("data-set")); return; }
+        var c = e.target.closest(".otw-card"); if (c) { open(c.getAttribute("data-q"), c.getAttribute("data-cc")); return; }
+        if (e.target.closest(".otw-x") || e.target === dlg) shut();
+      });
+      more.addEventListener("click", function () { st.n += 48; draw(); });
+      $(".otw-bar", box).addEventListener("submit", function (e) { e.preventDefault(); });
+      var tm = null;
+      $(".otw-q", box).addEventListener("input", function (e) { clearTimeout(tm); tm = setTimeout(function () { st.q = e.target.value; st.n = 48; run(); }, 200); });
+      $(".otw-c", box).addEventListener("change", function (e) { st.c = e.target.value; st.t = ""; st.n = 48; types(); run(); });
+      $(".otw-t", box).addEventListener("change", function (e) { st.t = e.target.value; st.n = 48; run(); });
+      $(".otw-e", box).addEventListener("change", function (e) { st.e = e.target.value; st.n = 48; run(); });
+      $(".otw-s", box).addEventListener("change", function (e) { st.s = e.target.value; run(); });
+      $(".otw-p", box).addEventListener("change", function (e) { st.p = e.target.checked; st.n = 48; run(); });
+      window.addEventListener("hashchange", function () { var s = st.set; readHash(); if (st.set !== s) pick(st.set); else { types(); run(); } });
+      readHash(); pick(st.set);
+    }).catch(function () { (box || cbox).textContent = "The World Trains Database didn’t load. Please refresh the page."; });
+  })();
+
+  // ---------------------------------------------------------------- 9. railcams (.ot-cams): live railway video from YouTube
+  // data/railcams.json (tools/railcams.py) lists streams that were live when it last ran. Each card shows YouTube's own
+  // thumbnail; the player (youtube-nocookie.com) loads only when a camera is opened, so the page stays light.
+  (function () {
+    var box = $(".ot-cams"); if (!box) return;
+    var BASE = window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/";
+    function flag(cc) { return /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
+    box.innerHTML = '<p class="otc-count">Finding the cameras…</p>';
+    fetch(BASE + "railcams.json").then(function (r) { return r.json(); }).then(function (d) {
+      var cams = d.cams || [], by = {};
+      cams.forEach(function (c) { by[c.country] = (by[c.country] || 0) + 1; });
+      var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }), cur = "";
+      box.innerHTML = '<div class="otc-stage" hidden><div class="otc-frame"></div><p class="otc-now"></p></div>' +
+        '<div class="otc-chips" role="group" aria-label="Country"><button type="button" aria-pressed="true" data-c="">Everywhere <small>' + cams.length + "</small></button>" +
+        names.map(function (n) { var cc = cams.filter(function (c) { return c.country === n; })[0].cc; return '<button type="button" aria-pressed="false" data-c="' + esc(n) + '">' + flag(cc) + " " + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("") + "</div>" +
+        '<div class="otc-grid"></div><p class="otc-note">Live streams belong to the cameras’ owners and play in YouTube’s own player. A camera can go offline at any time; if one doesn’t play, try another. List checked ' + esc(d.checked || "") + ".</p>";
+      var grid = $(".otc-grid", box), stage = $(".otc-stage", box);
+      function draw() {
+        grid.innerHTML = cams.filter(function (c) { return !cur || c.country === cur; }).map(function (c) {
+          return '<button type="button" class="otc-card" data-v="' + esc(c.v) + '"><span class="otc-thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(c.v) + '/mqdefault.jpg"><i>LIVE</i></span>' +
+            "<b>" + esc(c.t) + "</b><span>" + flag(c.cc) + " " + esc(c.country) + " · " + esc(c.ch) + "</span></button>";
+        }).join("");
+      }
+      function play(v) {
+        var c = cams.filter(function (x) { return x.v === v; })[0]; if (!c) return;
+        stage.hidden = false;
+        $(".otc-frame", box).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v) + '?autoplay=1&mute=1&playsinline=1&rel=0" title="' + esc(c.t) +
+          '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+        $(".otc-now", box).innerHTML = "<b>" + esc(c.t) + "</b> " + flag(c.cc) + " " + esc(c.country) + ' · <a href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener">Watch on YouTube</a>' +
+          (c.chid ? ' · <a href="https://www.youtube.com/channel/' + esc(c.chid) + '" target="_blank" rel="noopener">' + esc(c.ch) + "</a>" : "");
+        stage.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+      }
+      box.addEventListener("click", function (e) {
+        var ch = e.target.closest(".otc-chips button");
+        if (ch) { cur = ch.getAttribute("data-c"); box.querySelectorAll(".otc-chips button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === ch)); }); draw(); return; }
+        var cd = e.target.closest(".otc-card"); if (cd) play(cd.getAttribute("data-v"));
+      });
+      draw();
+    }).catch(function () { box.innerHTML = '<p class="otc-count">The camera list didn’t load. Please refresh the page.</p>'; });
+  })();
+
+  // ---------------------------------------------------------------- 10. long articles fold into dropdown sections
+  // A text block with four or more section headings (h3) becomes an intro plus one closed dropdown per section, with
+  // "Open all". Anything after a horizontal rule stays open as the closing words. Not inside the CMS editor's preview
+  // (a frame), so the text stays plain there; a link to a section's heading id opens it.
+  (function () {
+    if (window.self !== window.top) return;
+    var n = 0;
+    document.querySelectorAll(".text-block .prose").forEach(function (prose) {
+      var hs = prose.querySelectorAll(":scope > h3"); if (hs.length < 4) return;
+      var wrap = document.createElement("div"); wrap.className = "ot-folds";
+      var ctl = document.createElement("p"); ctl.className = "ot-folds-ctl";
+      ctl.innerHTML = '<button type="button" class="ot-folds-all" aria-pressed="false">Open all sections</button>';
+      prose.insertBefore(ctl, hs[0]); prose.insertBefore(wrap, hs[0]);
+      var node = wrap.nextSibling, cur = null;
+      while (node) {
+        var next = node.nextSibling;
+        if (node.nodeType === 1 && node.tagName === "HR") break;
+        if (node.nodeType === 1 && node.tagName === "H3") {
+          var id = node.id || "section-" + (++n) + "-" + node.textContent.toLowerCase().replace(/^\d+\.\s*/, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50);
+          var sec = document.createElement("section"); sec.className = "ot-fold"; sec.id = id;
+          var h = document.createElement("h3"); h.className = "ot-fold-h";
+          var b = document.createElement("button"); b.type = "button"; b.className = "ot-fold-btn"; b.setAttribute("aria-expanded", "false");
+          b.setAttribute("aria-controls", id + "-body"); b.innerHTML = '<span class="ot-fold-t"></span><span class="ot-fold-i" aria-hidden="true"></span>';
+          b.firstChild.textContent = node.textContent; h.appendChild(b);
+          cur = document.createElement("div"); cur.className = "ot-fold-body"; cur.id = id + "-body"; cur.hidden = true;
+          sec.appendChild(h); sec.appendChild(cur); wrap.appendChild(sec); node.remove();
+        } else if (cur) cur.appendChild(node);
+        node = next;
+      }
+      function set(sec, open) { var btn = sec.querySelector(".ot-fold-btn"); btn.setAttribute("aria-expanded", String(open)); sec.querySelector(".ot-fold-body").hidden = !open; sec.classList.toggle("open", open); }
+      function sync() { var all = [].every.call(wrap.querySelectorAll(".ot-fold"), function (s) { return s.classList.contains("open"); }); var a = $(".ot-folds-all", ctl); a.setAttribute("aria-pressed", String(all)); a.textContent = all ? "Close all sections" : "Open all sections"; }
+      wrap.addEventListener("click", function (e) { var btn = e.target.closest(".ot-fold-btn"); if (!btn) return; var sec = btn.closest(".ot-fold"); set(sec, !sec.classList.contains("open")); sync(); });
+      $(".ot-folds-all", ctl).addEventListener("click", function () { var open = this.getAttribute("aria-pressed") !== "true"; wrap.querySelectorAll(".ot-fold").forEach(function (s) { set(s, open); }); sync(); });
+      function fromHash() { var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t && t.classList.contains("ot-fold")) { set(t, true); sync(); t.scrollIntoView(); } }
+      window.addEventListener("hashchange", fromHash); fromHash();
+      window.addEventListener("beforeprint", function () { wrap.querySelectorAll(".ot-fold").forEach(function (s) { set(s, true); }); sync(); });
+    });
   })();
 
   // ---------------------------------------------------------------- 7. record pages: no repeated facts

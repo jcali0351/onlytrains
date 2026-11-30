@@ -22,6 +22,13 @@ FREE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc by(-sa)? [1-4]\.\d|cc by(-sa
 NOT_FREE = re.compile(r"\b(nc|nd)\b|non-?commercial|no ?deriv|fair use", re.I)
 TRAIN = re.compile(r"\b(locomotive|loco|train|engine|steam|diesel|emd|alco|baldwin|gp\d|sd\d|f7|f3|e8|es44|ac4400|switcher|railcar|caboose|no\.\s?\d|#\s?\d)", re.I)
 NOT_TRAIN = re.compile(r"map|route|timetable|station|depot|bridge|tunnel|building|office|logo|herald|certificate|bond|ticket|diagram|drawing|sign\b|stamp|house|platform|roundhouse|museum building", re.I)
+NOT_TRAIN2 = re.compile(r"\b(n|ho|o|g|z|tt) scale\b|model|geograph|yard|shop|works|aviation|navy|machinist", re.I)
+def names_it(f, r, marks):
+    """The file names this railroad: its full name (2+ words, saying railroad/railway/lines) or a mark plus a number."""
+    if NOT_TRAIN2.search(f): return False
+    t, full = f.lower().replace("_", " "), r["name"].lower()
+    if len(full.split()) >= 2 and re.search(r"rail ?road|railway|lines", full) and full in t: return True
+    return any(re.search(r"\b" + re.escape(m) + r"[ _-]?\d", f) for m in marks if len(m) >= 2)
 base = lambda n: re.sub(r"\s+", " ", re.sub(r"\b(Railroad|Railway|Rail Road|Company|Corporation|Lines|System|Co\.|Inc\.?|LLC)\b\.?|\(.*?\)", "", n)).strip(" ,.")
 
 p = ROOT / "data/railroads.json"; D = json.loads(p.read_text(encoding="utf-8"))
@@ -33,7 +40,7 @@ for n, r in enumerate(todo, 1):
     if len(b) < 6 and not marks: continue
     d = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": f'"{b}" locomotive filetype:bitmap', "srnamespace": 6, "srlimit": 15, "format": "json"}))
     hits = [h["title"][5:] for h in (d or {}).get("query", {}).get("search", [])]
-    want = [f for f in hits if TRAIN.search(f) and not NOT_TRAIN.search(f) and (b.lower() in f.lower().replace("_", " ") or any(re.search(r"\b" + re.escape(m) + r"[ _-]?\d", f) for m in marks))]
+    want = [f for f in hits if TRAIN.search(f) and not NOT_TRAIN.search(f) and names_it(f, r, marks)]
     if want:
         info = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "prop": "imageinfo", "iiprop": "extmetadata|url|size|mime", "iiurlwidth": 1200,
             "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl", "titles": "|".join("File:" + f for f in want[:8]), "format": "json", "formatversion": 2}))
