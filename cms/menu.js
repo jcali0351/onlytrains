@@ -4,7 +4,7 @@
   "use strict";
   var top = document.querySelector(".top"), menu = document.getElementById("menu"), inner = top && top.querySelector(".top-in");
   if (!top || !menu || !inner) return;
-  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches, NARROW = 1180;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches, NARROW = 1320;
   var html = document.documentElement, links = Array.prototype.slice.call(menu.querySelectorAll("a"));
 
   // items arrive one by one; the Live map button gets its signal lamp
