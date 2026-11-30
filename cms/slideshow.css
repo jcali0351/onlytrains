@@ -1,0 +1,39 @@
+
+/* ===================== ONLY TRAINS: THE HERO SLIDESHOW (slideshow.js) ===================== */
+.hero.ot-slideshow { position: relative; overflow: hidden; background: #13202C !important; min-height: min(86vh, 760px); display: flex; align-items: center; }
+.hero.ot-slideshow > .hero-in { position: relative; z-index: 2; }
+.ot-slides { position: absolute; inset: 0; z-index: 0; }
+.ot-slides::after { content: ""; position: absolute; inset: 0; z-index: 2;
+  background: radial-gradient(120% 90% at 50% 45%, rgba(10,18,26,.25) 0%, rgba(10,18,26,.7) 100%), linear-gradient(180deg, rgba(10,18,26,.55) 0%, rgba(10,18,26,.15) 35%, rgba(10,18,26,.75) 100%); }
+.ot-slide { position: absolute; inset: -4%; background: center / cover no-repeat; opacity: 0; transform: scale(1.08) translate3d(0, 0, 0);
+  transition: opacity 1.6s ease, transform 9s ease-out; will-change: opacity, transform; }
+.ot-slide.on { opacity: 1; z-index: 1; transform: scale(1) translate3d(-1.5%, 0, 0); }
+.ot-slide.ot-alt.on { transform: scale(1) translate3d(1.5%, -1%, 0); }
+.ot-slide.was { opacity: 0; transform: scale(1.04); transition: opacity 1.6s ease, transform 1.6s ease; }
+.hero.ot-slideshow h1 { text-shadow: 0 4px 30px rgba(0,0,0,.45); }
+.hero.ot-slideshow .lead, .hero.ot-slideshow .kicker { text-shadow: 0 2px 14px rgba(0,0,0,.5); }
+.hero.ot-slideshow .hero-text > * { animation: ot-rise .9s cubic-bezier(.2,.8,.2,1) both; }
+.hero.ot-slideshow .hero-text > :nth-child(2) { animation-delay: .12s; }
+.hero.ot-slideshow .hero-text > :nth-child(3) { animation-delay: .24s; }
+.hero.ot-slideshow .hero-text > :nth-child(4) { animation-delay: .36s; }
+@keyframes ot-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+.ot-sui { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 0 clamp(16px, 4vw, 40px) 18px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 8px 18px; }
+.ot-bars { grid-column: 1 / -1; display: flex; gap: 6px; }
+.ot-bar { flex: 1; height: 18px; padding: 7px 0; background: none; border: 0; cursor: pointer; }
+.ot-bar i { display: block; height: 3px; border-radius: 2px; background: rgba(255,255,255,.28); position: relative; overflow: hidden; }
+.ot-bar i::after { content: ""; position: absolute; inset: 0; background: #C4A35A; transform: scaleX(0); transform-origin: left; }
+.ot-bar.done i::after { transform: scaleX(1); }
+.ot-sui.run .ot-bar.now i::after { animation: ot-fill var(--ot-d, 7000ms) linear forwards; }
+.ot-sui.held .ot-bar.now i::after { animation-play-state: paused; }
+.ot-bar:focus-visible { outline: 2px solid #C4A35A; outline-offset: 2px; }
+@keyframes ot-fill { to { transform: scaleX(1); } }
+.ot-cap { grid-row: 2; grid-column: 1; margin: 0; font-size: .78rem; color: rgba(255,255,255,.72); text-shadow: 0 1px 4px rgba(0,0,0,.7); }
+.ot-ctrls { grid-row: 2; grid-column: 2; display: flex; gap: 8px; }
+.ot-ctrls button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(19,32,44,.45); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer;
+  backdrop-filter: blur(6px); display: grid; place-items: center; transition: background .2s, border-color .2s; }
+.ot-ctrls button:hover, .ot-ctrls button:focus-visible { background: rgba(196,163,90,.85); border-color: #C4A35A; color: #13202C; outline: none; }
+.ot-pause span { width: 10px; height: 12px; border-left: 3px solid currentColor; border-right: 3px solid currentColor; }
+.ot-pause.play span { width: 0; height: 0; border: 0; border-left: 11px solid currentColor; border-top: 7px solid transparent; border-bottom: 7px solid transparent; margin-left: 3px; }
+@media (max-width: 700px) { .ot-cap { font-size: .7rem; } .ot-ctrls button { width: 36px; height: 36px; } .hero.ot-slideshow { min-height: 78vh; } }
+@media (prefers-reduced-motion: reduce) { .ot-slide, .ot-slide.on, .ot-slide.was { transition: opacity .01s; transform: none !important; } .hero.ot-slideshow .hero-text > * { animation: none; } }
