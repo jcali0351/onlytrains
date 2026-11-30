@@ -106,5 +106,8 @@ for q, cc, country in QUERIES:
     time.sleep(2)
 
 out = ROOT / "data/railcams.json"
+old = json.loads(out.read_text(encoding="utf-8")).get("cams", []) if out.exists() else []
+if len(cams) < max(20, len(old) // 3):    # YouTube answered with a consent or bot page: keep the list we have
+    raise SystemExit(f"only {len(cams)} cameras found (had {len(old)}); keeping the old list")
 out.write_text(json.dumps({"checked": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "cams": cams}, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(cams), "live railcams ->", out)

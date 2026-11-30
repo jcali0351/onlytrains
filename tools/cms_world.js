@@ -81,9 +81,11 @@
   say("pages: world-trains, world-countries, railcams");
 
   // 4. the live map: rail lines, trails and tracks in orange
+  // ...and every map shows Finland and Norway too
+  const withNordic = (r) => [...new Set(String(r || "amtrak,brightline,via,mbta,lirr,mnr,septa").split(",").map((x) => x.trim()).filter(Boolean).concat(["finland", "norway"]))].join(",");
   if (pages["live-map"]) {
     const bd = JSON.parse((await doc("/sites/" + sid + "/builder/" + pages["live-map"])).querySelector("#builder-data").textContent);
-    for (const b of bd.blocks) if (b.type === "train_map") b.data = Object.assign({}, b.data, { line_color: OTW.line });
+    for (const b of bd.blocks) if (b.type === "train_map") b.data = Object.assign({}, b.data, { line_color: OTW.line, railroads: withNordic(b.data.railroads) });
     await api("PATCH", "/api/pages/" + pages["live-map"], { blocks: bd.blocks });
     say("live map: lines " + OTW.line);
   }
@@ -91,7 +93,7 @@
     if (slug === "live-map") continue;
     const el = (await doc("/sites/" + sid + "/builder/" + id)).querySelector("#builder-data"); if (!el) continue;
     const bd = JSON.parse(el.textContent); let hit = false;
-    for (const b of bd.blocks || []) if (b.type === "train_map" && b.data.line_color !== OTW.line) { b.data = Object.assign({}, b.data, { line_color: OTW.line }); hit = true; }
+    for (const b of bd.blocks || []) if (b.type === "train_map" && (b.data.line_color !== OTW.line || b.data.railroads !== withNordic(b.data.railroads))) { b.data = Object.assign({}, b.data, { line_color: OTW.line, railroads: withNordic(b.data.railroads) }); hit = true; }
     if (hit) { await api("PATCH", "/api/pages/" + id, { blocks: bd.blocks }); say("map on " + slug + ": lines " + OTW.line); }
   }
 
