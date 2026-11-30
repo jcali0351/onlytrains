@@ -1129,7 +1129,7 @@
         return '<div class="otq-menu"><button type="button" class="btn" data-mode="daily">Today’s five</button><button type="button" class="btn" data-mode="train">Guess the train (10)</button><button type="button" class="btn" data-mode="country">Which country? (10)</button></div>';
       }
       box.innerHTML = '<div class="otq-card otq-start"><p>' + pool.length.toLocaleString("en-US") + " trains with photos from " + countries.length + " countries. The daily five is the same for everyone today.</p>" + menu() + "</div>";
-    }).catch(function () { box.innerHTML = "<p>The quiz didn’t load. Please refresh the page.</p>"; });
+    }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>The quiz didn’t load. Please refresh the page.</p>"; });
     function J2(u) { return fetch(u).then(function (r) { return r.json(); }); }
   })();
 
@@ -1145,7 +1145,7 @@
           return '<li><a href="' + esc(href) + '">' + (t[5] ? '<img loading="lazy" alt="" src="' + esc(cpic(t[5], 330)) + '">' : '<span class="ott2-dot"></span>') + '<span class="ott2-y">' + t[0] + "</span><span><b>" + esc(t[1]) + "</b> " + esc(t[2]) + "</span></a></li>";
         }).join("") + "</ul></li>";
       }).join("") + "</ol>";
-    }).catch(function () { box.innerHTML = "<p>The timeline didn’t load. Please refresh the page.</p>"; });
+    }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>The timeline didn’t load. Please refresh the page.</p>"; });
   })();
 
   // ---------------------------------------------------------------- 22. Great rail journeys (.ot-journeys)
@@ -1181,7 +1181,7 @@
         $(".otj-map", box).scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
         map.fitBounds(g.getBounds().pad(.3), { maxZoom: 9 }); g.openPopup();
       });
-    }).catch(function () { box.innerHTML = "<p>The journeys didn’t load. Please refresh the page.</p>"; });
+    }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>The journeys didn’t load. Please refresh the page.</p>"; });
   })();
 
   // ---------------------------------------------------------------- 23. Where is it now? (.ot-wherenow): preserved locomotives on a map
@@ -1206,7 +1206,7 @@
       list.addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (!b) return; var x = marks[+b.getAttribute("data-i")]; map.setView(x[1].getLatLng(), 11); x[1].openPopup(); });
       inp.addEventListener("input", run); $("form", box).addEventListener("submit", function (ev) { ev.preventDefault(); var b = list.querySelector("button"); if (b) b.click(); });
       run();
-    }).catch(function () { box.innerHTML = "<p>The map didn’t load. Please refresh the page.</p>"; });
+    }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>The map didn’t load. Please refresh the page.</p>"; });
   })();
 
   // ---------------------------------------------------------------- 24. Embed builder (.ot-embed): a live map or a railcam for other websites
@@ -1288,7 +1288,7 @@
         (cam ? '<article class="otk-card"><h2>Railcam of the week</h2><a href="railcams.html#v=' + esc(cam.v) + '"><img alt="" src="https://i.ytimg.com/vi/' + esc(cam.v) + '/mqdefault.jpg"><b>' + esc(cam.t) + "</b></a><p>" + flagOf(cam.cc) + " " + esc(cam.country) + " · " + cams.length + " cameras live</p></article>" : "") +
         "</div><h2>Anniversaries this week</h2><ul class=\"otk-ann\">" + ann.map(function (x) { var e = x[1]; return "<li><b>" + x[0].toLocaleDateString(LANG === "en" ? "en-US" : LANG, { weekday: "short", month: "short", day: "numeric" }) + "</b>: " + esc(e[2]) + " " + esc(e[4]) + " (" + e[3] + ")</li>"; }).join("") + "</ul>" +
         '<h2>Rail news</h2><ul class="otn-list">' + news.map(function (x) { return '<li><a href="' + esc(x.link) + '" target="_blank" rel="noopener">' + esc(x.t) + "</a> <small>" + esc(x.source) + "</small></li>"; }).join("") + '</ul><p><a href="rail-news.html">All the news</a></p>';
-    }).catch(function () { box.innerHTML = "<p>This week’s page didn’t load. Please refresh the page.</p>"; });
+    }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>This week’s page didn’t load. Please refresh the page.</p>"; });
   })();
 
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
