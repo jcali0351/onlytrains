@@ -154,7 +154,17 @@ def main(only=None):
     refs = {qid(v) for r in rec.values() for k, vs in r.items() if not k.startswith("q_") for v in vs if isq(v)}
     rlab, _ = labels(refs - set(lab))
     lab.update(rlab)
-    cs = countries(sorted({qid(v) for r in rec.values() for k in ("country", "origin") for v in r.get(k, []) if isq(v)}))
+    # the country of each linked operator, owner, place and builder: many records have no country of their own on
+    # Wikidata, only an operator or a location that has one
+    near = sorted({qid(v) for r in rec.values() for k in ("operator", "owner", "in", "at", "hq", "builder") for v in r.get(k, []) if isq(v)})
+    refc = defaultdict(list)
+    for i in range(0, len(near), 300):
+        V = " ".join("wd:" + x for x in near[i:i + 300])
+        for b in sparql(f"SELECT ?r ?c WHERE {{ VALUES ?r {{ {V} }} ?r wdt:P17 ?c . }}"):
+            refc[qid(b["r"]["value"])].append(b["c"]["value"])
+    print("  countries of linked items:", len(refc), flush=True)
+    cs = countries(sorted({qid(v) for r in rec.values() for k in ("country", "origin") for v in r.get(k, []) if isq(v)} |
+                          {qid(v) for vs in refc.values() for v in vs}))
     wk = wiki(allids)
     files = [file_of(v) for r in rec.values() for v in r.get("img", [])[:1] + r.get("logo", [])[:1]]
     cm = commons(files)
@@ -179,11 +189,17 @@ def main(only=None):
         for q in ids:
             r = rec[q]; name = lab.get(q)
             if not name or re.fullmatch(r"Q\d+", name): continue
+            # its own country; else where its operators and owners are; else where it is; else where it was made
             cc = []
-            for v in r.get("country", []) + r.get("origin", []):
-                if isq(v) and qid(v) in cs:
-                    c = cs[qid(v)][0] or "ZZ"
-                    if c not in cc: cc.append(c)
+            def take(vs):
+                out = []
+                for v in vs:
+                    if isq(v) and qid(v) in cs:
+                        c = cs[qid(v)][0]
+                        if c and c not in out: out.append(c)
+                return out
+            via = lambda keys: [c for k in keys for v in r.get(k, []) if isq(v) for c in refc.get(qid(v), [])]
+            cc = take(r.get("country", [])) or take(via(("operator", "owner")))[:3] or take(via(("in", "at", "hq")))[:2] or take(r.get("origin", [])) or take(via(("builder",)))[:1]
             cc = cc or ["ZZ"]
             t = (L(r.get("sub")) if s == "stock" else []) or L(r.get("is")) or [""]
             t = t[0][:1].upper() + t[0][1:]

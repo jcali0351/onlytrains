@@ -25,8 +25,8 @@ print(len(rows), "records", flush=True)
 ids = sorted(rows)
 days = defaultdict(lambda: defaultdict(list))
 n = 0
-for i in range(0, len(ids), 250):
-    V = " ".join("wd:" + x for x in ids[i:i + 250])
+for i in range(0, len(ids), 60):
+    V = " ".join("wd:" + x for x in ids[i:i + 60])
     U = " UNION ".join(f'{{ ?i p:{p}/psv:{p} ?v BIND("{p}" AS ?p) }}' for p in EVENTS)
     for b in W.sparql(f"SELECT ?i ?p ?t WHERE {{ VALUES ?i {{ {V} }} {U} ?v wikibase:timePrecision 11 ; wikibase:timeValue ?t . }}"):
         q = W.qid(b["i"]["value"]); s, r = rows[q]; p = b["p"]["value"]
@@ -35,7 +35,7 @@ for i in range(0, len(ids), 250):
         what = EVENTS[p].get(s, EVENTS[p]["_"])
         e = [q, s, r[1], int(m.group(1)), what, r[5]]
         if e not in days[m.group(2)][m.group(3)]: days[m.group(2)][m.group(3)].append(e); n += 1
-    print(f"  dates {min(i + 250, len(ids))}/{len(ids)}", flush=True)
+    print(f"  dates {min(i + 60, len(ids))}/{len(ids)}", flush=True)
 for mm in (f"{k:02d}" for k in range(1, 13)):
     d = {dd: sorted(v, key=lambda e: (not e[5], e[3])) for dd, v in sorted(days[mm].items())}   # with a photo first, then oldest
     (OUT / f"{mm}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
