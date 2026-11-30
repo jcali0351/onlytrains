@@ -5,11 +5,11 @@
   background: color-mix(in srgb, var(--s, #faf8f3) 94%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid color-mix(in srgb, var(--i, #1a1a1a) 10%, transparent); }
 .ot-gloss-az a { display: grid; place-items: center; min-width: 34px; height: 34px; border-radius: 4px; font: 600 .95rem/1 var(--font-head, inherit);
   color: var(--i, #1a1a1a); text-decoration: none; background: color-mix(in srgb, var(--i, #1a1a1a) 5%, transparent); }
-.ot-gloss-az a:hover, .ot-gloss-az a:focus-visible { background: #C4A35A; color: #13202C; outline: none; }
+.ot-gloss-az a:hover, .ot-gloss-az a:focus-visible { background: #F47F00; color: #13202C; outline: none; }
 .ot-gloss h2 { scroll-margin-top: 130px; display: flex; align-items: center; gap: 14px; font-size: 2.2rem; margin: 34px 0 10px; }
-.ot-gloss h2::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, #C4A35A, transparent); }
+.ot-gloss h2::after { content: ""; flex: 1; height: 2px; background: linear-gradient(90deg, #F47F00, transparent); }
 .ot-gloss dl { margin: 0; }
-.ot-gloss dt { scroll-margin-top: 130px; font: 600 1.2rem/1.3 var(--font-head, inherit); letter-spacing: .02em; color: var(--i, #1a1a1a); margin: 18px 0 6px; padding-left: 14px; border-left: 3px solid #C4A35A; }
+.ot-gloss dt { scroll-margin-top: 130px; font: 600 1.2rem/1.3 var(--font-head, inherit); letter-spacing: .02em; color: var(--i, #1a1a1a); margin: 18px 0 6px; padding-left: 14px; border-left: 3px solid #F47F00; }
 .ot-gloss dd { margin: 0 0 6px; padding-left: 17px; line-height: 1.7; color: color-mix(in srgb, var(--i, #1a1a1a) 85%, transparent); }
-.ot-gloss dt:target, .ot-gloss dt:target + dd { background: color-mix(in srgb, #C4A35A 14%, transparent); }
+.ot-gloss dt:target, .ot-gloss dt:target + dd { background: color-mix(in srgb, #F47F00 14%, transparent); }
 @media (max-width: 700px) { .ot-gloss-az { top: 60px; } .ot-gloss-az a { min-width: 30px; height: 30px; } }

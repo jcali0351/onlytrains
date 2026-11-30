@@ -17,7 +17,7 @@
   letter-spacing: .07em; text-transform: uppercase; padding: 10px 11px !important; border: 0 !important; border-radius: 999px;
   color: rgba(255,255,255,.78) !important; background: none !important; transition: color .25s, opacity .45s, transform .45s; }
 .menu a:hover, .menu a:focus-visible, .menu a.ot-hot, .menu a[aria-current="page"] { color: #fff !important; }
-.menu a:focus-visible { outline: 2px solid #C4A35A; outline-offset: 2px; }
+.menu a:focus-visible { outline: 2px solid #F47F00; outline-offset: 2px; }
 .ot-menu-ready .menu a { opacity: 0; transform: translateY(-6px); }
 .ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 50ms); }
 
@@ -26,12 +26,12 @@
   background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.04)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1);
   transition: transform .45s cubic-bezier(.2,.8,.2,1), width .45s cubic-bezier(.2,.8,.2,1), opacity .3s; }
 .ot-glow::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: -7px; height: 2px; border-radius: 2px;
-  background: #C4A35A; box-shadow: 0 0 10px rgba(196,163,90,.8); }
+  background: #F47F00; box-shadow: 0 0 10px rgba(244,127,0,.8); }
 .ot-glow.on { opacity: 1; }
 
 /* Live map: the brass button with its signal lamp */
-.menu .menu-call, .tc-header .menu a.tc-cta, .menu a.tc-cta { color: #13202C !important; background: linear-gradient(180deg, #D9BE7E, #C4A35A) !important;
-  border-radius: 999px; padding: 10px 18px !important; margin-left: 10px; box-shadow: 0 6px 18px -8px rgba(196,163,90,.9); letter-spacing: .1em; }
+.menu .menu-call, .tc-header .menu a.tc-cta, .menu a.tc-cta { color: #13202C !important; background: linear-gradient(180deg, #D9BE7E, #F47F00) !important;
+  border-radius: 999px; padding: 10px 18px !important; margin-left: 10px; box-shadow: 0 6px 18px -8px rgba(244,127,0,.9); letter-spacing: .1em; }
 .menu a.tc-cta:hover { color: #13202C !important; filter: brightness(1.06); }
 .ot-lamp { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2E9E63; margin-right: 8px; vertical-align: 1px;
   box-shadow: 0 0 0 0 rgba(46,158,99,.7); animation: ot-lamp 1.8s infinite; }
@@ -39,7 +39,7 @@
 
 /* the progress rail */
 .ot-rail { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; background: rgba(255,255,255,.06); }
-.ot-rail i { position: absolute; inset: 0; background: linear-gradient(90deg, #8E7333, #C4A35A 60%, #E8CF93); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
+.ot-rail i { position: absolute; inset: 0; background: linear-gradient(90deg, #8E7333, #F47F00 60%, #E8CF93); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
 
 /* narrow windows and phones: the route map */
 .ot-burger { display: none; }
@@ -48,7 +48,7 @@
   .ot-burger { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 9px 14px; font: 600 .85rem/1 var(--font-head, inherit);
     letter-spacing: .14em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; cursor: pointer; z-index: 41; position: relative; }
   .ot-burger i { position: relative; width: 18px; height: 12px; display: block; }
-  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: #C4A35A; transition: transform .35s, opacity .2s, top .35s; }
+  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: #F47F00; transition: transform .35s, opacity .2s, top .35s; }
   .ot-burger i::before { top: 0; } .ot-burger i b { top: 5px; } .ot-burger i::after { top: 10px; }
   .ot-open .ot-burger i::before { top: 5px; transform: rotate(45deg); }
   .ot-open .ot-burger i::after { top: 5px; transform: rotate(-45deg); }
@@ -58,14 +58,14 @@
     clip-path: circle(0 at calc(100% - 60px) 40px); visibility: hidden; transition: clip-path .55s cubic-bezier(.7,0,.2,1), visibility 0s .55s; overflow-y: auto; }
   .ot-open .menu { clip-path: circle(150% at calc(100% - 60px) 40px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
   .menu::before { content: ""; position: absolute; left: 51px; top: 96px; bottom: 48px; width: 4px; border-radius: 2px;
-    background: repeating-linear-gradient(180deg, #C4A35A 0 4px, transparent 4px 10px); opacity: .5; transform: scaleY(0); transform-origin: top; transition: transform .7s .15s; }
+    background: repeating-linear-gradient(180deg, #F47F00 0 4px, transparent 4px 10px); opacity: .5; transform: scaleY(0); transform-origin: top; transition: transform .7s .15s; }
   .ot-open .menu::before { transform: scaleY(1); }
   .menu a, .menu a.tc-cta { font-size: clamp(1.3rem, 4.5vw, 1.9rem); letter-spacing: .06em; padding: 10px 4px !important; border-radius: 0; margin: 0;
     background: none !important; box-shadow: none; color: #F3EFE4 !important; opacity: 0; transform: translateX(26px); transition: opacity .35s, transform .5s cubic-bezier(.2,.8,.2,1); }
   .menu a.tc-cta { color: #E3C987 !important; }
   .ot-open .menu a { opacity: 1; transform: none; transition-delay: calc(.2s + var(--i, 0) * 55ms); }
-  .menu a::before { content: ""; position: absolute; left: -38px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #C4A35A; transition: background .2s, transform .2s; }
-  .menu a:hover::before, .menu a:focus-visible::before { background: #C4A35A; transform: scale(1.15); }
+  .menu a::before { content: ""; position: absolute; left: -38px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #F47F00; transition: background .2s, transform .2s; }
+  .menu a:hover::before, .menu a:focus-visible::before { background: #F47F00; transform: scale(1.15); }
   .menu a[aria-current="page"]::before { background: #2E9E63; border-color: #2E9E63; box-shadow: 0 0 0 6px rgba(46,158,99,.25); }
   .menu a[aria-current="page"]::after { content: "You are here"; display: block; font: 700 .68rem/1.4 var(--font-body, inherit); letter-spacing: .16em; color: #5FD39A; margin-top: 2px; }
   .ot-open { overflow: hidden; }

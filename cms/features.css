@@ -18,12 +18,12 @@
 @keyframes ots-bar { 50% { opacity: .9; } }
 .ots-keys { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 14px; }
 .ots-keys button { font: inherit; font-weight: 700; padding: 10px 16px; border-radius: 6px; border: 1px solid #0A0C0F; background: linear-gradient(180deg, #4A515B, #30353C); color: #fff; cursor: pointer; }
-.ots-keys button[aria-pressed="true"] { background: linear-gradient(180deg, #C4A35A, #9C7F3C); color: #111; }
+.ots-keys button[aria-pressed="true"] { background: linear-gradient(180deg, #F47F00, #C96500); color: #111; }
 .ots-find { display: grid; gap: 3px; font-size: .8rem; color: #B8C0CC; margin-left: auto; }
 .ots-find input, .ots-listen select { font: inherit; padding: 9px 10px; border-radius: 6px; border: 1px solid #0A0C0F; background: #0F1215; color: #E8ECF1; min-width: 190px; }
 .ots-listen { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.08); }
 .ots-listen label { display: grid; gap: 3px; font-size: .8rem; color: #B8C0CC; }
-.ots-listen .btn { background: #C4A35A; color: #111; border-color: #C4A35A; }
+.ots-listen .btn { background: #F47F00; color: #111; border-color: #F47F00; }
 .ots-note { margin: 12px 0 0; font-size: .82rem; color: #9AA3AF; }
 .ots-table { margin-top: 14px; }
 .ots-table summary { cursor: pointer; font-weight: 700; }
@@ -42,7 +42,7 @@
 .otsun-out dl { display: grid; gap: 6px; margin: 0; }
 .otsun-out dl div { display: grid; grid-template-columns: 150px 1fr; gap: 8px; }
 .otsun-out dt { color: #6B6F75; } .otsun-out dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
-.otsun-verdict { padding: 10px 14px; background: #F3EEE2; border-left: 4px solid #C4A35A; border-radius: 3px; font-weight: 600; }
+.otsun-verdict { padding: 10px 14px; background: #F3EEE2; border-left: 4px solid #F47F00; border-radius: 3px; font-weight: 600; }
 .otsun-dial { position: relative; width: 150px; height: 150px; border-radius: 50%; border: 2px solid #1C2B3A; background: radial-gradient(circle, #FBF8F1, #EDE6D6); }
 .otsun-dial > span { position: absolute; top: 4px; left: 50%; transform: translateX(-50%); font-weight: 800; font-size: .8rem; }
 .otsun-dial i { position: absolute; inset: 0; }
