@@ -643,7 +643,8 @@
       main.insertBefore(ban, first);
       if (h2 && h2.textContent.trim() === title) { h2.classList.add("ot-dup-title"); }   // the banner says it; keep the page's own heading for screen readers
       var box = $(".otb-slides", ban), cap = $(".otb-cap", ban), els = [], cur = -1, timer = null;
-      var order = S.map(function (s, i) { return S[(start + i) % S.length]; });
+      var small = window.innerWidth < 900;      // phones get the 800-pixel copies
+      var order = S.map(function (s, i) { var x = S[(start + i) % S.length]; return small ? { src: x.src.replace(/-1600\.webp$/, "-800.webp"), cap: x.cap } : x; });
       function el(i) {
         if (els[i]) return els[i];
         var d = document.createElement("div"); d.className = "otb-slide" + (i % 2 ? " alt" : "");
