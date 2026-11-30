@@ -253,12 +253,17 @@
   // 9. footer
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   if (ch.footer && /free, open database of American railways/.test(ch.footer.about || "")) ch.footer.about = ch.footer.about.replace("free, open database of American railways", "free, open database of the world's railways, with live railcams");
-  // a column of its own (a footer column holds at most 10 links)
+  // the footer holds at most 4 columns of at most 10 links: Explore, Around the world, Tools, More
   const WORLD = [["World trains", "world-trains"], ["Trains by country", "world-countries"], ["Railcams", "railcams"], ["Compare trains", "compare"], ["Sounds", "sounds"], ["My trains", "my-trains"]];
-  for (const c of ch.footer.columns || []) c.links = c.links.filter((x) => !WORLD.some((w) => w[1] === x.link));
-  let col = (ch.footer.columns || []).find((c) => c.heading === "Around the world");
-  if (!col) { col = { heading: "Around the world", links: [] }; ch.footer.columns.splice(1, 0, col); }
-  col.links = WORLD.map(([label, link]) => ({ label, link }));
+  const by = (h) => (ch.footer.columns || []).find((c) => c.heading === h) || { links: [] };
+  const notWorld = (l) => !WORLD.some((w) => w[1] === l.link);
+  const moreL = by("More").links.filter(notWorld);
+  ch.footer.columns = [
+    { heading: "Explore", links: by("Explore").links.filter(notWorld).concat(moreL.filter((l) => /rail-trails|spotting/.test(l.link))).filter((l, i, a) => a.findIndex((x) => x.link === l.link) === i).slice(0, 10) },
+    { heading: "Around the world", links: WORLD.map(([label, link]) => ({ label, link })) },
+    { heading: "Tools", links: by("Tools").links.filter(notWorld).slice(0, 10) },
+    { heading: "More", links: moreL.filter((l) => !/rail-trails|spotting/.test(l.link)).concat(by("Take part").links.filter(notWorld)).filter((l, i, a) => a.findIndex((x) => x.link === l.link) === i).slice(0, 10) },
+  ];
   await api("PUT", "/api/sites/" + sid + "/chrome", ch);
   say("footer links");
   if (OTW.deploy) { const d = await api("POST", "/api/sites/" + sid + "/deploy", { note: "Worldwide: the World Trains Database, trains by country, live railcams, orange rail lines" }); say("deployed: " + (d.build && d.build.status)); }
