@@ -158,7 +158,11 @@
   const typeSlug = {};
   for (const [g, name, singular, slug] of GROUPS) {
     const list = famous[g] || []; if (!list.length) continue;
-    const countries = [...new Set(list.map((x) => x.country.split(", ")[0]).filter(Boolean))].sort();
+    // a "one of a list" field holds at most 50 options: the 49 countries with the most records, then "Other countries"
+    const tally = {}; for (const x of list) { const c = x.country.split(", ")[0]; if (c) tally[c] = (tally[c] || 0) + 1; }
+    const top = Object.keys(tally).sort((a, b) => tally[b] - tally[a]).slice(0, 49).map((c) => c.slice(0, 60));
+    const countries = top.sort().concat(Object.keys(tally).length > 49 ? ["Other countries"] : []);
+    const countryOf = (x) => { const c = (x.country.split(", ")[0] || "").slice(0, 60); return !c ? "" : top.includes(c) ? c : "Other countries"; };
     const FIELDS = [
       { name: "photo", label: "Photo", type: "link", show: false },
       { name: "photo_credit", label: "Photo credit", type: "text", show: false },
@@ -185,9 +189,9 @@
       const lead = x.lead ? x.lead.split(/\n+/).filter(Boolean).map((p) => "<p>" + esc(p) + "</p>").join("") +
         '<p><small>From the Wikipedia article <a href="' + esc(x.w) + '">' + esc(decodeURIComponent(x.w.split("/wiki/")[1] || "").replace(/_/g, " ")) + '</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></p>' : "";
       const d = {
-        photo: file ? "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_")) : "",
+        photo: file ? ("https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_")).replace(/['()!*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())).slice(0, 500) : "",
         photo_credit: x.img ? [x.img.a, x.img.l].filter(Boolean).join(", ") + " via Wikimedia Commons" : "",
-        country: x.country.split(", ")[0] || "", type: x.type || "", year: x.year ? String(x.year) : "", era: era(x.year),
+        country: countryOf(x), type: (x.type || "").slice(0, 300), year: x.year ? String(x.year) : "", era: era(x.year),
         summary: ((x.lead || "").split(/(?<=\.)\s+(?=[A-Z])/)[0] || (x.desc ? x.desc.charAt(0).toUpperCase() + x.desc.slice(1) + "." : x.name + ".")).slice(0, 400),
         about: lead,
         facts: Object.keys(f).length ? "<ul>" + Object.keys(f).map((k) => "<li><strong>" + esc(k) + ":</strong> " + esc(f[k]) + "</li>").join("") + (x.country ? "<li><strong>Country:</strong> " + esc(x.country) + "</li>" : "") + "</ul>" : "",
