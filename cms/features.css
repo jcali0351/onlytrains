@@ -63,7 +63,7 @@
 @media (prefers-reduced-motion: reduce) { .ots-radio.scanning .ots-bars i { animation: none; opacity: .7; } }
 
 /* the logo (steam locomotive roundel + wordmark): large enough for the roundel's detail */
-body .tc-header .tc-brand img { height: 64px; width: auto; }
+body .tc-header .tc-brand img { height: 64px; width: auto; padding: 20px; box-sizing: content-box; }   /* 20px of room all round the logo */
 @media (max-width: 700px) { body .tc-header .tc-brand img { height: 46px; } }
 
 /* 4. grade crossings */
