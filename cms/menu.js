@@ -26,7 +26,7 @@
   inner.appendChild(track); inner.appendChild(loco);
   var current = menu.querySelector('a[aria-current="page"]'), lastX = null, stopTimer;
   function place(a, instant) {
-    if (!a || window.innerWidth <= 760) { track.classList.remove("on"); loco.classList.remove("on"); return; }
+    if (!a || window.innerWidth <= 1000) { track.classList.remove("on"); loco.classList.remove("on"); return; }
     var box = inner.getBoundingClientRect(), r = a.getBoundingClientRect();
     var x = r.left - box.left + 8, w = Math.max(24, r.width - 16);
     if (instant) { track.style.transition = loco.style.transition = "none"; }
