@@ -151,7 +151,7 @@
   async function pool(items, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; try { await fn(items[k]); } catch (e) { say("error: " + e.message); } } })); }
   const famous = JSON.parse(await raw("data/world/famous.json"));
   const ERAS = ["Before 1850", "1850s", "1860s", "1870s", "1880s", "1890s", "1900s", "1910s", "1920s", "1930s", "1940s", "1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"];
-  const era = (y) => !y ? "" : y < 1850 ? "Before 1850" : (Math.floor(y / 10) * 10) + "s";
+  const era = (y) => !y || y > 2029 ? "" : y < 1850 ? "Before 1850" : (Math.floor(y / 10) * 10) + "s";   // planned trains (2030s) get no era
   const KINDS = { stock: "Train or locomotive class", locos: "Locomotive", services: "Named train" };
   const GROUPS = [["trains", "World trains", "World train", "world-train"], ["railways", "World railways", "World railway", "world-railway"], ["stations", "World stations", "World station", "world-station"]];
   let ct = JSON.parse((await doc("/sites/" + sid + "/content")).querySelector("#ct-data").textContent).types;
