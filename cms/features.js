@@ -1067,8 +1067,8 @@
     }));
   }
   function baseMap(el, opts) {
-    var map = L.map(el, Object.assign({ worldCopyJump: true, preferCanvas: true, scrollWheelZoom: false }, opts || {}));
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { subdomains: "abcd", maxZoom: 18,
+    var map = window.L.map(el, Object.assign({ worldCopyJump: true, preferCanvas: true, scrollWheelZoom: false }, opts || {}));
+    window.L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", { subdomains: "abcd", maxZoom: 18,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>' }).addTo(map);
     map.on("focus", function () { map.scrollWheelZoom.enable(); }); map.on("blur", function () { map.scrollWheelZoom.disable(); });
     return map;
@@ -1155,10 +1155,10 @@
     Promise.all([fetch(WROOT + "journeys.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
       var J = res[0], map = baseMap($(".otj-map", box)).setView([25, 10], 2), layers = {};
       J.forEach(function (j, i) {
-        var col = j.scenic ? "#F47F00" : "#1C2B3A", g = L.featureGroup();
-        if (j.line) j.line.forEach(function (part) { L.polyline(part.map(function (c) { return [c[1], c[0]]; }), { color: col, weight: 4, opacity: .9 }).addTo(g); });
-        else if (j.a && j.b) L.polyline([j.a, j.b], { color: col, weight: 3, opacity: .85, dashArray: "6 6" }).addTo(g);
-        [j.a, j.b].forEach(function (p) { if (p) L.circleMarker(p, { radius: 5, color: "#fff", weight: 2, fillColor: col, fillOpacity: 1 }).addTo(g); });
+        var col = j.scenic ? "#F47F00" : "#1C2B3A", g = window.L.featureGroup();
+        if (j.line) j.line.forEach(function (part) { window.L.polyline(part.map(function (c) { return [c[1], c[0]]; }), { color: col, weight: 4, opacity: .9 }).addTo(g); });
+        else if (j.a && j.b) window.L.polyline([j.a, j.b], { color: col, weight: 3, opacity: .85, dashArray: "6 6" }).addTo(g);
+        [j.a, j.b].forEach(function (p) { if (p) window.L.circleMarker(p, { radius: 5, color: "#fff", weight: 2, fillColor: col, fillOpacity: 1 }).addTo(g); });
         g.bindPopup("<b>" + esc(j.name) + "</b>" + (j.from && j.to ? "<br>" + esc(j.from) + " → " + esc(j.to) : "") + '<br><a href="#j' + i + '">Read more</a>');
         g.addTo(map); layers[i] = g;
       });
@@ -1191,7 +1191,7 @@
     Promise.all([fetch(WROOT + "where-now.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
       var W = res[0], map = baseMap($(".otw2-map", box)).setView([35, 0], 2), marks = [];
       W.forEach(function (w) {
-        var m = L.circleMarker([w[3], w[4]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#F47F00", fillOpacity: .95 });
+        var m = window.L.circleMarker([w[3], w[4]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#F47F00", fillOpacity: .95 });
         m.bindPopup((w[7] ? '<img alt="" src="' + esc(cpic(w[7], 330)) + '" style="width:220px;display:block;margin-bottom:6px">' : "") + "<b>" + esc(w[1]) + "</b><br>" + flagOf(w[2]) + " " + esc(w[5] || "") +
           (w[6] ? "<br>Built " + w[6] : "") + "<br>" + (w[8] ? '<a href="' + esc(w[8]) + '">Full page</a> · ' : "") + '<a href="world-trains.html#set=locos&q=' + encodeURIComponent(w[1]) + '">In the database</a>');
         m.addTo(map); marks.push([w, m]);
