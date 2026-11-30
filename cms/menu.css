@@ -1,8 +1,7 @@
 
 /* ===================== ONLY TRAINS: THE RAILWAY MENU (menu.js) =====================
    Desktop: station-sign labels (Oswald capitals); a soft glass highlight with a brass line glides to the item you
-   point at; items arrive one by one; the header slims on scroll; a brass progress rail fills along its foot with a
-   little locomotive riding it. Live map is a brass button with a signal lamp.
+   point at; items arrive one by one; the header slims on scroll; a brass progress rail fills along its foot. Live map is a brass button with a signal lamp.
    Phones and narrow windows (1180px and less): a full-screen route map, each page a station on the line.
    Reduced motion: everything still, no train. */
 .top { transition: box-shadow .3s; }
@@ -38,17 +37,9 @@
   box-shadow: 0 0 0 0 rgba(46,158,99,.7); animation: ot-lamp 1.8s infinite; }
 @keyframes ot-lamp { 0% { box-shadow: 0 0 0 0 rgba(46,158,99,.7); } 70% { box-shadow: 0 0 0 7px rgba(46,158,99,0); } 100% { box-shadow: 0 0 0 0 rgba(46,158,99,0); } }
 
-/* the progress rail and its locomotive */
+/* the progress rail */
 .ot-rail { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; background: rgba(255,255,255,.06); }
 .ot-rail i { position: absolute; inset: 0; background: linear-gradient(90deg, #8E7333, #C4A35A 60%, #E8CF93); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
-.ot-loco { position: absolute; bottom: 1px; left: 0; width: 34px; height: 18px; pointer-events: none; transform: translateX(var(--ot-x, 0px)); }
-.ot-loco svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.ot-loco .w { transform-box: fill-box; transform-origin: center; }
-.ot-loco.moving .w { animation: ot-spin .35s linear infinite; }
-.ot-loco.moving .puff { animation: ot-puff .8s ease-out infinite; }
-.ot-loco .puff { opacity: 0; }
-@keyframes ot-spin { to { transform: rotate(360deg); } }
-@keyframes ot-puff { 0% { opacity: .7; transform: translate(0, 0) scale(.6); } 100% { opacity: 0; transform: translate(-12px, -8px) scale(1.7); } }
 
 /* narrow windows and phones: the route map */
 .ot-burger { display: none; }
@@ -82,6 +73,4 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .ot-glow, .menu a, .menu, .menu::before, .top-in, .brand img { transition: none !important; }
-  .ot-lamp, .ot-loco .w, .ot-loco .puff { animation: none !important; }
-  .ot-loco { display: none; }
-}
+  .ot-lamp,   }
