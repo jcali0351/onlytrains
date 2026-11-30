@@ -1,0 +1,197 @@
+{
+ "_about": "Search titles, descriptions, corrections and added guide and FAQ blocks for Only Trains' English pages, applied by tools/cms_seo.js. 'replace' swaps exact text in a page's existing blocks; 'after' blocks are added at the end (and replaced on the next run, matched by heading).",
+ "index": {
+  "seo_title": "Only Trains: Live Train Map and World Railway Database",
+  "seo_description": "Watch passenger trains move on a live map, explore 29,000 trains, railways and stations from 132 countries with photos, and watch live railcams.",
+  "replace": [
+   ["Explore 45,581 trains, railways and stations from 150 countries", "Explore more than 29,000 trains, railways and stations from 132 countries, every one with a photo"],
+   ["<strong>17,745</strong> train and locomotive classes, <strong>10,977</strong> named trains, <strong>4,998</strong> railway companies and <strong>6,278</strong> major stations from 150 countries", "<strong>12,473</strong> train and locomotive classes, <strong>5,154</strong> named trains, <strong>1,726</strong> railway companies and <strong>6,231</strong> major stations from 132 countries, each with a photo"],
+   ["45,581 train classes, locomotives, named trains, railways, stations and heritage lines from 150 countries", "29,093 train classes, locomotives, named trains, railways, stations and heritage lines from 132 countries, each with a photo"],
+   ["from America's great union stations to the railways of 150 countries", "from America's great union stations to the railways of 132 countries"]
+  ],
+  "after": [
+   {"type": "faq", "data": {"heading": "Questions about Only Trains", "items": [
+    {"question": "What is Only Trains?", "answer": "A free, open database of the world's railways: train and locomotive classes, preserved locomotives, named trains, railway companies, stations, heritage railways and museums, each with a photo and its sources. It also has a live map of passenger trains, live railcams, departure boards and guides to watching trains safely."},
+    {"question": "Is the live train map real time?", "answer": "Yes, as far as the railways allow. The map reads each railway's own public data feed every 30 to 60 seconds: Amtrak, Brightline, VIA Rail, SEPTA, MBTA, the Long Island Rail Road, Metro-North, and every train in Finland and Norway. Positions can be a few minutes old, so always check the railway itself for tickets and connections."},
+    {"question": "Why can't I see freight trains on the map?", "answer": "The big freight railroads, such as BNSF, Union Pacific, CSX and Norfolk Southern, don't publish where their trains are. To watch freight, try the live railcams: many of them look out over busy freight main lines."},
+    {"question": "Is Only Trains free?", "answer": "Yes. There are no accounts to buy, no ads and no tickets for sale. The records are open data under the Open Database License, and you can embed the live map or a railcam on your own site for free."},
+    {"question": "Where do the photos and facts come from?", "answer": "Facts come from public sources listed on every record, many of them from Wikidata. Photos are public domain or openly licensed pictures from Wikimedia Commons, each credited to its photographer with its license."}
+   ]}}
+  ]
+ },
+ "world-trains": {
+  "seo_title": "World Trains Database: 29,000 Trains, Railways and Stations",
+  "seo_description": "Search the world's train classes, preserved locomotives, named trains, railway companies, stations and heritage railways from 132 countries, with photos.",
+  "replace": [["45,581 trains, locomotives, named trains, railways, stations, heritage lines and railway museums from 150 countries", "29,093 trains, locomotives, named trains, railways, stations, heritage lines and railway museums from 132 countries, every one with a photo"]],
+  "after": [
+   {"type": "text", "data": {"heading": "How to use the World Trains Database", "body": "<p>The database is split into six collections. <strong>Train and locomotive classes</strong> are the designs, such as the Shinkansen N700 or British Rail Class 66. <strong>Individual locomotives</strong> are single engines with their own story, like Flying Scotsman or Union Pacific Big Boy 4014. <strong>Named trains</strong> are services such as the Orient Express, the Glacier Express or the Indian Pacific. <strong>Railway companies</strong>, <strong>major stations</strong> and <strong>heritage railways and museums</strong> complete the picture.</p><p>Search by name, then narrow the list by country, type or era. Sort oldest first to walk through railway history, or newest first to see what is running today. Open any card for its facts, its photo with credit, and links to Wikipedia, Wikidata, the official site and the map.</p><p>Many records have a page of their own, with an introduction and every fact in full; the best-known trains, railways and stations of each country are gathered on the <a href=\"world-countries.html\">country pages</a>. Want to see two designs side by side? Use <a href=\"compare.html\">Compare trains</a>.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about the database", "items": [
+    {"question": "What's the difference between a train class and a locomotive?", "answer": "A class is a design built in numbers, such as the 3,216 cars of the 0 Series Shinkansen. A locomotive record is one particular engine, usually a preserved or famous one, such as LNER 4468 Mallard."},
+    {"question": "How often is the database updated?", "answer": "Every month, from Wikidata and Wikimedia Commons. New records, photos and corrections made there appear here after the next update."},
+    {"question": "A record is wrong or missing. How do I fix it?", "answer": "Most facts come from Wikidata, so the quickest fix is there: open the record's Wikidata link and edit it. You can also send us a correction with a source through Submit a record."}
+   ]}}
+  ]
+ },
+ "railroads": {
+  "seo_title": "US Railroads Database: Logos, Histories and Mergers",
+  "seo_description": "Railroads of the United States past and present: logos, train photos, founding dates, reporting marks, headquarters and how they merged into today's systems.",
+  "replace": [["1,500 railroads of the United States, from the great systems", "Railroads of the United States, from the great systems"]],
+  "after": [
+   {"type": "text", "data": {"heading": "America's railroads, then and now", "body": "<p>At its peak around 1916 the United States had more than 250,000 miles of railroad and well over a thousand operating companies. A century of bankruptcies, mergers and abandonments has folded most of them into a handful of large systems. Today six Class I freight railroads carry most of the country's rail freight: <strong>BNSF</strong>, <strong>Union Pacific</strong>, <strong>CSX</strong>, <strong>Norfolk Southern</strong>, <strong>CPKC</strong> and <strong>CN</strong>, alongside several hundred regional and short-line railroads. Amtrak runs most intercity passenger trains.</p><p>Each railroad here shows when it was founded and, for former railroads, when it ended, with what it grew out of and what it became. Follow those links to trace a family: the <a href=\"family-trees.html\">family trees</a> show how BNSF, CSX and the rest were assembled from hundreds of older companies.</p><h3>Reporting marks</h3><p>Every railroad car in North America carries a reporting mark, a code of two to four letters, followed by a number. BNSF, UP, CSXT and NS are the marks of the big systems; marks ending in X belong to companies that own cars but don't run railroads, such as leasing firms. Look up a number on a locomotive with the <a href=\"unit-lookup.html\">unit lookup</a>.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about US railroads", "items": [
+    {"question": "How many railroads are there in the United States?", "answer": "Six Class I freight railroads (BNSF, Union Pacific, CSX, Norfolk Southern, CPKC and CN) and several hundred regional and short-line railroads, plus Amtrak and the commuter railroads."},
+    {"question": "What does Class I mean?", "answer": "It is the largest category of freight railroad set by the Surface Transportation Board, based on annual operating revenue. The threshold is adjusted for inflation each year."},
+    {"question": "Why are some railroads in the list no longer running?", "answer": "The list covers the past as well as the present. Former railroads show when they ended and which company took them over, so you can follow their lines to today's owners."}
+   ]}}
+  ]
+ },
+ "stations": {
+  "seo_title": "Railroad Stations: Great Union Stations and Depots",
+  "seo_description": "America's railroad stations, from grand union stations to small-town depots: history, architecture, the trains that still call, and then-and-now photos.",
+  "after": [
+   {"type": "text", "data": {"heading": "Reading a station", "body": "<p>A station tells you what its railroad hoped to be. <strong>Union stations</strong> were shared by several railroads, which is why big cities such as Washington, Chicago, Los Angeles and Kansas City built them on a monumental scale: one terminal instead of many, with a waiting room fit for a capital. <strong>Combination depots</strong> in small towns held a waiting room, an agent's office with a bay window looking up and down the line, and a freight room under one roof.</p><p>Railroads built in the style of their age: Beaux-Arts marble in the early 1900s, Mission Revival across the Southwest, Art Deco in the 1930s. Many stations outlived their trains and became museums, libraries, restaurants and offices; others are busier than ever as commuter rail returns. Each record notes the architect, the style, the year it opened and the trains that still stop there.</p><p>For stations elsewhere in the world, see the <a href=\"world-trains.html#set=stations\">world's major stations</a>; those in Finland, Norway and Switzerland have <a href=\"departures.html\">live departure boards</a>.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about stations", "items": [
+    {"question": "What is a union station?", "answer": "A station shared by two or more railroads. Before mergers, many cities had several competing railroads, and a union station let passengers change trains in one building."},
+    {"question": "Can I take photos at a station?", "answer": "In public areas of stations that are open to the public, photography for personal use is generally allowed. Stay behind the platform edge line, don't use flash toward train crews, and follow staff instructions and posted rules."}
+   ]}}
+  ]
+ },
+ "museums": {
+  "seo_title": "Railroad Museums: Where to See Historic Trains",
+  "seo_description": "Railroad museums, roundhouses and historic sites open to the public, with what each preserves, the famous locomotives you can see and links to plan a visit.",
+  "after": [
+   {"type": "text", "data": {"heading": "Planning a museum visit", "body": "<p>Railroad museums range from national collections with dozens of locomotives under one roof to a volunteer group restoring a single coach in a former freight house. The best visits combine both kinds: a big museum for the famous engines, and a small one for the people who keep the old skills alive.</p><ul><li><strong>Check the season.</strong> Many smaller museums open only on weekends from spring to autumn, and outdoor collections may close in winter.</li><li><strong>Look for operating days.</strong> Museums with track often run rides or steam days a few times a year; those are the days to go.</li><li><strong>Ask about the shop.</strong> Restoration shops are the heart of many museums, and some offer tours.</li></ul><p>To find a particular engine, use <a href=\"where-now.html\">Where is it now?</a>: famous locomotives worldwide on a map, at the museum or heritage railway that keeps them today.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about railroad museums", "items": [
+    {"question": "Which museums have the most famous locomotives?", "answer": "Big national collections such as the National Railway Museum in York (Mallard, Flying Scotsman at times), the California State Railroad Museum in Sacramento and the B&O Railroad Museum in Baltimore hold many famous engines. Use Where is it now? to search for a particular one."},
+    {"question": "Can I volunteer at a railroad museum?", "answer": "Almost every museum welcomes volunteers, from restoring equipment to giving tours. Contact the museum directly; many train new volunteers from scratch."}
+   ]}}
+  ]
+ },
+ "heritage-railways": {
+  "seo_title": "Heritage and Scenic Railways: Ride Historic Trains",
+  "seo_description": "Tourist and heritage railways where you can still ride behind steam and vintage diesels: routes, lengths, gauges, motive power and links to each railway.",
+  "after": [
+   {"type": "text", "data": {"heading": "Riding a heritage railway", "body": "<p>A heritage railway runs historic trains for the public, usually on a line that lost its regular service. Volunteers often do much of the work, from firing the locomotive to staffing the ticket office. Rides last from twenty minutes to a full day, and many lines run special trains: dinner trains, Santa trains, autumn foliage trips and galas where several visiting locomotives work at once.</p><p><strong>Narrow-gauge lines</strong> such as the Durango &amp; Silverton and the Cumbres &amp; Toltec run on track narrower than the standard 4 ft 8½ in, which let builders squeeze tight curves through mountain country. <strong>Standard-gauge lines</strong> often run larger engines and sometimes connect with the national network.</p><p>Timetables, fares and special events change every season, so always check the railway's own website before you travel. For the world's grandest rides, see <a href=\"rail-journeys.html\">Great rail journeys</a>.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about heritage railways", "items": [
+    {"question": "Do heritage railways run all year?", "answer": "Most run seasonally, often from spring to autumn, with special trains around holidays. A few run year-round. Check each railway's own timetable."},
+    {"question": "What's the difference between narrow gauge and standard gauge?", "answer": "Gauge is the distance between the rails. Standard gauge is 4 ft 8½ in (1,435 mm). Narrow-gauge lines use less, often 3 ft in the American West, which made them cheaper to build through mountains."}
+   ]}}
+  ]
+ },
+ "rail-trails": {
+  "seo_title": "Rail-Trails: Walk and Cycle Old Railroad Routes",
+  "seo_description": "Former railroad lines that are now public walking and cycling trails: length, surface, the railroad that built them and the history you pass along the way.",
+  "after": [
+   {"type": "text", "data": {"heading": "Why railroad grades make great trails", "body": "<p>Railroads were built for heavy trains, so their grades are gentle, usually under two percent, and their curves wide. That makes an abandoned line ideal for walking, cycling and wheelchairs: long, level runs through country no road reaches, with bridges, tunnels and cuttings along the way. In the United States, the federal railbanking law lets a closed line be kept as a trail while it is preserved for possible future rail use.</p><p>Look for the railroad's traces as you go: mileposts, signal bases, culverts with builders' dates, and old depots now serving as trailheads and visitor centers. Each record lists the railroad that built the line, the length and the surface, so you know what kind of bike or shoe to bring.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about rail-trails", "items": [
+    {"question": "Are rail-trails flat?", "answer": "Mostly. Railroad grades rarely exceed two percent, so rail-trails are among the easiest long-distance trails, though mountain lines can climb steadily for miles."},
+    {"question": "Can a rail-trail become a railroad again?", "answer": "Under US railbanking, a line converted to a trail is preserved as a corridor that could return to rail use if needed. It has happened, though rarely."}
+   ]}}
+  ]
+ },
+ "model-trains": {
+  "seo_title": "Model Train Scales and Makers: HO, N, O and More",
+  "seo_description": "Model railway scales and gauges explained (HO, N, O, Z, G, OO) and the companies that make model trains, from Märklin and Lionel to Kato and Bachmann.",
+  "after": [
+   {"type": "text", "data": {"heading": "Choosing a scale", "body": "<p>Scale is how much smaller than real life a model is; gauge is the distance between its rails. The most popular scale in the world is <strong>HO</strong> (1:87), a good balance of detail and space. <strong>N</strong> (1:160) fits a whole main line on a bookshelf, and <strong>Z</strong> (1:220) fits a railway in a briefcase. <strong>O</strong> (1:48 in North America) and the big garden scales around <strong>G</strong> suit running trains you can see from across the room or the yard. In Britain, <strong>OO</strong> (1:76.2) runs on the same track as HO, a quirk from the early days of small electric motors.</p><p>Pick a scale for the space you have and the trains you love: most makers specialize in particular railways and eras. Each maker's record shows when and where it was founded and the scales it works in.</p>"}},
+   {"type": "faq", "data": {"heading": "Questions about model trains", "items": [
+    {"question": "What is the most popular model train scale?", "answer": "HO, at 1:87, is the most popular scale worldwide, with the widest choice of locomotives, cars and scenery."},
+    {"question": "What's the difference between HO and OO?", "answer": "Both run on the same 16.5 mm track, but OO models are built to 1:76.2, slightly larger than HO's 1:87, because early British motors needed more room inside smaller British locomotives."}
+   ]}}
+  ]
+ },
+ "locomotives": {
+  "seo_title": "Locomotives: Famous Engines, Classes and How They Work",
+  "seo_description": "Famous steam, diesel and electric locomotives with their builders, classes and where they survive today, and a guide to how locomotives work.",
+  "after": [
+   {"type": "faq", "data": {"heading": "Questions about locomotives", "items": [
+    {"question": "What was the largest steam locomotive?", "answer": "Union Pacific's 4000 class Big Boys of 1941 are among the largest and heaviest steam locomotives ever built. Big Boy 4014 was restored and runs again on Union Pacific."},
+    {"question": "What does 4-8-8-4 mean?", "answer": "It is Whyte notation for steam locomotives: four leading wheels, two sets of eight driving wheels and four trailing wheels. Big Boy is a 4-8-8-4."},
+    {"question": "How does a diesel-electric locomotive work?", "answer": "A diesel engine turns a generator or alternator, and the electricity drives traction motors on the axles. It avoids a huge mechanical gearbox and lets the motors act as brakes on downgrades."},
+    {"question": "What's the fastest steam locomotive?", "answer": "LNER A4 4468 Mallard holds the world speed record for steam: 126 mph (203 km/h), set on 3 July 1938."}
+   ]}}
+  ]
+ },
+ "live-map": {
+  "seo_title": "Live Train Map: Amtrak, Commuter Rail and More in Real Time",
+  "seo_description": "Track passenger trains in real time: Amtrak, Brightline, VIA Rail, SEPTA, MBTA, LIRR, Metro-North, Finland and Norway, with routes, delays and live railcams.",
+  "after": [
+   {"type": "faq", "data": {"heading": "Live map questions", "items": [
+    {"question": "How do I find a specific train?", "answer": "Use the list beside the map: search by train name or number, then click it to center the map and see its route, speed, next stop and delay."},
+    {"question": "What do the map buttons do?", "answer": "Rail lines shows railways worldwide in orange. Night view darkens the map. Track owners and Crossings show who owns each US line and its grade crossings when you zoom in. Places adds stations, heritage railways and museums; Railcams adds live cameras; Electrification and Gauge color the lines by power system and track width."},
+    {"question": "Can I put this map on my website?", "answer": "Yes, free: go to Embed a live map and copy the code."}
+   ]}}
+  ]
+ },
+ "railcams": {
+  "seo_title": "Live Railcams: Watch Trains Live Around the World",
+  "seo_description": "Watch more than 100 live railway cameras: Shinkansen in Japan, freight across America, UK heritage lines, Dutch and Czech stations. Free, updated daily.",
+  "after": [
+   {"type": "text", "data": {"heading": "Getting the most out of railcams", "body": "<p>Railcams are cameras pointed at railway lines that stream live, day and night. The best ones sit beside junctions and busy main lines where something passes every few minutes. Cameras marked <strong>PTZ</strong> pan, tilt and zoom to follow trains; <strong>fixed</strong> cameras hold one view.</p><ul><li><strong>Watch at the right time.</strong> Freight main lines in the US are busiest overnight; commuter lines peak in the morning and evening rush; Japanese cameras are busiest during the Japanese day.</li><li><strong>Turn the sound up.</strong> Many cameras carry audio: horns, crossing bells, and sometimes a scanner feed from the railroad radio.</li><li><strong>Find a camera near you</strong> on the <a href=\"live-map.html\">live map</a>: switch on Railcams to see every camera as a pin.</li></ul><p>The list is checked every morning and only streams that are live are shown. The cameras belong to their owners, many of them volunteers and community groups who keep them running.</p>"}},
+   {"type": "faq", "data": {"heading": "Railcam questions", "items": [
+    {"question": "Why is a camera not playing?", "answer": "Live streams end and restart, and owners sometimes take a camera offline. The list is refreshed every morning; if one doesn't play, try another."},
+    {"question": "Can I put a railcam on my website?", "answer": "Yes. Go to Embed a live map or railcam, choose the camera and copy the code."}
+   ]}}
+  ]
+ },
+ "rail-journeys": {
+  "seo_title": "Great Rail Journeys: The World's Most Scenic Train Rides",
+  "seo_description": "The world's great scenic train journeys on a map: Glacier Express, the Ghan, California Zephyr, Flåm Line, West Highland Line and more, with booking links.",
+  "after": [
+   {"type": "text", "data": {"heading": "Planning a great rail journey", "body": "<p>The great journeys fall into three kinds. <strong>Mountain railways</strong> such as the Glacier Express, Bernina Express and Flåm Line pack drama into a few hours: spiral tunnels, viaducts and passes above the tree line. <strong>Long-distance trains</strong> such as the California Zephyr, the Canadian, the Indian Pacific and the Ghan cross whole continents over two to four days, with sleeping cars and dining cars. <strong>Luxury trains</strong> such as the Rocky Mountaineer and Belmond's trains in Peru make the train itself the destination.</p><ul><li><strong>Book early</strong> for summer and for sleeping cars; the best-known trains sell out months ahead.</li><li><strong>Sit on the right side.</strong> Railway enthusiasts' forums and the operators themselves often say which side has the best views.</li><li><strong>Check the season.</strong> Some mountain lines run reduced service in winter, while others, like the Bergen Line, are at their most dramatic in snow.</li></ul><p>Only Trains sells no tickets: each journey links to its operator's own website.</p>"}},
+   {"type": "faq", "data": {"heading": "Rail journey questions", "items": [
+    {"question": "What is the most scenic train ride in the world?", "answer": "Favourites include the Glacier Express and Bernina Express in Switzerland, the Flåm Line and Bergen Line in Norway, the West Highland Line in Scotland and the California Zephyr across the Rockies and Sierra Nevada."},
+    {"question": "What is the longest train journey?", "answer": "The Trans-Siberian Railway from Moscow to Vladivostok covers 9,289 km, the longest railway line in the world, and takes about a week without stops."}
+   ]}}
+  ]
+ },
+ "departures": {
+  "seo_title": "Live Train Departures: Finland, Norway and Switzerland",
+  "seo_description": "Live departure boards for every station in Finland, Norway and Switzerland: next trains, platforms and delays, refreshed every minute from open railway data.",
+  "after": [
+   {"type": "faq", "data": {"heading": "Departure board questions", "items": [
+    {"question": "Why only Finland, Norway and Switzerland?", "answer": "Their railways publish live departures as open data that any website may use without a key. We add more countries as their railways open their data."},
+    {"question": "Are the times local?", "answer": "Yes. Boards show the station's own local time, and delays as the railway reports them."}
+   ]}}
+  ]
+ },
+ "timeline": {"seo_title": "Railway History Timeline: 1801 to Today, Decade by Decade", "seo_description": "Two centuries of railway history decade by decade: the first iron railways, famous locomotives, great stations and today's high-speed trains."},
+ "quiz": {"seo_title": "Train Quiz: Guess the Locomotive from the Photo", "seo_description": "Test your train knowledge: guess the locomotive or the country from a photo, and play the daily five, the same five trains for everyone each day."},
+ "compare": {"seo_title": "Compare Trains: Speed, Power and Numbers Built", "seo_description": "Put any two locomotives or train classes side by side: top speed, power, how many were built and when they ran. 12,000 classes with photos."},
+ "sounds": {"seo_title": "Train Sounds: Horns, Whistles, Steam and Crossings", "seo_description": "Listen to freely licensed railway sounds: train horns, steam locomotives at work, level-crossing bells and station announcements, all credited."},
+ "where-now": {"seo_title": "Where Is It Now? Preserved Locomotives on a Map", "seo_description": "Where famous preserved locomotives and trains are today: museums, heritage railways and parks on a world map. Search for Flying Scotsman, Big Boy and more."},
+ "world-countries": {"seo_title": "Trains and Railways by Country", "seo_description": "The railways of 132 countries: train classes, locomotives, named trains, railway companies, stations and heritage lines with photos.", "replace": [["The railways of 150 countries.", "The railways of 132 countries."]]},
+ "embed": {"seo_title": "Free Live Train Map and Railcam Embeds", "seo_description": "Put a live train map or a railcam on your museum, club or blog website for free: choose what to show and copy the code."},
+ "rail-news": {"seo_title": "Rail News: Railway Headlines from Around the World", "seo_description": "Daily railway news headlines from railways, transport agencies and the railway press, by country, each linking to its source."},
+ "this-week": {"seo_title": "This Week in Railways: Anniversaries, Railcam and News", "seo_description": "The locomotive and railcam of the week, this week's railway anniversaries and the latest rail news from around the world."},
+ "my-trains": {"seo_title": "My Trains: Your Trainspotting Log and Badges", "seo_description": "Keep your own trainspotting log: tick off trains, stations and railways you've seen and collect badges. Stored in your browser only."},
+ "contribute": {"seo_title": "Become an Only Trains Contributor", "seo_description": "Write for Only Trains: museum volunteers, historians and railfans can get their own editor sign-in and send articles and photos for review."},
+ "safety": {
+  "seo_title": "Rail Safety: How to Watch Trains Safely and Legally",
+  "seo_description": "How to watch and photograph trains safely and legally: why tracks are private property, how to cross, platform safety and official rail safety resources.",
+  "after": [
+   {"type": "faq", "data": {"heading": "Rail safety questions", "items": [
+    {"question": "Is it illegal to walk on railroad tracks?", "answer": "Yes, in almost every case. Railroad tracks, bridges, tunnels and yards are private property, and walking on them without permission is trespassing and the most common cause of rail deaths."},
+    {"question": "How long does a train take to stop?", "answer": "A freight train at 55 mph can need a mile or more to stop, even in an emergency. Trains can't swerve, so the only safe place is off the tracks."},
+    {"question": "Where is it legal to photograph trains?", "answer": "From public places: station platforms open to the public, public roads and sidewalks, parks, and official overlooks. Never cross tracks except at a marked crossing."},
+    {"question": "What should I do if a car is stuck on a crossing?", "answer": "Get everyone out and away from the tracks at once, then call the number on the blue Emergency Notification System sign at the crossing, and 911."}
+   ]}}
+  ]
+ },
+ "crossings": {"seo_title": "Grade Crossing Lookup: Every US Railroad Crossing", "seo_description": "Look up any US railroad grade crossing: crossing number, railroad, trains a day, top speed, warning devices and the emergency phone number."},
+ "train-radio": {"seo_title": "Railroad Radio Frequencies and Live Scanner Feeds", "seo_description": "The 91 AAR railroad radio channels (160.215 to 161.565 MHz), a channel lookup, and live railroad scanner feeds by state."},
+ "light-planner": {"seo_title": "Train Photography Light Planner: Sun Angle and Golden Hour", "seo_description": "Plan train photos: sun direction and height for any place and time, sunrise, sunset, golden hour, and which side of the track will be lit."},
+ "switchyard": {"seo_title": "Switchyard: A Free Train Puzzle Game", "seo_description": "Route each arriving cut of cars to the siding of its color in Switchyard, a free railroad puzzle game you play in the browser."},
+ "unit-lookup": {"seo_title": "Locomotive Number Lookup: Road and Builder's Numbers", "seo_description": "Look up a locomotive by its road number, old numbers or builder's number, and find its class, builder and the railroads it ran for."},
+ "spotting": {"seo_title": "Legal Train Spotting Locations", "seo_description": "Legal, public places to watch trains: stations, parks, bridges with public sidewalks and official overlooks, with what you can expect to see."},
+ "histories": {"seo_title": "Railroad History: Companies and Moments That Shaped It", "seo_description": "Stories from railroad history: the companies, people and moments that shaped America's railroads, with sources."},
+ "lines": {"seo_title": "Railroad Lines and Routes", "seo_description": "America's important railroad lines: who owns and operates them, where they run, the trains that use them and their history."},
+ "glossary": {"seo_title": "Railroad Glossary: Terms Railfans and Railroaders Use", "seo_description": "A railroad glossary: from consist and DPU to reporting marks, Whyte notation, wheel arrangements and the slang railroaders use."},
+ "family-trees": {"seo_title": "Railroad Family Trees: How Today's Railroads Formed", "seo_description": "How BNSF, Union Pacific, CSX, Norfolk Southern and others grew out of hundreds of older railroads, generation by generation."},
+ "by-state": {"seo_title": "Trains by US State: Stations, Museums and Railways", "seo_description": "Railroad stations, heritage railways, museums, locomotives and places to watch trains in every US state."},
+ "about": {"seo_title": "About Only Trains and Its Sources", "seo_description": "Only Trains is a free, open database of the world's railways with a live train map and live railcams: where its information comes from and how to help."},
+ "contact": {"seo_title": "Contact Only Trains", "seo_description": "Questions about a record, corrections with a source, ideas for the live map, or a museum collection to publish: contact Only Trains."},
+ "submit": {"seo_title": "Submit a Record or Train Photo", "seo_description": "Add a locomotive, station, railway, museum or legal place to watch trains to Only Trains, or send a train photo you took yourself."},
+ "search": {"seo_title": "Search Only Trains", "seo_description": "Search every locomotive, railroad, station, museum, heritage railway and model train maker in Only Trains, plus the World Trains Database."},
+ "blog": {"seo_title": "Only Trains Blog: Railway History, Guides and News", "seo_description": "Stories from railway history, guides to watching and riding trains, and the news shaping the world's railways, each with its sources."}
+}

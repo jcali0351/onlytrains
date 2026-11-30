@@ -435,7 +435,7 @@
       if (cbox) countries(meta, cbox);
       if (!box) return;
       var counts = meta.pics || meta.sets, total = 0; Object.keys(counts).forEach(function (k) { total += counts[k]; });      // only records with a photo are shown
-      var cn = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ"; }).sort(function (a, b) { return meta.countries[a][0].localeCompare(meta.countries[b][0]); });
+      var cn = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ" && (!meta.pic_countries || meta.pic_countries.indexOf(c) >= 0); }).sort(function (a, b) { return meta.countries[a][0].localeCompare(meta.countries[b][0]); });
       box.innerHTML =
         '<p class="otw-total"><b>' + nf(total) + "</b> " + L("records from") + " <b>" + nf(cn.length) + "</b> " + L("countries") + "</p>" +
         '<div class="otw-tabs" role="tablist">' + SETS.map(function (s) { return '<button type="button" role="tab" data-set="' + s[0] + '" aria-selected="false">' + esc(s[1]) + " <small>" + nf(counts[s[0]] || 0) + "</small></button>"; }).join("") + "</div>" +
@@ -777,6 +777,12 @@
       }
       if (facts.Country || facts.State) { o.address = { "@type": "PostalAddress" }; if (facts.Country) o.address.addressCountry = facts.Country; if (facts.State) o.address.addressRegion = facts.State; }
       data.push(o);
+    }
+    if (file === "index.html" || file === "") {      // the homepage: the site itself, with its search box, and who publishes it
+      data.push({ "@context": "https://schema.org", "@type": "WebSite", name: "Only Trains", url: site, inLanguage: "en",
+        potentialAction: { "@type": "SearchAction", target: site + "search.html?q={search_term_string}", "query-input": "required name=search_term_string" } });
+      data.push({ "@context": "https://schema.org", "@type": "Organization", name: "Only Trains", url: site, logo: site + "favicon.svg",
+        sameAs: ["https://github.com/jcali0351/onlytrains"], parentOrganization: { "@type": "Organization", name: "Tenshi Systems", url: "https://tenshisystems.com/" } });
     }
     data.forEach(function (d) { var s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(d); document.head.appendChild(s); });
   })();

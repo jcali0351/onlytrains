@@ -109,5 +109,7 @@ for c, sets in by.items():
     if c == "ZZ": continue
     countries[c] = {"name": cname.get(c, c), "counts": {s: len(v) for s, v in sets.items()},
                     "top": {s: [[q, rows[q][1][1], rows[q][1][4], rows[q][1][5], page.get(q, "")] for q in sorted(v, key=lambda q: -fame.get(q, 0))[:24]] for s, v in sets.items()}}
+meta["pic_countries"] = sorted(countries)                 # countries with at least one photographed record
+(W.OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 (W.OUT / "countries.json").write_text(json.dumps(countries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print("done:", {g: len(v) for g, v in out.items()}, len(countries), "countries")
