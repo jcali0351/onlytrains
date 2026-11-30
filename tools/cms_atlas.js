@@ -41,6 +41,10 @@
     const k = m.trim().toUpperCase(); if (!k) continue;
     if (!marks[k] || e.data.status === "Operating") marks[k] = { name: e.title, link: rt.slug + "-" + e.slug + ".html" };
   }
+  // well-known marks Wikidata doesn't record on these companies' items
+  for (const [m, n] of [["NS", "Norfolk Southern Railway"], ["AMTK", "Amtrak"], ["CSXT", "CSX Transportation"], ["KCS", "Kansas City Southern Railway"]]) {
+    const e = rr.find((x) => x.title === n); if (e && !marks[m]) marks[m] = { name: e.title, link: rt.slug + "-" + e.slug + ".html" };
+  }
   say("reporting marks: " + Object.keys(marks).length);
   await api("PUT", "/api/templates/" + OTA.tpl + "/file", { path: "rail-places.json", text: JSON.stringify({ places, marks }) });
   // the Live map page: atlas buttons on, places file set

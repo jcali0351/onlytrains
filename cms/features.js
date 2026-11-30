@@ -392,4 +392,22 @@
     a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Search</span>';
     var cta = $(".tc-cta, .btn", menu); menu.insertBefore(a, cta || null);
   })();
+
+  // ---------------------------------------------------------------- 7. record pages: no repeated facts
+  (function () {
+    var e = $(".tw-entry"); if (!e) return;
+    // the decade a railroad was founded is there for filtering; on its page the exact year already says it
+    var dts = Array.prototype.slice.call(e.querySelectorAll(".tw-entry-facts dt"));
+    var has = function (t) { return dts.some(function (d) { return d.textContent.trim() === t; }); };
+    dts.forEach(function (d) { if (d.textContent.trim() === "Founded in" && has("Founded")) d.parentNode.remove(); });
+    // a summary that only repeats the first lines of "About"
+    var longs = Array.prototype.slice.call(e.querySelectorAll(".tw-cl-long"));
+    var sum = longs.filter(function (b) { var h = b.querySelector("h2"); return h && h.textContent.trim() === "Summary"; })[0];
+    var about = longs.filter(function (b) { var h = b.querySelector("h2"); return h && h.textContent.trim() === "About"; })[0];
+    if (sum && about) {
+      var norm = function (t) { return t.replace(/\s+/g, " ").trim().toLowerCase(); };
+      var st = norm(sum.textContent.replace(/^\s*Summary/, "")), at = norm(about.textContent.replace(/^\s*About/, ""));
+      if (st && at.indexOf(st.slice(0, 120)) === 0) sum.remove();
+    }
+  })();
 })();
