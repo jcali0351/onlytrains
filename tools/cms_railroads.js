@@ -100,7 +100,7 @@
       predecessors: (r.predecessors || []).join(", "), successors: (r.successors || []).join(", "), website: r.website || "", summary,
       about: r.lead ? r.lead.split(/\n+/).map((p) => "<p>" + esc(p) + "</p>").join("") + '<p><small>From the Wikipedia article <a href="' + esc(r.article) + '">' + esc(decodeURIComponent(r.article.split("/wiki/")[1] || "").replace(/_/g, " ")) + '</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></p>' : "",
       locomotives: ls.length ? "<ul>" + ls.map((e) => '<li><a href="locomotives-' + esc(e.slug) + '.html">' + esc(e.title) + "</a></li>").join("") + "</ul>" : "",
-      credits: (r.train || r.logo) ? "<ul>" + credit(r.train, "Train photo") + credit(r.logo, "Logo") + "</ul>" + (r.train && r.train.desc ? "<p><small>" + esc(r.train.desc.slice(0, 240)) + "</small></p>" : "") : "",
+      credits: (r.train || r.logo) ? "<ul>" + credit(r.train, "Train photo") + credit(r.logo, "Logo") + "</ul>" : "",
       sources: '<ul><li><a href="https://www.wikidata.org/wiki/' + r.qid + '">Wikidata ' + r.qid + "</a> (CC0): dates, headquarters, reporting marks, gauge, predecessors and successors.</li>" + (r.article ? '<li><a href="' + esc(r.article) + '">Wikipedia</a> (CC BY-SA 4.0): the text under About.</li>' : "") + "</ul>",
     };
     const b = { title: r.name, slug: r.slug, data: d, status: "published" };
