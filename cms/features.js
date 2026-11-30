@@ -7,6 +7,7 @@
                    sunset, golden hour, and whether a train on the track in front of you is lit from your side.
                    Spotting location pages with a latitude and longitude get it filled in.
    3. .ot-yard     Switchyard: a dispatch puzzle.
+   5. .ot-units    Unit lookup: road numbers, old numbers and builder's numbers (units.json, written by tools/cms_features.js).
    4. .ot-xing     Grade crossings: the FRA crossing inventory (data.transportation.gov, read live), by city or near you. Route each arriving cut of cars into the siding of its colour.
    Everything runs in the visitor's browser; nothing is sent anywhere. */
 (function () {
@@ -271,13 +272,16 @@
     box.innerHTML = '<form class="otx-find"><label><span>State</span><select class="otx-state"><option value="">Choose a state</option>' +
       STATES.map(function (s) { return "<option value=\"" + s + "\">" + esc(title(s)) + "</option>"; }).join("") + "</select></label>" +
       '<label class="otx-city"><span>City or town</span><input type="text" placeholder="e.g. Madison" autocomplete="off"></label>' +
+      '<label class="otx-sub"><span>or subdivision</span><input type="text" placeholder="e.g. Reedsburg" autocomplete="off"></label>' +
       '<label class="otx-pub"><input type="checkbox" checked> Public road crossings only</label>' +
       '<button class="btn" type="submit">Find crossings</button>' + (navigator.geolocation ? '<button class="btn otx-near" type="button">Near me</button>' : "") + "</form>" +
+      '<form class="otx-idform"><label><span>Crossing number</span><input type="text" placeholder="e.g. 966208H (on the blue sign)" autocomplete="off"></label>' +
+      '<button class="btn" type="submit">Look it up</button></form>' +
       '<p class="otx-count" aria-live="polite"></p><div class="otx-list"></div>';
     var count = $(".otx-count", box), list = $(".otx-list", box);
-    function q(where, limit) {
-      var pub = $(".otx-pub input", box).checked ? " AND crossingtype='Public'" : "";
-      var u = API + "?$limit=" + (limit || 300) + "&$order=railroadname,crossingid&$where=" + encodeURIComponent("crossingclosed='No' AND crossingposition='At Grade' AND latitude IS NOT NULL" + pub + " AND " + where);
+    function q(where, limit, any) {
+      var pub = !any && $(".otx-pub input", box).checked ? " AND crossingtype='Public'" : "";
+      var u = API + "?$limit=" + (limit || 300) + "&$order=railroadname,railroadsubdivision,railroadmilepostnumber&$where=" + encodeURIComponent((any ? "" : "crossingclosed='No' AND crossingposition='At Grade' AND latitude IS NOT NULL" + pub + " AND ") + where);
       count.textContent = "Asking the Federal Railroad Administration…"; list.innerHTML = "";
       return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
     }
@@ -302,6 +306,9 @@
         return '<article class="otx-item"><p class="otx-id">Crossing ' + esc(c.crossingid) + " · " + esc(c.crossingtype || "") + "</p><h3>" + esc(title(road)) + "</h3>" +
           '<p class="otx-where">' + esc(title(c.cityname)) + ", " + esc(title(c.countyname)) + " County · " + esc(c.railroadname || "") + "</p>" +
           "<dl><div><dt>Trains a day</dt><dd>" + (trains || sw ? trains + " through" + (sw ? ", " + sw + " switching" : "") + (pax ? " (" + pax + " passenger)" : "") : "none reported") + "</dd></div>" +
+          (c.railroadsubdivision && !/^#N/.test(c.railroadsubdivision) ? "<div><dt>Subdivision</dt><dd>" + esc(title(c.railroadsubdivision)) + (c.railroaddivision && !/^#N/.test(c.railroaddivision) ? " (" + esc(title(c.railroaddivision)) + " Division)" : "") + "</dd></div>" : "") +
+          (n(c.railroadmilepostnumber) ? "<div><dt>Milepost</dt><dd>" + esc(String(+c.railroadmilepostnumber)) + (c.nearesttimetablestation ? " (near " + esc(title(c.nearesttimetablestation)) + ")" : "") + "</dd></div>" : "") +
+          (c.crossingclosed === "Yes" ? "<div><dt>Status</dt><dd>Closed</dd></div>" : "") + (c.crossingposition && c.crossingposition !== "At Grade" ? "<div><dt>Position</dt><dd>" + esc(c.crossingposition) + "</dd></div>" : "") +
           "<div><dt>Top timetable speed</dt><dd>" + (n(c.maximumtimetablespeed) ? n(c.maximumtimetablespeed) + " mph" : "not reported") + "</dd></div>" +
           "<div><dt>Warning devices</dt><dd>" + esc(devices(c)) + "</dd></div>" +
           (c.whistleban === "Yes" ? "<div><dt>Quiet zone</dt><dd>Yes (no routine horn)</dd></div>" : "") +
@@ -314,9 +321,16 @@
     function fail() { count.textContent = "The FRA data service didn’t answer. Please try again in a moment."; }
     $(".otx-find", box).addEventListener("submit", function (e) {
       e.preventDefault();
-      var st = $(".otx-state", box).value, city = $(".otx-city input", box).value.trim().toUpperCase().replace(/'/g, "''");
+      var st = $(".otx-state", box).value, city = $(".otx-city input", box).value.trim().toUpperCase().replace(/'/g, "''"), sub = $(".otx-sub input", box).value.trim().toUpperCase().replace(/'/g, "''");
       if (!st) { count.textContent = "Choose a state first."; return; }
-      q("statename='" + st + "'" + (city ? " AND upper(cityname) like '" + city + "%'" : "")).then(function (r) { draw(r, "in " + (city ? title(city) + ", " : "") + title(st)); }).catch(fail);
+      q("statename='" + st + "'" + (city ? " AND upper(cityname) like '" + city + "%'" : "") + (sub ? " AND upper(railroadsubdivision) like '" + sub + "%'" : ""))
+        .then(function (r) { draw(r, (sub ? "on the " + title(sub) + " Subdivision " : "") + "in " + (city ? title(city) + ", " : "") + title(st)); }).catch(fail);
+    });
+    $(".otx-idform", box).addEventListener("submit", function (e) {
+      e.preventDefault();
+      var id = $(".otx-idform input", box).value.trim().toUpperCase().replace(/[^0-9A-Z]/g, "");
+      if (!/^\d{6}[A-Z]$/.test(id)) { count.textContent = "A crossing number is six digits and a letter, like 966208H."; return; }
+      q("crossingid='" + id + "'", 5, true).then(function (r) { draw(r, "with number " + id); }).catch(fail);
     });
     var near = $(".otx-near", box);
     if (near) near.addEventListener("click", function () {
@@ -334,5 +348,40 @@
           }).catch(fail);
       }, function () { count.textContent = "Your location isn’t available. Choose a state instead."; });
     });
+  })();
+
+  // ---------------------------------------------------------------- 5. unit lookup (.ot-units): units.json from the installer
+  (function () {
+    var box = $(".ot-units"); if (!box) return;
+    var sj = Array.prototype.slice.call(document.scripts).filter(function (s) { return /site\.js(\?|$)/.test(s.src); })[0];
+    var URL_ = (sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "") + "units.json";
+    box.innerHTML = '<form class="otu-find" role="search"><label><span>Number, builder’s number, class or railroad</span><input type="search" placeholder="e.g. 4014, 3008, GS-4 or Santa Fe" autocomplete="off"></label>' +
+      '<button class="btn" type="submit">Look up</button></form><p class="otu-count" aria-live="polite"></p><div class="otu-list"></div>';
+    var inp = $("input", box), count = $(".otu-count", box), list = $(".otu-list", box), U = null;
+    var q0 = new URLSearchParams(location.search).get("q"); if (q0) inp.value = q0;
+    function run() {
+      var q = inp.value.trim(); if (!U || !q) { list.innerHTML = ""; count.textContent = U ? "" : "Loading the roster…"; return; }
+      history.replaceState(null, "", location.pathname + "?q=" + encodeURIComponent(q));
+      var ql = q.toLowerCase(), digits = q.replace(/\D/g, "");
+      var scored = U.map(function (u) {
+        var nums = (u[2] + " " + u[3]).split(/\s+/).filter(Boolean), s = 0;
+        if (digits && nums.some(function (n) { return n.replace(/\D/g, "") === digits; })) s = 3;
+        else if (nums.some(function (n) { return n.toLowerCase().indexOf(ql) >= 0; })) s = 2;
+        else if ((u[1] + " " + u[4] + " " + u[5] + " " + u[7]).toLowerCase().indexOf(ql) >= 0) s = 1;
+        return [s, u];
+      }).filter(function (x) { return x[0]; }).sort(function (a, b) { return b[0] - a[0] || a[1][1].localeCompare(b[1][1]); });
+      count.textContent = scored.length ? scored.length + (scored.length === 1 ? " locomotive matches." : " locomotives match.") : "No locomotive in Only Trains matches. Try fewer digits, or the railroad’s name.";
+      list.innerHTML = scored.slice(0, 60).map(function (x) {
+        var u = x[1];
+        return '<article class="otu-item"><h3><a href="locomotives-' + esc(u[0]) + '.html">' + esc(u[1]) + "</a></h3><dl>" +
+          (u[2] ? "<div><dt>Numbers carried</dt><dd>" + esc(u[2].split(" ").join(", ")) + "</dd></div>" : "") +
+          (u[3] ? "<div><dt>Builder’s number</dt><dd>" + esc(u[3]) + "</dd></div>" : "") +
+          (u[4] || u[5] || u[6] ? "<div><dt>Built</dt><dd>" + esc([u[5], u[6], u[4] ? "class " + u[4] : ""].filter(Boolean).join(", ")) + "</dd></div>" : "") +
+          (u[7] ? "<div><dt>Railroads</dt><dd>" + esc(u[7]) + "</dd></div>" : "") + "</dl></article>";
+      }).join("");
+    }
+    $("form", box).addEventListener("submit", function (e) { e.preventDefault(); run(); });
+    var t = null; inp.addEventListener("input", function () { clearTimeout(t); t = setTimeout(run, 250); });
+    fetch(URL_).then(function (r) { return r.json(); }).then(function (d) { U = d; run(); }).catch(function () { count.textContent = "The roster didn’t load. Please refresh the page."; });
   })();
 })();

@@ -96,3 +96,20 @@ body header.top.tc-header > * { position: relative; }
 /* railroad pages: the logo below the train photo, small on white rather than stretched like a photo */
 body .tw-entry-more img[src*="-logo-"] { width: auto; max-width: 260px; max-height: 200px; object-fit: contain; background: #fff; padding: 14px; border: 1px solid #DDD8CC; border-radius: 6px; }
 body .tw-cl-cards .tw-cl-item img[src*="-logo-"] { object-fit: contain; background: #fff; padding: 18px; }
+
+.otx-idform { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 10px; padding: 12px 14px; background: #fff; border: 1px dashed #C9C3B5; border-radius: 6px; }
+.otx-idform label { display: grid; gap: 3px; font-size: .8rem; font-weight: 700; color: #1C2B3A; }
+.otx-idform input { font: inherit; font-weight: 400; padding: 8px 9px; border: 1px solid #C9C3B5; border-radius: 4px; min-width: 260px; }
+
+/* 5. unit lookup */
+.ot-units { max-width: 1100px; }
+.otu-find { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; padding: 14px; background: #fff; border: 1px solid #DDD8CC; border-radius: 6px; }
+.otu-find label { display: grid; gap: 3px; flex: 1; min-width: 260px; font-size: .8rem; font-weight: 700; color: #1C2B3A; }
+.otu-find input { font: inherit; font-weight: 400; padding: 9px 10px; border: 1px solid #C9C3B5; border-radius: 4px; }
+.otu-count { color: #6B6F75; margin: 12px 0; }
+.otu-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+.otu-item { background: #fff; border: 1px solid #DDD8CC; border-radius: 6px; padding: 12px 14px; font-size: .9rem; }
+.otu-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.otu-item dl { display: grid; gap: 3px; margin: 0; }
+.otu-item dl div { display: grid; grid-template-columns: 130px 1fr; gap: 6px; }
+.otu-item dt { color: #6B6F75; } .otu-item dd { margin: 0; font-weight: 600; }

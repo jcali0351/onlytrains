@@ -110,9 +110,26 @@
         if (b.locLabel && !/^Q\d+$/.test(b.locLabel.value)) f.loc.add(b.locLabel.value);
       }
     }
+    // numbers and operators over time: fleet numbers (P2802, issued by P2378) and operators (P137), with their dates
+    const LIN = {};
+    for (let i = 0; i < qs.length; i += 150) {
+      const vals = qs.slice(i, i + 150).map((x) => "wd:" + x).join(" ");
+      const nums = await wd(`SELECT ?i ?num ?byLabel ?from ?to WHERE { VALUES ?i { ${vals} } ?i p:P2802 ?st . ?st ps:P2802 ?num .
+        OPTIONAL { ?st pq:P2378 ?by } OPTIONAL { ?st pq:P580 ?from } OPTIONAL { ?st pq:P582 ?to } SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`);
+      const ops = await wd(`SELECT ?i ?opLabel ?from ?to WHERE { VALUES ?i { ${vals} } ?i p:P137 ?st . ?st ps:P137 ?op .
+        OPTIONAL { ?st pq:P580 ?from } OPTIONAL { ?st pq:P582 ?to } SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`);
+      const lab = (b, k) => b[k] && !/^Q\d+$/.test(b[k].value) ? b[k].value : "";
+      for (const b of nums) (LIN[qid(b, "i")] = LIN[qid(b, "i")] || []).push({ num: b.num.value, rr: lab(b, "byLabel"), from: b.from ? yearOf(b.from.value) : "", to: b.to ? yearOf(b.to.value) : "" });
+      for (const b of ops) { const l = LIN[qid(b, "i")] = LIN[qid(b, "i")] || []; const rr = lab(b, "opLabel"); if (rr && !l.some((x) => x.rr === rr && x.num)) l.push({ num: "", rr, from: b.from ? yearOf(b.from.value) : "", to: b.to ? yearOf(b.to.value) : "" }); }
+    }
+    const UNITS = [];
     let n = 0;
     await pool(L, 4, async (e) => {
-      const q = qOf(e), f = F[q]; if (!f) return;
+      const q = qOf(e), f = F[q];
+      const lin = (LIN[q] || []).filter((x, k, a) => a.findIndex((y) => y.num === x.num && y.rr === x.rr && y.from === x.from) === k).sort((a, b) => (a.from || "9999").localeCompare(b.from || "9999"));
+      UNITS.push([e.slug, e.title, [...new Set([e.data.road_number || ""].concat(lin.map((x) => x.num)).filter(Boolean))].join(" "), f ? [...f.sn].join(" ") : "",
+                  e.data.class || "", e.data.builder || "", e.data.year || "", [...new Set(lin.map((x) => x.rr).concat(e.data.owner ? [e.data.owner] : []).filter(Boolean))].join("; ")]);
+      if (!f) return;
       const j = (s) => [...s].filter(Boolean).sort().join(", ");
       const d = Object.assign({}, e.data, { builder_number: j(f.sn), in_service: j(f.svc), retired: j(f.ret), operators: j(f.op), heritage: j(f.her) });
       const ev = [];
@@ -121,12 +138,16 @@
       if (f.ret.size) ev.push("<li><b>" + esc(j(f.ret)) + "</b> Retired.</li>");
       if (f.her.size) ev.push("<li>Listed: " + esc(j(f.her)) + ".</li>");
       if (f.loc.size) ev.push("<li>Now at " + esc(j(f.loc)) + ".</li>");
+      if (lin.length) ev.push("</ul><h3>Numbers and owners over time</h3><ul>" + lin.map((x) => "<li><b>" + esc(x.from || x.to ? (x.from || "?") + "–" + (x.to || "") : "Years not recorded") + "</b> " +
+        esc(x.rr || "Railroad not recorded") + (x.num ? ", No. " + esc(x.num) : "") + "</li>").join("") + "</ul><ul>");
       d.history = ev.length ? "<ul>" + ev.join("") + '</ul><p><small>From <a href="https://www.wikidata.org/wiki/' + q + '">Wikidata ' + q + "</a> (CC0). Know more of this locomotive's story, a restoration or an overhaul? " +
         '<a href="submit.html">Add it with a source</a>.</small></p>' : "";
       const changed = ["builder_number", "in_service", "retired", "operators", "heritage", "history"].some((k) => (e.data[k] || "") !== (d[k] || ""));
       if (changed) { await save(e, d); n++; }
     });
-    say("locomotives enriched: " + n + " of " + L.length);
+    say("locomotives enriched: " + n + " of " + L.length + "; with lineage: " + Object.keys(LIN).length);
+    await api("PUT", "/api/templates/" + OTF.tpl + "/file", { path: "units.json", text: JSON.stringify(UNITS) });
+    say("unit index: " + UNITS.length);
   }
 
   // 4. stations: the era they were built, and heritage designations from Wikidata
@@ -190,6 +211,10 @@
       "Throw the right switch before the head car reaches it. The timetable tightens as you go, and express cuts run faster. Three wrong sidings and the shift is over.</p>" }),
     nb("html", { html: '<div class="ot-yard"><p>The game needs JavaScript.</p></div>' }),
   ], { seo_description: "A switching puzzle: route each cut of cars to its siding before the timetable catches you." });
+  await page("unit-lookup", "Unit lookup", [
+    nb("text", { heading: "Unit lookup", body: "<p>Read a number off a locomotive in a photo? Type it here: the road number on the cab or nose, an old number it carried, or the builder's number from its plate. You'll see every locomotive in Only Trains that matches, with the railroads it ran for and when. Searching a reporting mark or a class works too.</p><p><small>Numbers, builder's numbers and operators come from Wikidata (CC0), including the years each number was carried where Wikidata records them.</small></p>" }),
+    nb("html", { html: '<div class="ot-units"><p>The lookup needs JavaScript. Browse the <a href="locomotives.html">locomotives</a> instead.</p></div>' }),
+  ], { seo_description: "Look up a locomotive by its road number, old numbers or builder's number, and see every railroad it ran for." });
   await page("crossings", "Crossings", [
     nb("text", { heading: "Grade crossings", body: "<p>Every open public and private crossing where a road meets the track at grade, from the Federal Railroad Administration's crossing inventory: the railroad, how many trains a day, the top timetable speed, the warning devices, and the railroad's emergency number. Find crossings in a town, or near you.</p>" }),
     nb("html", { html: '<div class="ot-xing"><p>The crossing search needs JavaScript. The data: <a href="https://data.transportation.gov/d/m2f8-22s6">FRA Crossing Inventory</a>.</p></div>' }),
@@ -206,7 +231,7 @@
   }
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   const cols = (ch.footer && ch.footer.columns) || [];
-  const tools = [{ label: "Grade crossings", link: "crossings" }, { label: "Train radio", link: "train-radio" }, { label: "Light planner", link: "light-planner" }, { label: "Switchyard game", link: "switchyard" }];
+  const tools = [{ label: "Unit lookup", link: "unit-lookup" }, { label: "Grade crossings", link: "crossings" }, { label: "Train radio", link: "train-radio" }, { label: "Light planner", link: "light-planner" }, { label: "Switchyard game", link: "switchyard" }];
   let col = cols.find((c) => c.heading === "Tools");
   if (!col) { col = { heading: "Tools", links: [] }; cols.splice(Math.min(1, cols.length), 0, col); }
   for (const t of tools) if (!col.links.some((l) => l.link === t.link)) col.links.push(t);
