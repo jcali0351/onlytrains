@@ -19,6 +19,10 @@
   function $(s, el) { return (el || document).querySelector(s); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // the visible labels in German and Japanese pages (languages.py: the page's <html lang>)
+  var LANG = (document.documentElement.lang || "en").slice(0, 2).toLowerCase();
+  var TR = {"Train and locomotive classes": {"de": "Zug- und Lokomotivbaureihen", "ja": "車両形式"}, "Individual locomotives": {"de": "Einzelne Lokomotiven", "ja": "個々の機関車"}, "Named trains": {"de": "Zugläufe mit Namen", "ja": "愛称列車"}, "Railway companies": {"de": "Bahngesellschaften", "ja": "鉄道会社"}, "Major stations": {"de": "Große Bahnhöfe", "ja": "主要駅"}, "Heritage railways and museums": {"de": "Museumsbahnen und Museen", "ja": "保存鉄道と博物館"}, "records from": {"de": "Einträge aus", "ja": "件・"}, "countries": {"de": "Ländern", "ja": "か国"}, "Search by name, e.g. Shinkansen, Flying Scotsman, Class 66": {"de": "Nach Namen suchen, z. B. Shinkansen, Flying Scotsman, Baureihe 66", "ja": "名前で検索（例：新幹線、フライング・スコッツマン、Class 66）"}, "Every country": {"de": "Alle Länder", "ja": "すべての国"}, "Every type": {"de": "Alle Arten", "ja": "すべての種類"}, "Any era": {"de": "Jede Epoche", "ja": "すべての年代"}, "Before 1850": {"de": "Vor 1850", "ja": "1850年以前"}, "1850 to 1899": {"de": "1850 bis 1899", "ja": "1850〜1899年"}, "1900 to 1944": {"de": "1900 bis 1944", "ja": "1900〜1944年"}, "1945 to 1979": {"de": "1945 bis 1979", "ja": "1945〜1979年"}, "1980 to 1999": {"de": "1980 bis 1999", "ja": "1980〜1999年"}, "2000 and later": {"de": "Ab 2000", "ja": "2000年以降"}, "A to Z": {"de": "A bis Z", "ja": "名前順"}, "Oldest first": {"de": "Älteste zuerst", "ja": "古い順"}, "Newest first": {"de": "Neueste zuerst", "ja": "新しい順"}, "With a photo": {"de": "Mit Foto", "ja": "写真あり"}, "Full Only Trains page": {"de": "Ganze Only-Trains-Seite", "ja": "Only Trains の詳細ページ"}, "Official site": {"de": "Offizielle Website", "ja": "公式サイト"}, "Map": {"de": "Karte", "ja": "地図"}, "Everywhere": {"de": "Überall", "ja": "すべて"}, "Watch on YouTube": {"de": "Auf YouTube ansehen", "ja": "YouTubeで見る"}, "I’ve seen it": {"de": "Gesehen!", "ja": "見た！"}, "✓ Seen it": {"de": "✓ Gesehen", "ja": "✓ 見た"}, "Train one": {"de": "Erster Zug", "ja": "1つ目の列車"}, "Train two": {"de": "Zweiter Zug", "ja": "2つ目の列車"}, "Choose two trains to compare.": {"de": "Wähle zwei Züge zum Vergleichen.", "ja": "比較する列車を2つ選んでください。"}, "Choose a train": {"de": "Zug wählen", "ja": "列車を選択"}, "Open all sections": {"de": "Alle Abschnitte öffnen", "ja": "すべて開く"}, "Close all sections": {"de": "Alle Abschnitte schließen", "ja": "すべて閉じる"}, "Steam whistles": {"de": "Dampfpfeifen", "ja": "汽笛"}, "Steam at work": {"de": "Dampf in Aktion", "ja": "走る蒸気機関車"}, "Horns": {"de": "Signalhörner", "ja": "警笛"}, "Trains passing": {"de": "Vorbeifahrende Züge", "ja": "通過する列車"}, "Diesels and electrics": {"de": "Diesel- und Elektroloks", "ja": "ディーゼル・電気機関車"}, "Crossings": {"de": "Bahnübergänge", "ja": "踏切"}, "Stations": {"de": "Bahnhöfe", "ja": "駅"}, "On board": {"de": "An Bord", "ja": "車内"}, "in railway history": {"de": "in der Eisenbahngeschichte", "ja": "の鉄道史"}, "Around the world": {"de": "Rund um die Welt", "ja": "世界の鉄道"}};
+  function L(s) { return (TR[s] && TR[s][LANG]) || s; }
 
   // ---------------------------------------------------------------- 1. radio scanner
   (function () {
@@ -403,8 +407,8 @@
   (function () {
     var box = $(".ot-world"), cbox = $(".ot-world-countries"); if (!box && !cbox) return;
     var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
-    var SETS = [["stock", "Train and locomotive classes"], ["locos", "Individual locomotives"], ["services", "Named trains"],
-      ["railways", "Railway companies"], ["stations", "Major stations"], ["places", "Heritage railways and museums"]];
+    var SETS = [["stock", L("Train and locomotive classes")], ["locos", L("Individual locomotives")], ["services", L("Named trains")],
+      ["railways", L("Railway companies")], ["stations", L("Major stations")], ["places", L("Heritage railways and museums")]];
     var SETNAME = {}; SETS.forEach(function (s) { SETNAME[s[0]] = s[1]; });
     var json = {}; function load(u) { return json[u] || (json[u] = fetch(BASE + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); }
     function flag(cc) { return cc && cc !== "ZZ" && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : "🌐"; }
@@ -432,14 +436,14 @@
       var total = 0; Object.keys(meta.sets).forEach(function (k) { total += meta.sets[k]; });
       var cn = Object.keys(meta.countries).filter(function (c) { return c !== "ZZ"; }).sort(function (a, b) { return meta.countries[a][0].localeCompare(meta.countries[b][0]); });
       box.innerHTML =
-        '<p class="otw-total"><b>' + nf(total) + "</b> records from <b>" + nf(cn.length) + "</b> countries</p>" +
+        '<p class="otw-total"><b>' + nf(total) + "</b> " + L("records from") + " <b>" + nf(cn.length) + "</b> " + L("countries") + "</p>" +
         '<div class="otw-tabs" role="tablist">' + SETS.map(function (s) { return '<button type="button" role="tab" data-set="' + s[0] + '" aria-selected="false">' + esc(s[1]) + " <small>" + nf(meta.sets[s[0]] || 0) + "</small></button>"; }).join("") + "</div>" +
-        '<form class="otw-bar" role="search"><input type="search" class="otw-q" placeholder="Search by name, e.g. Shinkansen, Flying Scotsman, Class 66" aria-label="Search">' +
-        '<select class="otw-c" aria-label="Country"><option value="">Every country</option>' + cn.map(function (c) { return '<option value="' + c + '">' + flag(c) + " " + esc(meta.countries[c][0]) + "</option>"; }).join("") + "</select>" +
-        '<select class="otw-t" aria-label="Type"><option value="">Every type</option></select>' +
-        '<select class="otw-e" aria-label="Era"><option value="">Any era</option><option value="0-1849">Before 1850</option><option value="1850-1899">1850 to 1899</option><option value="1900-1944">1900 to 1944</option><option value="1945-1979">1945 to 1979</option><option value="1980-1999">1980 to 1999</option><option value="2000-2999">2000 and later</option></select>' +
-        '<select class="otw-s" aria-label="Sort"><option value="az">A to Z</option><option value="old">Oldest first</option><option value="new">Newest first</option></select>' +
-        '<label class="otw-ph"><input type="checkbox" class="otw-p"> With a photo</label></form>' +
+        '<form class="otw-bar" role="search"><input type="search" class="otw-q" placeholder="' + esc(L("Search by name, e.g. Shinkansen, Flying Scotsman, Class 66")) + '" aria-label="Search">' +
+        '<select class="otw-c" aria-label="Country"><option value="">' + L("Every country") + '</option>' + cn.map(function (c) { return '<option value="' + c + '">' + flag(c) + " " + esc(meta.countries[c][0]) + "</option>"; }).join("") + "</select>" +
+        '<select class="otw-t" aria-label="Type"><option value="">' + L("Every type") + '</option></select>' +
+        '<select class="otw-e" aria-label="Era"><option value="">' + L("Any era") + '</option><option value="0-1849">' + L("Before 1850") + '</option><option value="1850-1899">' + L("1850 to 1899") + '</option><option value="1900-1944">' + L("1900 to 1944") + '</option><option value="1945-1979">' + L("1945 to 1979") + '</option><option value="1980-1999">' + L("1980 to 1999") + '</option><option value="2000-2999">' + L("2000 and later") + '</option></select>' +
+        '<select class="otw-s" aria-label="Sort"><option value="az">' + L("A to Z") + '</option><option value="old">' + L("Oldest first") + '</option><option value="new">' + L("Newest first") + '</option></select>' +
+        '<label class="otw-ph"><input type="checkbox" class="otw-p"> ' + L("With a photo") + '</label></form>' +
         '<p class="otw-count" aria-live="polite"></p><div class="otw-grid"></div><p class="otw-more-wrap"><button type="button" class="btn otw-more" hidden>Show more</button></p>' +
         '<p class="otw-credit">Facts: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0). Photos: Wikimedia Commons, credited on each record. Updated ' + esc(meta.built) + ".</p>" +
         '<dialog class="otw-dlg" aria-label="Record"><div class="otw-dlg-in"></div></dialog>';
@@ -460,7 +464,7 @@
         var used = {}; rows.forEach(function (r) { if (!st.c || r[2].split("|").indexOf(st.c) >= 0) used[r[3]] = (used[r[3]] || 0) + 1; });
         var T = meta.types[st.set] || [], sel = $(".otw-t", box);
         if (st.t && !used[st.t]) st.t = "";
-        sel.innerHTML = '<option value="">Every type</option>' + Object.keys(used).sort(function (a, b) { return used[b] - used[a]; }).filter(function (i) { return T[i]; })
+        sel.innerHTML = '<option value="">' + L("Every type") + '</option>' + Object.keys(used).sort(function (a, b) { return used[b] - used[a]; }).filter(function (i) { return T[i]; })
           .map(function (i) { return '<option value="' + i + '"' + (String(i) === st.t ? " selected" : "") + ">" + esc(T[i]) + " (" + nf(used[i]) + ")</option>"; }).join("");
       }
       function run() {
@@ -508,11 +512,11 @@
             (x.d ? '<p class="otw-desc">' + esc(x.d.charAt(0).toUpperCase() + x.d.slice(1)) + "</p>" : "") +
             "<dl>" + Object.keys(x.f).map(function (k) { return "<div><dt>" + esc(k) + "</dt><dd>" + esc(x.f[k]) + "</dd></div>"; }).join("") + "</dl>" +
             '<p class="otw-links"><button type="button" class="ot-seen" data-key="' + esc(q) + '" data-name="' + esc(r[1]) + '" data-set="' + esc(st.set) + '" data-cc="' + esc(r[2].split("|")[0]) +
-            '" data-type="' + esc((meta.types[st.set] || [])[r[3]] || "") + '"></button> ' + (x.page ? '<a class="btn" href="' + esc(x.page) + '">Full Only Trains page</a> ' : "") +
+            '" data-type="' + esc((meta.types[st.set] || [])[r[3]] || "") + '"></button> ' + (x.page ? '<a class="btn" href="' + esc(x.page) + '">' + L("Full Only Trains page") + '</a> ' : "") +
             (x.w ? '<a href="' + esc(x.w) + '" target="_blank" rel="noopener">Wikipedia</a> ' : "") +
             '<a href="https://www.wikidata.org/wiki/' + esc(q) + '" target="_blank" rel="noopener">Wikidata</a> ' +
-            (x.web ? '<a href="' + esc(x.web) + '" target="_blank" rel="noopener nofollow">Official site</a> ' : "") +
-            (x.ll ? '<a href="https://www.openstreetmap.org/?mlat=' + x.ll[0] + "&amp;mlon=" + x.ll[1] + "#map=15/" + x.ll[0] + "/" + x.ll[1] + '" target="_blank" rel="noopener">Map</a>' : "") + "</p>";
+            (x.web ? '<a href="' + esc(x.web) + '" target="_blank" rel="noopener nofollow">' + L("Official site") + '</a> ' : "") +
+            (x.ll ? '<a href="https://www.openstreetmap.org/?mlat=' + x.ll[0] + "&amp;mlon=" + x.ll[1] + "#map=15/" + x.ll[0] + "/" + x.ll[1] + '" target="_blank" rel="noopener">' + L("Map") + '</a>' : "") + "</p>";
           if (window.OTSeen) window.OTSeen.paint(inner);
         }).catch(function () { var p = $("p", inner); if (p) p.textContent = "The details didn’t load. Please try again."; });
       }
@@ -548,7 +552,7 @@
       cams.forEach(function (c) { by[c.country] = (by[c.country] || 0) + 1; });
       var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }), cur = "";
       box.innerHTML = '<div class="otc-stage" hidden><div class="otc-frame"></div><p class="otc-now"></p></div>' +
-        '<div class="otc-chips" role="group" aria-label="Country"><button type="button" aria-pressed="true" data-c="">Everywhere <small>' + cams.length + "</small></button>" +
+        '<div class="otc-chips" role="group" aria-label="Country"><button type="button" aria-pressed="true" data-c="">' + L("Everywhere") + ' <small>' + cams.length + "</small></button>" +
         names.map(function (n) { var cc = cams.filter(function (c) { return c.country === n; })[0].cc; return '<button type="button" aria-pressed="false" data-c="' + esc(n) + '">' + flag(cc) + " " + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("") + "</div>" +
         '<div class="otc-grid"></div><p class="otc-note">Live streams belong to the cameras’ owners and play in YouTube’s own player. A camera can go offline at any time; if one doesn’t play, try another. List checked ' + esc(d.checked || "") + ".</p>";
       var grid = $(".otc-grid", box), stage = $(".otc-stage", box);
@@ -563,7 +567,7 @@
         stage.hidden = false;
         $(".otc-frame", box).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v) + '?autoplay=1&mute=1&playsinline=1&rel=0" title="' + esc(c.t) +
           '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-        $(".otc-now", box).innerHTML = "<b>" + esc(c.t) + "</b> " + flag(c.cc) + " " + esc(c.country) + ' · <a href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener">Watch on YouTube</a>' +
+        $(".otc-now", box).innerHTML = "<b>" + esc(c.t) + "</b> " + flag(c.cc) + " " + esc(c.country) + ' · <a href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener">' + L("Watch on YouTube") + '</a>' +
           (c.chid ? ' · <a href="https://www.youtube.com/channel/' + esc(c.chid) + '" target="_blank" rel="noopener">' + esc(c.ch) + "</a>" : "");
         stage.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
       }
@@ -589,7 +593,7 @@
       var hs = prose.querySelectorAll(":scope > h3"); if (hs.length < 4) return;
       var wrap = document.createElement("div"); wrap.className = "ot-folds";
       var ctl = document.createElement("p"); ctl.className = "ot-folds-ctl";
-      ctl.innerHTML = '<button type="button" class="ot-folds-all" aria-pressed="false">Open all sections</button>';
+      ctl.innerHTML = '<button type="button" class="ot-folds-all" aria-pressed="false">' + L("Open all sections") + '</button>';
       prose.insertBefore(ctl, hs[0]); prose.insertBefore(wrap, hs[0]);
       var node = wrap.nextSibling, cur = null;
       while (node) {
@@ -608,7 +612,7 @@
         node = next;
       }
       function set(sec, open) { var btn = sec.querySelector(".ot-fold-btn"); btn.setAttribute("aria-expanded", String(open)); sec.querySelector(".ot-fold-body").hidden = !open; sec.classList.toggle("open", open); }
-      function sync() { var all = [].every.call(wrap.querySelectorAll(".ot-fold"), function (s) { return s.classList.contains("open"); }); var a = $(".ot-folds-all", ctl); a.setAttribute("aria-pressed", String(all)); a.textContent = all ? "Close all sections" : "Open all sections"; }
+      function sync() { var all = [].every.call(wrap.querySelectorAll(".ot-fold"), function (s) { return s.classList.contains("open"); }); var a = $(".ot-folds-all", ctl); a.setAttribute("aria-pressed", String(all)); a.textContent = all ? L("Close all sections") : L("Open all sections"); }
       wrap.addEventListener("click", function (e) { var btn = e.target.closest(".ot-fold-btn"); if (!btn) return; var sec = btn.closest(".ot-fold"); set(sec, !sec.classList.contains("open")); sync(); });
       $(".ot-folds-all", ctl).addEventListener("click", function () { var open = this.getAttribute("aria-pressed") !== "true"; wrap.querySelectorAll(".ot-fold").forEach(function (s) { set(s, open); }); sync(); });
       function fromHash() { var t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t && t.classList.contains("ot-fold")) { set(t, true); sync(); t.scrollIntoView(); } }
@@ -666,7 +670,7 @@
     var box = $(".ot-today"); if (!box) return;
     var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
     var d = new Date(), mm = ("0" + (d.getMonth() + 1)).slice(-2), dd = ("0" + d.getDate()).slice(-2);
-    var day = d.toLocaleDateString("en-US", { month: "long", day: "numeric" });
+    var day = d.toLocaleDateString(LANG === "en" ? "en-US" : LANG, { month: "long", day: "numeric" });
     var SETNAME = { stock: "Train class", locos: "Locomotive", services: "Named train", railways: "Railway", stations: "Station", places: "Heritage line or museum" };
     function hide() { var s = box.closest("section"); if (!s) return; s.hidden = true; var h = s.previousElementSibling; if (h && /On this day/.test(h.textContent.slice(0, 80))) h.hidden = true; }
     fetch(BASE + "onthisday/" + mm + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (M) {
@@ -674,7 +678,7 @@
       var pick = list.slice(0, 40), seed = +(mm + dd), shown = [];
       for (var i = 0; i < pick.length && shown.length < 6; i++) { var e = pick[(i * 7 + seed) % pick.length]; if (shown.indexOf(e) < 0) shown.push(e); }   // the same six for everyone today
       shown.sort(function (a, b) { return a[3] - b[3]; });
-      box.innerHTML = '<p class="ott-date"><b>' + esc(day) + "</b> in railway history</p><ol class=\"ott-list\">" + shown.map(function (e) {
+      box.innerHTML = '<p class="ott-date"><b>' + esc(day) + "</b> " + L("in railway history") + "</p><ol class=\"ott-list\">" + shown.map(function (e) {
         var f = e[5] ? e[5].split("/").slice(2).join("/") : "";
         return '<li><a href="world-trains.html#set=' + e[1] + "&amp;q=" + encodeURIComponent(e[2]) + '">' +
           (f ? '<img loading="lazy" alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=330">' : '<span class="ott-nopic" aria-hidden="true"></span>') +
@@ -703,7 +707,7 @@
       for (var i = 0; i < N.length && hits.length < 400; i++) { var k = N[i][0].toLowerCase().indexOf(q); if (k >= 0) hits.push([k === 0 ? 0 : 1, N[i][4] ? 0 : 1, N[i]]); }
       hits.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1] || a[2][0].length - b[2][0].length; });
       if (!hits.length) { box.innerHTML = ""; return; }
-      box.innerHTML = "<h3>Around the world <small>" + (hits.length >= 400 ? "400+" : hits.length) + " in the World Trains Database</small></h3><ul>" + hits.slice(0, 24).map(function (h) {
+      box.innerHTML = "<h3>" + L("Around the world") + " <small>" + (hits.length >= 400 ? "400+" : hits.length) + " in the World Trains Database</small></h3><ul>" + hits.slice(0, 24).map(function (h) {
         var r = h[2], href = r[4] || "world-trains.html#set=" + SETS[r[1]] + "&q=" + encodeURIComponent(r[0]);
         return '<li><a href="' + esc(href) + '">' + esc(r[0]) + "</a> <small>" + flag(r[3]) + " " + esc(LABEL[r[1]]) + "</small></li>";
       }).join("") + '</ul><p><a href="world-trains.html#q=' + encodeURIComponent(inp.value.trim()) + '">Search the World Trains Database</a></p>';
@@ -790,7 +794,7 @@
       var d = load();
       (root || document).querySelectorAll(".ot-seen").forEach(function (b) {
         var on = !!d[b.getAttribute("data-key")];
-        b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "✓ Seen it" : "I’ve seen it";
+        b.setAttribute("aria-pressed", String(on)); b.textContent = on ? L("✓ Seen it") : L("I’ve seen it");
         b.title = on ? "In your spotting log (My trains). Click to take it out." : "Add to your spotting log (My trains)";
       });
     }
@@ -888,11 +892,11 @@
     function flag(c) { return /^[A-Z]{2}$/.test(c || "") && c !== "ZZ" ? String.fromCodePoint(127397 + c.charCodeAt(0), 127397 + c.charCodeAt(1)) : ""; }
     function num(s) { var m = /([\d,]+(?:\.\d+)?)/.exec(String(s || "")); return m ? parseFloat(m[1].replace(/,/g, "")) : null; }
     box.innerHTML = '<div class="otc2-pick">' + ["a", "b"].map(function (k) {
-      return '<div class="otc2-side" data-side="' + k + '"><label>Train ' + (k === "a" ? "one" : "two") + '<input type="search" autocomplete="off" placeholder="e.g. Shinkansen N700, Class 66, Big Boy"></label><ul class="otc2-sug" role="listbox"></ul></div>';
+      return '<div class="otc2-side" data-side="' + k + '"><label>' + L(k === "a" ? "Train one" : "Train two") + '<input type="search" autocomplete="off" placeholder="e.g. Shinkansen N700, Class 66, Big Boy"></label><ul class="otc2-sug" role="listbox"></ul></div>';
     }).join('<span class="otc2-vs" aria-hidden="true">vs</span>') + '</div><div class="otc2-out" aria-live="polite"><p class="otc2-hint">Loading the train list…</p></div>';
     Promise.all([J("meta.json"), J("stock.json")]).then(function (r) {
       meta = r[0]; rows = r[1];
-      $(".otc2-hint", box).textContent = "Choose two trains to compare.";
+      $(".otc2-hint", box).textContent = L("Choose two trains to compare.");
       var h = new URLSearchParams(location.hash.slice(1));
       ["a", "b"].forEach(function (k) { var q = h.get(k), row = q && rows.filter(function (x) { return x[0] === q; })[0]; if (row) choose(k, row); });
     }).catch(function () { $(".otc2-out", box).innerHTML = "<p>The train list didn’t load. Please refresh the page.</p>"; });
@@ -916,7 +920,7 @@
       var out = $(".otc2-out", box), A = pick.a, B = pick.b; if (!A && !B) return;
       var h = new URLSearchParams(); if (A) h.set("a", A.row[0]); if (B) h.set("b", B.row[0]); history.replaceState(null, "", "#" + h.toString());
       var card = function (P) {
-        if (!P) return '<div class="otc2-card otc2-empty">Choose a train</div>';
+        if (!P) return '<div class="otc2-card otc2-empty">' + L("Choose a train") + '</div>';
         var im = P.d.img, f = im ? im.p.split("/").slice(2).join("/") : "";
         return '<div class="otc2-card">' + (f ? '<img alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500">' : "<span class=\"otc2-nopic\"></span>") +
           "<h3>" + esc(P.row[1]) + "</h3><p>" + P.row[2].split("|").map(function (c) { return flag(c) + " " + esc((meta.countries[c] || [""])[0]); }).join(", ") + "</p>" +
@@ -946,9 +950,9 @@
       var order = ["Steam whistles", "Steam at work", "Horns", "Trains passing", "Diesels and electrics", "Crossings", "Stations", "On board"].filter(function (g) { return groups[g]; });
       Object.keys(groups).forEach(function (g) { if (order.indexOf(g) < 0) order.push(g); });
       var mmss = function (s) { return s ? Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2) : ""; };
-      box.innerHTML = '<nav class="ots-groups" aria-label="Kinds of sound">' + order.map(function (g, i) { return '<a href="#snd-' + i + '">' + esc(g) + " <small>" + groups[g].length + "</small></a>"; }).join("") + "</nav>" +
+      box.innerHTML = '<nav class="ots-groups" aria-label="Kinds of sound">' + order.map(function (g, i) { return '<a href="#snd-' + i + '">' + esc(L(g)) + " <small>" + groups[g].length + "</small></a>"; }).join("") + "</nav>" +
         order.map(function (g, i) {
-          return '<h2 id="snd-' + i + '">' + esc(g) + '</h2><ul class="ots-list">' + groups[g].map(function (s) {
+          return '<h2 id="snd-' + i + '">' + esc(L(g)) + '</h2><ul class="ots-list">' + groups[g].map(function (s) {
             return '<li><p class="ots-t"><b>' + esc(s.title) + "</b>" + (s.seconds ? " <small>" + mmss(s.seconds) + "</small>" : "") + "</p>" +
               '<audio controls preload="none" src="' + esc(s.src) + '"></audio>' +
               '<p class="ots-c">By <a href="' + esc(s.page) + '" target="_blank" rel="noopener">' + esc(s.artist) + "</a>, " + (s.license_url ? '<a href="' + esc(s.license_url) + '" target="_blank" rel="noopener">' + esc(s.license) + "</a>" : esc(s.license)) + ", via Wikimedia Commons</p></li>";
