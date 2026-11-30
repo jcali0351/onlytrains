@@ -78,7 +78,20 @@
     nb("text", { heading: "Live railcams", body: "<p>" + cams.cams.length + " railway cameras streaming live from " + ncam + " countries: Shinkansen in Japan, freight across America, steam on Britain's heritage lines, Dutch and Czech stations. Choose a country, then a camera; it plays right here. Volume starts muted.</p>" }),
     nb("html", { html: '<div class="ot-cams"></div>' }),
   ], { in_menu: true, seo_description: "Live railway cameras from around the world: watch trains in Japan, the US, the UK, the Netherlands and more." });
-  say("pages: world-trains, world-countries, railcams");
+  await page("my-trains", "My trains", [
+    nb("text", { heading: "My trains", body: "<p>Your spotting log. Press <b>I’ve seen it</b> on any train, locomotive, station or railway, here or in the <a href=\"world-trains.html\">World Trains Database</a>, and it lands here, with badges for the milestones and the countries you collect. It’s kept in this browser only; nothing is sent anywhere.</p>" }),
+    nb("html", { html: '<div class="ot-mytrains"></div>' }),
+  ], { in_menu: false, seo_description: "Your own trainspotting log: tick off trains, stations and railways you have seen and earn badges." });
+  await page("compare", "Compare trains", [
+    nb("text", { heading: "Compare two trains", body: "<p>Put any two train or locomotive classes side by side: top speed, power, how many were built and when they ran. Start typing a name; " + fmt(meta.sets.stock || 0) + " classes from around the world to choose from.</p>" }),
+    nb("html", { html: '<div class="ot-compare"></div>' }),
+  ], { in_menu: false, seo_description: "Compare any two locomotives or train classes: speed, power, numbers built and years in service." });
+  const snd = JSON.parse(await raw("data/sounds.json"));
+  await page("sounds", "Sounds of the railways", [
+    nb("text", { heading: "Sounds of the railways", body: "<p>" + snd.length + " recordings: horns, steam engines at work, level crossings, station announcements and the sound of the ride. Every one is freely licensed and credited, from Wikimedia Commons.</p>" }),
+    nb("html", { html: '<div class="ot-sounds"></div>' }),
+  ], { in_menu: false, seo_description: "Train horns, steam engines, level-crossing bells and station announcements: freely licensed railway sounds to play." });
+  say("pages: world-trains, world-countries, railcams, my-trains, compare, sounds");
 
   // 4. the live map: rail lines, trails and tracks in orange
   // ...and every map shows Finland and Norway too
@@ -237,7 +250,7 @@
   const ch = await api("GET", "/api/sites/" + sid + "/chrome");
   if (ch.footer && /free, open database of American railways/.test(ch.footer.about || "")) ch.footer.about = ch.footer.about.replace("free, open database of American railways", "free, open database of the world's railways, with live railcams");
   const col = (ch.footer.columns || []).find((c) => c.heading === "Tools") || (ch.footer.columns || [])[0];
-  for (const [label, l] of [["Railcams", "railcams"], ["Trains by country", "world-countries"], ["World trains", "world-trains"]]) if (!col.links.some((x) => x.link === l)) col.links.unshift({ label, link: l });
+  for (const [label, l] of [["Sounds", "sounds"], ["Compare trains", "compare"], ["My trains", "my-trains"], ["Railcams", "railcams"], ["Trains by country", "world-countries"], ["World trains", "world-trains"]]) if (!col.links.some((x) => x.link === l)) col.links.unshift({ label, link: l });
   await api("PUT", "/api/sites/" + sid + "/chrome", ch);
   say("footer links");
   if (OTW.deploy) { const d = await api("POST", "/api/sites/" + sid + "/deploy", { note: "Worldwide: the World Trains Database, trains by country, live railcams, orange rail lines" }); say("deployed: " + (d.build && d.build.status)); }
