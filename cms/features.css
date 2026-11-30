@@ -1,0 +1,63 @@
+/* ===================== ONLY TRAINS FEATURES (cms/features.js) ===================== */
+/* 1. radio scanner */
+.ot-scanner { max-width: 820px; }
+.ots-radio { background: linear-gradient(180deg, #2A2F36, #15181C); border-radius: 14px; padding: 18px; box-shadow: 0 18px 40px -20px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); color: #E8ECF1; }
+.ots-lcd { display: grid; grid-template-columns: auto auto 1fr auto auto; align-items: baseline; gap: 6px 14px; padding: 14px 18px; border-radius: 8px;
+  background: #0E1F12; border: 2px solid #050B06; box-shadow: inset 0 0 22px rgba(0,0,0,.75); font-family: ui-monospace, Consolas, "Courier New", monospace; color: #7CFF8A;
+  text-shadow: 0 0 8px rgba(124,255,138,.55); }
+.ots-mode { font-size: .8rem; letter-spacing: .14em; padding: 2px 6px; border: 1px solid rgba(124,255,138,.5); border-radius: 3px; }
+.ots-ch { font-size: 1.1rem; letter-spacing: .08em; }
+.ots-mhz { font-size: clamp(2rem, 6vw, 3.1rem); text-align: right; letter-spacing: .04em; }
+.ots-unit { font-size: .9rem; }
+.ots-bars { display: flex; gap: 3px; align-items: flex-end; height: 22px; }
+.ots-bars i { width: 5px; background: #7CFF8A; opacity: .25; border-radius: 1px; }
+.ots-bars i:nth-child(1) { height: 30%; } .ots-bars i:nth-child(2) { height: 45%; } .ots-bars i:nth-child(3) { height: 60%; } .ots-bars i:nth-child(4) { height: 80%; } .ots-bars i:nth-child(5) { height: 100%; }
+.ots-radio.scanning .ots-bars i { animation: ots-bar 1.2s infinite steps(2); }
+.ots-radio.scanning .ots-bars i:nth-child(2) { animation-delay: .15s; } .ots-radio.scanning .ots-bars i:nth-child(3) { animation-delay: .3s; }
+.ots-radio.scanning .ots-bars i:nth-child(4) { animation-delay: .45s; } .ots-radio.scanning .ots-bars i:nth-child(5) { animation-delay: .6s; }
+@keyframes ots-bar { 50% { opacity: .9; } }
+.ots-keys { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 14px; }
+.ots-keys button { font: inherit; font-weight: 700; padding: 10px 16px; border-radius: 6px; border: 1px solid #0A0C0F; background: linear-gradient(180deg, #4A515B, #30353C); color: #fff; cursor: pointer; }
+.ots-keys button[aria-pressed="true"] { background: linear-gradient(180deg, #C4A35A, #9C7F3C); color: #111; }
+.ots-find { display: grid; gap: 3px; font-size: .8rem; color: #B8C0CC; margin-left: auto; }
+.ots-find input, .ots-listen select { font: inherit; padding: 9px 10px; border-radius: 6px; border: 1px solid #0A0C0F; background: #0F1215; color: #E8ECF1; min-width: 190px; }
+.ots-listen { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.08); }
+.ots-listen label { display: grid; gap: 3px; font-size: .8rem; color: #B8C0CC; }
+.ots-listen .btn { background: #C4A35A; color: #111; border-color: #C4A35A; }
+.ots-note { margin: 12px 0 0; font-size: .82rem; color: #9AA3AF; }
+.ots-table { margin-top: 14px; }
+.ots-table summary { cursor: pointer; font-weight: 700; }
+.ots-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; margin-top: 10px; }
+.ots-grid button { font: inherit; font-size: .86rem; font-variant-numeric: tabular-nums; text-align: left; padding: 6px 8px; border: 1px solid #DDD8CC; border-radius: 4px; background: #fff; cursor: pointer; }
+.ots-grid button.on { background: #1C2B3A; color: #fff; border-color: #1C2B3A; }
+@media (max-width: 560px) { .ots-lcd { grid-template-columns: auto 1fr auto; } .ots-ch, .ots-bars { display: none; } .ots-find { margin-left: 0; } }
+
+/* 2. sun and light planner */
+.ot-sun { max-width: 900px; }
+.otsun-form { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: end; padding: 14px; background: #fff; border: 1px solid #DDD8CC; border-radius: 6px; }
+.otsun-form label { display: grid; gap: 3px; font-size: .8rem; font-weight: 700; color: #1C2B3A; }
+.otsun-form input { font: inherit; font-weight: 400; padding: 8px 9px; border: 1px solid #C9C3B5; border-radius: 4px; min-width: 120px; }
+.otsun-out { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; margin-top: 16px; }
+.otsun-out > p { grid-column: 1 / -1; }
+.otsun-out dl { display: grid; gap: 6px; margin: 0; }
+.otsun-out dl div { display: grid; grid-template-columns: 150px 1fr; gap: 8px; }
+.otsun-out dt { color: #6B6F75; } .otsun-out dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.otsun-verdict { padding: 10px 14px; background: #F3EEE2; border-left: 4px solid #C4A35A; border-radius: 3px; font-weight: 600; }
+.otsun-dial { position: relative; width: 150px; height: 150px; border-radius: 50%; border: 2px solid #1C2B3A; background: radial-gradient(circle, #FBF8F1, #EDE6D6); }
+.otsun-dial > span { position: absolute; top: 4px; left: 50%; transform: translateX(-50%); font-weight: 800; font-size: .8rem; }
+.otsun-dial i { position: absolute; inset: 0; }
+.otsun-sunmark b { position: absolute; top: 10px; left: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #F2B632; box-shadow: 0 0 14px #F2B632; }
+.otsun-face-mark::after { content: ""; position: absolute; left: 50%; top: 50%; width: 3px; height: 62px; margin-left: -1.5px; transform: translateY(-100%); background: #1C2B3A; border-radius: 2px; }
+.otsun-note { font-size: .8rem; color: #6B6F75; }
+@media (max-width: 600px) { .otsun-out { grid-template-columns: 1fr; } .otsun-dial { margin: 0 auto; } }
+
+/* 3. switchyard */
+.ot-yard { max-width: 980px; }
+.oty-top { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 10px 14px; background: #05070D; color: #C9D3E3; border-radius: 8px 8px 0 0; font-family: ui-monospace, Consolas, monospace; }
+.oty-top b { color: #fff; } .oty-next { margin-left: auto; }
+.oty-c { display: block; width: 100%; height: auto; background: #05070D; border-radius: 0 0 8px 8px; cursor: pointer; touch-action: manipulation; }
+.oty-keys { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.oty-keys button { font: inherit; font-weight: 700; padding: 9px 14px; border-radius: 6px; border: 2px solid var(--c); background: #0B0F18; color: var(--c); cursor: pointer; }
+.oty-keys button[aria-pressed="true"] { background: var(--c); color: #05070D; box-shadow: 0 0 14px var(--c); }
+.oty-msg { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .ots-radio.scanning .ots-bars i { animation: none; opacity: .7; } }
