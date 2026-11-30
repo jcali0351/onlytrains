@@ -977,16 +977,18 @@
     function fiStations() { return FI || (FI = J("https://rata.digitraffic.fi/api/v1/metadata/stations", { headers: { "Digitraffic-User": "OnlyTrains/1.0" } })); }
     var clean = function (s) { return String(s || "").toLowerCase().replace(/\s+(asema|station|railway station|rautatieasema|järnvägsstation|stasjon|bahnhof)$/i, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim(); };
     var load = {
-      CH: function (name) {
-        return J("https://transport.opendata.ch/v1/stationboard?limit=15&station=" + encodeURIComponent(name)).then(function (d) {
+      CH: function (name, ll) {
+        var byLL = ll ? J("https://transport.opendata.ch/v1/locations?type=station&x=" + ll[0] + "&y=" + ll[1]).then(function (l) { var s = (l.stations || [])[0]; return s && s.id ? "id=" + s.id : null; }).catch(function () { return null; }) : Promise.resolve(null);
+        return byLL.then(function (q) { return J("https://transport.opendata.ch/v1/stationboard?limit=15&" + (q || "station=" + encodeURIComponent(name))); }).then(function (d) {
           return { station: (d.station || {}).name || name, rows: (d.stationboard || []).map(function (x) {
             var s = x.stop || {}; return { t: s.departure, train: (x.category || "") + " " + (x.number || ""), to: x.to, pl: s.platform || "", late: s.delay || 0, off: !!x.cancelled };
           }) };
         });
       },
-      NO: function (name) {
+      NO: function (name, ll) {
         var H = { "Content-Type": "application/json", "ET-Client-Name": "tenshisystems-onlytrains" };
-        return J("https://api.entur.io/geocoder/v1/autocomplete?layers=venue&size=1&text=" + encodeURIComponent(name), { headers: H }).then(function (g) {
+        return J(ll ? "https://api.entur.io/geocoder/v1/reverse?layers=venue&size=1&boundary.circle.radius=1&point.lat=" + ll[0] + "&point.lon=" + ll[1]
+          : "https://api.entur.io/geocoder/v1/autocomplete?layers=venue&size=1&text=" + encodeURIComponent(name), { headers: H }).then(function (g) {
           var f = (g.features || [])[0]; if (!f) throw new Error("no station");
           var q = '{ stopPlace(id: "' + f.properties.id + '") { name estimatedCalls(numberOfDepartures: 15, whiteListedModes: [rail]) { aimedDepartureTime expectedDepartureTime cancellation destinationDisplay { frontText } quay { publicCode } serviceJourney { line { publicCode } } } } }';
           return J("https://api.entur.io/journey-planner/v3/graphql", { method: "POST", headers: H, body: JSON.stringify({ query: q }) }).then(function (d) {
@@ -997,9 +999,11 @@
           });
         });
       },
-      FI: function (name) {
+      FI: function (name, ll) {
         return fiStations().then(function (S) {
-          var want = clean(name), st = S.filter(function (s) { return s.passengerTraffic && clean(s.stationName) === want; })[0] || S.filter(function (s) { return s.passengerTraffic && clean(s.stationName).indexOf(want) === 0; })[0];
+          var near = null;
+          if (ll) S.forEach(function (s) { if (!s.passengerTraffic) return; var d = Math.hypot((s.latitude - ll[0]) * 111, (s.longitude - ll[1]) * 111 * Math.cos(ll[0] * Math.PI / 180)); if (d < 2 && (!near || d < near[0])) near = [d, s]; });
+          var want = clean(name), st = (near && near[1]) || S.filter(function (s) { return s.passengerTraffic && clean(s.stationName) === want; })[0] || S.filter(function (s) { return s.passengerTraffic && clean(s.stationName).indexOf(want) === 0; })[0];
           if (!st) throw new Error("no station");
           var nameOf = {}; S.forEach(function (s) { nameOf[s.stationShortCode] = s.stationName.replace(/ asema$/, ""); });
           return J("https://rata.digitraffic.fi/api/v1/live-trains/station/" + st.stationShortCode + "?arrived_trains=0&arriving_trains=0&departed_trains=0&departing_trains=15&include_nonstopping=false", { headers: { "Digitraffic-User": "OnlyTrains/1.0" } }).then(function (T) {
@@ -1013,10 +1017,10 @@
         });
       },
     };
-    function draw(el, cc, name) {
+    function draw(el, cc, name, ll) {
       el.innerHTML = '<p class="otd-wait">…</p>';
       var go = function () {
-        load[cc](name).then(function (b) {
+        load[cc](name, ll).then(function (b) {
           el.innerHTML = '<div class="otd-board"><p class="otd-st"><b>' + esc(b.station) + '</b><span class="otd-now">' + hm(new Date()) + "</span></p>" +
             (b.rows.length ? '<table><thead><tr>' + HEAD.map(function (h) { return "<th>" + esc(h) + "</th>"; }).join("") + "</tr></thead><tbody>" + b.rows.map(function (r) {
               var st = r.off ? '<span class="otd-off">' + STATUS[2] + "</span>" : r.late > 0 ? '<span class="otd-late">+' + r.late + " " + STATUS[1] + "</span>" : '<span class="otd-ok">' + STATUS[0] + "</span>";
@@ -1036,7 +1040,8 @@
         var h = $("h1", e), sec = document.createElement("section"); sec.className = "otd-onpage";
         sec.innerHTML = "<h2>" + esc({ en: "Live departures", de: "Abfahrten live", ja: "リアルタイム発車案内" }[LANG] || "Live departures") + "</h2><div></div>";
         var fig = $(".ot-world-photo", e); (fig || h).parentNode.insertBefore(sec, (fig || h).nextSibling);
-        draw($("div", sec), cc, h ? h.textContent.trim() : "");
+        var osm = e.querySelector("a[href*='openstreetmap.org/?mlat=']"), mm = osm && /mlat=([-\d.]+)&(?:amp;)?mlon=([-\d.]+)/.exec(osm.getAttribute("href"));
+        draw($("div", sec), cc, h ? h.textContent.trim() : "", mm ? [+mm[1], +mm[2]] : null);
       }
     }
     // the Departures page
