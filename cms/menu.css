@@ -1,85 +1,87 @@
 
 /* ===================== ONLY TRAINS: THE RAILWAY MENU (menu.js) =====================
-   Desktop: a brass track glides under the item you point at, a little locomotive rides along it, items arrive one
-   by one, the header slims on scroll and a progress rail fills along its foot. The Live map item has a signal lamp.
-   Phones: a full-screen route map, each page a station on the line, "You are here" on the current one.
+   Desktop: station-sign labels (Oswald capitals); a soft glass highlight with a brass line glides to the item you
+   point at; items arrive one by one; the header slims on scroll; a brass progress rail fills along its foot with a
+   little locomotive riding it. Live map is a brass button with a signal lamp.
+   Phones and narrow windows (1180px and less): a full-screen route map, each page a station on the line.
    Reduced motion: everything still, no train. */
-.top { transition: background .3s, box-shadow .3s; }
-.top-in { transition: min-height .3s; position: relative; }
-.ot-scrolled .top { box-shadow: 0 10px 30px -18px rgba(0,0,0,.6); }
-.ot-scrolled .top-in { min-height: 60px; }
-.ot-scrolled .menu a { padding-top: 21px; padding-bottom: 21px; }
-.menu a { white-space: nowrap; position: relative; transition: color .25s, padding .3s, opacity .4s, transform .4s; }
-.ot-menu-ready .menu a { opacity: 0; transform: translateY(-8px); }
-.ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 55ms); }
-.style-bold .menu a:hover, .style-bold .menu a[aria-current="page"], .menu a.ot-hot { color: #fff; }
-.style-bold .menu a[aria-current="page"] { border-bottom-color: transparent; }
+.top { transition: box-shadow .3s; }
+.top-in { position: relative; transition: min-height .3s; gap: 28px; }
+.brand { flex: none; }
+.brand img { height: 46px; width: auto; border-radius: 6px; transition: height .3s; }
+.ot-scrolled .top { box-shadow: 0 12px 30px -18px rgba(0,0,0,.7); }
+.ot-scrolled .top-in { min-height: 62px; }
+.ot-scrolled .brand img { height: 38px; }
 
-/* the track under the items */
-.ot-track { position: absolute; left: 0; bottom: 8px; height: 10px; width: 0; pointer-events: none; opacity: 0;
+.menu { gap: 2px; position: relative; }
+.menu a { position: relative; z-index: 1; white-space: nowrap; font-family: var(--font-head, inherit); font-weight: 600; font-size: .9rem;
+  letter-spacing: .1em; text-transform: uppercase; padding: 10px 14px !important; border: 0 !important; border-radius: 999px;
+  color: rgba(255,255,255,.78) !important; background: none !important; transition: color .25s, opacity .45s, transform .45s; }
+.menu a:hover, .menu a:focus-visible, .menu a.ot-hot, .menu a[aria-current="page"] { color: #fff !important; }
+.menu a:focus-visible { outline: 2px solid #C4A35A; outline-offset: 2px; }
+.ot-menu-ready .menu a { opacity: 0; transform: translateY(-6px); }
+.ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 50ms); }
+
+/* the gliding highlight */
+.ot-glow { position: absolute; left: 0; top: 50%; height: 38px; width: 0; margin-top: -19px; border-radius: 999px; pointer-events: none; opacity: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.04)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1);
   transition: transform .45s cubic-bezier(.2,.8,.2,1), width .45s cubic-bezier(.2,.8,.2,1), opacity .3s; }
-.ot-track.on { opacity: 1; }
-.ot-track::before { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(#C4A35A, #C4A35A) top / 100% 2px no-repeat, linear-gradient(#C4A35A, #C4A35A) bottom / 100% 2px no-repeat,
-    repeating-linear-gradient(90deg, rgba(196,163,90,.75) 0 3px, transparent 3px 9px); filter: drop-shadow(0 0 6px rgba(196,163,90,.55)); }
-.ot-scrolled .ot-track { bottom: 4px; }
+.ot-glow::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: -7px; height: 2px; border-radius: 2px;
+  background: #C4A35A; box-shadow: 0 0 10px rgba(196,163,90,.8); }
+.ot-glow.on { opacity: 1; }
 
-/* the locomotive */
-.ot-loco { position: absolute; left: 0; bottom: 14px; width: 30px; height: 16px; pointer-events: none; opacity: 0;
-  transition: transform .7s cubic-bezier(.3,.7,.2,1), opacity .3s; }
-.ot-loco.on { opacity: 1; }
-.ot-loco.flip svg { transform: scaleX(-1); }
-.ot-loco svg { width: 100%; height: 100%; display: block; overflow: visible; transition: transform .2s; }
+/* Live map: the brass button with its signal lamp */
+.menu .menu-call, .tc-header .menu a.tc-cta, .menu a.tc-cta { color: #13202C !important; background: linear-gradient(180deg, #D9BE7E, #C4A35A) !important;
+  border-radius: 999px; padding: 10px 18px !important; margin-left: 10px; box-shadow: 0 6px 18px -8px rgba(196,163,90,.9); letter-spacing: .1em; }
+.menu a.tc-cta:hover { color: #13202C !important; filter: brightness(1.06); }
+.ot-lamp { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2E9E63; margin-right: 8px; vertical-align: 1px;
+  box-shadow: 0 0 0 0 rgba(46,158,99,.7); animation: ot-lamp 1.8s infinite; }
+@keyframes ot-lamp { 0% { box-shadow: 0 0 0 0 rgba(46,158,99,.7); } 70% { box-shadow: 0 0 0 7px rgba(46,158,99,0); } 100% { box-shadow: 0 0 0 0 rgba(46,158,99,0); } }
+
+/* the progress rail and its locomotive */
+.ot-rail { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; background: rgba(255,255,255,.06); }
+.ot-rail i { position: absolute; inset: 0; background: linear-gradient(90deg, #8E7333, #C4A35A 60%, #E8CF93); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
+.ot-loco { position: absolute; bottom: 1px; left: 0; width: 34px; height: 18px; pointer-events: none; transform: translateX(var(--ot-x, 0px)); }
+.ot-loco svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .ot-loco .w { transform-box: fill-box; transform-origin: center; }
 .ot-loco.moving .w { animation: ot-spin .35s linear infinite; }
-.ot-loco.moving .puff { animation: ot-puff .7s ease-out infinite; }
+.ot-loco.moving .puff { animation: ot-puff .8s ease-out infinite; }
 .ot-loco .puff { opacity: 0; }
-.ot-scrolled .ot-loco { bottom: 10px; }
 @keyframes ot-spin { to { transform: rotate(360deg); } }
-@keyframes ot-puff { 0% { opacity: .8; transform: translate(0, 0) scale(.6); } 100% { opacity: 0; transform: translate(-10px, -9px) scale(1.6); } }
+@keyframes ot-puff { 0% { opacity: .7; transform: translate(0, 0) scale(.6); } 100% { opacity: 0; transform: translate(-12px, -8px) scale(1.7); } }
 
-/* the signal lamp on Live map */
-.ot-lamp { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3FBF7F; margin-right: 7px; vertical-align: 1px;
-  box-shadow: 0 0 0 0 rgba(63,191,127,.7), 0 0 8px #3FBF7F; animation: ot-lamp 1.8s infinite; }
-@keyframes ot-lamp { 0% { box-shadow: 0 0 0 0 rgba(63,191,127,.7), 0 0 8px #3FBF7F; } 70% { box-shadow: 0 0 0 8px rgba(63,191,127,0), 0 0 8px #3FBF7F; } 100% { box-shadow: 0 0 0 0 rgba(63,191,127,0), 0 0 8px #3FBF7F; } }
-
-/* the progress rail along the foot of the header */
-.ot-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none;
-  background: linear-gradient(90deg, #C4A35A, #E3C987); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
-
-/* phones: the route map */
+/* narrow windows and phones: the route map */
 .ot-burger { display: none; }
-@media (max-width: 1000px) {
+@media (max-width: 1180px) {
   .menu-btn { display: none !important; }
-  .ot-burger { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 8px 12px; font: inherit; font-weight: 700;
-    letter-spacing: .08em; text-transform: uppercase; color: #fff; background: none; border: 1px solid rgba(255,255,255,.4); border-radius: 4px; cursor: pointer; z-index: 41; position: relative; }
-  .ot-burger i { position: relative; width: 20px; height: 14px; display: block; }
-  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; transition: transform .35s, opacity .2s, top .35s; }
-  .ot-burger i::before { top: 0; } .ot-burger i b { top: 6px; } .ot-burger i::after { top: 12px; }
-  .ot-open .ot-burger i::before { top: 6px; transform: rotate(45deg); }
-  .ot-open .ot-burger i::after { top: 6px; transform: rotate(-45deg); }
+  .ot-burger { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 9px 14px; font: 600 .85rem/1 var(--font-head, inherit);
+    letter-spacing: .14em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; cursor: pointer; z-index: 41; position: relative; }
+  .ot-burger i { position: relative; width: 18px; height: 12px; display: block; }
+  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: #C4A35A; transition: transform .35s, opacity .2s, top .35s; }
+  .ot-burger i::before { top: 0; } .ot-burger i b { top: 5px; } .ot-burger i::after { top: 10px; }
+  .ot-open .ot-burger i::before { top: 5px; transform: rotate(45deg); }
+  .ot-open .ot-burger i::after { top: 5px; transform: rotate(-45deg); }
   .ot-open .ot-burger i b { opacity: 0; }
-  .menu, .menu.open { display: flex !important; position: fixed; inset: 0; top: 0; z-index: 40; flex-direction: column; align-items: stretch; justify-content: center; gap: 0;
-    padding: 90px 28px 40px 74px; background: radial-gradient(120% 80% at 100% 0%, #26394c 0%, #13202C 60%) !important;
-    clip-path: circle(0 at calc(100% - 46px) 34px); visibility: hidden; transition: clip-path .55s cubic-bezier(.7,0,.2,1), visibility 0s .55s; overflow-y: auto; }
-  .ot-open .menu { clip-path: circle(150% at calc(100% - 46px) 34px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
-  .menu::before { content: ""; position: absolute; left: 44px; top: 90px; bottom: 40px; width: 6px; border-radius: 3px;
-    background: repeating-linear-gradient(180deg, #C4A35A 0 4px, transparent 4px 10px); opacity: .55; transform: scaleY(0); transform-origin: top; transition: transform .6s .15s; }
+  .menu, .menu.open { display: flex !important; position: fixed; inset: 0; z-index: 40; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px;
+    padding: 96px 28px 48px 82px; background: radial-gradient(120% 90% at 100% 0%, #26394c 0%, #13202C 55%, #0d161f 100%) !important;
+    clip-path: circle(0 at calc(100% - 60px) 40px); visibility: hidden; transition: clip-path .55s cubic-bezier(.7,0,.2,1), visibility 0s .55s; overflow-y: auto; }
+  .ot-open .menu { clip-path: circle(150% at calc(100% - 60px) 40px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
+  .menu::before { content: ""; position: absolute; left: 51px; top: 96px; bottom: 48px; width: 4px; border-radius: 2px;
+    background: repeating-linear-gradient(180deg, #C4A35A 0 4px, transparent 4px 10px); opacity: .5; transform: scaleY(0); transform-origin: top; transition: transform .7s .15s; }
   .ot-open .menu::before { transform: scaleY(1); }
-  .menu a, .ot-scrolled .menu a { position: relative; color: #F3EFE4 !important; font-size: 1.35rem; font-weight: 700; letter-spacing: .03em; padding: 12px 6px !important;
-    border: 0 !important; text-transform: uppercase; opacity: 0; transform: translateX(24px); transition: opacity .35s, transform .45s cubic-bezier(.2,.8,.2,1); }
-  .ot-open .menu a { opacity: 1; transform: none; transition-delay: calc(.18s + var(--i, 0) * 60ms); }
-  .menu a::before { content: ""; position: absolute; left: -36px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #C4A35A; transition: background .2s, transform .2s; }
+  .menu a, .menu a.tc-cta { font-size: clamp(1.3rem, 4.5vw, 1.9rem); letter-spacing: .06em; padding: 10px 4px !important; border-radius: 0; margin: 0;
+    background: none !important; box-shadow: none; color: #F3EFE4 !important; opacity: 0; transform: translateX(26px); transition: opacity .35s, transform .5s cubic-bezier(.2,.8,.2,1); }
+  .menu a.tc-cta { color: #E3C987 !important; }
+  .ot-open .menu a { opacity: 1; transform: none; transition-delay: calc(.2s + var(--i, 0) * 55ms); }
+  .menu a::before { content: ""; position: absolute; left: -38px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #C4A35A; transition: background .2s, transform .2s; }
   .menu a:hover::before, .menu a:focus-visible::before { background: #C4A35A; transform: scale(1.15); }
-  .menu a[aria-current="page"] { color: #fff !important; }
-  .menu a[aria-current="page"]::before { background: #3FBF7F; border-color: #3FBF7F; box-shadow: 0 0 0 6px rgba(63,191,127,.25); }
-  .menu a[aria-current="page"]::after { content: "You are here"; display: block; font-size: .7rem; letter-spacing: .14em; color: #3FBF7F; font-weight: 700; margin-top: 2px; }
-  .menu .menu-call { margin: 14px 0 0; }
+  .menu a[aria-current="page"]::before { background: #2E9E63; border-color: #2E9E63; box-shadow: 0 0 0 6px rgba(46,158,99,.25); }
+  .menu a[aria-current="page"]::after { content: "You are here"; display: block; font: 700 .68rem/1.4 var(--font-body, inherit); letter-spacing: .16em; color: #5FD39A; margin-top: 2px; }
   .ot-open { overflow: hidden; }
-  .ot-track, .ot-loco { display: none; }
+  .ot-glow { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ot-track, .ot-loco, .menu a, .menu, .ot-progress, .top-in { transition: none !important; animation: none !important; }
-  .ot-loco { display: none; }
+  .ot-glow, .menu a, .menu, .menu::before, .top-in, .brand img { transition: none !important; }
   .ot-lamp, .ot-loco .w, .ot-loco .puff { animation: none !important; }
+  .ot-loco { display: none; }
 }
