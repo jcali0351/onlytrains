@@ -1,0 +1,85 @@
+
+/* ===================== ONLY TRAINS: THE RAILWAY MENU (menu.js) =====================
+   Desktop: a brass track glides under the item you point at, a little locomotive rides along it, items arrive one
+   by one, the header slims on scroll and a progress rail fills along its foot. The Live map item has a signal lamp.
+   Phones: a full-screen route map, each page a station on the line, "You are here" on the current one.
+   Reduced motion: everything still, no train. */
+.top { transition: background .3s, box-shadow .3s; }
+.top-in { transition: min-height .3s; position: relative; }
+.ot-scrolled .top { box-shadow: 0 10px 30px -18px rgba(0,0,0,.6); }
+.ot-scrolled .top-in { min-height: 60px; }
+.ot-scrolled .menu a { padding-top: 21px; padding-bottom: 21px; }
+.menu a { position: relative; transition: color .25s, padding .3s, opacity .4s, transform .4s; }
+.ot-menu-ready .menu a { opacity: 0; transform: translateY(-8px); }
+.ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 55ms); }
+.style-bold .menu a:hover, .style-bold .menu a[aria-current="page"], .menu a.ot-hot { color: #fff; }
+.style-bold .menu a[aria-current="page"] { border-bottom-color: transparent; }
+
+/* the track under the items */
+.ot-track { position: absolute; left: 0; bottom: 8px; height: 10px; width: 0; pointer-events: none; opacity: 0;
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), width .45s cubic-bezier(.2,.8,.2,1), opacity .3s; }
+.ot-track.on { opacity: 1; }
+.ot-track::before { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(#C4A35A, #C4A35A) top / 100% 2px no-repeat, linear-gradient(#C4A35A, #C4A35A) bottom / 100% 2px no-repeat,
+    repeating-linear-gradient(90deg, rgba(196,163,90,.75) 0 3px, transparent 3px 9px); filter: drop-shadow(0 0 6px rgba(196,163,90,.55)); }
+.ot-scrolled .ot-track { bottom: 4px; }
+
+/* the locomotive */
+.ot-loco { position: absolute; left: 0; bottom: 14px; width: 30px; height: 16px; pointer-events: none; opacity: 0;
+  transition: transform .7s cubic-bezier(.3,.7,.2,1), opacity .3s; }
+.ot-loco.on { opacity: 1; }
+.ot-loco.flip svg { transform: scaleX(-1); }
+.ot-loco svg { width: 100%; height: 100%; display: block; overflow: visible; transition: transform .2s; }
+.ot-loco .w { transform-box: fill-box; transform-origin: center; }
+.ot-loco.moving .w { animation: ot-spin .35s linear infinite; }
+.ot-loco.moving .puff { animation: ot-puff .7s ease-out infinite; }
+.ot-loco .puff { opacity: 0; }
+.ot-scrolled .ot-loco { bottom: 10px; }
+@keyframes ot-spin { to { transform: rotate(360deg); } }
+@keyframes ot-puff { 0% { opacity: .8; transform: translate(0, 0) scale(.6); } 100% { opacity: 0; transform: translate(-10px, -9px) scale(1.6); } }
+
+/* the signal lamp on Live map */
+.ot-lamp { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3FBF7F; margin-right: 7px; vertical-align: 1px;
+  box-shadow: 0 0 0 0 rgba(63,191,127,.7), 0 0 8px #3FBF7F; animation: ot-lamp 1.8s infinite; }
+@keyframes ot-lamp { 0% { box-shadow: 0 0 0 0 rgba(63,191,127,.7), 0 0 8px #3FBF7F; } 70% { box-shadow: 0 0 0 8px rgba(63,191,127,0), 0 0 8px #3FBF7F; } 100% { box-shadow: 0 0 0 0 rgba(63,191,127,0), 0 0 8px #3FBF7F; } }
+
+/* the progress rail along the foot of the header */
+.ot-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none;
+  background: linear-gradient(90deg, #C4A35A, #E3C987); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
+
+/* phones: the route map */
+.ot-burger { display: none; }
+@media (max-width: 760px) {
+  .menu-btn { display: none !important; }
+  .ot-burger { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 8px 12px; font: inherit; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; color: #fff; background: none; border: 1px solid rgba(255,255,255,.4); border-radius: 4px; cursor: pointer; z-index: 41; position: relative; }
+  .ot-burger i { position: relative; width: 20px; height: 14px; display: block; }
+  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; transition: transform .35s, opacity .2s, top .35s; }
+  .ot-burger i::before { top: 0; } .ot-burger i b { top: 6px; } .ot-burger i::after { top: 12px; }
+  .ot-open .ot-burger i::before { top: 6px; transform: rotate(45deg); }
+  .ot-open .ot-burger i::after { top: 6px; transform: rotate(-45deg); }
+  .ot-open .ot-burger i b { opacity: 0; }
+  .menu, .menu.open { display: flex !important; position: fixed; inset: 0; top: 0; z-index: 40; flex-direction: column; align-items: stretch; justify-content: center; gap: 0;
+    padding: 90px 28px 40px 74px; background: radial-gradient(120% 80% at 100% 0%, #26394c 0%, #13202C 60%) !important;
+    clip-path: circle(0 at calc(100% - 46px) 34px); visibility: hidden; transition: clip-path .55s cubic-bezier(.7,0,.2,1), visibility 0s .55s; overflow-y: auto; }
+  .ot-open .menu { clip-path: circle(150% at calc(100% - 46px) 34px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
+  .menu::before { content: ""; position: absolute; left: 44px; top: 90px; bottom: 40px; width: 6px; border-radius: 3px;
+    background: repeating-linear-gradient(180deg, #C4A35A 0 4px, transparent 4px 10px); opacity: .55; transform: scaleY(0); transform-origin: top; transition: transform .6s .15s; }
+  .ot-open .menu::before { transform: scaleY(1); }
+  .menu a, .ot-scrolled .menu a { position: relative; color: #F3EFE4 !important; font-size: 1.35rem; font-weight: 700; letter-spacing: .03em; padding: 12px 6px !important;
+    border: 0 !important; text-transform: uppercase; opacity: 0; transform: translateX(24px); transition: opacity .35s, transform .45s cubic-bezier(.2,.8,.2,1); }
+  .ot-open .menu a { opacity: 1; transform: none; transition-delay: calc(.18s + var(--i, 0) * 60ms); }
+  .menu a::before { content: ""; position: absolute; left: -36px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #C4A35A; transition: background .2s, transform .2s; }
+  .menu a:hover::before, .menu a:focus-visible::before { background: #C4A35A; transform: scale(1.15); }
+  .menu a[aria-current="page"] { color: #fff !important; }
+  .menu a[aria-current="page"]::before { background: #3FBF7F; border-color: #3FBF7F; box-shadow: 0 0 0 6px rgba(63,191,127,.25); }
+  .menu a[aria-current="page"]::after { content: "You are here"; display: block; font-size: .7rem; letter-spacing: .14em; color: #3FBF7F; font-weight: 700; margin-top: 2px; }
+  .menu .menu-call { margin: 14px 0 0; }
+  .ot-open { overflow: hidden; }
+  .ot-track, .ot-loco { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ot-track, .ot-loco, .menu a, .menu, .ot-progress, .top-in { transition: none !important; animation: none !important; }
+  .ot-loco { display: none; }
+  .ot-lamp, .ot-loco .w, .ot-loco .puff { animation: none !important; }
+}
