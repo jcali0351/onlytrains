@@ -92,3 +92,7 @@ body header.top.tc-header {
 body header.top.tc-header::before { content: ""; position: absolute; inset: 0 0 50% 0; pointer-events: none;
   background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,0)); }
 body header.top.tc-header > * { position: relative; }
+
+/* railroad pages: the logo below the train photo, small on white rather than stretched like a photo */
+body .tw-entry-more img[src*="-logo-"] { width: auto; max-width: 260px; max-height: 200px; object-fit: contain; background: #fff; padding: 14px; border: 1px solid #DDD8CC; border-radius: 6px; }
+body .tw-cl-cards .tw-cl-item img[src*="-logo-"] { object-fit: contain; background: #fff; padding: 18px; }
