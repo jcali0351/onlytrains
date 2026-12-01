@@ -801,5 +801,9 @@ body .tw-cl-cards .tw-cl-body { padding: 21px 23px 23px; }
 .ot-smap li small { color: #6B7280; }
 .ot-smap a { text-decoration: none; }
 .ot-smap a:hover, .ot-smap a:focus-visible { text-decoration: underline; color: #C25E00; }
-.ot-smap .ot-smap-wide { column-span: all; }
-.ot-smap .ot-smap-wide ul { columns: 4 170px; column-gap: 24px; }
+.ot-smap-wide { margin: 0 0 30px; }
+.ot-smap-wide h2 { font-size: 1.25rem; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid #F47F00; }
+.ot-smap-wide ul { list-style: none; margin: 0; padding: 0; columns: 4 190px; column-gap: 24px; }
+.ot-smap-wide li { margin: 0 0 6px; line-height: 1.35; break-inside: avoid; }
+.ot-smap-wide a { text-decoration: none; }
+.ot-smap-wide a:hover, .ot-smap-wide a:focus-visible { text-decoration: underline; color: #C25E00; }
