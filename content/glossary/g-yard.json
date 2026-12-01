@@ -1,0 +1,104 @@
+{
+ "title": "Rail Yards: Where Trains Are Built and Broken Up",
+ "seo_title": "Railroad Yards Explained: Classification Yards, Hump Yards and Flat Switching",
+ "seo_description": "What a rail yard is, how classification yards sort freight cars into new trains, hump yards and retarders, flat yards, intermodal and passenger yards, and famous yards like Bailey Yard.",
+ "lead": "A rail yard is a complex of tracks where railroads store, sort, assemble and service railcars and trains. Yards are the sorting offices of the freight railroad: cars arriving from many places are separated and regrouped into new trains for their destinations. The largest yards cover thousands of acres and handle thousands of cars a day.",
+ "sections": [
+  {
+   "h": "Why yards are needed",
+   "p": [
+    "A manifest freight train carries cars bound for many different places. A car loaded in Iowa for a customer in Georgia might travel on several trains, changing at yards along the way, where it is detached from its arriving train and added to one heading in the right direction. Yards make this possible, gathering cars from many incoming trains and building outbound trains that each serve a particular destination or route.",
+    "Yards also store cars, hold trains waiting for crews or track time, and provide servicing and repair facilities for locomotives and cars."
+   ]
+  },
+  {
+   "h": "Parts of a classification yard",
+   "p": [
+    "A large classification yard usually has three main parts. Arriving trains pull into a receiving yard, where their locomotives are removed, cars are inspected and the air hoses are uncoupled. The cars are then sorted into the classification yard, also called the bowl, a fan of parallel tracks, each assigned to a destination or block of cars. When a track has enough cars for a train, they are pulled into a departure yard, where the train is assembled, inspected, brake-tested and given locomotives before it leaves.",
+    "Yards also include engine facilities for fueling and servicing locomotives, repair tracks where carmen fix defective cars, and tracks for local trains that serve customers in the surrounding area."
+   ]
+  },
+  {
+   "h": "Hump yards",
+   "p": [
+    "The biggest classification yards are hump yards. A locomotive slowly pushes a string of cars up an artificial hill, the hump. At the crest, each car or small group of cars is uncoupled and rolls down the other side by gravity, steered by automatically controlled switches onto its assigned track in the bowl. Retarders, devices along the rails that squeeze the wheels, slow each car to the right speed so it rolls gently into the cars already on its track.",
+    "Modern hump yards are highly automated, with computers controlling switches and retarders based on each car's weight, rolling characteristics and destination, and radar measuring car speeds. A large hump yard can sort several thousand cars a day."
+   ]
+  },
+  {
+   "h": "Blocks and the trip plan",
+   "p": [
+    "Yards work to a plan. Every car is assigned a trip plan, the sequence of trains and yards it will use to reach its destination, and at each yard it joins a block, a group of cars going to the same next yard or destination. Outbound trains are built from blocks in a set order, so that cars can be set out or picked up along the route without sorting the whole train again.",
+    "Designing these blocking plans is one of the central tasks of railroad operations. More blocks mean fewer handlings for each car but more work in each yard and more, shorter trains; fewer blocks mean longer trains but more sorting along the way. Railroads constantly adjust their plans as traffic changes."
+   ]
+  },
+  {
+   "h": "Flat yards",
+   "p": [
+    "Smaller yards are flat switching yards, where a switch engine shoves cars back and forth to sort them, a process called switching. Crew members uncouple cars and throw switches, and the engine kicks cars onto the right tracks or pulls them out one at a time. Flat yards are slower than hump yards but cheaper to build and run, and they handle the majority of yards on North American railroads, from small yards in country towns to large terminals."
+   ]
+  },
+  {
+   "h": "Famous yards",
+   "p": [
+    "Union Pacific's Bailey Yard in North Platte, Nebraska, is the largest railroad classification yard in the world, stretching about eight miles long and covering some 2,850 acres, with two hump yards handling thousands of cars a day. A visitor center, the Golden Spike Tower, overlooks it. Other giants include BNSF's Argentine Yard in Kansas City, Norfolk Southern's yard at Conway, Pennsylvania, CSX's Selkirk Yard near Albany, New York, and Canadian National's MacMillan Yard near Toronto."
+   ]
+  },
+  {
+   "h": "Yards and precision scheduled railroading",
+   "p": [
+    "Since the 2010s, many North American railroads have adopted precision scheduled railroading, which seeks to reduce the number of times cars are handled in yards. Railroads closed or idled several hump yards and shifted to running longer trains with fewer sorting stops. Supporters say this cuts costs and transit times; critics argue it reduces network flexibility. The changes have reshaped where and how much classification work is done."
+   ]
+  },
+  {
+   "h": "Other kinds of yards",
+   "p": [
+    "Not every yard sorts freight. Intermodal yards, or terminals, transfer containers and trailers between trains and trucks with cranes and lift machines. Passenger yards store and clean passenger trains between runs, often near major stations. Industrial yards serve large plants such as steel mills and refineries. Storage yards hold surplus cars, and some yards serve only to stage trains near ports."
+   ]
+  },
+  {
+   "h": "Working in a yard",
+   "p": [
+    "Yard work is demanding and potentially dangerous. Yard crews work around the clock in all weather, coupling and uncoupling cars, throwing switches and riding cars, and they must stay alert to moving equipment on every side. Remote control locomotives, operated by a crew member on the ground with a belt-pack controller, are now common in North American yards. Yardmasters coordinate the work, deciding which tracks receive which blocks and when trains are built."
+   ]
+  },
+  {
+   "h": "Watching a yard",
+   "p": [
+    "Yards are private property and dangerous places, so watch from public viewpoints. Bailey Yard's Golden Spike Tower offers one of the best views in the country, and many yards can be seen from public bridges and roads. Watching cars roll over a hump, or a switch engine sorting cuts of cars, shows how freight railroading really works."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a rail yard?",
+   "a": "A network of tracks where railroads store, sort and assemble railcars and trains, and service locomotives and cars."
+  },
+  {
+   "q": "What is a hump yard?",
+   "a": "A classification yard where cars are pushed over a hill and roll by gravity onto sorting tracks, controlled by automatic switches and retarders."
+  },
+  {
+   "q": "What is the largest rail yard in the world?",
+   "a": "Union Pacific's Bailey Yard in North Platte, Nebraska, about eight miles long and covering roughly 2,850 acres."
+  },
+  {
+   "q": "What does a retarder do in a hump yard?",
+   "a": "It squeezes the wheels of rolling cars to slow them to the right speed, so they couple gently with the cars already on the classification track."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Consist",
+   "glossary-consist.html"
+  ],
+  [
+   "Glossary: Switch",
+   "glossary-switch.html"
+  ],
+  [
+   "Glossary: Intermodal",
+   "glossary-intermodal.html"
+  ]
+ ]
+}

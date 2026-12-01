@@ -1,0 +1,89 @@
+{
+ "title": "The Roundhouse: Where Steam Locomotives Lived",
+ "seo_title": "Railroad Roundhouses Explained: History, Design and Preserved Roundhouses",
+ "seo_description": "What a roundhouse is, why engine houses were built around turntables, how steam locomotives were serviced there, why most roundhouses disappeared, and preserved roundhouses you can visit.",
+ "lead": "A roundhouse is a semicircular or circular building for servicing and storing locomotives, built around a turntable that feeds tracks radiating into its stalls like the spokes of a wheel. For a century the roundhouse was the heart of every railroad engine terminal, a smoky, noisy place where steam locomotives were cleaned, repaired and readied for the road.",
+ "sections": [
+  {
+   "h": "Why roundhouses were round",
+   "p": [
+    "Steam locomotives usually ran best forward, so at the end of each run they had to be turned. A turntable did that, and once a turntable was built, it made sense to arrange the engine house around it. Tracks radiating from the turntable led into individual stalls, each holding one locomotive. A single turntable could thus serve dozens of stalls, and any locomotive could be moved into or out of the house without disturbing the others.",
+    "Roundhouses were usually built as arcs of a circle, adding stalls as the railroad grew. Some formed complete circles, enclosing the turntable entirely under a roof, which was common in cold climates and in Europe. Large terminals had roundhouses of thirty, forty or more stalls."
+   ]
+  },
+  {
+   "h": "Inside the roundhouse",
+   "p": [
+    "Each stall was a working bay. Beneath the track was an inspection pit, so mechanics could work under the locomotive. Smoke jacks in the roof drew smoke and steam out of the building from engines being fired up. Drop pits allowed heavy wheel sets to be lowered out from beneath a locomotive for repair, and many roundhouses had a machine shop attached, with lathes, drill presses and forges.",
+    "Around the roundhouse stood everything a steam locomotive needed: a coaling tower to load tenders with coal, water tanks and standpipes, sand houses that dried sand for the sanders, ash pits where fires were cleaned, and oil and supply houses. The whole complex was called the engine terminal, and it employed hundreds of workers: machinists, boilermakers, hostlers who moved engines around the terminal, wipers who cleaned them and laborers who handled coal and ash."
+   ]
+  },
+  {
+   "h": "A day and night at the roundhouse",
+   "p": [
+    "A steam locomotive arriving at the end of its run went through a routine. The hostler took it from the road crew, ran it over the ash pit to clean the fire, took on coal, water and sand, and turned it on the turntable. In the roundhouse, it was inspected, lubricated, washed out if its boiler needed it, and repaired. Then it was fired up again and prepared for its next train, a process that might take several hours.",
+    "Roundhouses worked around the clock. Their atmosphere of smoke, steam, hissing air pumps and clanging tools left a deep impression on everyone who worked or visited there, and many railroaders remembered the roundhouse as the soul of the railroad.",
+    "Washouts were a major job. Every few weeks, a steam locomotive's boiler had to be cooled, drained and washed out with high-pressure water to remove scale and sludge left by the minerals in its feedwater. Boiler washers worked inside the roundhouse with long hoses and rods, and a neglected boiler could lose efficiency or even fail."
+   ]
+  },
+  {
+   "h": "Why roundhouses disappeared",
+   "p": [
+    "Diesels brought the roundhouse era to an end. Diesel locomotives can run in either direction, so they do not need turning, and they need far less servicing. Railroads replaced roundhouses with straight-through diesel shops, long rectangular buildings with tracks running through them, where several locomotives could be serviced in a row. Many roundhouses were too short for long diesels anyway.",
+    "Through the 1950s and 1960s, most roundhouses were demolished, their turntables filled in or removed. A few survived, used for storage or other purposes, and some railroads kept small roundhouses in service for decades."
+   ]
+  },
+  {
+   "h": "Preserved roundhouses",
+   "p": [
+    "A number of roundhouses have been preserved, often as museums. The Baltimore and Ohio Railroad Museum in Baltimore is housed in the B&O's 1884 passenger car roundhouse, a spectacular circular building with a 22-sided roof, one of the largest of its kind. The Steamtown National Historic Site in Scranton, Pennsylvania, operates a rebuilt portion of the Delaware, Lackawanna and Western roundhouse with a working turntable. The roundhouse in Spencer, North Carolina, is part of the North Carolina Transportation Museum, and Aurora, Illinois, has turned its historic roundhouse into a restaurant and brewery.",
+    "Heritage railways that run steam often use roundhouses or engine houses much as they were used a century ago, and some open them to visitors on special days. Other roundhouses have found new lives as shops, offices and event spaces, their curved walls and radiating structure still unmistakable."
+   ]
+  },
+  {
+   "h": "Roundhouses around the world",
+   "p": [
+    "Roundhouses were built wherever steam locomotives ran. Europe had many fully enclosed circular roundhouses, and several survive as museums, such as the Roundhouse in Camden, London, built in 1847 and now a famous performing arts venue, and the depot museums of Germany and Switzerland. In India and other countries where steam ran late, some roundhouses remained in railway use into the twenty-first century."
+   ]
+  },
+  {
+   "h": "Visiting a roundhouse",
+   "p": [
+    "Seeing a locomotive turned on a turntable and backed into a roundhouse stall is one of the most satisfying sights in railroading. Museums such as Steamtown often demonstrate their turntables, and heritage railways may let visitors watch engines being prepared in the morning. Look for the smoke jacks on the roof, the inspection pits and the tracks fanning out from the turntable, and imagine the building full of steam on a winter night.",
+    "If you visit, look for the details: worn floor bricks, the iron rings in the floor where engines were chained down, and the hand-painted stall numbers above each door. They tell of the thousands of people who kept the steam locomotives running day and night."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are roundhouses round?",
+   "a": "They were built around a turntable, with tracks radiating into the stalls, so one turntable could turn locomotives and move them into and out of many stalls."
+  },
+  {
+   "q": "Are roundhouses still used?",
+   "a": "A few are, mainly by heritage railways and museums. Most were demolished after diesels, which need no turning and less servicing, replaced steam."
+  },
+  {
+   "q": "Where can I see a roundhouse?",
+   "a": "Preserved roundhouses include the B&O Railroad Museum in Baltimore, Steamtown in Scranton and the North Carolina Transportation Museum in Spencer."
+  },
+  {
+   "q": "What is the difference between a roundhouse and an engine house?",
+   "a": "An engine house is any building for servicing locomotives. A roundhouse is a particular kind, built in an arc or circle around a turntable, with stalls radiating from it."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Turntable",
+   "glossary-turntable.html"
+  ],
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ],
+  [
+   "Museums",
+   "museums.html"
+  ]
+ ]
+}

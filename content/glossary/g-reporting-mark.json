@@ -1,0 +1,98 @@
+{
+ "title": "Reporting Marks: The Letters That Say Who Owns a Railcar",
+ "seo_title": "Railroad Reporting Marks Explained: What BNSF, UP, CSXT and TTGX Mean",
+ "seo_description": "What a reporting mark is, who assigns them, why some end in X, how marks and numbers identify every North American freight car and locomotive, and famous marks of fallen-flag railroads.",
+ "lead": "A reporting mark is the short code of two to four letters painted on every freight car and locomotive in North America to identify its owner. Together with the car's number, it gives every piece of rolling stock a unique identity, so that any railroad handling it knows exactly what it is and whose it is.",
+ "sections": [
+  {
+   "h": "Why railcars need reporting marks",
+   "p": [
+    "North American railroads exchange freight cars constantly. A boxcar loaded in Oregon may travel over three or four railroads before reaching Georgia, and an empty car may wander across the continent for weeks before returning home. To track each car, charge for its use and get it back to its owner, every railroad needs to identify every car instantly. The reporting mark and number do exactly that.",
+    "The system dates back to the nineteenth century, when cars from many companies first began to run through on each other's lines. Today, reporting marks are assigned by Railinc, a subsidiary of the Association of American Railroads, which maintains the Universal Machine Language Equipment Register, the industry's master list of every car and its characteristics."
+   ]
+  },
+  {
+   "h": "Reading a reporting mark",
+   "p": [
+    "Most railroads' reporting marks are abbreviations of their names: BNSF for BNSF Railway, UP for Union Pacific, CSXT for CSX Transportation, NS for Norfolk Southern, CN for Canadian National, and CP and KCS, kept from its two predecessors, for Canadian Pacific Kansas City. Many railroads hold several marks, inherited from predecessor companies or used for particular types of equipment. Union Pacific, for example, still uses marks of railroads it absorbed, such as SP for Southern Pacific and CNW for Chicago and North Western, on some cars.",
+    "The mark is painted on both sides of the car, usually near the left end, together with the car number. On a locomotive, the reporting mark may appear as initials on the cab, and the number is displayed prominently on the nose, sides and number boards."
+   ]
+  },
+  {
+   "h": "Why some marks end in X",
+   "p": [
+    "Reporting marks ending in X belong to companies that are not common carrier railroads: leasing companies, shippers and car pools. TTX, the railcar pool owned by the major railroads, uses marks such as TTGX, TTPX and TTAX for different car types. Leasing companies such as GATX and Trinity, and shippers such as chemical companies and grain merchants, own enormous fleets of private cars with X marks. In North America today, a majority of freight cars are owned by these private owners rather than by railroads."
+   ]
+  },
+  {
+   "h": "Other endings and special marks",
+   "p": [
+    "Marks ending in U are used for intermodal containers, following the international container system, and marks ending in Z are used for trailers and chassis. A few special marks identify equipment of government agencies and the military, and Amtrak uses AMTK for its locomotives and passenger cars.",
+    "When a railroad disappears through merger, its marks may be kept by its successor for years, sometimes decades, on cars that are never repainted. That is why railfans still see cars lettered for Conrail, Southern Pacific, Santa Fe or Burlington Northern long after those companies vanished, and why old marks are a favorite subject of photographers."
+   ]
+  },
+  {
+   "h": "The data stenciled around the mark",
+   "p": [
+    "Beside the reporting mark and number, a freight car carries a block of stenciled data: its capacity in pounds or cubic feet, its load limit, its light weight (the weight of the empty car), its inside dimensions, and the dates of its latest inspections and air brake tests. A small consolidated stencil panel shows information required by interchange rules. Tank cars also carry their specification and the dates of required tank tests.",
+    "Automatic Equipment Identification tags, small radio tags on each side of the car, carry the same reporting mark and number electronically, so trackside readers can identify cars as they pass without anyone reading the paint."
+   ]
+  },
+  {
+   "h": "Car hire: why ownership matters",
+   "p": [
+    "Reporting marks are tied to money. When a railroad uses a car owned by another company, it pays the owner car hire, a charge calculated by the hour and the mile, so every railroad has an interest in knowing exactly whose cars it is holding. Railinc's systems record each car's movements as railroads report them, and the bills are settled automatically between railroads every month.",
+    "Private car owners, whose cars carry X marks, are paid mileage by the railroads that move their cars, while the shipper leasing the car typically pays the lessor. The whole system depends on every car being identified correctly, which is why a car with an illegible or missing reporting mark must be restenciled before it can travel in interchange."
+   ]
+  },
+  {
+   "h": "Reporting marks around the world",
+   "p": [
+    "Other parts of the world use different systems. In Europe, wagons carry a twelve-digit UIC number that encodes the wagon's type, owner country, keeper and serial number, together with a vehicle keeper marking that identifies the organization responsible for it. Shipping containers worldwide use a four-letter owner code ending in U, followed by six digits and a check digit, registered with the Bureau International des Containers in Paris."
+   ]
+  },
+  {
+   "h": "Using reporting marks as a railfan",
+   "p": [
+    "Reading reporting marks turns a passing freight train into a story. Count the different owners on a manifest freight, look for faded marks of railroads that no longer exist, and spot the X-ending private cars that carry plastics, chemicals or grain. Only Trains' article on reporting marks explains the system in more detail, and the unit lookup tool helps identify locomotives by their numbers.",
+    "Over a few months of watching a busy line, you will start recognizing regular cars, the same private tank cars or the same lumber flats cycling back and forth between their customers."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a reporting mark ending in X mean?",
+   "a": "The car is owned by a company that is not a common carrier railroad, such as a leasing company, a shipper or the TTX car pool."
+  },
+  {
+   "q": "Who assigns reporting marks?",
+   "a": "Railinc, a subsidiary of the Association of American Railroads, which maintains the industry's equipment register."
+  },
+  {
+   "q": "What does TTGX mean?",
+   "a": "It is one of the reporting marks of TTX, the railcar pool owned by the major North American railroads, used on flatcars that carry autoracks."
+  },
+  {
+   "q": "Why do old railroad names still appear on freight cars?",
+   "a": "When railroads merge, the successor often keeps the old reporting marks on cars it inherited until they are repainted or retired, so marks like SP, CR or ATSF can survive for decades."
+  }
+ ],
+ "links": [
+  [
+   "Article: reporting marks explained",
+   "post-reporting-marks-explained.html"
+  ],
+  [
+   "Glossary: Road number",
+   "glossary-road-number.html"
+  ],
+  [
+   "Glossary: Boxcar",
+   "glossary-boxcar.html"
+  ],
+  [
+   "Glossary: Consist",
+   "glossary-consist.html"
+  ]
+ ]
+}

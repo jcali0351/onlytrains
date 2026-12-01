@@ -1,0 +1,86 @@
+{
+ "title": "The Steam Locomotive: Fire, Water and Iron",
+ "seo_title": "How Steam Locomotives Work: Boiler, Cylinders, Valve Gear and History",
+ "seo_description": "How a steam locomotive works, from the firebox and boiler to the cylinders and driving wheels, its history from Rocket to Big Boy, why diesels replaced steam and where steam still runs today.",
+ "lead": "A steam locomotive burns fuel to boil water, and uses the pressure of the steam to drive pistons that turn its wheels. For more than a century, from the 1820s to the 1950s, steam locomotives hauled almost every train in the world. They remain the most beloved machines in railroading, with their fire, smoke, sound and visible moving parts.",
+ "sections": [
+  {
+   "h": "Fire and the boiler",
+   "p": [
+    "At the rear of a steam locomotive is the firebox, where coal, wood or oil burns. The firebox is surrounded by water, and hot gases from the fire pass forward through dozens of tubes running through the boiler barrel, heating the water around them before escaping up the chimney, called the smokestack in North America. This fire-tube boiler, perfected in the early nineteenth century, packs a huge heating surface into a compact space.",
+    "The boiler produces steam at high pressure, typically 200 to 300 pounds per square inch on later locomotives. Safety valves release steam if pressure rises too high, and the crew constantly watches the water level, because if water falls below the top of the firebox, called the crown sheet, the metal can overheat and fail, causing a boiler explosion."
+   ]
+  },
+  {
+   "h": "Superheating",
+   "p": [
+    "Steam taken straight from the boiler is saturated, carrying moisture that condenses in the cylinders and wastes energy. In the early twentieth century, locomotives were fitted with superheaters: elements inside enlarged boiler tubes through which steam passes again, heating it well above boiling point. Superheated steam does more work and saves fuel and water, and almost every main-line steam locomotive built after about 1910 had one. Wilhelm Schmidt, a German engineer, developed the practical superheater in the 1890s."
+   ]
+  },
+  {
+   "h": "Cylinders, pistons and valve gear",
+   "p": [
+    "Steam flows from the boiler through the throttle, controlled by the engineer, to the cylinders, usually one on each side of the locomotive. Inside each cylinder, steam pushes a piston first one way, then the other. A valve, moved by a system of rods and links called the valve gear, admits steam to each end of the cylinder in turn and lets the used steam escape.",
+    "The valve gear also lets the engineer reverse the locomotive and adjust the cutoff, the point in each stroke at which steam stops entering the cylinder. Starting a heavy train, the engineer uses a long cutoff for maximum power; at speed, a short cutoff lets steam expand in the cylinder, saving fuel. The Walschaerts valve gear, visible on the outside of most later locomotives, became the most common type, though Stephenson and Baker gears were also widely used."
+   ]
+  },
+  {
+   "h": "The exhaust and the draft",
+   "p": [
+    "Used steam leaves the cylinders and is blasted up the chimney through a nozzle called the blastpipe. This jet of steam creates a partial vacuum in the smokebox at the front of the boiler, drawing air through the fire and hot gases through the tubes. The harder the locomotive works, the stronger the blast and the hotter the fire: a self-regulating system that was one of the key insights of the Stephensons' Rocket of 1829. The rhythmic chuff of a steam locomotive is the sound of this exhaust, four beats for each turn of the driving wheels on a two-cylinder engine."
+   ]
+  },
+  {
+   "h": "Wheels and wheel arrangements",
+   "p": [
+    "The pistons drive the main driving wheels through connecting rods, and side rods link the other driving wheels so they turn together. Leading wheels at the front guide the locomotive into curves, and trailing wheels at the back support the firebox. Locomotives are described by their wheel arrangement in Whyte notation: a 4-6-2 Pacific has four leading wheels, six drivers and two trailing wheels. Large drivers meant speed; many small ones meant pulling power."
+   ]
+  },
+  {
+   "h": "From Rocket to Big Boy",
+   "p": [
+    "Steam locomotives evolved enormously in a century. Early engines weighed a few tons and ran at walking pace. By the 1940s, Union Pacific's Big Boy weighed more than 600 tons with its tender and could haul a train of over 3,000 tons up mountain grades, and fast passenger locomotives regularly exceeded 100 miles per hour. Britain's Mallard set the steam speed record of 126 miles per hour in 1938, and American streamliners such as the New York Central's Hudsons and the Milwaukee Road's Hiawatha engines ran at similar speeds in regular service.",
+    "In the United States, the Baldwin Locomotive Works, the American Locomotive Company and the Lima Locomotive Works built most steam locomotives, while some railroads, notably the Norfolk and Western at its Roanoke Shops, built their own until the 1950s."
+   ]
+  },
+  {
+   "h": "Why steam disappeared",
+   "p": [
+    "Steam locomotives were magnificent but expensive to run. They needed water every hundred miles or so, coal or oil, daily servicing, frequent boiler washouts and large maintenance shops, and they spent much of their time being serviced rather than working. Diesel-electric locomotives, which could run for days with little attention and be coupled in multiples under one crew, proved far cheaper after the Second World War. In the United States, steam vanished from main-line service between about 1945 and 1960; the Norfolk and Western, the last major American railroad to use steam, retired its last in 1960.",
+    "Steam lasted longer elsewhere: in Britain until 1968, in China in main-line service until the early 2000s, and in some industrial and narrow gauge railways around the world to this day."
+   ]
+  },
+  {
+   "h": "Steam today",
+   "p": [
+    "Steam survives on heritage railways and mainline excursions around the world. In the United States, Union Pacific runs Big Boy 4014 and Northern 844, and operating locomotives such as Norfolk and Western 611, Southern Pacific 4449, Nickel Plate Road 765 and the narrow gauge engines of Durango and Cumbres attract enormous crowds. Hundreds of smaller steam locomotives work at tourist railroads and museums. Keeping them running takes skilled volunteers and staff, and every few years a major boiler overhaul, required by federal inspection rules."
+   ]
+  },
+  {
+   "h": "Seeing steam up close",
+   "p": [
+    "Visit a heritage railway on a steam day and watch the crew prepare the locomotive: oiling the motion, checking the water glass, building the fire. Stand at a safe distance as the engine starts its train, and you will hear the exhaust bark, see the rods turn the drivers and feel the heat. It is easy to understand why steam locomotives still captivate people decades after they left regular service."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How does a steam locomotive work?",
+   "a": "It burns fuel to boil water in a boiler; the high-pressure steam pushes pistons in cylinders, which turn the driving wheels through connecting and side rods."
+  },
+  {
+   "q": "When did steam locomotives stop being used in the United States?",
+   "a": "Main-line steam ended around 1960; the Norfolk and Western retired its last steam locomotives that year. Steam still runs on heritage railways and excursions."
+  },
+  {
+   "q": "How fast could steam locomotives go?",
+   "a": "The record is 126 mph, set by Britain's Mallard in 1938, and many passenger steam locomotives ran over 100 mph in service."
+  }
+ ],
+ "links": [
+  ["Glossary: Wheel arrangement", "glossary-wheel-arrangement.html"],
+  ["Glossary: Fireman", "glossary-fireman.html"],
+  ["Glossary: Tender", "glossary-tender.html"],
+  ["Where is it now?", "where-now.html"]
+ ]
+}

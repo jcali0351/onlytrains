@@ -1,0 +1,95 @@
+{
+ "title": "Turntables: Turning Locomotives Around",
+ "seo_title": "Railroad Turntables Explained: How Locomotives Are Turned and Where to See Them",
+ "seo_description": "What a railroad turntable is, why steam locomotives had to be turned, how turntables work, their link with roundhouses, wyes and loops, and preserved turntables you can still see in action.",
+ "lead": "A turntable is a rotating bridge of track set in a circular pit, used to turn a locomotive or car around. In the steam era, every engine terminal had one, because most steam locomotives were built to run forward. Turntables remain a fascinating sight at museums and heritage railways, where steam engines still need turning.",
+ "sections": [
+  {
+   "h": "Why locomotives needed turning",
+   "p": [
+    "A steam locomotive can run backward, but not well. Its cab faces forward, so the crew's view in reverse is poor, especially with a tender in the way; its leading truck is designed to guide it into curves going forward; and running a big engine backward at speed could be unsafe. At the end of each run, steam locomotives were turned to face the right way for their next trip.",
+    "Diesel and electric locomotives, by contrast, can run equally well in either direction, many with cabs at both ends or with good visibility from a single cab. That is one reason turntables became less important after steam disappeared."
+   ]
+  },
+  {
+   "h": "How a turntable works",
+   "p": [
+    "A turntable is a bridge-like girder carrying a section of track, supported at its center on a pivot bearing and at its ends on wheels that run on a circular rail around the bottom of the pit. A locomotive is driven onto the table and positioned so that its weight is balanced over the center. The table is then rotated, by hand on small tables or by an electric or air motor on large ones, until its track lines up with the desired outgoing track, where it is locked in place before the locomotive drives off.",
+    "Balancing is the key. A carefully balanced locomotive can be turned with surprisingly little force, and some heritage railways still turn engines by hand, with two or more people pushing long poles at the ends of the table."
+   ]
+  },
+  {
+   "h": "Turntables and roundhouses",
+   "p": [
+    "Turntables were usually at the center of the engine terminal, with tracks radiating from them into the stalls of a roundhouse. One turntable could serve dozens of stalls, letting any locomotive be moved in or out without disturbing the others. A large terminal might have a turntable over 100 feet long, serving a roundhouse with thirty or more stalls.",
+    "As locomotives grew, turntables had to grow too. Many railroads enlarged or replaced their turntables in the 1920s to 1940s to handle bigger engines; Union Pacific installed 135-foot turntables for its Big Boys, and some locomotives could only be used where tables were long enough to turn them."
+   ]
+  },
+  {
+   "h": "Building and running a turntable",
+   "p": [
+    "A large turntable was a serious piece of engineering. The pit was lined with concrete or stone, with drainage to keep it from flooding, and the circular rail at the bottom had to be laid precisely level so the table turned smoothly. The bridge itself was a heavy steel girder, at first balanced on a single central bearing, and later built as an articulated or three-point table, hinged in the middle so that it could carry very heavy locomotives without rocking.",
+    "Operating one took care. The turntable operator, often working from a small cab on the bridge, lined the table up with the incoming track, waited while the hostler eased the locomotive on and stopped it at the balance point, then rotated the table and locked it at the outgoing track. A misaligned lock or a locomotive moving too soon could drop wheels into the pit, a costly and embarrassing accident that every engine terminal tried hard to avoid."
+   ]
+  },
+  {
+   "h": "Other ways to turn",
+   "p": [
+    "Turntables are not the only way to turn equipment. A wye, a triangle of tracks, lets a locomotive or a whole train reverse direction by running through all three legs. A balloon loop, a circle of track at the end of a line, lets a train turn without stopping or reversing at all; many terminals, commuter lines and coal and ore loading facilities use loops. Wyes and loops can turn entire trains, which turntables cannot, so they remain in use where trains, not just locomotives, need turning."
+   ]
+  },
+  {
+   "h": "Small turntables and car turntables",
+   "p": [
+    "Not every turntable was large. Early railways and industrial lines used small turntables to turn individual wagons or to move them between tracks at right angles in tight spaces, such as goods sheds and factories. Some museums preserve tiny turntables that turned single cars by hand. At the other end of the scale, a few turntables have been built to turn whole multiple-unit train cars in maintenance depots."
+   ]
+  },
+  {
+   "h": "Turntables today",
+   "p": [
+    "Most turntables were removed or filled in after the end of steam, but many survive. Steamtown National Historic Site in Scranton, Pennsylvania, demonstrates its turntable, rebuilt with the Delaware, Lackawanna and Western roundhouse. The B&O Railroad Museum in Baltimore has a turntable at the center of its historic roundhouse. Heritage railways that run steam often have working turntables, and some railroads still use them to turn locomotives for special trains.",
+    "Some old turntable pits survive in towns as landmarks or park features, outlining where a roundhouse once stood."
+   ]
+  },
+  {
+   "h": "Turntables around the world",
+   "p": [
+    "Turntables were built wherever steam ran. Britain had thousands, and many survive on heritage railways. Germany's railway museums often have large turntables with roundhouses, and countries such as India and China kept turntables in use for steam into recent decades. Some modern railways still use turntables for special purposes, such as turning observation cars on scenic trains so that their viewing ends face the right way."
+   ]
+  },
+  {
+   "h": "Watching a turntable",
+   "p": [
+    "Watching a locomotive turned on a turntable is a memorable experience. The engine eases onto the table, the crew checks its balance, the table groans and swings slowly around, and the locomotive drives off facing the other way. Check museum and heritage railway schedules for turntable demonstrations, especially on steam days, and watch from the designated viewing area."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a railroad turntable used for?",
+   "a": "To turn a locomotive or railcar around so it faces the opposite direction, or to move it onto one of several tracks radiating from the turntable, often into a roundhouse."
+  },
+  {
+   "q": "Why do steam locomotives need to be turned?",
+   "a": "They are designed to run forward: the crew's view, the guiding wheels and safe operation at speed all depend on it."
+  },
+  {
+   "q": "What is a wye?",
+   "a": "A triangle of tracks that lets a locomotive or entire train reverse direction by running through its three legs."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Roundhouse",
+   "glossary-roundhouse.html"
+  ],
+  [
+   "Glossary: Junction",
+   "glossary-junction.html"
+  ],
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ]
+ ]
+}

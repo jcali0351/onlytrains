@@ -1,0 +1,98 @@
+{
+ "title": "Road Numbers: How Railroads Number Their Locomotives",
+ "seo_title": "Locomotive Road Numbers Explained: Numbering Systems, Renumbering and Famous Numbers",
+ "seo_description": "What a locomotive road number is, how railroads organize their numbering systems, why locomotives are renumbered, famous numbers like 4014 and 4449, and how to identify a locomotive from its number.",
+ "lead": "A road number is the number a railroad gives a locomotive or car to identify it on its roster. Painted on the cab, nose and number boards, it is how crews, dispatchers, mechanics and railfans refer to a particular machine. Some road numbers have become famous in their own right: 4014, 4449, 611, 765.",
+ "sections": [
+  {
+   "h": "What a road number does",
+   "p": [
+    "Every locomotive on a railroad's roster has a unique number. Dispatchers and crews use it on the radio, mechanics use it to track repairs and inspections, and railroad computer systems use it, together with the railroad's reporting mark, to record where every locomotive is and what it is doing. Without numbers, a railroad with thousands of locomotives could not keep track of its fleet.",
+    "The term road number comes from the railroad's own name for itself, the road, and distinguishes the number the railroad assigns from the builder's serial number cast on the builder's plate."
+   ]
+  },
+  {
+   "h": "Numbering systems",
+   "p": [
+    "Railroads usually organize their numbers so that a locomotive's number tells something about it. Blocks of numbers are reserved for particular classes or models: on many railroads, switchers have low numbers, older road locomotives occupy one range and newest units another. Union Pacific, for example, numbered its Big Boys 4000 to 4024, and its modern fleet uses ranges that group locomotives by model and builder. BNSF, CSX and Norfolk Southern have their own systems, and railfans learn them to identify locomotives at a glance.",
+    "In the steam era, numbers often reflected class and wheel arrangement too. On the Norfolk and Western, the J class 4-8-4s were numbered 600 to 613, so 611, the survivor, is one of that famous class. Railroads sometimes reserved special numbers for important locomotives, and a few chose numbers for publicity, such as Southern Pacific's GS-4 4449."
+   ]
+  },
+  {
+   "h": "Renumbering",
+   "p": [
+    "Locomotives are often renumbered. Mergers bring together fleets with overlapping numbers, so one railroad's locomotives must be renumbered into the other's system. Rebuilding may move a locomotive into a new class with a new number range, and sales to other railroads or leasing companies usually bring new numbers. A locomotive built in the 1970s may have carried four or five different road numbers in its career.",
+    "Because of this, historians and railfans rely on the builder's serial number to track a locomotive through its life. Rosters published by historical societies list each locomotive's builder's number together with every road number it has carried."
+   ]
+  },
+  {
+   "h": "Famous numbers",
+   "p": [
+    "Some road numbers are celebrities. Union Pacific 4014 is the Big Boy restored to service in 2019. Southern Pacific 4449, the Daylight-painted GS-4, pulled the American Freedom Train in 1975 and 1976 and still runs excursions from Portland, Oregon. Norfolk and Western 611 and Nickel Plate Road 765 are among the best-known operating steam locomotives in the United States. Pennsylvania Railroad 4800, the first GG1 electric, is preserved in Pennsylvania, nicknamed Old Rivets.",
+    "Diesels have their famous numbers too, such as Union Pacific's heritage units, painted in the colors of predecessor railroads and numbered 1982, 1983, 1988 and so on after the years those railroads joined the UP system, and Norfolk Southern's heritage fleet, numbered in the 8000s, each honoring a predecessor."
+   ]
+  },
+  {
+   "h": "Numbers on passenger equipment",
+   "p": [
+    "Passenger cars are numbered too, and their numbers are often organized by type. Amtrak's Superliner coaches, sleepers, diners and lounges each occupy their own number series, and many cars also carry names, a tradition from the era when railroads named their sleeping cars after places, people or themes. Railroads often named whole series of cars on a shared theme, so that a car's name, like its number, told staff which type of car it was.",
+    "Commuter cars, with no such tradition, are usually numbered simply in sequence, but here too a railfan can read a car's type and age from its number range once the railroad's system is known."
+   ]
+  },
+  {
+   "h": "Where to find the number",
+   "p": [
+    "On North American diesels, the road number appears in large digits on the sides of the cab and often on the long hood, and in illuminated number boards on the nose, so it can be read from a distance and at night. Steam locomotives carried their numbers on the cab sides, the tender, number plates on the smokebox front and illuminated number boards beside the headlight. Passenger cars and freight cars carry their reporting mark and number on each side."
+   ]
+  },
+  {
+   "h": "Numbers around the world",
+   "p": [
+    "Other countries use different systems. British locomotives under the TOPS system have numbers that begin with their class, so 66 001 is the first Class 66. German locomotives carry a class number and a serial, such as 101 001. Many European locomotives now also carry a twelve-digit European Vehicle Number, which encodes the vehicle type, country and keeper. Japan's locomotives combine letters for the type and numbers for the class and individual unit."
+   ]
+  },
+  {
+   "h": "Using road numbers",
+   "p": [
+    "Recording road numbers is one of the oldest pleasures of railfanning. Note the numbers of the locomotives you see, look them up in rosters to learn their model, age and history, and you will soon recognize a railroad's fleet. Only Trains' unit lookup lets you search locomotives by road number, old number or builder's number, and My trains lets you keep a log of the units you have spotted.",
+    "Numbers also reveal history at a glance once you know a fleet. A gap in a number series often marks locomotives lost in wrecks or sold, and a number out of sequence can be a clue that a locomotive came from a predecessor railroad and was slotted into the new owner's system."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a road number on a locomotive?",
+   "a": "The number a railroad assigns to a locomotive or car to identify it on its roster, painted on the cab and displayed on number boards."
+  },
+  {
+   "q": "Why do locomotives get renumbered?",
+   "a": "After mergers, rebuilding, sales or changes to a railroad's numbering system, so that numbers stay unique and organized."
+  },
+  {
+   "q": "What is the difference between a road number and a builder's number?",
+   "a": "The road number is assigned by the railroad and can change; the builder's number is the manufacturer's serial number and stays with the locomotive for life."
+  },
+  {
+   "q": "How can I find out a locomotive's history from its number?",
+   "a": "Look up the railroad's roster published by historical societies or online databases, which list each locomotive's model, builder's number, build date and earlier numbers. Only Trains' unit lookup searches road numbers, old numbers and builder's numbers."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Builder's plate",
+   "glossary-builders-plate.html"
+  ],
+  [
+   "Glossary: Reporting mark",
+   "glossary-reporting-mark.html"
+  ],
+  [
+   "Glossary: Class",
+   "glossary-class.html"
+  ],
+  [
+   "Locomotives",
+   "locomotives.html"
+  ]
+ ]
+}

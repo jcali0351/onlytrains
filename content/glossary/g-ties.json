@@ -1,0 +1,104 @@
+{
+ "title": "Ties: What Holds the Rails Together",
+ "seo_title": "Railroad Ties Explained: Wood, Concrete and Composite Crossties",
+ "seo_description": "What railroad ties (sleepers) are, why most American ties are treated wood, concrete and composite ties, spikes, tie plates and clips, how ties are replaced and what happens to old ties.",
+ "lead": "Ties, called crossties in North America and sleepers in Britain and much of the world, are the beams laid across the track beneath the rails. They hold the rails at the correct gauge, spread the weight of trains into the ballast, and anchor the track in place. North America has more than a billion of them.",
+ "sections": [
+  {
+   "h": "What ties do",
+   "p": [
+    "Ties have three jobs. They hold the two rails exactly the right distance apart, keeping the gauge. They spread each wheel's load from the narrow rail base over a wider area of ballast. And they lock into the ballast, resisting the forces that push the track sideways on curves and lengthwise as trains brake and rails expand in the heat.",
+    "A typical North American main line tie is about 8 feet 6 inches long, 9 inches wide and 7 inches deep, and ties are usually spaced about 19 to 24 inches apart, center to center, giving roughly 3,000 ties per mile of track."
+   ]
+  },
+  {
+   "h": "Wooden ties",
+   "p": [
+    "Most ties in North America are wood, usually hardwoods such as oak, hickory and gum, treated with preservatives such as creosote under pressure to resist decay and insects. Wooden ties are relatively cheap, easy to handle and work with, absorb shock and noise well, and can be fastened with simple spikes. A treated hardwood tie lasts around 30 years or more in good conditions, less in wet or hot climates.",
+    "The railroad industry buys about 20 million new wooden ties a year in the United States to replace worn ones. Tie gangs, crews with specialized machines, remove old ties, insert new ones and drive spikes, replacing thousands of ties a day on a busy line."
+   ]
+  },
+  {
+   "h": "Concrete ties",
+   "p": [
+    "Concrete ties are standard in Europe, Asia and Australia and are widely used on North American main lines carrying heavy freight or fast passenger trains. Made of prestressed concrete, they are much heavier than wood, around 600 to 800 pounds each, which gives the track excellent stability, and they last a long time. They hold their gauge precisely, which matters for high speeds. Amtrak's Northeast Corridor and many heavy-haul freight lines use concrete ties.",
+    "Concrete ties use elastic clip fastenings, such as the Pandrol clip, instead of spikes, with rubber pads between the rail and tie to absorb vibration. They need good ballast support and careful installation, and they are harder to handle than wood, requiring machines to place them."
+   ]
+  },
+  {
+   "h": "Composite and steel ties",
+   "p": [
+    "Ties made of recycled plastic composites have been used increasingly since the 1990s. They resist rot and insects, can be made from recycled bottles and tires, and work with standard fastenings, making them useful in wet places, on bridges and in tunnels where wood decays quickly. Steel ties are used in some places too, especially on light-traffic lines and in tunnels with limited clearance, because they are thin and strong."
+   ]
+  },
+  {
+   "h": "Spikes, plates and fastenings",
+   "p": [
+    "On wooden ties, the rail sits on a steel tie plate, which spreads the load and keeps the rail from cutting into the wood. The rail is held down by cut spikes, steel spikes with a hooked head driven through holes in the tie plate, or by screw spikes or elastic clips. Rail anchors clamped to the rail base against the sides of ties stop the rail from creeping lengthwise. Getting all these pieces right is essential for keeping the track in gauge."
+   ]
+  },
+  {
+   "h": "Inspecting and replacing ties",
+   "p": [
+    "Ties are inspected regularly. Federal track safety standards in the United States specify how many effective ties must be present in each length of track for each class of track, and inspectors look for split, rotten, plate-cut or broken ties. Automated systems on inspection cars now scan ties with cameras and lasers, identifying defective ones for replacement.",
+    "Replacing ties is one of the biggest maintenance jobs on a railroad. Large production gangs replace ties over many miles in a season, working under protection from the dispatcher, while smaller crews spot-replace individual ties."
+   ]
+  },
+  {
+   "h": "Ties on bridges and at switches",
+   "p": [
+    "Not all ties are the same size. Switches and crossings need longer ties, called switch ties or headblocks, that extend under both tracks, and every switch has its own set cut to specific lengths. Open-deck bridges use bridge ties, larger timbers laid directly on the bridge girders, spaced closely and often hooked to the steel. Because these special ties are expensive and hard to replace, railroads have been quick to try longer-lasting materials such as concrete and composites in switches and on bridges."
+   ]
+  },
+  {
+   "h": "What happens to old ties",
+   "p": [
+    "Millions of old ties are removed every year. Because of the preservatives they contain, used wooden ties need careful disposal. Many are burned as fuel in industrial boilers and power plants equipped to handle them, and some are reused in landscaping, although creosote-treated wood is not recommended for gardens where people and food crops are close. Concrete ties are crushed and recycled."
+   ]
+  },
+  {
+   "h": "Ties around the world and in history",
+   "p": [
+    "Early railways used stone blocks under each rail, with no tie connecting them, but they let the rails spread apart. Wooden cross ties, which hold both rails together, soon became standard. Today, Europe and Asia rely mostly on concrete sleepers, while North America remains the largest user of wooden ties. Slab track, used on many high-speed lines and in tunnels, replaces ties and ballast with a continuous concrete base."
+   ]
+  },
+  {
+   "h": "Looking at ties",
+   "p": [
+    "From a station platform, look down at the track: you will see the ties, their fastenings and the ballast between them. Count how many ties lie between two rail joints, look for new ties among old ones, and notice whether the line uses wood or concrete. Never walk on the track to look closer: the view from the platform is enough."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between ties and sleepers?",
+   "a": "None: ties, or crossties, is the North American word; sleepers is used in Britain and many other countries."
+  },
+  {
+   "q": "How long do railroad ties last?",
+   "a": "Treated hardwood ties last around 30 years or more in good conditions; concrete ties often last longer."
+  },
+  {
+   "q": "How many ties are in a mile of track?",
+   "a": "Roughly 3,000, depending on the spacing used by the railroad."
+  },
+  {
+   "q": "Why are railroad ties treated with creosote?",
+   "a": "Creosote and similar preservatives, forced into the wood under pressure, protect ties from rot, fungi and insects, more than doubling the life of an untreated tie."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Ballast",
+   "glossary-ballast.html"
+  ],
+  [
+   "Glossary: Gauge",
+   "glossary-gauge.html"
+  ],
+  [
+   "Glossary: Right-of-way",
+   "glossary-right-of-way.html"
+  ]
+ ]
+}

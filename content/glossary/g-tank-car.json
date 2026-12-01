@@ -1,0 +1,100 @@
+{
+ "title": "Tank Cars: Moving Liquids and Gases by Rail",
+ "seo_title": "Railroad Tank Cars Explained: What They Carry, DOT-117 and Hazmat Placards",
+ "seo_description": "What railroad tank cars carry, how they are built, general purpose and pressure cars, the DOT-117 standard, hazardous materials placards and safety, and how to read a tank car.",
+ "lead": "A tank car is a railcar built to carry liquids and gases: chemicals, fuels, corn syrup, vegetable oil, fertilizer, plastics feedstock and much more. Tank cars are among the most specialized freight cars in North America, and because many carry hazardous materials, they are also among the most closely regulated.",
+ "sections": [
+  {
+   "h": "What tank cars carry",
+   "p": [
+    "Tank cars carry a remarkable range of products. Chemicals are the largest category: chlorine, caustic soda, sulfuric acid, methanol, styrene and hundreds of others used by industry. Petroleum products include crude oil, gasoline, diesel, asphalt and liquefied petroleum gas. Food-grade cars carry corn syrup, vegetable oil, wine and other foodstuffs. Fertilizers such as anhydrous ammonia and liquid fertilizer move in vast quantities to farm regions every spring.",
+    "Because each product has different needs, tank cars come in many designs. A car built for one product is often dedicated to it for life, and many are owned by shippers or leasing companies rather than railroads, carrying reporting marks ending in X."
+   ]
+  },
+  {
+   "h": "How a tank car is built",
+   "p": [
+    "A tank car is essentially a large steel or aluminum cylinder mounted on a frame or, in modern designs, carrying its own strength as part of the structure, with trucks at each end. Valves and fittings for loading and unloading are grouped in a protective housing on top, and many cars have a bottom outlet valve for unloading by gravity. Some cars have heating coils so that thick products such as asphalt or corn syrup can be warmed for unloading, and many are insulated and jacketed.",
+    "Tank cars are often described by their capacity in gallons: a typical car holds between about 20,000 and 34,000 gallons. Denser products need smaller cars, because the weight limit is reached before the tank is full, so a car carrying heavy acid may be short and squat, while a car carrying light products is long and large."
+   ]
+  },
+  {
+   "h": "General purpose and pressure cars",
+   "p": [
+    "Tank cars fall into two broad families. General purpose or non-pressure cars carry liquids at atmospheric pressure, and they have visible valves and fittings on top, often with a manway for access. Pressure cars carry liquefied gases such as propane, chlorine and anhydrous ammonia under pressure. Their tanks are thicker and stronger, and all their valves are enclosed under a protective dome-shaped housing, giving them a smooth, rounded appearance.",
+    "Pressure cars carrying the most dangerous products, such as chlorine or anhydrous ammonia, are designated toxic inhalation hazard cars and must meet the strictest standards."
+   ]
+  },
+  {
+   "h": "Safety standards",
+   "p": [
+    "Tank cars are built to specifications set by the U.S. Department of Transportation and Transport Canada, with standards for steel thickness, insulation, valves and protection. Following accidents involving trains of crude oil and ethanol in the early 2010s, including the 2013 disaster at Lac-Mégantic, Quebec, where a runaway train of crude oil cars derailed and exploded, killing 47 people, regulators adopted a new standard, the DOT-117, with thicker shells, full-height head shields, thermal protection and protected top fittings. Older cars carrying flammable liquids have been phased out or retrofitted.",
+    "Tank cars also carry safety features such as shelf couplers that help keep cars coupled in a derailment, head shields that protect the ends of the tank from punctures, and pressure relief devices that release pressure before a tank can rupture in a fire."
+   ]
+  },
+  {
+   "h": "Placards and emergency information",
+   "p": [
+    "A tank car carrying hazardous materials displays placards, diamond-shaped signs showing the hazard class, often with a four-digit United Nations identification number that identifies the exact product. Emergency responders use these numbers with the Emergency Response Guidebook to know how to handle a spill or fire. The car's stenciling also shows the commodity name for some products and the car's specification, test dates and capacity.",
+    "Railroads must keep a record of every hazardous materials car's position in the train, available to crews and emergency responders, and many communities receive information about the hazardous materials moving through them so that local responders can prepare."
+   ]
+  },
+  {
+   "h": "Loading, unloading and cleaning",
+   "p": [
+    "Tank cars are loaded and unloaded at specialized racks with walkways, platforms and fall protection, where workers connect hoses or pipes to the car's valves. Many products are transferred by pumping, others by pressurizing the car with air or inert gas, and some flow out by gravity through the bottom outlet. Every connection is checked for leaks, and the car is sealed before it travels.",
+    "When a car changes service from one product to another, it must be thoroughly cleaned, a job done at specialized cleaning facilities that steam, wash and inspect the interior. Because cleaning is costly and contamination can ruin a load, many cars spend their whole lives carrying a single product for a single customer."
+   ]
+  },
+  {
+   "h": "Unit trains of tank cars",
+   "p": [
+    "Some products move in unit trains made up entirely of tank cars. Crude oil unit trains became common during the North American oil boom of the 2010s, carrying oil from North Dakota and Alberta to refineries on the coasts. Ethanol trains carry fuel ethanol from Midwestern plants to blending terminals. These trains can carry several million gallons and are subject to special routing and speed restrictions as high-hazard flammable trains."
+   ]
+  },
+  {
+   "h": "Tank wagons around the world",
+   "p": [
+    "Tank wagons are used on every railway. In Europe they are classed as Z wagons and carry a distinctive orange hazard panel showing a hazard identification number above the UN number. Russia and Kazakhstan run long trains of oil tank cars across vast distances, and China moves large volumes of fuel and chemicals by rail. The principles of construction and labeling are similar worldwide, thanks to international agreements on dangerous goods."
+   ]
+  },
+  {
+   "h": "Reading a tank car",
+   "p": [
+    "When a tank car passes, look at its shape and fittings: a smooth dome housing means a pressure car; a cluster of exposed valves means a general purpose car. Read its reporting mark, often a leasing company's, and look for the placard and UN number. Watch trains from a safe distance, and never approach a damaged or leaking tank car: call emergency services instead."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do railroad tank cars carry?",
+   "a": "Liquids and gases, including chemicals, fuels, crude oil, liquefied petroleum gas, fertilizers, corn syrup and vegetable oils."
+  },
+  {
+   "q": "What is a DOT-117 tank car?",
+   "a": "The current North American standard for tank cars carrying flammable liquids, with thicker shells, head shields, thermal protection and protected fittings."
+  },
+  {
+   "q": "What do the numbers on hazmat placards mean?",
+   "a": "The four-digit number is a UN identification number for the specific material, which emergency responders look up to know how to respond."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Unit train",
+   "glossary-unit-train.html"
+  ],
+  [
+   "Glossary: Reporting mark",
+   "glossary-reporting-mark.html"
+  ],
+  [
+   "Glossary: Consist",
+   "glossary-consist.html"
+  ],
+  [
+   "Rail safety",
+   "safety.html"
+  ]
+ ]
+}

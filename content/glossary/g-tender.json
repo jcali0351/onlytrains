@@ -1,0 +1,95 @@
+{
+ "title": "The Tender: A Steam Locomotive's Pantry",
+ "seo_title": "Steam Locomotive Tenders Explained: Coal, Water, Water Troughs and Auxiliary Tenders",
+ "seo_description": "What a locomotive tender is, how it carries coal or oil and water, how big tenders were, water scoops and troughs, tank engines versus tender engines, and auxiliary water tenders today.",
+ "lead": "A tender is the car coupled behind a steam locomotive that carries its fuel and water. A large steam locomotive could boil away tens of thousands of gallons of water and burn many tons of coal on a single run, and the tender was its traveling supply, often nearly as long and heavy as the locomotive itself.",
+ "sections": [
+  {
+   "h": "What the tender carries",
+   "p": [
+    "Most tenders have two parts: a fuel space at the front, nearest the cab, and a water tank wrapped around and behind it. The fuel was coal, wood or oil depending on the railroad and region. Coal-burning tenders had an open bunker from which the fireman shoveled coal, or later a mechanical stoker drew it through a conveyor. Oil-burning locomotives, common in the West where coal was scarce and oil plentiful, carried oil in a tank heated so that the thick fuel would flow.",
+    "Water was the greater challenge. A steam locomotive uses water much faster than fuel by weight, so the water tank was the bulk of the tender. Water flowed to the locomotive through hoses and was forced into the boiler by injectors or pumps."
+   ]
+  },
+  {
+   "h": "How big tenders became",
+   "p": [
+    "As locomotives grew, so did their tenders. Nineteenth-century tenders held a few thousand gallons of water and a few tons of coal. By the 1940s, the largest American tenders carried 25,000 gallons of water or more and 25 tons of coal, riding on two six-wheel or even two eight-wheel trucks. Union Pacific's Big Boy tenders, on fourteen wheels, held about 24,000 gallons of water and 28 tons of coal and weighed well over 300,000 pounds loaded.",
+    "Tenders this large let locomotives run long distances between stops, but water still limited range. A big engine working hard might need water every hundred miles or so, which is why water towers stood at regular intervals along every steam railroad."
+   ]
+  },
+  {
+   "h": "Water on the move",
+   "p": [
+    "Some railroads let locomotives take water without stopping. Track pans, called water troughs in Britain, were long shallow troughs laid between the rails. As a fast train passed over them, the fireman lowered a scoop from the tender into the trough, and the train's speed forced water up into the tank. The New York Central and the Pennsylvania Railroad used track pans extensively on their busy eastern main lines, letting express passenger trains run long distances nonstop. British railways used water troughs widely as well."
+   ]
+  },
+  {
+   "h": "Tank engines and tender engines",
+   "p": [
+    "Not every steam locomotive had a tender. Tank engines carried their water in tanks on the locomotive itself, beside or above the boiler or beneath the cab, and their coal in a small bunker behind the cab. Tank engines were common for switching, short branch lines and commuter trains, especially in Britain and Europe, because they could run equally well in either direction without turning. Tender engines, with their larger supplies, were used for long-distance work.",
+    "Some locomotive types blurred the line. Garratt locomotives carried water and fuel on separate units at each end, and some North American locomotives had auxiliary tenders for extra water on long runs."
+   ]
+  },
+  {
+   "h": "Tender design details",
+   "p": [
+    "Tender designs varied by railroad. The Vanderbilt tender, with a cylindrical water tank, was common on some railroads in the early twentieth century, while most used rectangular tanks. Streamlined passenger locomotives had tenders shaped to match the engine's styling. Many large tenders rode on Buckeye six-wheel trucks for stability and weight capacity.",
+    "The tender also carried tools and supplies: fire tools for the fireman, oil cans, spare knuckles and lamps. Its rear often carried a backup light and a headlight for running in reverse, and on some locomotives a doghouse, a small shelter for the head brakeman, sat atop the tender."
+   ]
+  },
+  {
+   "h": "Fuel and the regions it came from",
+   "p": [
+    "The tender's fuel told you where a railroad ran. Eastern railroads, close to the coalfields of Pennsylvania, West Virginia and Kentucky, burned coal almost exclusively, and some, like the Norfolk and Western, were themselves great coal carriers. In the West and Southwest, where coal was scarce or poor and oil fields were near, the Southern Pacific, the Santa Fe and others converted many locomotives to burn oil. Early railroads in forested regions burned wood, which needed enormous quantities and frequent stops, and wood-burning locomotives carried tall balloon or diamond stacks to catch sparks.",
+    "Each fuel shaped the tender: coal tenders had open bunkers and later stoker conveyors, oil tenders had enclosed tanks and heaters, and wood tenders were piled high with logs."
+   ]
+  },
+  {
+   "h": "Tenders on diesels and gas turbines",
+   "p": [
+    "Diesels carry their fuel in tanks beneath the frame and need no tenders, but the idea of a tender survived in some forms. Union Pacific's gas turbine locomotives of the 1950s and 1960s pulled huge fuel tenders carrying heavy bunker oil. Some railroads have tested natural gas fuel tenders for diesel locomotives. And steam excursions today often run with an auxiliary water tender, a converted tank car that extends the locomotive's range between water stops, since water towers are almost all gone."
+   ]
+  },
+  {
+   "h": "Water stops today",
+   "p": [
+    "For mainline steam excursions, water is a major planning task. Without water towers, crews arrange for fire departments or water trucks to meet the train at planned stops, filling the tender through fire hoses. Big Boy 4014 travels with auxiliary water tenders that greatly extend its range. Watching a steam locomotive take on water from a fire hydrant is one of the curious sights of modern steam excursions."
+   ]
+  },
+  {
+   "h": "Seeing tenders",
+   "p": [
+    "At a museum, look at the tender behind a preserved steam locomotive: the coal bunker, the water hatch on top, the trucks beneath and the connection to the cab. Compare a small branch line engine's tender with a giant like the Big Boy's, and you will see how much fuel and water the largest locomotives needed to do their work."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a tender on a train?",
+   "a": "A car coupled behind a steam locomotive that carries its fuel (coal, oil or wood) and water."
+  },
+  {
+   "q": "How much water does a steam locomotive tender hold?",
+   "a": "Large American tenders held around 20,000 to 25,000 gallons or more; small ones held a few thousand."
+  },
+  {
+   "q": "What is a tank engine?",
+   "a": "A steam locomotive that carries its water and fuel on its own frame instead of in a separate tender."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ],
+  [
+   "Glossary: Fireman",
+   "glossary-fireman.html"
+  ],
+  [
+   "Glossary: Articulated locomotive",
+   "glossary-articulated-locomotive.html"
+  ]
+ ]
+}

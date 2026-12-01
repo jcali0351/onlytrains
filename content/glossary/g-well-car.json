@@ -1,0 +1,100 @@
+{
+ "title": "Well Cars: The Railcars That Made Double-Stacking Possible",
+ "seo_title": "Railroad Well Cars Explained: How Containers Ride Double-Stacked",
+ "seo_description": "What a well car is, how its dropped center lets containers stack two high, articulated five-unit sets, 40- and 53-foot wells, bulkhead and stand-alone cars, and who owns them.",
+ "lead": "A well car is a railcar with a depressed floor, a well, set low between its trucks, built to carry shipping containers. By lowering the bottom container to just inches above the rails, the well car lets a second container ride on top within the height limits of the railway. Well cars are the foundation of North America's double-stack container trains.",
+ "sections": [
+  {
+   "h": "How a well car works",
+   "p": [
+    "On an ordinary flatcar, the deck sits nearly four feet above the rail. Two containers stacked on it would be far too tall to pass under bridges and through tunnels. A well car solves this by lowering the container's floor between the trucks: the side sills of the car form a strong frame, and the bottom container sits down inside, its base just above the rails. The top container sits on the bottom one, locked in place with interbox connectors at its corners.",
+    "The car's strength is in its sides. Because the floor is open or minimal, the long side sills and the ends of the well carry the train's forces past the containers. Container posts and guides at the ends of each well hold the bottom container in place."
+   ]
+  },
+  {
+   "h": "Articulated sets",
+   "p": [
+    "Most well cars are built as articulated sets of three or five units. Instead of each unit having two trucks of its own and couplers at both ends, adjacent units share a single truck between them, joined by an articulated connector. A five-unit set has six trucks rather than ten, saving weight and reducing slack between units, which gives a smoother ride and less wear.",
+    "A five-unit articulated set is about 300 feet long and carries up to ten containers when double-stacked. The units are treated as one car for railroad purposes, carrying a single reporting mark and number with each unit lettered A through E."
+   ]
+  },
+  {
+   "h": "Well sizes",
+   "p": [
+    "Wells are built in different lengths for different containers. Early double-stack cars had 40-foot wells for the standard international container. As 48-foot and then 53-foot domestic containers became common in North America, builders produced cars with 48-foot and 53-foot wells. A 53-foot well can hold one 53-foot box, or smaller containers in the bottom position, and larger containers can ride on top as long as their corner castings line up.",
+    "Single-unit well cars, called stand-alone cars, are also common, especially with 53-foot wells, and offer flexibility in train makeup. Some well cars are designed to carry highway trailers too."
+   ]
+  },
+  {
+   "h": "History",
+   "p": [
+    "The first double-stack well cars were built by ACF Industries for Southern Pacific in 1977. The concept took off after 1984, when American President Lines began running dedicated double-stack trains between Los Angeles and Chicago with cars built by Thrall Car Manufacturing. Gunderson, now part of Greenbrier, became one of the leading builders with its Maxi-Stack and Husky-Stack designs, and thousands of well cars were built through the 1990s and 2000s.",
+    "Early cars had bulkheads at each end of the well to hold containers in place. Modern bulkheadless cars use interbox connectors to secure the top container instead, allowing more flexible loading."
+   ]
+  },
+  {
+   "h": "Who owns them",
+   "p": [
+    "Most North American well cars are owned by TTX, the railcar pool owned by the major railroads, which supplies them to all the railroads as needed, under reporting marks such as DTTX. Other well cars are owned by railroads, shipping lines and leasing companies. Pooling allows well cars to be repositioned efficiently across the continent, following the flow of imports and exports."
+   ]
+  },
+  {
+   "h": "Riding qualities and maintenance",
+   "p": [
+    "Because well cars carry valuable, sometimes fragile cargo at high speed, their ride quality matters. Articulated connections reduce the slack between units, so a long intermodal train bunches and stretches far less than a train of individually coupled cars, and modern trucks with improved suspension keep the containers riding smoothly at intermodal speeds of up to 70 miles per hour on some routes.",
+    "Well cars work hard, cycling constantly between ports and inland terminals, and they are inspected at every terminal. The interbox connectors, small cast fittings that lock the stacked containers together, are checked and replaced when worn, because a top container that is not properly secured can be blown off by strong winds or dislodged in a sharp jolt. Terminal workers check every connector before a train departs.",
+    "Like other freight cars, well cars are built to last decades. Many of the cars built during the double-stack boom of the 1990s are still in service, rebuilt with new components, while newer designs carry heavier loads and longer containers."
+   ]
+  },
+  {
+   "h": "Loading well cars",
+   "p": [
+    "At intermodal terminals, cranes lower containers into the wells and stack the second layer on top. Loading follows rules about weight: the heavier container generally goes on the bottom, the total weight must stay within the car's limit, and an empty container on top of a loaded one can be unstable in high winds. Terminal computer systems plan the load for each car, checking weights and container lengths."
+   ]
+  },
+  {
+   "h": "Well cars elsewhere",
+   "p": [
+    "Well cars are mainly a North American design, because few other railways have clearances high enough for double-stacking. India's dedicated freight corridors, Australia and China use well-type or low-deck wagons for double-stacking on cleared routes, and some European wagons use pocket designs to carry semi-trailers with their wheels lowered into a well, a related idea."
+   ]
+  },
+  {
+   "h": "Spotting well cars",
+   "p": [
+    "Well cars are easy to recognize: low-slung cars with containers sunk between the trucks, usually two boxes high, often in long articulated sets. Look for empty wells in a passing train, which show the open floor and the shared trucks between units, and for the letters A to E on each unit of a set."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a well car?",
+   "a": "A railcar with a depressed center, or well, low between its trucks, built to carry containers, usually stacked two high."
+  },
+  {
+   "q": "How many containers does a well car carry?",
+   "a": "Each well usually carries two containers stacked; a five-unit articulated set can carry up to ten."
+  },
+  {
+   "q": "What does DTTX mean?",
+   "a": "It is a reporting mark used by TTX, the railcar pool owned by North American railroads, for double-stack well cars."
+  },
+  {
+   "q": "Why are well cars articulated?",
+   "a": "Sharing trucks between units saves weight, reduces slack between units and gives a smoother ride, so containers travel more safely."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Double-stack",
+   "glossary-double-stack.html"
+  ],
+  [
+   "Glossary: Container",
+   "glossary-container.html"
+  ],
+  [
+   "Glossary: Intermodal",
+   "glossary-intermodal.html"
+  ]
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": "Wheel Arrangements: Reading a Locomotive by Its Wheels",
+ "seo_title": "Locomotive Wheel Arrangements Explained: Whyte Notation and AAR Classification",
+ "seo_description": "How to read Whyte notation for steam locomotives (4-4-0, 4-6-2, 2-8-2, 4-8-4) and their names, articulated arrangements, and AAR and UIC notation for diesels and electrics (B-B, C-C).",
+ "lead": "A locomotive's wheel arrangement describes how many wheels it has and how they are grouped: which guide it, which drive it and which support its weight. Railfans and railroaders use wheel arrangements as a shorthand for a whole type of locomotive, and many arrangements have names, such as the American, the Pacific and the Northern.",
+ "sections": [
+  {
+   "h": "Whyte notation",
+   "p": [
+    "In North America and Britain, steam locomotives are described by Whyte notation, devised by the American engineer Frederick Methvan Whyte around 1900. It counts wheels, not axles, in three groups from front to back: the leading wheels, the driving wheels and the trailing wheels, separated by dashes. A 4-6-2 has four leading wheels on a guiding truck, six driving wheels and two trailing wheels under the firebox.",
+    "A zero means no wheels in that position: an 0-6-0 switcher has six driving wheels and nothing else, and a 2-8-0 has two leading wheels, eight drivers and no trailing wheels. Tank engines that carry their own fuel and water add a letter, such as T for tank, in British practice."
+   ]
+  },
+  {
+   "h": "What each group does",
+   "p": [
+    "Leading wheels guide the locomotive into curves and help it ride steadily at speed, so fast passenger engines usually had a four-wheel leading truck. Driving wheels, connected by rods to the cylinders, provide traction; more of them means more pulling power. Trailing wheels support the weight of a large firebox behind the drivers, allowing a bigger, deeper fire and more steam. The evolution of steam locomotives can be read in their wheel arrangements, as designers added wheels to carry bigger boilers and fireboxes."
+   ]
+  },
+  {
+   "h": "Named wheel arrangements",
+   "p": [
+    "Many arrangements acquired names in North America. The 4-4-0 was the American, the standard locomotive of the nineteenth century. The 2-6-0 was the Mogul, the 4-6-0 the Ten-Wheeler, and the 2-8-0 the Consolidation, named after the first one built for the Lehigh Valley Railroad around the time of a corporate consolidation. The 4-4-2 was the Atlantic, the 4-6-2 the Pacific and the 2-8-2 the Mikado, named for early examples built for Japan.",
+    "Later arrangements included the 2-8-4 Berkshire, named for the Berkshire Hills where Lima's prototype was tested, the 4-6-4 Hudson, named by the New York Central for the Hudson River, the 4-8-2 Mountain, the 4-8-4 Northern, first built for the Northern Pacific, and the 2-10-2 Santa Fe and 2-10-4 Texas. During the Second World War, the Mikado's Japanese-derived name was sometimes replaced with MacArthur, though the old name came back afterward."
+   ]
+  },
+  {
+   "h": "Articulated and duplex arrangements",
+   "p": [
+    "Articulated locomotives, with two sets of drivers in separate frames, use extra groups in Whyte notation. Union Pacific's Big Boy is a 4-8-8-4: four leading wheels, two groups of eight drivers and four trailing wheels. The Challenger is a 4-6-6-4, the Norfolk and Western Class A a 2-6-6-4, and the Y6 a 2-8-8-2. Duplex locomotives, with two sets of cylinders and drivers in one rigid frame, such as the Pennsylvania Railroad's T1, are written the same way: 4-4-4-4."
+   ]
+  },
+  {
+   "h": "Common arrangements and their work",
+   "p": [
+    "Each named arrangement had its typical job. The 4-4-0 American, light and flexible, handled almost everything in the nineteenth century. The 2-8-0 Consolidation became the most numerous freight locomotive in North America, with more than 20,000 built. The 4-6-2 Pacific was the standard fast passenger engine of the early twentieth century, and the 2-8-2 Mikado its freight counterpart, with a trailing truck that allowed a bigger firebox.",
+    "In the 1920s and 1930s, Lima's Super Power designs, beginning with the 2-8-4 Berkshire, added four-wheel trailing trucks to carry huge fireboxes, giving freight locomotives the steam to run fast as well as pull hard. The 4-8-4 Northern combined that capacity with a four-wheel leading truck for speed, and it became one of the finest dual-service types, used by railroads across the continent for fast passenger and freight trains alike."
+   ]
+  },
+  {
+   "h": "Diesels and electrics: AAR notation",
+   "p": [
+    "Whyte notation does not suit diesels and electrics, whose wheels are mounted in swiveling trucks. North American railroads use AAR notation, which counts axles in each truck with letters for powered axles and numbers for unpowered ones: A for one powered axle, B for two, C for three. A typical four-axle road switcher such as an EMD GP38 is a B-B; a six-axle locomotive like the GE ES44AC or the EMD SD70 is a C-C. A locomotive with three axles per truck but only the outer two powered is an A1A-A1A, like EMD's E-units.",
+    "Electric locomotives such as the Pennsylvania Railroad's GG1, with three powered axles in each of two groups plus unpowered guiding wheels, are written 2-C+C-2, the plus sign showing that the two groups are linked."
+   ]
+  },
+  {
+   "h": "UIC notation in Europe",
+   "p": [
+    "European railways use UIC classification, which also counts axles: capital letters for driven axles, numbers for unpowered axles, and a prime mark for axles in swiveling bogies. A modern four-axle electric locomotive is Bo'Bo', with the small o showing that each axle has its own motor, and a six-axle one Co'Co'. Steam locomotives in Europe are described in axles too, so a 4-6-2 Pacific is a 2'C1'."
+   ]
+  },
+  {
+   "h": "Why wheel arrangements matter",
+   "p": [
+    "Wheel arrangements tell you what a locomotive was built for. Big drivers and a four-wheel leading truck point to fast passenger service; many small drivers mean heavy freight; a large trailing truck means a big firebox for sustained power. Comparing arrangements across railroads shows how each adapted to its own grades, traffic and fuel. For diesels, the difference between B-B and C-C reflects the choice between lighter, more versatile four-axle units and heavier six-axle units with more traction."
+   ]
+  },
+  {
+   "h": "Practicing at a museum",
+   "p": [
+    "The best way to learn wheel arrangements is to count wheels on real locomotives. Visit a railroad museum with several steam locomotives, count the leading, driving and trailing wheels on each, and work out their names. Then count the axles on the diesels and decide whether they are B-B or C-C. Only Trains' locomotive records list wheel arrangements, and Compare trains lets you set two side by side."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does 4-8-4 mean?",
+   "a": "In Whyte notation, a locomotive with four leading wheels, eight driving wheels and four trailing wheels, a type called the Northern."
+  },
+  {
+   "q": "What is the difference between B-B and C-C?",
+   "a": "A B-B diesel has two trucks with two powered axles each; a C-C has two trucks with three powered axles each."
+  },
+  {
+   "q": "Who invented Whyte notation?",
+   "a": "Frederick Methvan Whyte, an American mechanical engineer, around 1900."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Driving wheels",
+   "glossary-driving-wheels.html"
+  ],
+  [
+   "Glossary: Articulated locomotive",
+   "glossary-articulated-locomotive.html"
+  ],
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ],
+  [
+   "Compare trains",
+   "compare.html"
+  ]
+ ]
+}

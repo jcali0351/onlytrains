@@ -1,0 +1,102 @@
+{
+ "title": "The Switch: How Trains Change Tracks",
+ "seo_title": "Railroad Switches Explained: Points, Turnouts, Switch Stands and Switch Machines",
+ "seo_description": "How a railroad switch works: switch points, the frog and guard rails, hand-thrown switch stands and powered switch machines, switch heaters, derails, and why switches are so important to safety.",
+ "lead": "A switch, also called a turnout or, in Britain, a set of points, is the arrangement of movable rails that guides a train from one track to another. Every siding, junction, crossover and yard depends on switches, and these clever, simple-looking devices are among the most heavily used and carefully maintained parts of a railway.",
+ "sections": [
+  {
+   "h": "Parts of a switch",
+   "p": [
+    "A switch has three main parts. At its entrance are the switch points, two tapered rails that move sideways together. One point presses against one stock rail while the other is pulled away, guiding the wheel flanges onto the chosen route. Behind the points, closure rails lead to the frog, the assembly where the inner rails of the two routes cross. Opposite the frog, guard rails beside the outer rails hold the wheels in line so the flanges pass through the correct gap in the frog.",
+    "The whole assembly, from the points to the end of the frog, is called a turnout. The words switch and turnout are often used interchangeably in North America, though strictly the switch is the movable point section."
+   ]
+  },
+  {
+   "h": "Normal and reverse",
+   "p": [
+    "A switch has two positions. Normal is the position for the route the switch usually serves, often the straight main line. Reverse sends trains onto the diverging route, into a siding or onto a branch. Railroad rules require switches to be returned to normal after use in many situations, and switch position is shown by targets or lights on the switch stand, so that crews can see from a distance which way it is lined.",
+    "Running through a switch that is lined against you, entering from the diverging side when the points are set for the other route, can damage the points and derail the train. Crews must always check that a switch is properly lined before passing over it."
+   ]
+  },
+  {
+   "h": "Hand-thrown switches",
+   "p": [
+    "Many switches, especially in yards, sidings and industry tracks, are thrown by hand with a switch stand beside the track. A crew member unlocks the stand, lifts the handle, swings it over to move the points and locks it in the new position. Switch stands carry targets, colored disks or reflective signs, showing which way the switch is lined, and on main track they are padlocked to prevent tampering.",
+    "Spring switches return to their normal position automatically after a train has trailed through them from the diverging side, which saves crews from stopping to throw them at the end of passing sidings on some lines."
+   ]
+  },
+  {
+   "h": "Powered switches",
+   "p": [
+    "On signaled main lines, switches are moved by electric or electro-pneumatic switch machines, controlled remotely by the dispatcher through an interlocking. A switch machine moves the points, then locks them firmly in place and checks through detection circuits that they have fully closed against the stock rail. Only then can the signal for that route be cleared. If a point does not close properly, because of ice, a stone or a fault, the signal stays at stop.",
+    "Powered switches allow dispatchers to route trains through junctions and sidings without stopping, and they are essential for centralized traffic control."
+   ]
+  },
+  {
+   "h": "Winter and switches",
+   "p": [
+    "Snow and ice are a switch's enemy. Snow packed between the points and the stock rail can prevent the points from closing, leaving a switch stuck and trains stopped. Railroads use switch heaters, electric or gas burners along the points, to keep them clear, and in heavy snow they send crews with brooms and blowers to keep important switches working. In the coldest climates, switches may be fitted with covers or air blowers that blast snow away."
+   ]
+  },
+  {
+   "h": "Switch sizes and speeds",
+   "p": [
+    "Switches are sized by the angle of the frog, expressed in North America as a frog number. A number 8 turnout is sharp, used in yards at low speed, while a number 20 turnout is long and gentle, allowing trains to take the diverging route at about 40 to 45 miles per hour. High-speed lines use even longer turnouts with movable-point frogs, allowing diverging speeds of 80 miles per hour or more."
+   ]
+  },
+  {
+   "h": "Derails and other track devices",
+   "p": [
+    "Related devices protect the main line from runaway cars. A derail is a device placed on a siding track that will deliberately derail a car rolling toward the main line, rather than let it foul the main track and collide with a train. Derails are painted yellow and locked in position, and crews must remove them before moving cars past. Catch points perform the same function in Britain."
+   ]
+  },
+  {
+   "h": "Switches and safety",
+   "p": [
+    "Because switches decide where trains go, they are critical to safety. A switch left lined the wrong way can send a train into a siding at speed, as happened in the 2005 Graniteville, South Carolina, collision, in which a Norfolk Southern train was diverted into a siding by a misaligned switch and struck a parked train, releasing chlorine gas and killing nine people. Positive train control now monitors switch positions on many lines and stops trains approaching a misaligned switch, one of the four goals set by the law that required it."
+   ]
+  },
+  {
+   "h": "Spotting switches",
+   "p": [
+    "From a station platform, look along the track for the slender switch points and the targets of switch stands, or the boxy switch machines beside powered switches. Watch a train cross a switch and you will hear the click of the wheels through the frog. At a busy junction, you may see the points move as a dispatcher lines a route for an approaching train."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a railroad switch?",
+   "a": "A set of movable rails, called points, with a frog and guard rails, that guides trains from one track to another."
+  },
+  {
+   "q": "What is the difference between a switch and a turnout?",
+   "a": "The terms are often used interchangeably. Strictly, the switch is the movable point section, and the turnout is the whole assembly including the frog."
+  },
+  {
+   "q": "What is a derail?",
+   "a": "A safety device on a siding that deliberately derails a rolling car before it can reach the main line and collide with a train."
+  },
+  {
+   "q": "Why do railroads heat switches in winter?",
+   "a": "Snow and ice packed between the switch points and the stock rail can stop the points from closing, which leaves the switch unusable and signals at stop. Electric or gas heaters keep the points clear."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Frog",
+   "glossary-frog.html"
+  ],
+  [
+   "Glossary: Interlocking",
+   "glossary-interlocking.html"
+  ],
+  [
+   "Glossary: Siding",
+   "glossary-siding.html"
+  ],
+  [
+   "Glossary: Positive train control",
+   "glossary-positive-train-control.html"
+  ]
+ ]
+}

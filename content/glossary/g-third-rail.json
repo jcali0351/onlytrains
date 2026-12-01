@@ -1,0 +1,98 @@
+{
+ "title": "The Third Rail: Power at Ground Level",
+ "seo_title": "Third Rail Electrification Explained: How Subways and Commuter Trains Get Power",
+ "seo_description": "How third rail electrification works, over-running and under-running rails, contact shoes, where third rail is used in New York, Chicago and London, its limits and why it is so dangerous.",
+ "lead": "A third rail is an extra rail laid alongside or between the running rails that carries electricity for trains. A metal shoe on the train slides along it, collecting current. Third rail powers most of the world's subways and many commuter railways, including the Long Island Rail Road, Metro-North's Hudson and Harlem lines, and New York City's subway.",
+ "sections": [
+  {
+   "h": "How it works",
+   "p": [
+    "The third rail runs beside the track on insulators, energized with direct current, typically between 600 and 750 volts on subways and commuter lines. Each powered car carries contact shoes, spring-loaded metal blocks mounted on the trucks, that press against the third rail as the train moves. Current flows from the third rail through the shoe to the train's motors and returns through the wheels and running rails to the substation.",
+    "Substations along the line convert alternating current from the power grid to direct current and feed it into the third rail at intervals. Because the voltage is relatively low, the current must be high, which means heavy conductors and closely spaced substations."
+   ]
+  },
+  {
+   "h": "Over-running and under-running rails",
+   "p": [
+    "Third rails come in different designs. In the over-running type, the shoe rides on top of the rail, which is usually protected by a wooden or plastic cover board above it. In the under-running type, the shoe presses up against the underside of the rail, which is supported from above and covered on top and sides, leaving only the bottom exposed. Under-running rail, pioneered by the New York Central's engineer William J. Wilgus and Frank Sprague for the Grand Central electrification of the early 1900s, is safer and less affected by snow and ice, because ice tends to form on top of the rail rather than beneath it.",
+    "Metro-North's lines from Grand Central use under-running third rail, while the Long Island Rail Road and the New York City Subway use over-running rail. Their trains' contact shoes are not compatible with each other's systems, which is one reason the two railroads' electric fleets cannot simply run on each other's lines."
+   ]
+  },
+  {
+   "h": "Gaps and how trains cross them",
+   "p": [
+    "The third rail cannot run continuously everywhere. It must be interrupted at switches, crossings, and places where track workers need access, and it is placed on alternate sides of the track at some locations. Trains have contact shoes on both sides and at both ends, so that while one shoe crosses a gap, another stays in contact. A short train stopped exactly on a gap can lose power, a situation crews and dispatchers must avoid."
+   ]
+  },
+  {
+   "h": "Where third rail is used",
+   "p": [
+    "Third rail is the standard for subways and metros, whose tunnels are too small for overhead wires. New York, Chicago's L, Boston's Orange and Red Lines, Washington's Metro, the Bay Area's BART, Atlanta's MARTA and London's Underground all use it, London with a distinctive four-rail system that has a separate return rail. Commuter lines around New York use it, as does the South Shore of England, where the Southern Region of British Railways built one of the largest third-rail networks in the world.",
+    "Third rail is rarely used for main lines today. It is cheaper to install than overhead catenary and unobtrusive, but its low voltage limits power and speed, and it is unsafe in places where people and animals can reach the tracks. Modern main-line electrification almost always uses overhead wires at high voltage."
+   ]
+  },
+  {
+   "h": "Danger",
+   "p": [
+    "The third rail is extremely dangerous. It is live at all times when the system is in service, carrying enough current to kill instantly, and it looks much like an ordinary rail. Stepping on it, touching it, or even urinating onto it can be fatal. That is why subway and commuter railways forbid anyone from going onto the tracks, and why stations display warnings about the third rail. If something falls onto the tracks, never go down after it: ask station staff for help. Workers on third-rail railways follow strict procedures to have the power turned off and confirmed dead before going near it."
+   ]
+  },
+  {
+   "h": "Third rail versus overhead wire",
+   "p": [
+    "The choice between third rail and overhead wire is a matter of trade-offs. Third rail is cheap to install, compact and invisible from a distance, which made it ideal for tunnels and for railways threading through cities and suburbs. But at 600 to 750 volts, delivering large amounts of power means huge currents, heavy conductors and substations every couple of miles, and the shoes cannot reliably collect current at very high speeds.",
+    "Overhead catenary at 25,000 volts can carry far more power with lighter conductors and substations tens of miles apart, which is why it is used for main lines and high-speed railways. Some systems combine both: trains in London and New York's region switch between third rail and overhead power on lines that use each."
+   ]
+  },
+  {
+   "h": "Winter and the third rail",
+   "p": [
+    "Snow and ice can coat the third rail and insulate it from the shoes, causing arcing and loss of power. Railways run de-icing trains that spray anti-freeze onto the rail, use heaters along the third rail in critical places, and fit trains with special shoes that scrape ice. Over-running third rail is more vulnerable than under-running rail, and severe winter storms occasionally disrupt third-rail commuter lines."
+   ]
+  },
+  {
+   "h": "History",
+   "p": [
+    "Third rail electrification dates to the early days of electric railways. The City and South London Railway, opened in 1890, was the world's first deep-level electric underground railway, using a third rail. In the United States, the Baltimore and Ohio's Howard Street Tunnel electrification of 1895 used an overhead rigid conductor, but third rail soon became standard for elevated and underground lines in Chicago, New York and Boston, and for the electrified suburban lines into New York's Grand Central Terminal and Pennsylvania Station."
+   ]
+  },
+  {
+   "h": "Spotting the third rail",
+   "p": [
+    "From a subway platform or a commuter station, look beside the running rails for a raised rail on insulators, usually with a cover board over it. On trains, look at the trucks for the contact shoe beams. At night you may see blue flashes where shoes cross gaps or icy rail. Admire it from the platform only: the third rail is one railway feature that should never be approached."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a third rail?",
+   "a": "An extra rail beside the track that carries electricity, collected by shoes on the train's trucks, used mainly on subways and some commuter lines."
+  },
+  {
+   "q": "What voltage is the third rail?",
+   "a": "Usually between about 600 and 750 volts direct current on subways and commuter lines, enough to kill instantly."
+  },
+  {
+   "q": "Why don't all electric trains use third rail?",
+   "a": "Its low voltage limits power and speed, and it is unsafe where people can reach the tracks, so main lines use high-voltage overhead catenary instead."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Catenary",
+   "glossary-catenary.html"
+  ],
+  [
+   "Glossary: Multiple unit",
+   "glossary-multiple-unit.html"
+  ],
+  [
+   "Glossary: Electric locomotive",
+   "glossary-electric-locomotive.html"
+  ],
+  [
+   "Rail safety",
+   "safety.html"
+  ]
+ ]
+}

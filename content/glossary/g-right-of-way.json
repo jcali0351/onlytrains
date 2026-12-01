@@ -1,0 +1,93 @@
+{
+ "title": "The Right-of-Way: The Land a Railroad Runs On",
+ "seo_title": "Railroad Right-of-Way Explained: Land Grants, Easements and Trespassing",
+ "seo_description": "What a railroad right-of-way is, how railroads acquired land through land grants, easements and purchase, what lies within the right-of-way, why it is private property, and how corridors are reused.",
+ "lead": "A railroad's right-of-way is the strip of land on which its tracks are built, together with the land around them that the railroad controls: embankments, cuts, ditches, signal lines and the clear space on either side of the track. It is the physical and legal foundation of every railway.",
+ "sections": [
+  {
+   "h": "What lies within the right-of-way",
+   "p": [
+    "A right-of-way is usually much wider than the tracks themselves. In North America it is commonly around 100 feet wide, though it may be narrower in cities and much wider where cuts, fills or yards require it. Within it are the roadbed and ballast, drainage ditches and culverts, fences, signal and communication lines, access roads for maintenance vehicles, and room for additional tracks. The space beside the track also gives clearance so that trains can pass safely and crews can work.",
+    "Railroads guard the width of their rights-of-way carefully. Land beside the track may one day be needed for a second main line, a longer siding or a new connection, and encroachments by neighbors, such as fences, sheds or driveways, can create safety hazards and legal disputes."
+   ]
+  },
+  {
+   "h": "How railroads acquired their land",
+   "p": [
+    "Railroads acquired their rights-of-way in many ways. In the eastern United States, early railroads bought land from individual owners or took it through eminent domain, the power granted by states to take private property for public use with compensation. Railroads were among the first private companies granted that power, because they were considered public highways.",
+    "In the West, the federal government gave railroads enormous land grants to encourage construction. Under the Pacific Railway Acts of 1862 and 1864, the Union Pacific and Central Pacific received a right-of-way 400 feet wide across public lands, plus alternating sections of land on each side of the line that they could sell to settlers to raise money. The Northern Pacific, the Atchison, Topeka and Santa Fe and others received similar grants. Altogether, railroads received land grants totaling more than 130 million acres from the federal government and tens of millions more from states."
+   ]
+  },
+  {
+   "h": "Ownership and easements",
+   "p": [
+    "The legal nature of a right-of-way varies. Sometimes the railroad owns the land outright, in fee simple. Often, especially in the East and Midwest, it holds only an easement: the right to use the land for railroad purposes, with ownership remaining with the adjacent landowner. When a railroad abandons a line held as an easement, the land may revert to the neighboring property owners under state law.",
+    "These differences have huge consequences when lines are abandoned. They determine whether a corridor can be sold as a whole, whether it can become a trail, and whether landowners are owed compensation. Railbanking, created by federal law in 1983, preserves corridors for possible future rail use by treating interim trail use as continued railroad purpose."
+   ]
+  },
+  {
+   "h": "Private property and safety",
+   "p": [
+    "The right-of-way is private property, and walking on it without permission is trespassing. It is also extremely dangerous. Trains are quieter than many people expect, can approach from either direction on any track and cannot stop quickly, and the area near the track holds hazards such as switches that can move suddenly and the suction of passing trains. In the United States, trespassing on railroad property is the leading cause of rail-related deaths.",
+    "Railroads post no-trespassing signs, build fences in high-risk places, and work with police and organizations such as Operation Lifesaver to educate the public. The only safe places to cross a railroad are designated crossings, and the only safe places to watch trains are public areas well away from the tracks."
+   ]
+  },
+  {
+   "h": "Maintaining the right-of-way",
+   "p": [
+    "Keeping the right-of-way in order is a constant job for a railroad's maintenance-of-way department. Crews cut brush and trees that could foul the track or block signals and crossings, spray vegetation, clear ditches and culverts so water drains away from the roadbed, and repair fences. In winter they clear snow; in dry seasons they cut firebreaks to keep sparks from igniting lineside grass.",
+    "Railroads also patrol for problems that come from outside the right-of-way: rockslides in mountain cuts, beaver dams that back water up against embankments, washouts after storms and encroaching construction. Many have installed slide-detector fences and high-water sensors that warn dispatchers automatically when the right-of-way is threatened."
+   ]
+  },
+  {
+   "h": "Shared corridors",
+   "p": [
+    "Railroad rights-of-way are valuable linear corridors, and many carry more than trains. Fiber optic cables run along thousands of miles of railroad, a business that began in the 1980s when railroads leased their corridors to telecommunications companies. Pipelines, power lines and roads sometimes share them too. Some rights-of-way host trails beside active tracks, and transit agencies have built light rail and bus lines on former railroad corridors in many cities."
+   ]
+  },
+  {
+   "h": "Reading the right-of-way",
+   "p": [
+    "The right-of-way leaves its mark on the landscape even where trains no longer run. Look for a straight line of trees through a field, a raised embankment crossing a valley, a long gentle curve of property boundaries on a map, or a row of old telegraph poles. In cities, property lines and streets often follow former rights-of-way. Historians and railfans use old maps and aerial photographs to trace vanished railroads by these clues, and rail trails let people walk along them today."
+   ]
+  },
+  {
+   "h": "Rights-of-way in other countries",
+   "p": [
+    "In Britain and much of Europe, railway land was mostly bought outright from landowners under acts of Parliament or national laws authorizing each line, and railway boundaries are marked by distinctive fences and boundary posts. In many countries, railway land is owned by the state or a national infrastructure company, and when lines close the land is often retained for future transport use or sold for development."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How wide is a railroad right-of-way?",
+   "a": "It varies, but in North America about 100 feet is common, wider where embankments, cuts or extra tracks require more land, and narrower in cities."
+  },
+  {
+   "q": "Is it legal to walk along railroad tracks?",
+   "a": "No. The right-of-way is private property, and walking on it is trespassing and extremely dangerous."
+  },
+  {
+   "q": "What were railroad land grants?",
+   "a": "Grants of public land by the federal and state governments to encourage railroad construction, especially in the West, totaling well over 100 million acres."
+  },
+  {
+   "q": "What happens to a right-of-way when a railroad abandons a line?",
+   "a": "It depends on how the railroad held the land. Land owned outright can be sold; land held as an easement may revert to neighboring owners, unless the corridor is railbanked for interim trail use."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Railbanking",
+   "glossary-railbanking.html"
+  ],
+  [
+   "Glossary: Rail trail",
+   "glossary-rail-trail.html"
+  ],
+  [
+   "Rail safety",
+   "safety.html"
+  ]
+ ]
+}

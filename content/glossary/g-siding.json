@@ -1,0 +1,89 @@
+{
+ "title": "Sidings: Where Trains Pass and Wait",
+ "seo_title": "Railroad Sidings Explained: Passing Sidings, Industry Spurs and Meets",
+ "seo_description": "What a railroad siding is, how passing sidings let trains meet on single track, siding length and long trains, industry spurs and team tracks, and how dispatchers use sidings.",
+ "lead": "A siding is a section of track beside a main line, connected to it by switches, where trains can be moved off the main track. On single-track railroads, passing sidings are where trains going in opposite directions meet and pass, and the length and spacing of sidings decide how many trains a line can carry.",
+ "sections": [
+  {
+   "h": "Passing sidings",
+   "p": [
+    "Much of the North American rail network is single track. Trains traveling in opposite directions cannot pass each other except where a passing siding provides a second track. When two trains approach each other, the dispatcher directs one into the siding to wait while the other passes on the main track. This is called a meet. A faster train can also overtake a slower one going the same way at a siding, a move called a pass.",
+    "Passing sidings are typically spaced every several miles, closer on busy lines and farther apart on quiet ones. The time it takes a train to travel between sidings determines how many trains the line can handle in a day. Adding sidings, or lengthening them so that two sidings can be connected into stretches of double track, is one of the most common ways railroads increase capacity."
+   ]
+  },
+  {
+   "h": "How long is a siding?",
+   "p": [
+    "Siding length matters greatly. A train can only take a siding if it fits entirely inside it, clear of the switches at both ends. Over the years, as freight trains have grown longer, many sidings built for trains of a mile or less have become too short. Today, many main line sidings in North America are 7,000 to 10,000 feet long or more, and railroads have extended hundreds of sidings to accommodate longer trains.",
+    "When a train is too long for a siding, the dispatcher must arrange for the other train to take the siding instead, or for the long train to hold the main track while the other waits. Very long trains can limit dispatchers' options and delay other traffic, including passenger trains, a growing concern for regulators and passenger operators."
+   ]
+  },
+  {
+   "h": "Controlled and hand-thrown switches",
+   "p": [
+    "On lines with centralized traffic control, the switches at each end of a passing siding are power-operated and controlled by the dispatcher, along with signals governing entry into and out of the siding. Trains can enter sidings at speed, and meets flow smoothly. On unsignaled lines, a crew member may have to stop the train, walk to the switch, unlock it and throw it by hand, then restore it after the train has cleared, which takes much longer. Many railroads have installed power switches to speed up operations.",
+    "Siding speed limits depend on the turnouts at each end. Long turnouts allow trains to enter at 40 or 50 miles per hour; short ones may require 10 or 15. On high-capacity lines, railroads install longer turnouts so that trains do not need to slow much to enter and leave."
+   ]
+  },
+  {
+   "h": "Industry spurs and team tracks",
+   "p": [
+    "Not every siding is for passing. Industry tracks or spurs lead off the main line to serve a particular customer, such as a grain elevator, a lumberyard or a factory. Cars are set out on these tracks for loading and unloading, and the local train crew picks them up later. Some spurs hold just a few cars; others serve large plants with their own internal tracks.",
+    "Team tracks, found in many towns, were public sidings where any shipper could load or unload cars, often using wagons or trucks, called teams in the horse-drawn era. Many are gone, but some survive as transload facilities, where goods move between railcars and trucks for customers without their own rail access."
+   ]
+  },
+  {
+   "h": "Other kinds of sidings",
+   "p": [
+    "Railroads also use sidings for many other purposes: storing cars, holding maintenance equipment, setting out defective cars, staging trains near busy terminals and parking passenger equipment between runs. In railroad operating rules, sidings are not main track, so trains moving on them may operate under different rules, often at restricted speed, and crews must make sure cars left on sidings are secured with handbrakes so they cannot roll out onto the main line."
+   ]
+  },
+  {
+   "h": "Sidings in the timetable",
+   "p": [
+    "Employee timetables list each siding by name and milepost, along with its length and capacity in cars or feet. Sidings are often named for the nearby town or for a person associated with the railroad, and some carry names of places that disappeared long ago. On many western lines, sidings were named in alphabetical order across a stretch of desert, a quirk railfans love to trace."
+   ]
+  },
+  {
+   "h": "Sidings around the world",
+   "p": [
+    "In Britain they are called passing loops, and the word siding usually means a dead-end track for storing vehicles. European railways have passing loops on single lines and refuge sidings on double lines where slow freight trains can wait for faster passenger trains to overtake. The principle is the same everywhere: on a single track, sidings are the places where trains can get out of each other's way."
+   ]
+  },
+  {
+   "h": "Watching a meet",
+   "p": [
+    "Watching a meet at a passing siding is one of the most satisfying sights in railroading. One train eases into the siding and stops, the other thunders past on the main, and then the waiting train pulls out again. Find a public road crossing near a siding on a busy single-track line, listen for the dispatcher on a scanner, and you can often predict exactly when the trains will meet.",
+    "Some sidings are famous with railfans in their own right, because the scenery around them is spectacular or because the meets there are so frequent. On busy western main lines, a single siding may see dozens of meets a day, and photographers learn the best angles to catch one train waiting while the other passes."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a passing siding?",
+   "a": "A track beside a single-track main line where one train waits while another passes, allowing trains in opposite directions to meet."
+  },
+  {
+   "q": "How long are railroad sidings?",
+   "a": "Main line passing sidings in North America are often 7,000 to 10,000 feet or more, though older ones may be much shorter."
+  },
+  {
+   "q": "What is an industry spur?",
+   "a": "A track leading off the main line to serve a particular customer, where cars are set out for loading and unloading."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ],
+  [
+   "Glossary: Main line",
+   "glossary-main-line.html"
+  ],
+  [
+   "Glossary: Switch",
+   "glossary-switch.html"
+  ]
+ ]
+}

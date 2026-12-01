@@ -1,0 +1,93 @@
+{
+ "title": "Unit Trains: One Commodity, One Destination",
+ "seo_title": "Unit Trains Explained: Coal, Grain, Oil and Ore Trains That Never Split Up",
+ "seo_description": "What a unit train is, why railroads run trains of a single commodity between one origin and one destination, coal, grain, crude oil and potash trains, loop tracks and rapid loading.",
+ "lead": "A unit train is a freight train in which every car carries the same commodity from the same origin to the same destination, without being split up or switched along the way. Coal, grain, crude oil, ethanol, potash, iron ore and other bulk goods move in unit trains of a hundred cars or more, the most efficient way to move large tonnages over long distances.",
+ "sections": [
+  {
+   "h": "Why unit trains are efficient",
+   "p": [
+    "Most freight trains carry a mix of cars bound for many destinations. Those cars must be sorted in classification yards, often several times, which takes time and labor. A unit train skips all of that. It is loaded at one place, runs directly to its destination, is unloaded and returns empty, over and over, often with the same set of cars for years.",
+    "The savings are large: cars spend their time moving rather than waiting in yards, terminals handle whole trains instead of individual cars, and the railroad can plan locomotives and crews around a predictable cycle. Shippers benefit from lower rates for shipping in full trainloads."
+   ]
+  },
+  {
+   "h": "Coal: the classic unit train",
+   "p": [
+    "Coal made the unit train famous. In the 1960s, railroads began running coal in dedicated trains between mines and power plants, and the practice spread rapidly. The opening of the Powder River Basin in Wyoming, whose enormous surface mines produce low-sulfur coal, made coal unit trains the backbone of western railroading from the 1970s onward. BNSF and Union Pacific's joint line in the basin became one of the busiest freight railroads in the world, with dozens of loaded trains a day heading to power plants across the country.",
+    "A typical coal unit train has 110 to 135 cars, each carrying about 115 to 120 tons, for a total of 12,000 to 16,000 tons of coal, pulled by several locomotives, often with distributed power at the rear. Coal traffic has declined in recent years as power plants have switched to natural gas and renewables, but coal trains are still a familiar sight."
+   ]
+  },
+  {
+   "h": "Grain, oil and other unit trains",
+   "p": [
+    "Grain moves in shuttle trains of 100 to 110 covered hoppers between large elevators on the Great Plains and export terminals on the Gulf of Mexico and the Pacific Northwest, or to processing plants. Railroads offer shippers lower rates for these shuttles, and many country elevators have been rebuilt with long loop tracks to load them.",
+    "Crude oil unit trains grew rapidly during the North American oil boom of the 2010s, carrying oil from North Dakota and Alberta to refineries. Ethanol unit trains carry fuel ethanol from Midwestern plants. Potash, sand for oil wells, iron ore, taconite, limestone, cement and intermodal containers all move in unit trains too, and some automobile trains run as units between plants and distribution centers."
+   ]
+  },
+  {
+   "h": "Loading and unloading fast",
+   "p": [
+    "Unit trains depend on fast loading and unloading. At mines and elevators, a train moves slowly around a loop track beneath a loading chute, filling each car in turn without stopping or uncoupling; a modern facility can load a coal train in about two to four hours. Loop tracks also mean the train never needs to be turned or run around.",
+    "At power plants, coal trains are unloaded through bottom-dump hoppers over a pit, or with rotary dumpers that grip each car and turn it upside down. Rotary dump cars have a special rotating coupler at one end, so they can be tipped without uncoupling from the train. A power plant can unload a whole train in a few hours, and the empties head straight back to the mine."
+   ]
+  },
+  {
+   "h": "Unit train equipment",
+   "p": [
+    "Unit trains often use specialized cars built for one commodity: aluminum coal gondolas and hoppers that carry more coal per car, covered hoppers sized for grain, and tank cars dedicated to crude oil or ethanol. Many are owned by utilities, shippers or leasing companies rather than railroads. Because unit trains are long and heavy, railroads assign several high-horsepower locomotives and often use distributed power to handle them on grades."
+   ]
+  },
+  {
+   "h": "Safety and regulation",
+   "p": [
+    "Unit trains carrying flammable liquids, such as crude oil and ethanol, are classified in the United States as high-hazard flammable trains and are subject to special rules on speed, braking, routing and tank car standards. These rules followed derailments in the 2010s, including the Lac-Mégantic disaster in Quebec in 2013. Railroads also share information with emergency responders about these trains' routes."
+   ]
+  },
+  {
+   "h": "Unit trains around the world",
+   "p": [
+    "Unit trains run worldwide wherever bulk commodities move in volume. Australia's iron ore railways in the Pilbara run some of the heaviest trains ever operated, and coal trains in Queensland and New South Wales link mines to ports. South Africa's Sishen-Saldanha line carries iron ore trains of over 300 cars, and coal moves in unit trains in China, India and Russia. The principle is the same: load once, run straight, unload and return."
+   ]
+  },
+  {
+   "h": "Spotting a unit train",
+   "p": [
+    "A unit train is easy to recognize: a long string of identical cars, all loaded or all empty, behind a group of locomotives. Loaded coal trains show black heaps in open cars; grain trains are long lines of covered hoppers; oil trains are rows of black tank cars with placards. Watch a busy line for an afternoon and you may see the same set of cars pass loaded one day and empty a few days later, cycling endlessly between mine and plant or elevator and port.",
+    "Listen too: a loaded coal train working upgrade, with locomotives at both ends roaring at full throttle, is one of the heaviest sounds in railroading, and an empty one rattling back downhill sounds completely different."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a unit train?",
+   "a": "A freight train in which all cars carry the same commodity from one origin to one destination, without being switched along the way."
+  },
+  {
+   "q": "How long is a coal unit train?",
+   "a": "Typically 110 to 135 cars, carrying 12,000 to 16,000 tons of coal."
+  },
+  {
+   "q": "What is a shuttle train?",
+   "a": "A grain unit train that runs repeatedly between a large elevator and an export terminal or processor, usually 100 to 110 covered hoppers."
+  },
+  {
+   "q": "Why do unit trains use loop tracks?",
+   "a": "A loop lets the whole train move slowly under the loading or unloading point and leave in the direction it came from, without uncoupling, turning or running the locomotives around."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Hopper car",
+   "glossary-hopper-car.html"
+  ],
+  [
+   "Glossary: Tank car",
+   "glossary-tank-car.html"
+  ],
+  [
+   "Glossary: Class I railroad",
+   "glossary-class-i-railroad.html"
+  ]
+ ]
+}

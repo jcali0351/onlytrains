@@ -1,0 +1,94 @@
+{
+ "title": "Railway Signals: Keeping Trains Apart",
+ "seo_title": "Railroad Signals Explained: Block Signals, Aspects, Searchlights and Cab Signals",
+ "seo_description": "How railway signals work: block signaling, track circuits, signal aspects and indications, semaphores, searchlights and color lights, cab signals, and how to read the signals you see beside the tracks.",
+ "lead": "Railway signals tell train crews whether they may proceed, and how fast, through the track ahead. Because trains need so much distance to stop, engineers cannot rely on seeing another train in time; signals keep trains apart by dividing the line into blocks and showing whether each one is clear.",
+ "sections": [
+  {
+   "h": "The block system",
+   "p": [
+    "The basic principle of railway signaling is the block: a section of track that only one train may occupy at a time. Signals at the entrance to each block show whether the block ahead is clear. If a train is in the block, the signal behind it shows stop, protecting it from a following train.",
+    "Early railways used time intervals, letting a train leave a station a set time after the previous one, but a train that stopped unexpectedly could be hit from behind. Block signaling, controlled first by operators communicating by telegraph and later automatically, made railways far safer."
+   ]
+  },
+  {
+   "h": "Track circuits and automatic signals",
+   "p": [
+    "Automatic block signals are controlled by track circuits, invented by William Robinson in 1872. A low-voltage current flows through the rails of each block. When a train's wheels and axles enter the block, they short-circuit the rails, and the signal at the entrance to the block changes to stop. Because a broken rail also interrupts the circuit, track circuits can detect some broken rails too, setting signals to stop.",
+    "Signals are designed to fail safe: if power fails, a wire breaks or a component malfunctions, the signal shows its most restrictive aspect. Automatic signals usually show not just stop and clear but also approach, a warning that the next signal is at stop, so the engineer can slow the train in time."
+   ]
+  },
+  {
+   "h": "Aspects and indications",
+   "p": [
+    "What a signal displays, its color or arrangement of lights, is called its aspect. What it means is its indication, set out in the railroad's operating rules. A single green light typically means clear, proceed at authorized speed. Yellow means approach: be prepared to stop at the next signal. Red means stop. Combinations of lights on multi-head signals convey more information, such as diverging routes and speed limits at junctions: a yellow over green might mean approach diverging, or approach medium, depending on the railroad.",
+    "North American signal systems vary from railroad to railroad, and many railroads use speed signaling, in which signals tell the engineer what speed is permitted, while others use route signaling, in which signals indicate which route is set. Engineers must know the rules of every territory they run over."
+   ]
+  },
+  {
+   "h": "Semaphores, searchlights and color lights",
+   "p": [
+    "The earliest fixed signals were semaphores, arms mounted on posts that pivoted to show stop, caution or clear, with colored lenses lit by oil lamps at night. Upper quadrant semaphores, whose arms rise for proceed, became standard in North America in the early twentieth century. A few survive on heritage railways and in museums.",
+    "Semaphores gave way to color light signals and searchlight signals. A searchlight signal has a single lens and a mechanism inside that moves a colored filter in front of one lamp, so the same light can show red, yellow or green. Searchlights were widely used for decades but are being replaced by LED color light signals, which use separate lights for each color and are brighter, more reliable and cheaper to maintain. Position light signals, used by the Pennsylvania Railroad, and color position lights, used by the Baltimore and Ohio, showed rows of lights in different patterns and survive in some places."
+   ]
+  },
+  {
+   "h": "Cab signals",
+   "p": [
+    "In cab signaling, signal information is transmitted through the rails or by radio to a display inside the locomotive cab, so the engineer sees the current indication continuously, regardless of weather or visibility. Cab signals were pioneered by the Pennsylvania Railroad in the 1920s and are used on the Northeast Corridor and some other busy routes, often with automatic train control that enforces speed reductions.",
+    "Positive train control, installed on most busy American main lines by 2020, builds on signal systems by enforcing signal indications automatically and stopping a train before it can pass a stop signal."
+   ]
+  },
+  {
+   "h": "Interlocking signals",
+   "p": [
+    "At junctions, crossovers and stations, signals are part of an interlocking, which links them to the switches so that a signal cannot be cleared unless all the switches on its route are correctly set and locked. These home signals protect the most complex parts of the railroad, and are usually controlled by a dispatcher or operator rather than automatically."
+   ]
+  },
+  {
+   "h": "Signals around the world",
+   "p": [
+    "Every country has its own signaling traditions. British railways long used semaphores with lower or upper quadrant arms, and many lines still have mechanical signal boxes. German signals have their own distinctive light patterns. Europe is adopting the European Train Control System, which can replace lineside signals altogether with in-cab displays, and high-speed lines everywhere rely on in-cab signaling because lineside signals would be too hard to read at speed."
+   ]
+  },
+  {
+   "h": "Watching signals",
+   "p": [
+    "When watching trains from a public place, look at the signals. A signal changing from green to red just after a train passes shows the block system at work, and a red signal turning yellow, then green, tells you a train ahead is moving away. Railfans with scanners and a signal rulebook can learn to predict when trains will appear simply by reading the signals.",
+    "Never use a signal as a reason to step onto the tracks: a green signal does not mean no train is coming."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do railroad signal colors mean?",
+   "a": "Generally, green means clear, yellow means approach (prepare to stop at the next signal), and red means stop, though exact meanings vary by railroad and signal arrangement."
+  },
+  {
+   "q": "How do train signals know where trains are?",
+   "a": "Most use track circuits: a train's wheels and axles short-circuit an electric current in the rails, telling the signal system the block is occupied."
+  },
+  {
+   "q": "What is a searchlight signal?",
+   "a": "A signal with a single lens and a moving colored filter inside, able to show red, yellow or green from one lamp. Many are being replaced by LED signals."
+  },
+  {
+   "q": "What does a flashing yellow signal mean?",
+   "a": "On many North American railroads a flashing yellow is an advance approach indication, warning that the second signal ahead may be at stop, so the engineer can begin slowing early. Exact meanings depend on each railroad's rules."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Interlocking",
+   "glossary-interlocking.html"
+  ],
+  [
+   "Glossary: Positive train control",
+   "glossary-positive-train-control.html"
+  ],
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ]
+ ]
+}
