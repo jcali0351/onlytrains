@@ -699,3 +699,4 @@ a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
 .ot-four figcaption b { display: block; font-size: .8rem; color: #1C2B3A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 700px) { .ot-four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .ot-four img { transition: none; } }
+.ot-more-about { clear: both; margin-top: 28px; } .ot-more-about p { line-height: 1.7; max-width: 860px; } .ot-ma-src { color: #6B7280; }

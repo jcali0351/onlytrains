@@ -1884,4 +1884,28 @@
     }).catch(function () { /* the text stays as it is */ });
   })();
 
+  // ---------------------------------------------------------------- 42. world record pages: more to read and a gallery
+  // data/world/deep/q/<last two digits of the Wikidata id>.json (tools/world_deep.py): the introduction of the record's
+  // Wikipedia article (CC BY-SA 4.0, credited and linked) and up to ten freely licensed photos from that article.
+  (function () {
+    var e = $(".tw-entry"); if (!e) return;
+    var m = /-(q\d+)\.html$/i.exec(location.pathname); if (!m) return;
+    var qid = m[1].toUpperCase(), shard = qid.slice(-2).padStart(2, "0");
+    fetch(WROOT + "deep/q/" + shard + ".json").then(function (r) { return r.ok ? r.json() : {}; }).then(function (D) {
+      var d = D[qid]; if (!d || (!d.x && !(d.g || []).length)) return;
+      var h = $("h1", e), name = h ? h.textContent.trim() : "this record";
+      var sec = document.createElement("section"); sec.className = "ot-more-about";
+      var html = "";
+      if (d.x) html += "<h2>More about " + esc(name) + "</h2>" + d.x.split(/\n+/).filter(Boolean).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+        '<p class="ot-ma-src"><small>From the Wikipedia article <a target="_blank" rel="noopener" href="' + esc(d.u) + '">' + esc(decodeURIComponent((d.u || "").split("/wiki/")[1] || "").replace(/_/g, " ")) + "</a>, available under CC BY-SA 4.0.</small></p>";
+      if ((d.g || []).length) html += '<h2>Gallery</h2><div class="ot-pics">' + d.g.map(function (g) {
+        var cap = g[0].replace(/\.(jpe?g|png)$/i, "").replace(/_/g, " ").replace(/\s*\(\d{6,}\)\s*$/, "");
+        return '<figure><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(g[0].replace(/ /g, "_")) + '"><img loading="lazy" alt="' + esc(cap) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(g[0]) + '?width=500"><figcaption><b>' + esc(cap) + "</b>Photo: " + esc(g[1]) + ", " + esc(g[2]) + "</figcaption></a></figure>";
+      }).join("") + "</div>";
+      sec.innerHTML = html;
+      sec.addEventListener("error", function (ev) { if (ev.target.tagName === "IMG") { var f = ev.target.closest("figure"); if (f) f.remove(); } }, true);
+      e.appendChild(sec);
+    }).catch(function () { /* the page keeps its facts */ });
+  })();
+
 })();
