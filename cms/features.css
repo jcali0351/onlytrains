@@ -791,3 +791,15 @@ p.ot-dropcap::first-letter { float: left; font-family: var(--font-head, Oswald, 
 
 /* Database cards: 5px more room all round the text (was 16px 18px 18px) */
 body .tw-cl-cards .tw-cl-body { padding: 21px 23px 23px; }
+
+/* Sitemap page (sitemap.html, Custom HTML block) */
+.ot-smap { columns: 3 280px; column-gap: 40px; }
+.ot-smap section { break-inside: avoid; margin: 0 0 30px; }
+.ot-smap h2 { font-size: 1.25rem; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid #F47F00; }
+.ot-smap ul { list-style: none; margin: 0; padding: 0; }
+.ot-smap li { margin: 0 0 6px; line-height: 1.35; }
+.ot-smap li small { color: #6B7280; }
+.ot-smap a { text-decoration: none; }
+.ot-smap a:hover, .ot-smap a:focus-visible { text-decoration: underline; color: #C25E00; }
+.ot-smap .ot-smap-wide { column-span: all; }
+.ot-smap .ot-smap-wide ul { columns: 4 170px; column-gap: 24px; }
