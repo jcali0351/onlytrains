@@ -140,7 +140,7 @@
     }
     // menu order: the live menu's pages, with Rolling stock after Railroads and Safety after Railcams
     const nav = (await doc("/sites/" + sid + "/preview/index")).querySelectorAll("#menu a[href]");
-    let order = [...nav].map((a) => (a.getAttribute("href") || "").replace(/^\.?\//, "").replace(/\.html.*$/, "") || "index").filter((s) => pg[s]);
+    let order = [...nav].map((a) => (a.getAttribute("href") || "").replace(/^.*\/preview\//, "").replace(/^\.?\//, "").replace(/\.html.*$/, "") || "index").filter((s) => pg[s]);
     order = order.filter((s) => s !== "rolling-stock" && s !== "safety");
     const after = (s, x) => { const i = order.indexOf(s); order.splice(i >= 0 ? i + 1 : order.length, 0, x); };
     if (pg["rolling-stock"]) after("railroads", "rolling-stock");
