@@ -22,7 +22,7 @@ EXTRA = {
 }
 only = set(sys.argv[1:])
 for term, (queries, must) in TERMS.items():
-    if term in EXTRA and only: queries = queries + EXTRA[term][0]; must = must + "|" + EXTRA[term][1]
+    if term in EXTRA: queries = queries + EXTRA[term][0]; must = must + "|" + EXTRA[term][1]
     if only and term not in only: continue
     if not only and len(out.get(term) or []) >= 6: continue
     need = re.compile(must, re.I); got, seen = [], set()

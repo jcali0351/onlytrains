@@ -633,7 +633,12 @@
     var root = sj ? sj.src.replace(/site\.js(\?.*)?$/, "") : "";
     var h2 = first.querySelector("h1, h2");
     var title = (h2 && h2.textContent.trim()) || document.title.split(/\s+[|·—]\s+/)[0];
-    fetch(root + "hero-slides.json").then(function (r) { return r.json(); }).then(function (S) {
+    // a glossary article's banner shows its own term's photos (the ones in its text and gallery) instead of the site's
+    var own = Array.prototype.slice.call(document.querySelectorAll(".ot-article figure, .ot-pics figure")).map(function (f) {
+      var im = f.querySelector("img"), c = f.querySelector("figcaption");
+      return im && /Special:FilePath/.test(im.getAttribute("src")) ? { src: im.getAttribute("src").replace(/width=\d+/, "width=1600"), cap: c ? c.textContent.replace(/^.*?Photo:\s*/, "") : "" } : null;
+    }).filter(Boolean);
+    (own.length >= 2 ? Promise.resolve(own) : fetch(root + "hero-slides.json").then(function (r) { return r.json(); })).then(function (S) {
       if (!S || !S.length) return;
       var start = Math.floor(Math.random() * S.length);          // each page opens on a different photo
       var ban = document.createElement("section"); ban.className = "ot-banner"; ban.setAttribute("aria-label", title);
@@ -643,11 +648,12 @@
       if (h2 && h2.textContent.trim() === title) { h2.classList.add("ot-dup-title"); }   // the banner says it; keep the page's own heading for screen readers
       var box = $(".otb-slides", ban), cap = $(".otb-cap", ban), els = [], cur = -1, timer = null;
       var small = window.innerWidth < 900;      // phones get the 800-pixel copies
-      var order = S.map(function (s, i) { var x = S[(start + i) % S.length]; return small ? { src: x.src.replace(/-1600\.webp$/, "-800.webp"), cap: x.cap } : x; });
+      var abs = function (u) { return /^https?:/.test(u) ? u : root + u; };
+      var order = S.map(function (s, i) { var x = S[(start + i) % S.length]; return small ? { src: x.src.replace(/-1600\.webp$/, "-800.webp").replace(/width=1600$/, "width=900"), cap: x.cap } : x; });
       function el(i) {
         if (els[i]) return els[i];
         var d = document.createElement("div"); d.className = "otb-slide" + (i % 2 ? " alt" : "");
-        d.style.backgroundImage = "url('" + (root + order[i].src).replace(/'/g, "%27") + "')"; box.appendChild(d); return (els[i] = d);
+        d.style.backgroundImage = "url('" + abs(order[i].src).replace(/'/g, "%27") + "')"; box.appendChild(d); return (els[i] = d);
       }
       function show(i) {
         i = i % order.length;
@@ -658,7 +664,7 @@
           cap.textContent = order[i].cap ? "Photo: " + order[i].cap.replace(/^Photo:\s*/i, "").replace(/\s+—\s+https?:\/\/\S+$/, "") : ""; cur = i;
           if (!still) { clearTimeout(timer); timer = setTimeout(function () { if (document.hidden) { document.addEventListener("visibilitychange", function w() { document.removeEventListener("visibilitychange", w); show(cur + 1); }); } else show(cur + 1); }, 6500); }
         };
-        im.src = root + order[i].src;
+        im.src = abs(order[i].src);
       }
       show(0);
     }).catch(function () { /* no banner without the photo list */ });
