@@ -1,0 +1,93 @@
+{
+ "title": "The Locomotive: Two Centuries of Railway Power",
+ "seo_title": "What Is a Locomotive? Steam, Diesel and Electric Locomotives Explained",
+ "seo_description": "What a locomotive is, the history from Trevithick and Stephenson's Rocket to modern AC diesels and high-speed electrics, the main kinds, and how they differ from multiple units.",
+ "lead": "A locomotive is a railway vehicle that provides the power to move a train. It carries no passengers or freight of its own; its job is to pull or push the cars behind it. From the first steam engines of the early nineteenth century to today's computer-controlled diesels and electrics, the locomotive has been the heart of the railway.",
+ "sections": [
+  {
+   "h": "Beginnings",
+   "p": [
+    "The first locomotive to haul a train on rails was built by Richard Trevithick, a Cornish engineer, and ran at the Penydarren ironworks in Wales in 1804. It proved that a steam engine could move a load on rails, but it was too heavy for the cast iron track. Over the next two decades, engineers including Matthew Murray, William Hedley and George Stephenson built improved engines for colliery railways in northern England.",
+    "The breakthrough came in 1829, when George and Robert Stephenson's Rocket won the Rainhill Trials, held to choose locomotives for the new Liverpool and Manchester Railway. Rocket combined a multi-tube boiler, a blastpipe that used exhaust steam to draw the fire, and cylinders driving the wheels directly, the basic arrangement of steam locomotives for the next century and a half."
+   ]
+  },
+  {
+   "h": "Steam conquers the world",
+   "p": [
+    "Steam locomotives spread across Europe and North America in the 1830s. In the United States, the Tom Thumb and the Best Friend of Charleston ran in 1830, and American builders quickly developed designs suited to light, curving track, notably the 4-4-0 American type, with a swiveling leading truck that guided it through curves. By the late nineteenth century, builders such as Baldwin and the predecessors of ALCO were turning out thousands of locomotives a year.",
+    "Steam locomotives grew steadily larger and more powerful. The twentieth century brought superheating, mechanical stokers, roller bearings and enormous articulated engines such as Union Pacific's Big Boy. Steam reached a peak of refinement in the 1930s and 1940s, with high-speed streamlined locomotives like the London and North Eastern Railway's Mallard, which set the world speed record for steam of 126 miles per hour in 1938."
+   ]
+  },
+  {
+   "h": "Electric and diesel locomotives",
+   "p": [
+    "Electric locomotives appeared in the 1890s, first for tunnels and city terminals where smoke was intolerable, then on mountain lines and busy main lines. Diesel locomotives followed in the 1920s and 1930s; after the Second World War, diesel-electric locomotives replaced steam across North America within about fifteen years, because they needed far less maintenance, no water stops and could be coupled together and run by a single crew.",
+    "Today, most North American freight is hauled by diesel-electric locomotives, while much of the world's passenger traffic, and many freight routes in Europe and Asia, use electric locomotives drawing power from overhead wires. Steam survives mainly on heritage railways and special excursions."
+   ]
+  },
+  {
+   "h": "Kinds of locomotives",
+   "p": [
+    "Locomotives are grouped by their source of power, steam, diesel or electric, and by their work. Road locomotives haul trains over long distances. Switchers, or shunters, are smaller locomotives that move cars around yards and industries. Passenger locomotives are built for speed and smooth riding, and usually supply electricity to the train for heating and lighting. Freight locomotives emphasize pulling power and reliability.",
+    "Specialized locomotives include dual-mode units that can run on diesel or electric power, such as those used by New Jersey Transit and Amtrak to reach both electrified and unelectrified lines; battery locomotives for yards and mines; and rack locomotives with cog wheels for very steep mountain lines."
+   ]
+  },
+  {
+   "h": "Locomotives and multiple units",
+   "p": [
+    "Not every train has a locomotive. In a multiple unit, the motors and controls are spread among the passenger cars themselves, and the train can be driven from a cab at either end. Subways, commuter trains, many regional trains and most high-speed trains, including Japan's Shinkansen and the newest European high-speed trains, are multiple units. Locomotive-hauled trains remain common for freight, long-distance passenger services and many commuter lines in North America, where a single locomotive can pull or push a set of ordinary coaches."
+   ]
+  },
+  {
+   "h": "The builders",
+   "p": [
+    "A handful of companies built most of North America's locomotives. In the steam era, the Baldwin Locomotive Works of Philadelphia, the American Locomotive Company and the Lima Locomotive Works dominated, along with railroad shops that built their own engines. In the diesel era, the Electro-Motive Division of General Motors and General Electric became the leading builders, joined for a time by ALCO, Fairbanks-Morse and Baldwin.",
+    "Today the North American market is shared mainly by Wabtec, which absorbed GE's locomotive business, and Progress Rail, owner of Electro-Motive Diesel. In Europe and Asia, builders such as Siemens, Alstom, Stadler and China's CRRC supply electric and diesel locomotives to railways around the world. Many railways also rebuild older locomotives in their own shops or through contractors, extending their lives with new engines, electronics and cabs."
+   ]
+  },
+  {
+   "h": "Inside a modern locomotive",
+   "p": [
+    "A modern North American road locomotive is a sophisticated machine. A diesel engine of 4,000 horsepower or more drives an alternator; power electronics convert the electricity to drive AC traction motors on each axle; and computers manage wheel slip, engine output, braking and fault diagnosis. Cameras, event recorders, positive train control and energy management systems fill the cab. Locomotives like these weigh more than 200 tons, can exert well over 150,000 pounds of starting force and often remain in service for decades, rebuilt and upgraded along the way."
+   ]
+  },
+  {
+   "h": "Meeting locomotives",
+   "p": [
+    "Locomotives are the stars of railfanning. You can see historic locomotives at museums and heritage railways, follow mainline steam excursions, or watch today's freight and passenger locomotives in action at busy lines and stations. Only Trains' Locomotives section lists famous and preserved engines with their builders, classes and where they are today, and Compare trains lets you set two locomotives side by side to see how they differ in size, speed and power."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What was the first locomotive?",
+   "a": "Richard Trevithick's steam locomotive, which hauled a train at the Penydarren ironworks in Wales in 1804, is generally recognized as the first."
+  },
+  {
+   "q": "What is the difference between a locomotive and a train?",
+   "a": "A locomotive is the vehicle that provides power; a train is the whole set of vehicles moving together, including the locomotive and the cars it pulls or pushes."
+  },
+  {
+   "q": "What kind of locomotives do American railroads use today?",
+   "a": "Mostly diesel-electric locomotives for freight and long-distance passengers, and electric locomotives on electrified lines such as Amtrak's Northeast Corridor."
+  }
+ ],
+ "links": [
+  [
+   "Locomotives",
+   "locomotives.html"
+  ],
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ],
+  [
+   "Glossary: Diesel-electric locomotive",
+   "glossary-diesel-electric-locomotive.html"
+  ],
+  [
+   "Glossary: Electric locomotive",
+   "glossary-electric-locomotive.html"
+  ]
+ ]
+}

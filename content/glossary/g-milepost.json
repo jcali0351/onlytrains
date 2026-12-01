@@ -1,0 +1,73 @@
+{
+ "title": "Mileposts: The Railway's Address System",
+ "seo_title": "Railroad Mileposts Explained: How Railways Measure and Locate Everything",
+ "seo_description": "What railroad mileposts are, where milepost zero is, how mileposts locate signals, crossings, defects and trains, mileage equations, and how railfans use them.",
+ "lead": "A milepost is a marker beside the track showing the distance along a railway line from a fixed starting point. Mileposts are the railway's address system: every signal, switch, bridge, crossing, speed restriction and train location is described by the milepost where it is found.",
+ "sections": [
+  {
+   "h": "Where the numbers start",
+   "p": [
+    "Each railway line or subdivision has a point where its measurements begin, often a major terminal or the point where the line was first built. Mileposts count up from that zero point along the line. On many older American railroads, mileposts still reflect the original measurement from the company's historic headquarters or terminal, even if the railroad has since merged or the line has changed. The Pennsylvania Railroad's main line, for example, was measured from Philadelphia, and its mileposts still count westward from there.",
+    "In countries that use the metric system, the markers show kilometers instead, and in Britain lines are traditionally measured in miles and chains, a chain being 22 yards, with mileposts every quarter mile and distances given from a terminus in London."
+   ]
+  },
+  {
+   "h": "What a milepost looks like",
+   "p": [
+    "Mileposts come in many styles. Old railroads often used cast iron or concrete posts with the number painted or cast on them; others used wooden posts or signs on telegraph poles. Modern mileposts are usually small metal signs on posts beside the track, often reflective so crews can read them at night. Some railroads add markers at tenths of a mile, and many place mileposts on signal masts and bridges as well.",
+    "Many mileposts also carry a letter or prefix identifying the subdivision or line, because the same number may occur on several routes. A milepost reading 245 on one subdivision is a completely different place from milepost 245 on another."
+   ]
+  },
+  {
+   "h": "Mileposts at work",
+   "p": [
+    "Everything on the railway is located by milepost. Timetables and special instructions list stations, sidings, signals and speed limits by milepost. Dispatchers issue track authorities between mileposts, such as permission to occupy the main track from milepost 112 to milepost 130. Temporary speed restrictions are posted between mileposts, and maintenance crews report their work locations the same way.",
+    "Wayside detectors identify themselves by milepost when they announce their results over the radio, and when a train has an emergency, the crew reports its milepost so help can find it. At grade crossings, the blue Emergency Notification System signs give each crossing's identification number, which the railroad links to its milepost location."
+   ]
+  },
+  {
+   "h": "Mileage equations",
+   "p": [
+    "Railways are not static. When a line is relocated to shorten a curve, a cutoff is built, or two lines are joined after a merger, the actual distance changes but the railroad usually keeps its existing mileposts elsewhere on the line. Where old and new measurements meet, the railroad publishes a mileage equation, a statement that one milepost number on one side equals another on the other side. A line may therefore jump from milepost 99.6 straight to milepost 101.2, or even repeat numbers.",
+    "Some railroads have renumbered whole lines after mergers, while others still carry mileposts inherited from companies that disappeared generations ago. Railroad historians can often trace a line's history by reading its mileposts."
+   ]
+  },
+  {
+   "h": "Mileposts and GPS",
+   "p": [
+    "Satellite positioning has not replaced mileposts. Modern railroad systems, including positive train control, use precise digital track maps that link each milepost to geographic coordinates, so the train's onboard computer knows its location in milepost terms, the language of the rules. Railroads have surveyed their entire networks to build these maps, and mileposts remain the reference every crew member, dispatcher and maintenance worker uses."
+   ]
+  },
+  {
+   "h": "Mileposts for railfans",
+   "p": [
+    "Railfans use mileposts too. Railfan guides, timetables and online maps list locations by milepost, and scanner listeners can follow trains by detector announcements and radio calls. On abandoned lines, surviving mileposts are prized clues to history, and many rail trails keep or replace the original mileposts so that walkers and cyclists can measure their progress along the old right-of-way. Some railroad museums collect historic mileposts from fallen-flag railroads as artifacts in their own right."
+   ]
+  },
+  {
+   "h": "Mileposts on highways and railways",
+   "p": [
+    "Highway mile markers in the United States work in a similar way, counting from a state line or the start of a route, and they were partly inspired by railway practice. The difference is that a railway milepost is part of a strict operating system: a crew's authority to move, a speed restriction or an emergency response may depend on reading the right number, at the right place, on the right line."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a railroad milepost?",
+   "a": "A marker beside the track showing the distance along the line from a fixed zero point. Railways use mileposts to locate everything on the line."
+  },
+  {
+   "q": "Where is milepost zero?",
+   "a": "It depends on the line: usually a major terminal or the line's historic starting point. Each subdivision may have its own measurements."
+  },
+  {
+   "q": "What is a mileage equation?",
+   "a": "A published statement that one milepost number equals another where old and new measurements meet, for example after a line has been rebuilt on a new route."
+  }
+ ],
+ "links": [
+  ["Glossary: Dispatcher", "glossary-dispatcher.html"],
+  ["Glossary: Hotbox", "glossary-hotbox.html"],
+  ["Glossary: Rail trail", "glossary-rail-trail.html"]
+ ]
+}

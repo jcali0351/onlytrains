@@ -48,7 +48,8 @@
   {
    "h": "Spotting hopper cars",
    "p": [
-    "Open hoppers are easy to recognize by their open tops and the sloped chutes visible beneath them; loaded coal hoppers show a black heap above the sides. Covered hoppers have a smooth roof with a row of hatches and sloping bays underneath. Look at their size to guess their load, and read the lettering on the side, which often includes the owner, a lessor's name or a shipper's logo, along with the car's capacity in cubic feet."
+    "Open hoppers are easy to recognize by their open tops and the sloped chutes visible beneath them; loaded coal hoppers show a black heap above the sides. Covered hoppers have a smooth roof with a row of hatches and sloping bays underneath. Look at their size to guess their load, and read the lettering on the side, which often includes the owner, a lessor's name or a shipper's logo, along with the car's capacity in cubic feet.",
+    "Watch for empty hoppers too. Loaded and empty trains look very different: an empty covered hopper rides high and rattles, while a loaded one sits down on its springs and rolls with a heavier sound. On grain routes in the fall harvest season, you may see long strings of empties heading out to the country elevators and loaded trains rolling back toward the ports day after day."
    ]
   }
  ],
@@ -67,8 +68,17 @@
   }
  ],
  "links": [
-  ["Glossary: Unit train", "glossary-unit-train.html"],
-  ["Glossary: Boxcar", "glossary-boxcar.html"],
-  ["Glossary: Tank car", "glossary-tank-car.html"]
+  [
+   "Glossary: Unit train",
+   "glossary-unit-train.html"
+  ],
+  [
+   "Glossary: Boxcar",
+   "glossary-boxcar.html"
+  ],
+  [
+   "Glossary: Tank car",
+   "glossary-tank-car.html"
+  ]
  ]
 }

@@ -40,6 +40,13 @@
    ]
   },
   {
+   "h": "Chassis, drayage and the last mile",
+   "p": [
+    "A container cannot roll on its own. Off the train, it rides on a chassis, a wheeled frame pulled by a truck, and the short truck trip between a terminal and a warehouse or port is called drayage. Shortages of chassis or drayage drivers can delay containers just as much as a late train, and intermodal companies work hard to balance equipment so that every box arriving at a terminal can be picked up promptly.",
+    "Because the truck leg is so important, intermodal terminals are usually built near highways and warehouse districts. The total cost of a shipment includes the drayage at each end, which is why intermodal is most competitive on longer routes, typically more than about 500 to 700 miles, where the savings on the rail portion outweigh the cost of the extra handling."
+   ]
+  },
+  {
    "h": "Intermodal around the world",
    "p": [
     "Intermodal rail is important worldwide. In Europe, container trains link ports such as Rotterdam, Hamburg and Antwerp with inland terminals across the continent, and some trains carry entire highway trucks on low-floor wagons through the Alps. Trains between China and Europe carry containers across Asia in about two to three weeks, faster than ships and cheaper than aircraft. India, Australia and many other countries are expanding container rail to relieve crowded roads and ports."
@@ -67,9 +74,21 @@
   }
  ],
  "links": [
-  ["Glossary: Container", "glossary-container.html"],
-  ["Glossary: Double-stack", "glossary-double-stack.html"],
-  ["Glossary: Well car", "glossary-well-car.html"],
-  ["Glossary: Flatcar", "glossary-flatcar.html"]
+  [
+   "Glossary: Container",
+   "glossary-container.html"
+  ],
+  [
+   "Glossary: Double-stack",
+   "glossary-double-stack.html"
+  ],
+  [
+   "Glossary: Well car",
+   "glossary-well-car.html"
+  ],
+  [
+   "Glossary: Flatcar",
+   "glossary-flatcar.html"
+  ]
  ]
 }

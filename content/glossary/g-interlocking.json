@@ -40,6 +40,13 @@
    ]
   },
   {
+   "h": "How a route is set and released",
+   "p": [
+    "When a dispatcher or operator requests a route through an interlocking, the system checks that every switch on the route can be moved, that no conflicting route is set, and that the track sections involved are clear. It then moves the switches, confirms through detection circuits that each one has fully reached its position and is locked, and only then clears the signal. As the train passes, each section of the route stays locked behind it until the train has cleared it, a process called sectional release.",
+    "If the operator cancels a route after the signal has been cleared, the interlocking does not simply release it. It applies time locking or approach locking, holding the switches in place for a set time, so that a train already too close to stop is not suddenly routed onto a different track. These timers are one of the quiet details that make interlockings so safe."
+   ]
+  },
+  {
    "h": "Interlocking at grade crossings of railways",
    "p": [
     "Where two railways cross at grade, at a diamond, interlocking is particularly important. Historically, the law in many states required trains to stop before crossing another railroad unless the crossing was protected by an interlocking. Railroads built towers at these crossings, and the signals for one railroad could only be cleared when the signals for the other were at stop. Many famous towers, such as those at Rochelle and Joliet in Illinois, guarded railroad crossings of this kind; today most such crossings are controlled automatically, with the first train to arrive getting the signal."
@@ -67,9 +74,21 @@
   }
  ],
  "links": [
-  ["Glossary: Signal", "glossary-signal.html"],
-  ["Glossary: Switch", "glossary-switch.html"],
-  ["Glossary: Dispatcher", "glossary-dispatcher.html"],
-  ["Glossary: Junction", "glossary-junction.html"]
+  [
+   "Glossary: Signal",
+   "glossary-signal.html"
+  ],
+  [
+   "Glossary: Switch",
+   "glossary-switch.html"
+  ],
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ],
+  [
+   "Glossary: Junction",
+   "glossary-junction.html"
+  ]
  ]
 }

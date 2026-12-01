@@ -1,0 +1,73 @@
+{
+ "title": "Multiple Units: Trains Without a Locomotive",
+ "seo_title": "Multiple Unit Trains Explained: EMUs, DMUs and Multiple-Unit Control",
+ "seo_description": "What a multiple unit is: self-propelled trains with motors spread along the cars, EMUs and DMUs, Frank Sprague's multiple-unit control, and why most of the world's commuters ride them.",
+ "lead": "A multiple unit is a train made of self-propelled cars, with motors spread along the train rather than concentrated in a locomotive, and driving cabs at the ends. Subways, most commuter trains around the world and many high-speed trains are multiple units. The same phrase also describes the control system that lets several locomotives or powered cars be driven by one crew.",
+ "sections": [
+  {
+   "h": "How a multiple unit works",
+   "p": [
+    "In a multiple unit, some or all of the cars carry their own motors and electrical equipment. A driver in the cab at the front controls every motor in the train at once through control lines running the length of the train. When the train reaches the end of the line, the driver simply walks to the cab at the other end and drives back, with no locomotive to uncouple or turn around.",
+    "Spreading the power through the train gives multiple units excellent acceleration and braking, because more of the wheels are driven and braked, and keeps axle loads lower. That makes them ideal for services that stop often, such as subways and commuter lines, and allows high-speed multiple units to climb steep grades on new high-speed lines."
+   ]
+  },
+  {
+   "h": "Frank Sprague and multiple-unit control",
+   "p": [
+    "The key invention was multiple-unit control, developed by the American engineer Frank J. Sprague in the 1890s. Sprague, who had already built one of the first successful electric streetcar systems in Richmond, Virginia, in 1888, devised a way for a single controller to operate the motors in many cars at once. His system was first used on the South Side Elevated Railroad in Chicago in 1897, and it made modern subways and electric commuter railways possible.",
+    "Multiple-unit control was later applied to diesel locomotives, so that several locomotives coupled together could be driven from the lead cab. In North American railroad language, running locomotives in multiple, or MU-ing them, refers to exactly this, and the jumper cables that connect them are called MU cables."
+   ]
+  },
+  {
+   "h": "EMUs and DMUs",
+   "p": [
+    "An electric multiple unit, or EMU, draws power from overhead wires or a third rail. EMUs run the world's subways, most electrified commuter services and many intercity trains. In North America, examples include the Long Island Rail Road's and Metro-North's M7 and M8 cars, SEPTA's Silverliner IVs and Silverliner Vs, the Metra Electric fleet in Chicago and Caltrain's electric trains in California.",
+    "A diesel multiple unit, or DMU, has diesel engines under the floor of some or all of its cars. DMUs are common on regional lines without electrification in Europe and elsewhere. In the United States, the Budd Rail Diesel Car of 1949, a stainless steel self-propelled car, was a famous DMU that served branch lines and commuter routes for decades, and modern DMUs run on services such as the Sprinter in San Diego County, the TEXRail in Fort Worth and Denton County's A-train. Battery multiple units, which charge from overhead wires or at stations, are a newer option for unelectrified routes."
+   ]
+  },
+  {
+   "h": "High-speed multiple units",
+   "p": [
+    "Japan's Shinkansen pioneered the high-speed multiple unit: since the first trains of 1964, nearly every car has been powered, giving rapid acceleration and allowing the trains to run on lightly built structures. Many modern European high-speed trains, such as Germany's ICE 3 and the Siemens Velaro family, and China's Fuxing trains, follow the same principle. Other high-speed trains, such as the original French TGV and Amtrak's first Acela, are articulated sets with power cars at each end, a different design. Amtrak's newer Acela trains, built by Alstom, are trainsets with power cars at the ends too."
+   ]
+  },
+  {
+   "h": "Multiple units versus locomotive-hauled trains",
+   "p": [
+    "Railways choose between multiple units and locomotive-hauled trains for practical reasons. Multiple units accelerate better, turn around instantly and make efficient use of platform length, which suits frequent services. Locomotive-hauled trains are more flexible: cars can be added or removed easily, the locomotive can be swapped if it fails, and coaches can be cheaper to buy. North American commuter railroads often use push-pull trains with a locomotive at one end and a cab car at the other, a compromise between the two."
+   ]
+  },
+  {
+   "h": "Coupling multiple units",
+   "p": [
+    "Multiple units are designed to work in sets, and two or more sets can be coupled to make a longer train at busy times. Automatic couplers, such as the Scharfenberg type, join the mechanical, pneumatic and electrical connections in one movement, so units can be coupled or split in a station in a minute or two. Some services divide at junctions, with each part continuing to a different destination."
+   ]
+  },
+  {
+   "h": "Spotting a multiple unit",
+   "p": [
+    "Look for a train with a driver's cab at each end and no separate locomotive. EMUs often have pantographs on the roofs of several cars, or third-rail shoes on their trucks, and DMUs have exhaust stacks or engine grilles under the floor. Watch it depart and you will notice how quickly it accelerates compared with a locomotive-hauled train."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a multiple unit train?",
+   "a": "A train of self-propelled cars with motors spread along the train and cabs at the ends, controlled by one driver. Subways and many commuter and high-speed trains are multiple units."
+  },
+  {
+   "q": "What is the difference between an EMU and a DMU?",
+   "a": "An EMU draws electricity from overhead wires or a third rail; a DMU carries its own diesel engines under the floor."
+  },
+  {
+   "q": "Who invented multiple-unit control?",
+   "a": "Frank J. Sprague, whose system was first used in Chicago in 1897."
+  }
+ ],
+ "links": [
+  ["Glossary: Push-pull", "glossary-push-pull.html"],
+  ["Glossary: Cab car", "glossary-cab-car.html"],
+  ["Glossary: Third rail", "glossary-third-rail.html"],
+  ["Glossary: Pantograph", "glossary-pantograph.html"]
+ ]
+}

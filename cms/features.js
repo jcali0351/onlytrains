@@ -1518,4 +1518,28 @@
     }).catch(function () { /* cards stay as they are */ });
   })();
 
+  // ---------------------------------------------------------------- 34. photos in a page's opening text
+  // intro-photos.json (written by tools/cms_ui.js: the railroads' own train photos from the Media Center for
+  // railroads.html, content/intro-photos.json for other pages) lists photos for a page's first text block; they are placed
+  // beside its paragraphs, alternating sides, one after every other paragraph, so the text in the CMS stays plain and
+  // editable. Each photo links to its record and credits its photographer.
+  (function () {
+    var path = (location.pathname.replace(/^.*\//, "") || "index.html").replace(/\.html$/, "");
+    var prose = $("main .text-block .prose"); if (!prose || prose.querySelector(".ot-fig")) return;
+    fetch(siteRoot() + "intro-photos.json").then(function (r) { return r.json(); }).then(function (I) {
+      var list = I[path]; if (!list || !list.length) return;
+      var ps = prose.querySelectorAll(":scope > p"); if (!ps.length) return;
+      var slots = []; for (var i = 0; i < ps.length && slots.length < list.length; i += 2) slots.push(ps[i]);
+      if (slots.length < Math.min(3, list.length)) slots = Array.prototype.slice.call(ps, 0, Math.min(3, list.length));
+      slots.forEach(function (p, k) {
+        var x = list[k];
+        var src = x.src || ("https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(x.f) + "?width=640");
+        var f = document.createElement("figure"); f.className = "ot-fig " + (k % 2 ? "l" : "r");
+        f.innerHTML = '<a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(src) + '"></a><figcaption><b>' + esc(x.t) + "</b>" + (x.d ? esc(x.d) + "<br>" : "") + "Photo: " + esc(x.c) + "</figcaption>";
+        p.parentNode.insertBefore(f, p);
+      });
+      var end = document.createElement("div"); end.style.clear = "both"; prose.appendChild(end);
+    }).catch(function () { /* the text stays as it is */ });
+  })();
+
 })();

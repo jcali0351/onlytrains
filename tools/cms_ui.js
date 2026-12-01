@@ -45,6 +45,39 @@
     } else say("slideshow: " + (text.indexOf("OT-SMALL-SLIDES", at) >= 0 ? "already sized" : "anchor not found"));
   }
 
+  // 1c. opening texts and their photos: content/intros.json replaces a page's first text block; railroads.html's
+  //     **bold** markers become real bold; intro-photos.json lists the photos placed beside the opening paragraphs
+  {
+    const list0 = await (await fetch("/sites/" + sid + "/pages")).text();
+    const pg = {}; list0.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pg[s || "index"] = +id; return ""; });
+    const intros = JSON.parse(await raw("content/intros.json"));
+    for (const slug of Object.keys(intros).concat(["railroads"])) {
+      if (!pg[slug]) continue;
+      const bd = JSON.parse((await doc("/sites/" + sid + "/builder/" + pg[slug])).querySelector("#builder-data").textContent);
+      const t = bd.blocks.find((b) => b.type === "text"); if (!t) continue;
+      let body = intros[slug] || t.data.body || "";
+      body = body.replace(/\*\*([^*<>]+)\*\*/g, "<strong>$1</strong>");
+      if (body === t.data.body) continue;
+      t.data.body = body;
+      await api("PATCH", "/api/pages/" + pg[slug], { blocks: bd.blocks });
+      say("opening text: " + slug);
+    }
+    const photos = JSON.parse(await raw("content/intro-photos.json"));
+    const media = ((await api("GET", "/api/sites/" + sid + "/media")).items || []).filter((m) => /^rr-.+-train$/.test(m.title || ""));
+    const TOP = ["union-pacific", "bnsf", "csx", "norfolk-southern", "amtrak", "atchison", "pennsylvania-railroad", "new-york-central", "southern-pacific", "baltimore-and-ohio", "great-northern", "canadian-pacific"];
+    const seen = new Set(), rr = [];
+    for (const k of TOP) {
+      const m = media.find((x) => x.title.replace(/^rr-|-train$/g, "").startsWith(k) && !seen.has(x.title));
+      if (!m) continue;
+      seen.add(m.title);
+      const slug = m.title.replace(/^rr-|-train$/g, "");
+      rr.push({ src: "media/" + ((m.variants && m.variants["800"]) || m.url).split("/").pop(), t: (m.alt || "").replace(/^An? /, "") || slug, c: (m.caption || "").split(/, via Wikimedia| — /)[0], h: "railroads-" + slug + ".html" });
+    }
+    if (rr.length) photos.railroads = rr.slice(0, 6);
+    await put("intro-photos.json", JSON.stringify(photos));
+    say("opening photos: " + Object.keys(photos).map((k) => k + " " + photos[k].length).join(", "));
+  }
+
   // 2. the photo band's pool
   await put("strip-photos.json", await raw("content/strip-photos.json"));
   await put("fold-photos.json", await raw("content/fold-photos.json"));

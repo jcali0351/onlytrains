@@ -1,0 +1,94 @@
+{
+ "title": "Junctions: Where Railway Lines Meet",
+ "seo_title": "Railway Junctions Explained: Wyes, Flying Junctions and Famous Railroad Crossroads",
+ "seo_description": "What a railway junction is, the main kinds from simple turnouts to wyes and flying junctions, how junctions are controlled, and famous junctions and junction towns.",
+ "lead": "A junction is a place where two or more railway lines meet, join or divide. Junctions are the knots that tie a network together: they let trains move from one route to another, and they are often where the traffic of a whole region converges. Many towns owe their existence, and sometimes their name, to a junction.",
+ "sections": [
+  {
+   "h": "Simple and complex junctions",
+   "p": [
+    "The simplest junction is a single switch, or turnout, where a branch leaves a main line. Trains heading for the branch take the diverging route; through trains continue straight. A double-track main line needs more: trains in both directions must be able to reach the branch, so the junction may include crossovers between the main tracks, and a train going one way may have to cross the opposite main track at grade, which is one of the main limits on a junction's capacity.",
+    "Busy junctions grow into complex layouts with several routes, crossovers allowing trains to change tracks, and sometimes sidings where trains can wait. The more lines that meet and the heavier the traffic, the more carefully the junction must be designed so that trains do not have to wait for each other."
+   ]
+  },
+  {
+   "h": "Wyes and triangles",
+   "p": [
+    "Where a branch joins a main line, trains usually need to reach it from both directions. A wye, called a triangle in Britain, solves this with three tracks forming a triangle: one leg from each direction of the main line, joined by a third leg along the branch side. Trains can then travel between any two of the three routes.",
+    "Wyes have a second use. A train or locomotive running through all three legs in turn ends up facing the opposite direction, which makes a wye a way of turning equipment without a turntable. Railroads built wyes at the ends of branches and at terminals for exactly this purpose, and many still use them to turn passenger trains and steam locomotives."
+   ]
+  },
+  {
+   "h": "Flying junctions",
+   "p": [
+    "At the busiest junctions, conflicts between trains crossing each other's paths are eliminated altogether with flying junctions, also called grade-separated junctions, in which one track passes over or under another on a bridge or in a tunnel. Trains joining or leaving the main line never have to cross the opposite track at grade, so they can move at the same time.",
+    "Flying junctions are expensive, but they greatly increase capacity. They are common on busy passenger networks around New York, London and Paris, on high-speed lines and at major freight hubs. In the Chicago area, the CREATE program has built several flyovers to separate busy freight and passenger routes where they once crossed at grade."
+   ]
+  },
+  {
+   "h": "Controlling a junction",
+   "p": [
+    "Junctions are among the most safety-critical places on a railway, because a wrongly set switch can send a train into the path of another. They are protected by interlockings, which link the switches and signals so that conflicting routes cannot be set. In the past, every important junction had a tower or signal box with an operator; today most are controlled remotely by dispatchers.",
+    "Speed through a junction depends on the turnouts. A train taking the diverging route through a small, sharp turnout must slow considerably, while long turnouts with high frog numbers allow much higher diverging speeds. Railroads often install longer turnouts at busy junctions to keep trains moving."
+   ]
+  },
+  {
+   "h": "Junctions as bottlenecks",
+   "p": [
+    "Because trains on different routes must share the same tracks through a junction, junctions often limit how many trains a network can handle. A freight train taking a slow diverging route blocks the junction for several minutes, and a train waiting for another to clear can delay everything behind it. Planners measure junction capacity carefully and look for ways to raise it: longer turnouts for higher diverging speeds, extra tracks so trains can wait clear of the main line, or a flyover to remove the conflict entirely.",
+    "Interchange junctions, where two railroads meet and exchange cars, add another layer. Cars are handed from one company to the other on interchange tracks, and the timing of transfers between railroads can decide how fast a shipment moves across the country. Chicago's role as the place where eastern and western railroads exchange traffic has made its junctions some of the most studied and most congested in North America."
+   ]
+  },
+  {
+   "h": "Junction towns",
+   "p": [
+    "Junctions attracted railway workers, engine terminals, yards and hotels, and towns grew up around them. Some carry the word in their names, such as Grand Junction in Colorado, Junction City in Kansas and White River Junction in Vermont, and Britain has dozens of places named for junctions, such as Clapham Junction in London, one of the busiest railway stations in Europe by number of trains.",
+    "In the United States, a few junctions became world-famous railroad crossroads. Chicago is the greatest of all, where railroads from east and west have met since the nineteenth century and transfer traffic to this day. Kansas City, St. Louis, Memphis and Atlanta all grew as railroad junctions. Smaller places, like Rochelle, Illinois, where the BNSF and Union Pacific main lines cross at grade, have become destinations for railfans who come to watch the trains."
+   ]
+  },
+  {
+   "h": "Junctions in the timetable",
+   "p": [
+    "Junctions shape how passenger trains are scheduled. Connections between lines are timed so passengers can change trains, and some trains split or combine at junctions, with sections going to different destinations. Amtrak's Empire Builder divides at Spokane into a Seattle section and a Portland section, and its Lake Shore Limited divides at Albany for New York and Boston. Historically, junction stations were often bustling places at night, as connecting trains met and exchanged passengers, mail and express."
+   ]
+  },
+  {
+   "h": "Finding junctions",
+   "p": [
+    "On a map, a junction is where lines meet. In the field, look for a cluster of switches, signals at each approach and often a wye or connecting track. Many former junction towers survive as museums or landmarks. Railfan guides and online maps mark the best-known junctions, and Only Trains' line pages show where routes connect. Watching a busy junction for an hour, with trains diverging, merging and waiting for each other, is one of the best ways to see a railway network at work."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a railway junction?",
+   "a": "A place where two or more railway lines meet, join or divide, with switches and signals allowing trains to move between the routes."
+  },
+  {
+   "q": "What is a wye?",
+   "a": "A triangular arrangement of three tracks at a junction that lets trains travel between any two routes, and can also be used to turn a train or locomotive around."
+  },
+  {
+   "q": "What is a flying junction?",
+   "a": "A junction in which one track crosses another on a bridge or in a tunnel instead of at grade, so trains joining or leaving the main line do not block each other."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Switch",
+   "glossary-switch.html"
+  ],
+  [
+   "Glossary: Interlocking",
+   "glossary-interlocking.html"
+  ],
+  [
+   "Glossary: Frog",
+   "glossary-frog.html"
+  ],
+  [
+   "Glossary: Branch line",
+   "glossary-branch-line.html"
+  ]
+ ]
+}

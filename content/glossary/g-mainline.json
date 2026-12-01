@@ -1,0 +1,74 @@
+{
+ "title": "The Main Line: A Railway's Busiest Route",
+ "seo_title": "What Is a Railroad Main Line? Main Tracks, Double Track and Famous Main Lines",
+ "seo_description": "What a main line is, how main tracks differ from sidings and branches, single and multiple track, track classes and speeds, and famous North American main lines.",
+ "lead": "A main line is a railway's principal route, the one carrying its through trains between major cities, ports and terminals. Built and maintained to the highest standards on the railway, main lines carry the heaviest traffic and the fastest trains, and in railroad rules the main track has a precise meaning that governs how every train moves.",
+ "sections": [
+  {
+   "h": "Main line and main track",
+   "p": [
+    "In everyday speech, a main line is a railway's trunk route, as opposed to its branches. In railroad operating rules, the main track is any track, other than yard tracks, sidings and industry tracks, on which trains are operated by timetable, train orders, signals or the dispatcher's authority. A train needs permission to occupy main track, and the rules protecting main track are the strictest on the railroad.",
+    "Sidings, yard tracks and industry spurs are not main track. Trains on them may move under more relaxed rules, usually at restricted speed. That distinction affects everything from how crews enter and leave the main track to where maintenance crews may work without the dispatcher's protection."
+   ]
+  },
+  {
+   "h": "Single, double and multiple track",
+   "p": [
+    "Many main lines, especially in the American West, are single track: one main track with passing sidings every several miles where trains meet and pass. The dispatcher schedules meets so that one train takes the siding while the other passes on the main. Single track is cheaper to build and maintain, but limits how many trains can run.",
+    "Busy main lines have two or more main tracks. Double track allows trains in opposite directions to pass without stopping, and with crossovers between the tracks the dispatcher can run trains in either direction on either track to pass slower trains or work around track maintenance. Some of the busiest routes have three or four main tracks, such as parts of the Northeast Corridor, BNSF's triple-track line in the Powder River Basin of Wyoming, which carries enormous volumes of coal, and the Union Pacific's line across Nebraska, among the busiest freight corridors in the world."
+   ]
+  },
+  {
+   "h": "Built for speed and weight",
+   "p": [
+    "Main lines are built to carry heavy, fast traffic. They typically have heavy rail, often 136 or 141 pounds per yard in North America, welded into continuous lengths without joints; concrete or well-maintained wooden ties; deep, clean ballast; gentle curves with superelevation, the banking of the track on curves; and grades kept as low as the terrain allows. They are inspected frequently, both by track inspectors and by automated geometry cars that measure the track at speed.",
+    "In the United States, Federal Railroad Administration track safety standards define classes of track, each with a maximum speed: Class 4 track allows freight trains up to 60 miles per hour and passenger trains up to 80, Class 5 allows 80 and 90, and higher classes allow the speeds of the Northeast Corridor's Acela. The class a railroad maintains a stretch of main line to determines how fast trains may run on it."
+   ]
+  },
+  {
+   "h": "Signals and control",
+   "p": [
+    "Most busy main lines are signaled, usually under centralized traffic control, in which a dispatcher sets signals and switches remotely. Signals spaced along the line, known as automatic block signals, keep trains apart by showing whether the track ahead is occupied. Main lines carrying passengers or certain hazardous materials in the United States are now equipped with positive train control, which can stop a train automatically if its crew fails to obey a signal or speed limit."
+   ]
+  },
+  {
+   "h": "Famous main lines",
+   "p": [
+    "North America's great main lines are railroad legends. The first transcontinental railroad, completed in 1869 with the Golden Spike at Promontory Summit, Utah, is part of today's Union Pacific Overland Route. BNSF's Southern Transcon between Chicago and Los Angeles, once the Santa Fe's main line, carries a parade of intermodal trains across the Southwest. The former Pennsylvania Railroad main line between New York, Philadelphia and Pittsburgh, with its Horseshoe Curve, and the Water Level Route of the New York Central along the Hudson River and the Great Lakes, were the great eastern trunk lines.",
+    "In Canada, the Canadian Pacific's main line through the Rockies, completed in 1885, and the Canadian National's line through the Yellowhead Pass link the country from coast to coast. In Britain, the West Coast and East Coast main lines between London and Scotland, and the Great Western Main Line to Bristol and beyond, carry the country's most important intercity traffic."
+   ]
+  },
+  {
+   "h": "Main lines change over time",
+   "p": [
+    "A main line is defined by its role, and roles change. Mergers have turned former rivals' main lines into secondary routes, and some once-busy lines have been downgraded or abandoned altogether, while former secondary routes have become key freight corridors. After the Burlington Northern and Santa Fe merged in 1995, for example, traffic was concentrated on the best routes, and the Union Pacific has similarly favored the lines inherited from the Southern Pacific and Missouri Pacific that best suited its traffic. Railroads continue to invest in their main lines, adding double track, longer sidings and higher clearances where traffic grows."
+   ]
+  },
+  {
+   "h": "Watching the main line",
+   "p": [
+    "The best places to see a railroad at work are on its main line. Look for public places near busy routes, such as station platforms, park overlooks and bridges, and never trespass on railroad property. On a busy double-track main line, trains may pass every few minutes in both directions. Only Trains' line pages describe main lines across North America, and the live map shows passenger trains moving over them right now."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between a main line and a branch line?",
+   "a": "A main line is a railway's principal through route, built to high standards for heavy, fast traffic; a branch line leaves it to serve local towns and industries, usually with lighter track and slower trains."
+  },
+  {
+   "q": "What is main track in railroad rules?",
+   "a": "Any track other than yard tracks, sidings and industry tracks on which trains operate under the dispatcher's authority, signals or timetable. Trains need permission to occupy it."
+  },
+  {
+   "q": "How fast can trains go on a main line?",
+   "a": "It depends on the track class, signals and curves. Many North American freight main lines allow 50 to 70 mph for freight and 79 mph for passenger trains; parts of the Northeast Corridor allow up to 150 mph."
+  }
+ ],
+ "links": [
+  ["Glossary: Branch line", "glossary-branch-line.html"],
+  ["Glossary: Siding", "glossary-siding.html"],
+  ["Glossary: Signal", "glossary-signal.html"],
+  ["Lines", "lines.html"]
+ ]
+}
