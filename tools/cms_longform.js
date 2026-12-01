@@ -71,7 +71,7 @@
     while (html.length && /^<h\d/.test(html[html.length - 1])) html.pop();
     return { html: html.join(""), words: n };
   }
-  const credit = (a, lead) => "<p><small>" + lead + " the Wikipedia article <a href=\"https://en.wikipedia.org/wiki/" + encodeURIComponent(a.title.replace(/ /g, "_")) + "\">" + esc(a.title) +
+  const credit = (a, lead) => "<p><small>" + lead + " the Wikipedia article <a href=\"https://en.wikipedia.org/wiki/" + encodeURI(a.title.replace(/ /g, "_")).replace(/\?/g, "%3F") + "\">" + esc(a.title) +
     "</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</small></p>";
 
   const jobs = [];
@@ -97,7 +97,7 @@
           data.about = s.html + credit(a, "From");
         } else {
           let d = (data.description || "").replace(/<h2>The longer story<\/h2>[\s\S]*?<\/small><\/p>/, "");
-          const block = "<h2>The longer story</h2>" + s.html + credit(a, "The longer story is from");
+          const block = "<h2>The longer story</h2>" + s.html.replace(/<(\/?)h3>/g, "<$1h4>").replace(/<(\/?)h2>/g, "<$1h3>") + credit(a, "The longer story is from");
           const at = d.search(/<p><small>Photo/);
           data.description = at >= 0 ? d.slice(0, at) + block + d.slice(at) : d + block;
         }
