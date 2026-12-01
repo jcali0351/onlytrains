@@ -1,0 +1,681 @@
+2|601|Saratoga Corinth and Hudson Railway
+1|21|Southern Pacific 2718
+1|82|St. Louis–San Francisco 1352
+1|92|Central Pacific Railroad 4 T. D. Judah
+1|103|Southern Railway 1643
+1|120|Wabash 534
+1|122|Southern Railway 154
+1|217|Rock Island 886
+1|268|Union Pacific 2537
+1|340|Lake Superior and Ishpeming 23
+1|370|Santa Fe 1316
+1|388|Texas and New Orleans 771
+1|398|Canadian National Railways 2534
+1|405|Southern Pacific 4444
+1|406|Southern Pacific 4446
+1|407|Southern Pacific 4443
+1|454|Elk River Mill & Lumber Co. Falk
+1|510|Duluth and Northeastern Railroad 29
+1|528|Alaska Railroad 557
+1|533|Southern Pacific 7551
+1|559|Lackawanna 425
+1|578|Delaware & Hudson 1205 and 1216
+4|8|B&O Railroad Museum
+4|1191|Pacific Southwest Railway Museum Association
+4|1203|Canby Depot Museum
+4|1204|Bellingham Railway Museum
+4|1206|West Virginia Railroad Museum
+4|1221|Tennessee Central Railway Museum
+4|1249|Seal Beach Historical and Cultural Society Red Car Museum
+4|1260|Railroad Museum of the Niagara Frontier
+4|1263|Saginaw Railway Museum
+4|1264|Utah State Railroad Museum
+4|1265|Historic Train Depot
+4|1266|Chillicothe Railroad Museum
+4|1271|Tifton Terminal Train Museum
+4|1272|Dennison Railroad Depot Museum
+4|1276|Craggy Mountain Line
+4|1279|Glenwood Electric Railway Museum
+5|1306|Switchback Railroad Trail
+5|1314|Staple Bend Tunnel Trail
+5|1302|Roberts Pass
+5|1403|Washington, Baltimore and Annapolis Trail
+5|1564|Delaware and Hudson Rail Trail
+5|1571|Dahlgren Railroad Heritage Trail
+5|1577|Blue Ridge Railway Trail
+5|1586|Conoy Canal Trail
+5|1672|Route of the Olympian
+5|1693|Richland B&O Trail
+5|1703|National Road Bikeway
+5|1705|T. J. Evans Panhandle Trail
+5|1310|Houtzdale Line Trail
+5|1311|Roaring Run Trail
+5|1327|Pennsy Greenway
+5|1432|Michigan Air Line Trail
+5|1446|Pere Marquette State Trail
+5|1579|Casey Jones State Trail
+5|1611|Gandy Dancer State Trail
+5|1643|Lost Bridge Trail
+5|1667|Great American Rail-Trail
+3|823|Astoria Transit Center
+3|951|Beech Grove Shops
+3|973|Lackawanna Transit Center
+3|981|Hawthorne Intermodal Center
+3|1005|Ocean Springs station
+21|3512|A&R Terminal Railroad
+21|3513|Abbeville–Grimes Railway Company
+21|3524|Akron and Chicago Junction Railroad
+21|3526|Alabama Central Railroad
+21|3530|Alabama Warrior Railway
+21|3533|Alaska Central Railroad
+21|3534|Alaska Northern Railroad Company
+21|3538|Albion River Railroad
+21|3541|Allegan and Lake Shore Railroad
+21|3553|Americus, Preston and Lumpkin Railroad
+21|3557|Anglesea Railroad
+21|3566|Arkansas Southern Railroad
+21|3570|Ashley, Drew and Northern Railway
+21|3571|Astoria & Columbia River Railroad Company
+21|3572|Atchison and Nebraska Railroad
+21|3573|Atchison, Lincoln and Columbus Railroad
+21|3575|Atkinson and Northern Railroad
+21|3576|Atlanta and Birmingham Air Line Railway
+21|3585|Atlantic and Gulf Short Line Railroad
+21|3586|Atlantic and Northwestern Railroad
+21|3590|Atlantic, Greenville and Western Railway
+21|3592|Atlantic, Waycross and Northern Railroad
+21|3593|Attica and Buffalo Railroad
+21|3594|Auburn and Northern Railroad
+21|3595|Auburn and Rochester Railroad
+21|3597|Augusta Northern Railway
+21|3598|Augusta and Florida Railway
+21|3599|Augusta and Edgefield Railroad
+21|3600|Augusta and Summerville Railroad
+21|3601|Augusta and Knoxville Railroad
+21|3602|Augusta, Gibson and Sandersville Railroad
+21|3603|Augusta, Edgefield and Newberry Railroad
+21|3605|Augusta, Knoxville and Greenwood Railroad
+21|3607|Autauga Northern Railroad
+21|3609|Bainbridge Northern Railway
+21|3611|Baltimore and Hanover Railroad
+21|3613|Baltimore and Ohio and Chicago Railroad
+21|3615|Bamberg, Ehrhardt and Walterboro Railway
+21|3618|Baraboo Air Line Railroad
+21|3621|Bay City and East Saginaw Railroad
+21|3624|Bay View, Little Traverse and Mackinaw Railroad
+21|3629|Belle Fourche Valley Railway
+21|3632|Belvidere Delaware Rail Road
+21|3637|Berks and Chester Railroad
+21|3639|Bethlehem Railroad
+21|3640|Bevier and Southern Railroad
+21|3644|Bishop Central & Watkinsville Railroad
+21|3645|Bishopville Railroad
+21|3648|Blackville and Alston Railroad
+21|3649|Blackville, Alston and Newberry Railroad
+21|3651|Blakely Southern Railroad
+21|3656|Boise Valley Railroad
+21|3657|Boca and Loyalton Railroad
+21|3658|Boone County and Boonville Railway
+21|3659|Boone County and Jefferson City Railroad
+21|3661|Border Pacific Railroad
+21|3663|Boston and New York Central Railroad
+21|3664|Boston, Hartford and Erie Railroad
+21|3665|Boston, Hoosac Tunnel and Western Railway
+21|3666|Bostwick Railroad
+21|3667|Bowden Lithia Springs Short Line Railroad
+21|3675|Broxton, Hazlehurst and Savannah Railroad
+21|3676|Brunswick and Albany Railroad
+21|3678|Brunswick and Florida Railroad
+21|3681|Buena Vista and Ellaville Railroad
+21|3683|Buffalo Union-Carolina Railroad
+21|3685|Buffalo and Erie Railroad
+21|3688|Buffalo and Rochester Railroad
+21|3690|Buffalo and State Line Railroad
+21|3691|Buffalo, Bradford and Pittsburgh Railroad
+21|3693|Burlington and Mount Holly Railroad and Transportation Company
+21|3701|Cairo and Vincennes Railroad
+21|3702|California Central Railroad
+21|3707|Calumet River Railway
+21|3713|Camden and Burlington County Railroad
+21|3714|Camden and Burlington County Railway
+21|3715|Camden, Gloucester and Mount Ephraim Railway
+21|3716|Camden, Moorestown, Hainesport and Mount Holly Horse Car Railroad
+21|3723|Canandaigua and Niagara Falls Railroad
+21|3726|Cape May Railroad
+21|3727|Cape May and Millville Railroad
+21|3728|Capitol, North O Street and South Washington Railway
+21|3732|Carolina Midland Railway
+21|3733|Carolina Northern Railroad
+21|3735|Carolina Western Railroad
+21|3736|Carolina and Western Railroad
+21|3737|Carolina, Atlantic and Western Railway
+21|3741|Catawba Valley Railway
+21|3743|CaterParrott Railnet
+21|3750|Central New York Railroad
+21|3751|Central Ohio Railroad
+21|3753|Central Railroad of Indiana
+21|3754|Central Railroad of Indianapolis
+21|3759|Central of Tennessee Railway and Navigation Company
+21|3761|Chariton and Randolph Railroad
+21|3763|Charleston Northern Railway
+21|3766|Charleston, Cincinnati and Chicago Railroad
+21|3767|Charlotte, Monroe and Columbia Railroad
+21|3769|Chattanooga Southern Railway
+21|3771|Chattanooga and Lookout Mountain Railway
+21|3772|Chelsea Branch Railroad
+21|3773|Cheraw and Coalfields Railroad
+21|3777|Chester and Delaware River Railroad
+21|3778|Chester, Greenwood and Abbeville Railroad
+21|3779|Chesterfield and Kershaw Railroad
+21|3780|Chesterfield and Lancaster Railroad
+21|3793|Chicago and Illinois River Railroad
+21|3794|Chicago and Lake Huron Railroad
+21|3795|Chicago and Michigan Lake Shore Railroad
+21|3796|Chicago and Milwaukee Electric Railroad
+21|3800|Chicago and North Eastern Railroad
+21|3802|Chicago and Southern Railroad
+21|3817|Chicago, Milwaukee and North Western Railway
+21|3819|Chicago, Peoria and St. Louis Railroad
+21|3821|Chicago, St. Louis, and New Orleans Railroad
+21|3824|Chippewa Falls and Western Railway
+21|3825|Cicero Central Railroad
+21|3827|Cincinnati and Eastern Railway
+21|3828|Cincinnati and Richmond Railroad
+21|3829|Cincinnati, Dayton and Toledo Traction
+21|3832|Cincinnati, Indianapolis, St. Louis and Chicago Railway
+21|3836|Clay Springs and Apopka Railroad
+21|3839|Cleveland and Pittsburgh Railroad Company
+21|3840|Cleveland and Toledo Railroad
+21|3847|Coffeen and Western Railroad
+21|3850|Collins and Glennville Railroad
+21|3855|Colorado, Kansas and Oklahoma Railroad
+21|3859|Columbia and Greenville Railroad
+21|3860|Columbia and St. Louis Railroad
+21|3864|Columbus Southern Railway
+21|3866|Columbus and Western Railway
+21|3868|Conesus Lake Railroad
+21|3878|Consolidated Railroads of Cuba
+21|3879|Conway Coast and Western Railroad
+21|3881|Cornwall Railroad
+21|3882|Cornwall and Lebanon Railroad
+21|3885|Covington and Ohio Railroad
+21|3886|Crawford County Midland Railroad
+21|3887|Crystal City Railroad
+21|3888|Crosbyton-Southplains Railroad
+21|3889|Cuba Northern Railways
+21|3892|Cumberland and Knox Railroad
+21|3903|Decatur & Eastern Illinois Railroad
+21|3904|Deep Creek Railroad
+21|3905|Deep Lake Railroad
+21|3907|Delaware River Railroad and Bridge Company
+21|3908|Delaware and Eastern Railroad
+21|3911|Delaware and Northern Railroad
+21|3912|Delaware and Pennsylvania State Line Railroad
+21|3915|Denver and New Orleans Railroad
+21|3917|Denver, Leadville and Gunnison Railway
+21|3918|Detroit Terminal Railroad
+21|3919|Detroit and Chicago Railroad
+21|3921|Detroit, Bay City and Alpena Railroad
+21|3922|Detroit, Lansing and Lake Michigan Rail Road
+21|3927|Dooly Southern Railway
+21|3930|Dover and Delaware River Railroad
+21|3931|Dover and Rockaway River Railroad
+21|3933|Dover and Statesboro Railroad
+21|3934|Downeast Scenic Railroad
+21|3938|Due West Railway
+21|3943|Dunkirk and State Line Railroad
+21|3946|East Berlin Railroad
+21|3950|East Saginaw and St. Clair Railroad
+21|3959|Eastern Maine Railway
+21|3961|Eastside Freight Railroad
+21|3962|Eddy Lake and Northern Railroad
+21|3966|Elizabethtown Industrial Railroad
+21|3967|Elizabethtown and Paducah Railroad
+21|3969|Elk River Railroad
+21|3972|Elmira, Cortland and Northern Railroad
+21|3976|Erie and North East Railroad
+21|3978|Essex County Railroad
+21|3980|Eutawville Railroad
+21|3985|Fairchild and North-Eastern Railway
+21|3991|Fernandina and Amelia Beach Railway
+21|3995|Flemington Railroad and Transportation Company
+21|3998|Flint River and Northeastern Railroad
+21|3999|Flint River Railroad
+21|4011|Florida West Coast Railroad
+21|4012|Florida, Atlantic and Gulf Central Railroad
+21|4013|Florida West Shore Railway
+21|4015|Forest City and Gettysburg Railroad
+21|4016|Florida, Georgia and Western Railway
+21|4020|Fort Wayne, Jackson and Saginaw Railroad
+21|4021|Fort Wayne and Jackson Railroad
+21|4022|Fort Wayne, Jackson and Saginaw Railroad
+21|4027|Frankfort and Cincinnati Railroad
+21|4028|Frankfort and Kokomo Railroad
+21|4029|Freehold and Jamesburg Agricultural Railroad
+21|4030|Freeport, Dodgeville and Northern Railroad
+21|4031|Fulton Chain Railway
+21|4032|Freeport, Dodgeville and Northern Railroad
+21|4033|Fulton Chain Railroad
+21|4035|Fulton County Street Railroad
+21|4042|Galveston, Harrisburg and San Antonio Railroad
+21|4046|Georges Creek Railroad
+21|4049|Georgetown and Lane's Railroad
+21|4050|Georgetown and North Carolina Narrow Gauge Railroad
+21|4051|Georgetown and North Carolina Railroad
+21|4052|Georgetown and Western Railroad
+21|4056|Georgia Coast and Piedmont Railroad
+21|4059|Georgia Pacific Railway
+21|4062|Georgia Southwestern and Gulf Railroad
+21|4064|Georgia and Carolina Midland Railroad
+21|4067|Georgia, Ashburn, Sylvester and Camilla Railway
+21|4073|Gilman, Clinton and Springfield Railroad
+21|4075|Glassboro Railroad
+21|4076|Glenn Springs Railroad
+21|4077|Glens Falls, Sandy Hill and Fort Edward Street Railway
+21|4078|Good Spring Railroad
+21|4082|Grand Rapids, Indiana and Mackinaw Railroad
+21|4083|Grand Rapids, Kalkaska and Southeastern Railroad
+21|4086|Grand Trunk Junction Railway
+21|4087|Grand Trunk Railway of Michigan
+21|4088|Grand Trunk Railway of Northern Indiana
+21|4096|Greeley, Salt Lake and Pacific Railway
+21|4097|Green Pond, Walterboro and Branchville Railroad
+21|4098|Green Ridge Railroad
+21|4099|Greenville and Knoxville Railroad
+21|4101|Greenville and Laurens Railroad
+21|4102|Greenville and Port Royal Railroad
+21|4103|Greenville and Western Railroad
+21|4104|Greenwich and Johnsonville Railway
+21|4105|Greenwich and Schuylerville Electric Railroad
+21|4106|Greenwood, Anderson and Western Railway
+21|4107|Greenwood, Laurens and Spartanburg Railroad
+21|4108|Greigsville and Pearl Creek Railroad
+21|4110|Grove Farm's Railroad and Lihue Plantation Railroad
+21|4111|Guantanamo and Western Railroad
+21|4112|Gulf Coast Lines
+21|4117|Hampton and Branchville Railroad and Lumber Company
+21|4120|Hardin Southern Railroad
+21|4123|Hartford and Providence Railroad
+21|4124|Hartford and Springfield Railroad
+21|4125|Hartford, Providence and Fishkill Railroad
+21|4128|Hawkinsville and Florida Southern Railway
+21|4129|Hempfield Railroad
+21|4131|Hickman and Obion Railroad
+21|4133|Hillsboro and Northeastern Railway
+21|4138|Holly, Wayne and Monroe Railway
+21|4144|Hudson River West Shore Railroad
+21|4147|Hudson and Manhattan Railroad
+21|4151|Indian Creek Railroad
+21|4155|Indiana Southwestern Railway
+21|4158|Indianapolis and St. Louis Railway
+21|4162|Ionia, Stanton and Northern Railroad
+21|4166|Iron Mountain Railway
+21|4167|Iron Road Railways
+21|4169|Ithaca Central Railroad
+21|4170|Jackson and Lansing Railroad
+21|4171|Jackson, Fort Wayne and Cincinnati Railroad
+21|4172|Jacksonville and Atlantic Railroad
+21|4176|Jersey City and Albany Railway Company of New Jersey
+21|4177|Jersey City and Albany Railway Company of New York
+21|4178|Jersey City and Albany Railway Company of the States of New York and New Jersey
+21|4179|Jersey City, Newark and Western Railway
+21|4180|Johnsonburg, Kane, Warren and Irvine Railroad
+21|4181|Johnson City Southern Railway Company
+21|4186|Kaighn's Point Terminal Railroad
+21|4188|Kalamazoo and Schoolcraft Railroad
+21|4189|Kalamazoo and White Pigeon Railroad
+21|4191|Kanawha and Pocahontas Railroad
+21|4196|Kansas City, Clinton and Springfield Railway
+21|4201|Kearney and Black Hills Railway
+21|4202|Kennebec Central Railroad
+21|4203|Kendallville Terminal Railway
+21|4205|Kennebec and Portland Railroad
+21|4208|Kewaunee, Green Bay and Western Railroad
+21|4210|Kings Mountain Railroad
+21|4211|Kinston and Snow Hill Railroad
+21|4212|Knox and Lincoln Railroad
+21|4214|Knox and Lincoln Railway
+21|4216|Knoxville, Cumberland Gap and Louisville Railroad
+21|4217|Kodak Park Railroad
+21|4218|Lac La Belle and Calumet Railroad
+21|4220|Lake Creek and Coeur d'Alene Railroad
+21|4221|Lake Erie and Fort Wayne Railroad
+21|4223|Lake Huron and Southwestern Railway
+21|4225|Lake Ontario Shore Railroad
+21|4232|Lake Tahoe Railway and Transportation Company
+21|4233|Lamoille Valley Railroad
+21|4236|Laramie, North Park and Pacific Railroad and Telegraph Company
+21|4242|Lebanon and Tremont Railroad
+21|4243|Lehigh and Delaware Railroad
+21|4246|Lehigh and Lackawanna Railroad
+21|4250|Leiper Railroad
+21|4252|Lewiston Railroad
+21|4255|Lexington and Ohio Railroad
+21|4259|Little Falls and Dolgeville Railroad
+21|4261|Little Rock and Fort Smith Railroad
+21|4262|Little Rock, Mississippi River and Texas Railway
+21|4264|Live Oak & Perry Railroad
+21|4266|Lockhart Railroad
+21|4267|Lockport and Niagara Falls Railroad
+21|4268|Loganville and Lawrenceville Railroad
+21|4270|Lorberry Creek Railroad
+21|4276|Louisville and Frankfort Railroad
+21|4279|Louisville and Southwestern Railway
+21|4280|Louisville and Wadley Railway
+21|4281|Louisville, Harrods Creek, and Westport Railroad
+21|4282|Louisville, Harrods Creek, and Westport Railway
+21|4283|Louisville, Paducah, and Southwestern Railroad
+21|4286|Macon and Northern Railway
+21|4288|Macon, Dublin and Savannah Railroad
+21|4289|Madison, Lodi and Baraboo Railroad
+21|4292|Maine Coast Railroad
+21|4293|Malheur Valley Railway
+21|4300|Maricopa and Phoenix Railroad
+21|4302|Marion County Railway
+21|4304|Marion and Southern Railroad
+21|4305|Maryland Central Railroad
+21|4308|Maurice River Railroad
+21|4309|Maysville and Lexington Railroad
+21|4310|Maysville and Lexington Railroad
+21|4311|Maysville and Lexington Railroad
+21|4313|Memphis, Clarksville and Louisville Railroad
+21|4314|Mendocino Lumber Company
+21|4315|Mercer and Somerset Railway
+21|4316|Mesaba Railway
+21|4318|Metropolitan Railroad
+21|4319|Michigan Air Line Railroad
+21|4320|Michigan Air Line Railroad
+21|4321|Michigan Air Line Railroad
+21|4322|Michigan Air Line Railway
+21|4325|Michigan Lake Shore Railroad
+21|4328|Michigan Southern and Northern Indiana Railroad
+21|4329|Mid-Pacific Railroad
+21|4330|Midcoast Railservice
+21|4332|Middlesex Valley Railroad
+21|4336|Midland Pacific Railway
+21|4342|Millville and Glassboro Railroad
+21|4346|Milwaukee and Northern Railway Company
+21|4351|Minnesota Northern Railroad
+21|4352|Minnesota Northwestern Electric Railway
+21|4353|Mission Mountain Railroad
+21|4355|Mississippi Valley and Western Railway
+21|4357|Mississippi and Tennessee Railroad
+21|4360|Missouri River Valley Railroad
+21|4362|Missouri–Illinois Railroad
+21|4364|Modoc Northern Railroad
+21|4365|Mohawk Valley Railroad
+21|4366|Mohawk Valley Railroad
+21|4373|Montpelier and St. Johnsbury Railroad
+21|4374|Montreal and Plattsburgh Railroad
+21|4378|Mound City and Eastern Railway
+21|4379|Mount Holly, Lumberton and Medford Railroad
+21|4380|Mount Hood Railway and Power Company
+21|4382|Muskegon, Grand Rapids and Indiana Railroad
+21|4392|Nebraska Midland Railroad
+21|4394|Nebraska Northwestern Railroad
+21|4399|New Jersey Rail Road and Transportation Company
+21|4400|New Jersey West Line Railroad
+21|4401|New Jersey Western Railroad
+21|4403|New Orleans Lower Coast Railroad
+21|4404|New Orleans, Texas and Mexico Railway
+21|4405|New River Railroad
+21|4406|New River, Holston and Western Railroad
+21|4412|New York Short Line Railroad
+21|4414|New York and Canada Railroad
+21|4415|New York and Canada Railroad
+21|4424|New York, West Shore and Buffalo Railway
+21|4425|New York, West Shore and Buffalo Railway
+21|4426|New York, West Shore and Chicago Railroad
+21|4427|Newark and New York Railroad
+21|4428|Newark and Passaic Railway
+21|4429|Newark and Roselle Railway
+21|4430|Newberry, Whitmire and Augusta Railroad
+21|4431|Niagara Falls Branch Railroad
+21|4439|Norfolk, Virginia Beach and Southern Railroad
+21|4440|Norristown Junction Railroad
+21|4441|Norristown and Main Line Connecting Railroad
+21|4443|North East Pennsylvania Railroad
+21|4446|North River Railroad
+21|4447|North River Railway
+21|4449|North Western Ohio Railroad
+21|4451|North Western Virginia Railroad
+21|4453|North and South Railroad of Georgia
+21|4456|Northern Central Michigan Railroad
+21|4459|Northern Illinois & Wisconsin Rail Company
+21|4460|Northern Indiana Railroad
+21|4461|Northern Indiana Railroad
+21|4462|Northern Indiana Railroad
+21|4463|Northern Indiana Railroad
+21|4464|Northern Indiana Railroad
+21|4465|Northern Indiana Railroad
+21|4466|Northern Indiana and Chicago Railroad
+21|4474|Northwestern Railroad of South Carolina
+21|4475|Northwestern Union Railway
+21|4478|Ocala, Silver Springs and Park Street Railroad
+21|4479|Ocean City Railroad
+21|4480|Ocean City Railroad
+21|4481|Ocilla and Valdosta Railroad
+21|4484|Ogdensburg, Clayton and Rome Railroad
+21|4490|Oklahoma City – Ada – Atoka Railway
+21|4493|Olympia and Belmore Railroad
+21|4495|Oneida and Western Railroad
+21|4498|Oregon Central Rail Road
+21|4509|Oregonian Railroad
+21|4511|Orland, Newville and Pacific Railroad
+21|4512|Osage Valley and Southern Kansas Railroad
+21|4514|Oswego and Rome Railroad
+21|4515|Owasco River Railway
+21|4517|Owensboro and Nashville Railroad
+21|4518|Owensboro and Russellville Railroad
+21|4522|Paducah and Elizabethtown Railroad
+21|4523|Paducah, Tennessee and Alabama Railroad
+21|4525|Palm Beach Railway and Power Company
+21|4529|Palmyra and Jacksonburgh Railroad
+21|4531|Pan Am Southern
+21|4532|Panhandle Northern Railroad
+21|4539|Pecos Valley Southern Railway
+21|4546|Peninsular Railway Extension Company
+21|4551|Pennsylvania Railroad in Maryland
+21|4552|Pensacola and Atlantic Railroad
+21|4554|Pensacola and Georgia Railroad
+21|4557|Peoria and Rock Island Railroad
+21|4559|Perth Amboy and Woodbridge Railroad
+21|4561|Petersburg and Sea Isle Railroad
+21|4562|Philadelphia and Atlantic City Railroad
+21|4563|Philadelphia and Atlantic City Railway
+21|4564|Philadelphia and Baltimore Central Railroad
+21|4565|Philadelphia and Erie Railroad
+21|4566|Philadelphia and Frankford Railroad
+21|4569|Philadelphia and Seashore Railway
+21|4571|Philadelphia, Germantown and Chestnut Hill Railroad
+21|4573|Philadelphia, Harrisburg and Pittsburgh Railroad
+21|4574|Philadelphia, Marlton and Medford Railroad
+21|4579|Pine Grove and Lebanon Railroad
+21|4583|Pioneer and Fayette Railroad
+21|4586|Pittsburgh and Connellsville Railroad
+21|4587|Pittsburgh and Ohio Central Railroad
+21|4588|Pittsburgh and State Line Railroad
+21|4592|Pittsburgh, Johnstown, Ebensburg and Eastern Railroad
+21|4594|Plattsburgh and Montreal Railroad
+21|4595|Pleasantville and Ocean City Railroad
+21|4596|Plymouth and Vineyard Sound Railroad
+21|4599|Port Huron and Lake Michigan Railroad
+21|4602|Port Royal and Augusta Railway
+21|4604|Port Royal and Western Carolina Railway
+21|4605|Port Terminal Railroad Association
+21|4609|Portland and Kennebec Railroad
+21|4613|Portsmouth and Concord Railroad
+21|4615|Providence and Plainfield Railroad
+21|4626|Reading Belt Railroad
+21|4631|Rice Lake, Dallas and Menomonie Railway
+21|4632|Richland and Petersburg Railroad
+21|4634|Richmond and Alleghany Railroad
+21|4638|River Raisin and Lake Erie Railroad
+21|4639|Roby and Northern Railroad
+21|4642|Rochester and Honeoye Valley Railroad
+21|4643|Rochester and Lake Ontario Railroad
+21|4646|Rochester and Syracuse Railroad
+21|4647|Rochester, Lockport and Niagara Falls Railroad
+21|4648|Rockford, Rock Island, and St. Louis Railroad Company
+21|4649|Rockingham Railroad
+21|4650|Rome and Clinton Railroad
+21|4653|Rome, Watertown and Ogdensburgh Railroad
+21|4654|Rome, Watertown and Ogdensburgh Railroad
+21|4655|Rome, Watertown and Ogdensburgh Railroad
+21|4656|Roosevelt Railroad
+21|4658|Rupert and Bloomsburg Railroad
+21|4662|Sacramento Valley Electric Railroad
+21|4664|Safe Handling Rail
+21|4665|Saginaw and Mount Pleasant Railroad
+21|4667|Salem Branch Railroad
+21|4670|San Antonio, Uvalde and Gulf Railroad
+21|4678|San Pedro and Southwestern Railroad
+21|4679|San Pedro, Los Angeles & Salt Lake Railroad
+21|4682|Sanford and Eastern Railroad
+21|4686|Santa Fe and Grand Canyon Railroad
+21|4689|Saratoga Electric Railway
+21|4690|Saratoga Lake Railroad
+21|4691|Saratoga Northern Railway
+21|4692|Saratoga Traction Company
+21|4693|Saratoga and Hudson River Railroad
+21|4698|Savannah and Memphis Railroad
+21|4700|Savannah and Statesboro Railway
+21|4702|Savannah, Augusta and Northern Railway
+21|4706|Schoolcraft and Three Rivers Railroad
+21|4707|Schuylkill and Juniata Railroad
+21|4708|Schuylkill and Lehigh Railroad
+21|4710|Seacoast Railroad
+21|4715|Shamokin, Sunbury and Lewisburg Railroad
+21|4716|Sheboygan and Fond du Lac Railroad
+21|4717|Sheboygan and Mississippi Railroad
+21|4718|Sheboygan and Western Railway
+21|4720|Sidney and Lowe Railroad
+21|4723|Silver Creek and Dunkirk Railway
+21|4725|Silver Springs, Ocala and Gulf Railroad
+21|4728|Sisseton Milbank Railroad
+21|4729|Somerset and Kennebec Railroad
+21|4731|South Bound Railroad
+21|4733|South Buffalo Railway
+21|4734|South Carolina Western Extension Railway
+21|4736|South Carolina Western Railway
+21|4737|South Carolina and Georgia Extension Railroad
+21|4738|South Chester Railroad
+21|4739|South Eastern Michigan Railway
+21|4742|South and North Carolina Railroad
+21|4745|Southern Central Railroad
+21|4751|Southwest Missouri Railroad Company
+21|4752|Southwestern Arkansas and Indian Territory Railroad
+21|4753|Southwestern Alabama Railway
+21|4760|Spring Grove, Avondale and Cincinnati Railway
+21|4764|St. Clair and Chicago Air Line Railroad
+21|4765|St. Johns and Halifax Railway
+21|4766|St. Johnsbury and Lake Champlain Railroad
+21|4768|St. Joseph Valley Railroad
+21|4769|St. Joseph Valley Railroad
+21|4770|St. Joseph Valley Railway
+21|4774|St. Louis Southwestern Railway of Texas
+21|4777|St. Louis, Kansas City and Northern Railway
+21|4778|St. Louis, Peoria and North Western Railway
+21|4785|Stephenville North and South Texas Railway
+21|4788|Stillwater and Mechanicville Street Railway
+21|4790|Stone Harbor Railroad
+21|4791|Stone Harbor Terminal Railroad
+21|4792|Stony Creek Railroad
+21|4795|Suburban Rapid Transit Company
+21|4796|Sumter and Wateree River Railroad
+21|4799|Susquehanna Connecting Railroad
+21|4801|Susquehanna and New York Railroad
+21|4803|Swan Ranch Railroad
+21|4804|Swatara Railroad
+21|4806|Syracuse Consolidated Street Railway
+21|4807|Syracuse Junction Railroad
+21|4808|Syracuse Northern Electric Railway
+21|4810|Syracuse Northwestern Railroad
+21|4812|Syracuse Stone Railroad
+21|4815|Syracuse and East Side Street Railway
+21|4816|Syracuse and Geddes Railway
+21|4817|Syracuse and Northern Railroad
+21|4818|Syracuse and Onondaga Railroad
+21|4820|Syracuse and Onondaga Railway
+21|4821|Syracuse and Utica Direct Railroad
+21|4822|Syracuse and Utica Railroad
+21|4823|Syracuse, Chenango and New York Railroad
+21|4824|Syracuse, Eastwood Heights and DeWitt Railroad
+21|4825|Syracuse, Geneva and Corning Railway
+21|4826|Syracuse, Lake Shore and Northern Railroad
+21|4827|Syracuse, Lakeside and Baldwinsville Railway
+21|4828|Syracuse, Ontario and New York Railway
+21|4829|Syracuse, Phoenix and Oswego Railway
+21|4834|Tamaqua, Hazleton and Northern Railroad
+21|4836|Tampa and Thonotosassa Railroad
+21|4838|Tavares, Orlando and Atlantic Railroad
+21|4839|Tebo and Neosho Railroad
+21|4840|Terre Haute–Indianapolis Line
+21|4843|Texas North Western Railway
+21|4846|Texas and Northern Railway
+21|4847|Texas – New Mexico Railroad
+21|4850|The Chicago Lake Shore and South Bend Railway
+21|4854|Thomasville, Tallahassee and Gulf Railroad
+21|4860|Toledo and South Haven Railroad
+21|4862|Toledo, Ann Arbor and Northern Railroad
+21|4863|Toledo, Cincinnati and St. Louis Railroad
+21|4864|Toledo, Norwalk and Cleveland Railroad
+21|4866|Toledo, Walhonding Valley and Ohio Railroad
+21|4869|Tonawanda Island Railroad
+21|4871|Tongue River Railroad
+21|4874|Traverse City Railroad
+21|4876|Troy and Greenbush Railroad
+21|4878|Tuckahoe and Cape May Railway
+21|4880|Tuskegee Railroad
+21|4888|Union Electric Railway
+21|4892|Union and Glenn Springs Railroad
+21|4893|Union, Gaffney City and Rutherfordton Railroad
+21|4894|United Electric Railways
+21|4900|Utica and Black River Railroad
+21|4902|Utica and Schenectady Railroad
+21|4903|Utica, Chenango and Susquehanna Valley Railway
+21|4912|Versailles and Midway Railway
+21|4913|Vincentown Branch of the Burlington County Railroad
+21|4920|Wabash, St. Louis and Pacific Railway
+21|4923|Walla Walla and Columbia River Railroad
+21|4925|Warren County Railroad
+21|4928|Washington and Choctaw Railway
+21|4933|Watertown and Sioux Falls Railway Company
+21|4939|West Chester and Philadelphia Railroad
+21|4943|West Jersey Terminal Railroad
+21|4944|West Jersey and Atlantic Railroad
+21|4947|West Shore Hudson River Railroad
+21|4950|West Virginia Northern Railroad
+21|4951|West Wisconsin Railway
+21|4953|Western Division, Buffalo and Mississippi Railroad
+21|4955|Western Oregon Railroad
+21|4963|Whitehall and Plattsburgh Railroad
+21|4965|Wildwood and Delaware Bay Short Line Railroad
+21|4969|Willamette Valley and Coast Railroad
+21|4970|Williamsburg Railroad
+21|4971|Williamstown Railroad
+21|4972|Williamstown and Delaware River Railroad
+21|4973|Willmar and Sioux Falls Railway
+21|4976|Wilmington and Raleigh Railroad
+21|4977|Wilmington and Reading Railroad
+21|4980|Wilmington, Charlotte and Rutherford Railroad
+21|4981|Wilmington, Onslow and East Carolina Railroad
+21|4983|Winchester and Strasburg Railroad
+21|4985|Winslow and Richland Railroad
+21|4990|Woodford Railroad
+21|4993|Worcester and Blackstone Valley Street Railway
+21|4994|Worcester and Holden Street Railway
+21|4996|Worcester and Southbridge Street Railway
+21|5001|Wyoming Colorado Railroad
+21|5002|Yazoo Delta Railroad
+21|5005|Yellowstone Valley Railroad
+21|5006|York and Cumberland Railroad
+21|5008|York and Peach Bottom Railway
+21|5012|Burlington and Mount Holly Railroad and Transportation Company
+21|5013|Camden, Moorestown, Hainesport and Mount Holly Horse Car Railroad
+21|5014|Jersey City and Albany Railway Company of the States of New York and New Jersey
+21|5015|Laramie, North Park and Pacific Railroad and Telegraph Company
+21|5016|Burlington and Mount Holly Railroad and Transportation Company
+21|5017|Camden, Moorestown, Hainesport and Mount Holly Horse Car Railroad
+21|5018|Jersey City and Albany Railway Company of the States of New York and New Jersey
+21|5019|Laramie, North Park and Pacific Railroad and Telegraph Company
