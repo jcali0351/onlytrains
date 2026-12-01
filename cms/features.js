@@ -2224,16 +2224,17 @@
     // pull quotes: from the box with the most text
     var best = null, bestN = 0;
     boxes.forEach(function (b) { var n = paras(b).length; if (n > bestN) { best = b; bestN = n; } });
-    if (!best || bestN < 3 || best.querySelector(".ot-pull")) return;
+    if (!best || bestN < 2 || best.querySelector(".ot-pull")) return;
     var ps2 = paras(best);
-    var pick = function (from, to, used) {
+    var META = /\b(you|your|we|us|our|please|submit|share|send|click|page|pages|site|database|record|records|credit|credits|license|licensed|wikidata|wikipedia|photograph|photo|photos|below|above|here)\b/i;
+    var pick = function (from, to, used, loose) {
       var top = null, score = -1;
       for (var k = from; k < to; k++) {
         var sents = ps2[k].textContent.replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+["”’)]?(\s|$)/g) || [];
         sents.forEach(function (t) {
           t = t.trim();
-          if (t.length < 70 || t.length > 180 || used.indexOf(t) >= 0) return;
-          if (!/^[A-Z“"]/.test(t) || /^(This|That|These|Those|It|They|He|She|Its|But|And|So|Also|However)\b/.test(t)) return;   // reads on its own
+          if (t.length < (loose ? 50 : 70) || t.length > (loose ? 220 : 180) || used.indexOf(t) >= 0 || META.test(t)) return;   // about the subject, not the site
+          if (!/^[A-Z“"]/.test(t) || (!loose && /^(This|That|These|Those|It|They|He|She|Its|But|And|So|Also|However)\b/.test(t))) return;   // reads on its own
           if (/[()\[\]:;]|https?:|\d{4,}.*\d{4,}/.test(t)) return;
           var sc = 100 - Math.abs(t.length - 115) + (/[,—]/.test(t) ? 8 : 0);
           if (sc > score) { score = sc; top = { t: t, k: k }; }
@@ -2244,7 +2245,7 @@
     var want = bestN >= 10 ? 2 : 1, used = [];
     for (var q = 0; q < want; q++) {
       var span = Math.floor((bestN - 1) / want), from = 1 + q * span, to = Math.min(bestN, from + span);
-      var hit = pick(from, to, used) || (q === 0 ? pick(0, bestN, used) : null); if (!hit) break;
+      var hit = pick(from, to, used) || (q === 0 ? pick(0, bestN, used) || pick(0, bestN, used, true) : null); if (!hit) break;
       used.push(hit.t);
       var bq = document.createElement("aside"); bq.className = "ot-pull"; bq.setAttribute("aria-hidden", "true");
       bq.innerHTML = "<p>" + esc(hit.t.replace(/^[“"]|[”"]$/g, "")) + "</p>";
