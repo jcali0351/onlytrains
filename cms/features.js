@@ -1410,6 +1410,16 @@
       b.addEventListener("click", function () { var n = host.nextElementSibling; while (n && n.offsetHeight === 0) n = n.nextElementSibling; if (n) n.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" }); });
       if (getComputedStyle(host).position === "static") host.style.position = "relative";
       host.appendChild(b);
+      // high up, just below the title and text (never over them, never lower than the bottom edge)
+      var place = function () {
+        var txt = host.querySelector(".hero-text, .otb-in"); if (!txt) return;
+        var h = host.getBoundingClientRect(), t = txt.getBoundingClientRect();
+        var top = t.bottom - h.top + 36, max = h.height - b.offsetHeight - 22;
+        b.style.top = Math.min(top, max) + "px"; b.style.bottom = "auto";
+      };
+      place(); window.addEventListener("resize", place);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+      setTimeout(place, 600);
     }
     cue($(".hero"));
     var t = 0, w = setInterval(function () { var b = $(".ot-banner"); if (b) { cue(b); clearInterval(w); } else if (++t > 20) clearInterval(w); }, 250);   // the banner is added once its photo list loads
