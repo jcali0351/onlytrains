@@ -449,7 +449,7 @@ body .ot-banner .otb-in { padding-bottom: 96px; }
 body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 .ot-cue { position: absolute; left: 50%; bottom: 282px; z-index: 5; transform: translateX(-50%); width: 58px; height: 58px; border-radius: 50%; border: 2px solid #FF8C00; background: #FF8C00; color: #111; cursor: pointer; display: grid; place-items: center; box-shadow: 0 0 0 6px rgba(255,140,0,.28), 0 12px 28px -8px rgba(255,140,0,.85); animation: ot-cue 2.2s ease-in-out infinite; }
 .ot-cue:hover, .ot-cue:focus-visible { background: #FFA733; border-color: #fff; color: #111; }
-@media (max-height: 760px) { .ot-cue { bottom: 30%; } }
+
 .ot-cue svg { width: 28px; height: 28px; }
 @keyframes ot-cue { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 8px); } }
 @media (max-width: 860px) { body .hero.ot-slideshow, body .hero.at-hero, body .ot-banner { min-height: calc(100svh - 86px); } }
