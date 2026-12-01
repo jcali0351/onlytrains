@@ -1829,7 +1829,11 @@
           fetch(SB + c + ".json").then(function (r) { return r.json(); }).then(function (S) {
             cur = S;
             S.forEach(function (s) { markers[s[3]] = window.L.circleMarker([s[1], s[2]], { radius: 4, color: "#13202C", weight: 1, fillColor: "#F47F00", fillOpacity: .85 }).addTo(pts).bindPopup(popup(s)); });
-            if (S.length) map.fitBounds(window.L.latLngBounds(S.map(function (s) { return [s[1], s[2]]; })).pad(0.05), { maxZoom: 11 });
+            if (S.length) {                    // frame the middle 96% of the stations, so one stray point does not zoom the map out
+              var la = S.map(function (s) { return s[1]; }).sort(function (x, y) { return x - y; }), lo = S.map(function (s) { return s[2]; }).sort(function (x, y) { return x - y; });
+              var q = function (arr, f) { return arr[Math.min(arr.length - 1, Math.max(0, Math.round((arr.length - 1) * f)))]; };
+              map.fitBounds([[q(la, .02), q(lo, .02)], [q(la, .98), q(lo, .98)]], { maxZoom: 11, padding: [20, 20] });
+            }
             filter();
           });
         }
