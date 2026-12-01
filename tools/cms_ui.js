@@ -33,6 +33,18 @@
     say("menu: " + file);
   }
 
+  // 1b. the homepage slideshow: phones load the 800-pixel copies (the gallery's own thumbnails) instead of the 1600-pixel ones
+  {
+    let text = await tplFile("site.js");
+    const at = text.indexOf("THE HERO SLIDESHOW"), anchor = "  if (slides.length < 2) return;\n", k = text.indexOf(anchor, at);
+    if (at >= 0 && k > at && text.indexOf("OT-SMALL-SLIDES", at) < 0) {
+      const add = "  // OT-SMALL-SLIDES: phones and narrow windows get the 800-pixel copies\n" +
+        '  if (window.innerWidth < 900) Array.prototype.forEach.call(gal.querySelectorAll(".tw-gal-item img"), function (img, i) { if (slides[i] && img.getAttribute("src")) slides[i].src = img.getAttribute("src"); });\n';
+      text = text.slice(0, k + anchor.length) + add + text.slice(k + anchor.length);
+      await put("site.js", text); say("slideshow: small pictures on phones");
+    } else say("slideshow: " + (text.indexOf("OT-SMALL-SLIDES", at) >= 0 ? "already sized" : "anchor not found"));
+  }
+
   // 2. the photo band's pool
   await put("strip-photos.json", await raw("content/strip-photos.json"));
   await put("fold-photos.json", await raw("content/fold-photos.json"));

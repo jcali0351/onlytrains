@@ -649,7 +649,7 @@
       var box = $(".otb-slides", ban), cap = $(".otb-cap", ban), els = [], cur = -1, timer = null;
       var small = window.innerWidth < 900;      // phones get the 800-pixel copies
       var abs = function (u) { return /^https?:/.test(u) ? u : root + u; };
-      var order = S.map(function (s, i) { var x = S[(start + i) % S.length]; return small ? { src: x.src.replace(/-1600\.webp$/, "-800.webp").replace(/width=1600$/, "width=900"), cap: x.cap } : x; });
+      var order = S.map(function (s, i) { var x = S[(start + i) % S.length]; return small ? { src: (/^media\//.test(x.src) ? x.src.replace(/(-1600)?\.webp$/, "-800.webp") : x.src.replace(/width=1600$/, "width=900")), cap: x.cap } : x; });
       function el(i) {
         if (els[i]) return els[i];
         var d = document.createElement("div"); d.className = "otb-slide" + (i % 2 ? " alt" : "");
