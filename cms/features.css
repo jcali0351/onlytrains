@@ -790,4 +790,4 @@ p.ot-dropcap::first-letter { float: left; font-family: var(--font-head, Oswald, 
 @media (max-width: 700px) { .ot-pull { margin: 26px 0; padding: 16px 0 16px 18px; } p.ot-dropcap::first-letter { font-size: 3.4em; } }
 
 /* Database cards: 5px more room all round the text (was 16px 18px 18px) */
-.tw-cl-cards .tw-cl-body { padding: 21px 23px 23px; }
+body .tw-cl-cards .tw-cl-body { padding: 21px 23px 23px; }
