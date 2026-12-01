@@ -186,6 +186,13 @@ p { margin: 0 0 1em; }
 
 /* prose pages */
 .prose { padding: 48px 0 64px; }
+.page-essay { padding: 48px 0 72px; border-top: 1px solid var(--line); background: #fff; }
+.essay h2 { margin-top: 1.45em; }
+.essay h2:first-child { margin-top: 0; }
+.essay h3 { margin-top: 1.15em; color: var(--soil); }
+.essay ul, .essay ol { padding-left: 1.25em; }
+.essay li { margin-bottom: .35em; }
+.rec-main .essay { margin-top: 8px; }
 .prose h2 { margin-top: 1.6em; }
 .prose h3 { margin-top: 1.3em; color: var(--soil); }
 .prose ul, .prose ol { padding-left: 1.3em; }
