@@ -1694,22 +1694,22 @@
   })();
 
   // ---------------------------------------------------------------- 35. the media library scrolling by in the call to action
-  // The call-to-action band (section.cta, "Got a detail worth preserving?") gets two rows of thumbnails of every photo in
-  // the media library (train-media.json, written by tools/cms_ui.js), drifting in opposite directions. Each links to its
+  // The call-to-action band (section.cta, "Got a detail worth preserving?") gets one row of thumbnails of photos in
+  // the media library (train-media.json, written by tools/cms_ui.js), drifting slowly by. Each links to its
   // railroad where it has one. Paused on hover; a still row you can scroll for reduced motion; a broken picture is removed.
   (function () {
     var cta = $("section.cta"); if (!cta || $(".ot-cta-roll", cta)) return;
     whenNear(cta, function () { fetch(siteRoot() + "train-media.json").then(function (r) { return r.json(); }).then(function (M) {
       if (!M || M.length < 12) return;
       for (var j = M.length - 1; j > 0; j--) { var k = Math.floor(Math.random() * (j + 1)), t = M[j]; M[j] = M[k]; M[k] = t; }
-      M = M.slice(0, 120);                     // a different 120 on each visit keeps the page light
+      M = M.slice(0, 60);                      // a different 60 on each visit keeps the page light
       var src = function (x) { return x.src || ("https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(x.f) + "?width=260"); };
       var tile = function (x, i, copy) {
         var img = '<img loading="lazy" alt="' + (copy ? "" : esc(x.t)) + '" title="' + esc(x.t) + '" src="' + esc(src(x)) + '">';
         return x.h ? '<a class="otcr-t" data-i="' + i + '" href="' + esc(x.h) + '"' + (copy ? ' tabindex="-1" aria-hidden="true"' : "") + ">" + img + "</a>"
                    : '<span class="otcr-t" data-i="' + i + '"' + (copy ? ' aria-hidden="true"' : "") + ">" + img + "</span>";
       };
-      var half = Math.ceil(M.length / 2), rows = [M.slice(0, half), M.slice(half)];
+      var rows = [M];                          // one row (John asked for a single line of photos)
       var box = document.createElement("div"); box.className = "ot-cta-roll"; box.setAttribute("aria-label", "Photos in the Only Trains media library");
       box.innerHTML = rows.map(function (row, r) {
         return '<div class="otcr-row' + (r ? " rev" : "") + '" style="--otcr-dur:' + Math.max(60, row.length * 3) + 's"><div class="otcr-track">' +
