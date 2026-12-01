@@ -2226,7 +2226,7 @@
     boxes.forEach(function (b) { var n = paras(b).length; if (n > bestN) { best = b; bestN = n; } });
     if (!best || bestN < 2 || best.querySelector(".ot-pull")) return;
     var ps2 = paras(best);
-    var META = /\b(you|your|we|us|our|please|submit|share|send|click|page|pages|site|database|record|records|credit|credits|license|licensed|wikidata|wikipedia|photograph|photo|photos|below|above|here)\b/i;
+    var META = /\b(you|your|we|us|our|please|submit|share|send|click|page|pages|site|database|record|records|credit|credits|license|licensed|wikidata|wikipedia|photograph|photo|photos|below|above|here|search|directory|explore|browse)\b/i;
     var pick = function (from, to, used, loose) {
       var top = null, score = -1;
       for (var k = from; k < to; k++) {
