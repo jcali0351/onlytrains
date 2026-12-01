@@ -29,7 +29,8 @@
     const E = JSON.parse((await doc("/sites/" + sid + "/content/" + t.id)).querySelector("#en-data").textContent).entries || [];
     E.forEach((e) => { byId[e.id] = { e, field: pf[0], has: pf.some((n) => e.data && e.data[n]) }; });
   }
-  const todo = Object.keys(F).filter((id) => F[id] && F[id].file && byId[id] && !byId[id].has);
+  let todo = Object.keys(F).filter((id) => F[id] && F[id].file && byId[id] && !byId[id].has);
+  if (O.from != null) todo = todo.filter((id) => Object.keys(F).indexOf(id) >= O.from);   // a second runner can take the later part of the list
   say("to do: " + todo.length);
   let i = 0, ok = 0, bad = 0;
   await Promise.all(Array.from({ length: 3 }, async () => {
