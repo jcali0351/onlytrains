@@ -16,7 +16,16 @@
   const sid = O.site;
 
   // 1. pages
-  const S = JSON.parse(await raw("content/seo.json"));
+  // {{pics}}, {{countries}} … in the JSON are the figures counted from the data files when this runs (as in cms_world_identity.js)
+  const FIG = await (async () => {
+    const meta = JSON.parse(await raw("data/world/meta.json")), names = JSON.parse(await raw("data/world/names.json")), cams = JSON.parse(await raw("data/railcams.json"));
+    const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0), F = { total: sum(meta.sets), pics: sum(meta.pics), pages: names.filter((x) => x[4]).length,
+      countries: meta.pic_countries.length, countriesAll: Object.keys(meta.countries).filter((c) => c !== "ZZ").length, cams: cams.cams.length, camCountries: new Set(cams.cams.map((c) => c.country)).size,
+      stockPics: meta.pics.stock, servicesPics: meta.pics.services, railwaysPics: meta.pics.railways, stationsPics: meta.pics.stations };
+    F.picsK = Math.floor(F.pics / 1000) * 1000; return F;
+  })();
+  const tokens = (v) => typeof v === "string" ? v.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in FIG ? FIG[k].toLocaleString("en-US") : m)) : Array.isArray(v) ? v.map(tokens) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tokens(x)])) : v;
+  const S = tokens(JSON.parse(await raw("content/seo.json")));
   const list = await (await fetch("/sites/" + sid + "/pages")).text();
   const pages = {}; list.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pages[s || "index"] = +id; return ""; });
   let n = 0;

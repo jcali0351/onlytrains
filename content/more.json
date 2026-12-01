@@ -1,5 +1,5 @@
 {
- "_about": "In-depth sections for Only Trains' pages, applied by tools/cms_content.js: each page gets an 'In depth' block (these sections with photos from content/page-photos.json woven in) and an 'In pictures' gallery.",
+ "_about": "In-depth sections for Only Trains' pages, applied by tools/cms_content.js (figures such as {{picsK}} are counted from data/ when applied): each page gets an 'In depth' block (these sections with photos from content/page-photos.json woven in) and an 'In pictures' gallery.",
  "index": {"sections": [
   {"h": "Why trains still matter", "p": [
    "Railways move more people and goods with less energy than almost any other kind of transport. A single freight train can carry the load of several hundred trucks; a busy high-speed line carries as many people as a sixteen-lane motorway. In the two centuries since George Stephenson's Rocket won the Rainhill Trials in 1829, trains have tied continents together, set the world's clocks and built its cities.",
@@ -9,7 +9,7 @@
    "Railfans will find the deep end too: <a href=\"train-radio.html\">railroad radio channels</a>, <a href=\"crossings.html\">grade crossing data</a>, a <a href=\"light-planner.html\">photography light planner</a>, <a href=\"unit-lookup.html\">locomotive number lookup</a> and <a href=\"family-trees.html\">railroad family trees</a>. Everything is free, and every record says where its facts come from."]}
  ]},
  "world-trains": {"sections": [
-  {"h": "Thirty thousand trains, one place", "p": [
+  {"h": "More than {{picsK}} records, one place", "p": [
    "The World Trains Database brings together what the world's railway enthusiasts, historians and archivists have recorded about trains on Wikidata, the free knowledge base behind Wikipedia, and pairs every record with a freely licensed photograph from Wikimedia Commons. Only records with a photo are shown, so every card is something you can see.",
    "The result is the broadest picture of railways anywhere online: steam engines from the 1820s and maglevs of the 2020s, commuter trains and luxury expresses, Japanese stations and Swiss heritage lines. Use the country menu to explore one nation's railways, or sort by year to watch railway technology evolve decade by decade."]},
   {"h": "What each record tells you", "p": [

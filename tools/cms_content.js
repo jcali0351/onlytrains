@@ -19,10 +19,29 @@
   const sid = O.site;
   const img = (p, w) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(p.split("/").slice(2).join("/")) + "?width=" + w;
   const href = (x) => x.page || "world-trains.html#set=" + x.set + "&amp;q=" + encodeURIComponent(x.t);
-  const credit = (x) => "Photo: " + esc(x.a || "Wikimedia Commons") + (x.l ? ", " + esc(x.l) : "");
-  const fig = (x, side) => '<figure class="ot-fig ' + side + '"><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(img(x.p, 640)) + '"></a><figcaption><b>' + esc(x.t) + "</b>" +
-    esc([x.type, x.y].filter(Boolean).join(", ")) + "<br>" + credit(x) + "</figcaption></figure>";
-  const MORE = JSON.parse(await raw("content/more.json")), PH = JSON.parse(await raw("content/page-photos.json"));
+  // one credit line for every photo (the same as cms/features.js and tools/cms_phase2.js): author, the photo's title linked
+  // to its Commons page, its license linked to the license; and each picture sized (src, srcset, sizes, width, height)
+  const licUrl = (l) => { l = String(l || "").trim(); const m = /^CC[- ]BY(-SA)?[- ](\d\.\d)(?:[- ]([a-z]{2}))?$/i.exec(l);
+    return m ? "https://creativecommons.org/licenses/by" + (m[1] ? "-sa" : "") + "/" + m[2] + "/" + (m[3] ? m[3].toLowerCase() + "/" : "") : /^CC0/i.test(l) ? "https://creativecommons.org/publicdomain/zero/1.0/" :
+      /^(public domain|PD\b)/i.test(l) ? "https://creativecommons.org/publicdomain/mark/1.0/" : /^GFDL/i.test(l) ? "https://www.gnu.org/licenses/fdl-1.3.html" : ""; };
+  const fileOf = (p) => p.split("/").slice(2).join("/");
+  const credit = (x) => { const file = fileOf(x.p), lu = licUrl(x.l), title = file.replace(/_/g, " ").replace(/\.[a-z0-9]{2,4}$/i, "");
+    return '<span class="ot-credit">Photo: ' + esc(x.a || "Wikimedia Commons") + ', <a href="https://commons.wikimedia.org/wiki/File:' + esc(encodeURIComponent(file.replace(/ /g, "_"))) + '" target="_blank" rel="noopener">' + esc(title) + "</a>" +
+      (x.l ? ", " + (lu ? '<a href="' + lu + '" target="_blank" rel="license noopener">' + esc(x.l) + "</a>" : esc(x.l)) : "") + ", via Wikimedia Commons</span>"; };
+  const sized = (x, sizes, ratio) => { const u = "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(fileOf(x.p)) + "?width=";
+    return ' src="' + esc(u + 500) + '" srcset="' + [330, 500, 960].map((w) => esc(u + w) + " " + w + "w").join(", ") + '" sizes="' + sizes + '" width="500" height="' + Math.round(500 / ratio) + '" decoding="async"'; };
+  const fig = (x, side) => '<figure class="ot-fig ' + side + '"><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '"' + sized(x, "(max-width: 640px) 100vw, 380px", 4 / 3) + '></a><figcaption><b>' + esc(x.t) + "</b>" +
+    esc([x.type, x.y].filter(Boolean).join(", ")) + credit(x) + "</figcaption></figure>";
+  // {{pics}}, {{countries}} … in the JSON are the figures counted from the data files when this runs (as in cms_world_identity.js)
+  const FIG = await (async () => {
+    const meta = JSON.parse(await raw("data/world/meta.json")), names = JSON.parse(await raw("data/world/names.json")), cams = JSON.parse(await raw("data/railcams.json"));
+    const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0), F = { total: sum(meta.sets), pics: sum(meta.pics), pages: names.filter((x) => x[4]).length,
+      countries: meta.pic_countries.length, countriesAll: Object.keys(meta.countries).filter((c) => c !== "ZZ").length, cams: cams.cams.length, camCountries: new Set(cams.cams.map((c) => c.country)).size,
+      stockPics: meta.pics.stock, servicesPics: meta.pics.services, railwaysPics: meta.pics.railways, stationsPics: meta.pics.stations };
+    F.picsK = Math.floor(F.pics / 1000) * 1000; return F;
+  })();
+  const tokens = (v) => typeof v === "string" ? v.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in FIG ? FIG[k].toLocaleString("en-US") : m)) : Array.isArray(v) ? v.map(tokens) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tokens(x)])) : v;
+  const MORE = tokens(JSON.parse(await raw("content/more.json"))), PH = JSON.parse(await raw("content/page-photos.json"));
   // the journeys page shows the journeys' own photos
   try {
     const J = JSON.parse(await raw("data/world/journeys.json"));
@@ -49,8 +68,8 @@
     }
     const rest = photos.slice(3, 18);
     if (rest.length >= 3) add.push(nb("html", { html: '<h2 class="ot-pics-h">In pictures</h2><div class="ot-pics">' + rest.map((x) =>
-      '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(img(x.p, 500)) + '"><figcaption><b>' + esc(x.t) + "</b>" + esc([x.type, x.y].filter(Boolean).join(", ")) + "<br>" + credit(x) + "</figcaption></a></figure>").join("") + "</div>" }));
-    const strip = photos.length >= 3 ? nb("html", { html: '<div class="ot-strip">' + photos.splice(0, 3).map((x) => '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(img(x.p, 640)) + '"></a><figcaption><b>' + esc(x.t) + "</b>" + credit(x) + "</figcaption></figure>").join("") + "</div>" }) : null;
+      '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '"' + sized(x, "(max-width: 700px) 50vw, 25vw", 4 / 3) + '></a><figcaption><b>' + esc(x.t) + "</b>" + esc([x.type, x.y].filter(Boolean).join(", ")) + credit(x) + "</figcaption></figure>").join("") + "</div>" }));
+    const strip = photos.length >= 3 ? nb("html", { html: '<div class="ot-strip">' + photos.splice(0, 3).map((x) => '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '"' + sized(x, "(max-width: 700px) 100vw, 33vw", 1.5) + '></a><figcaption><b>' + esc(x.t) + "</b>" + credit(x) + "</figcaption></figure>").join("") + "</div>" }) : null;
     if (!add.length && !strip) return;
     const at = blocks.findIndex((b) => b.type === "faq" || b.type === "cta");       // before the FAQ / call to action, else at the end
     if (at >= 0) blocks.splice(at, 0, ...add); else blocks.push(...add);

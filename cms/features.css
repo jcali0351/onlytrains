@@ -752,3 +752,43 @@ a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
   html:not(.ot-menu-ready) header.top .menu { visibility: hidden; animation: otm-reveal 0s linear 1.2s forwards; }
 }
 @keyframes otm-reveal { to { visibility: visible; } }
+
+/* ── phase 2 ─────────────────────────────────────────────────────────────────────────────────────────── */
+/* one credit line for every photo: author, linked title, linked license (features.js OT_CREDIT, tools/cms_phase2.js) */
+.ot-credit { font-size: .74rem; color: #565D69; line-height: 1.35; }
+.ot-credit a { color: inherit; text-decoration: underline; text-decoration-color: rgba(86,93,105,.45); text-underline-offset: 2px; }
+.ot-credit a:hover { color: #B85F00; }
+figcaption .ot-credit { display: block; margin-top: 3px; }
+/* the imported photos keep their own shape (width/height on the img) instead of the 4:3 crop */
+.ot-fig[class*="otimg-"] img { aspect-ratio: auto; height: auto; }
+.ot-fig[class*="otimg-"] { width: min(46%, 420px); }
+.ot-wrapnarrow { max-width: 780px; }
+.ot-wrapnarrow::after, .ot-article::after { content: ""; display: block; clear: both; }
+.ot-wrapnarrow h2, .ot-wrapnarrow h3 { clear: both; }
+/* the page title: the platform turns the first section heading into the page's h1 (class tc-h1) so each page has one;
+   it keeps the section-heading look */
+h1.tc-h1 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); text-transform: uppercase; line-height: 1.12; letter-spacing: 0; }
+.band > .wrap > h1.tc-h1 { display: flex; flex-direction: column; }
+.band > .wrap > h1.tc-h1::after { content: ""; width: 54px; height: 3px; margin-top: 16px; background: var(--a); }
+.cta h1.tc-h1 { color: inherit; }
+/* World Trains Database: page of its own, or search only */
+.otw-card { position: relative; }
+.otw-tag { position: absolute; top: 8px; left: 8px; z-index: 1; font: 600 .68rem/1 system-ui, sans-serif; font-style: normal; letter-spacing: .04em; text-transform: uppercase; padding: 4px 7px; border-radius: 4px; }
+.otw-pg { background: #F47F00; color: #111; }
+.otw-so { background: rgba(17,17,17,.72); color: #fff; }
+.otw-sonote { font-size: .85rem; color: #565D69; margin-right: 6px; }
+/* draft pages (privacy, terms) */
+.ot-draft { border: 2px dashed #B91C1C; background: #FEF2F2; color: #7F1D1D; padding: 12px 16px; border-radius: 8px; font-weight: 600; margin: 0 0 18px; }
+/* flagship records: sourced sections */
+.ot-flag-src { font-size: .82rem; color: #565D69; }
+.ot-flag-facts td:last-child { font-size: .78rem; white-space: nowrap; }
+.ot-world-photo img { height: auto; aspect-ratio: 3 / 2; }
+.ot-world-photo .ot-credit, .ot-strip .ot-credit, .otw-dlg figure .ot-credit { color: inherit; }
+.ot-world-photo .ot-credit a { color: #FFB35C; }
+.ot-wrapnarrow > h2, .ot-wrapnarrow > h1.tc-h1 { display: flex; flex-direction: column; }
+.ot-wrapnarrow > h2::after, .ot-wrapnarrow > h1.tc-h1::after { content: ""; width: 54px; height: 3px; margin-top: 16px; background: var(--a); }
+.ot-flag-facts { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.ot-flag-facts th, .ot-flag-facts td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #E5E1D8; vertical-align: top; }
+/* a photo stays in its own section: the next heading starts below it */
+figure[class*="otimg-"] ~ h2, figure[class*="otimg-"] ~ h3 { clear: both; }
+@media (max-width: 640px) { .ot-fig[class*="otimg-"] { float: none; width: 100%; margin: 6px 0 16px; } }

@@ -1,0 +1,101 @@
+{
+ "_about": "DRAFT privacy and terms pages for Only Trains, made by tools/cms_phase2.js as CMS pages scheduled for 2099, so they are never deployed until someone reviews them and clears the date (Pages > the page > Publish). They describe how the site works today (served by the Tenshi CMS, forms to the CMS inbox, data from GitHub and the site, photos from Wikimedia Commons). Items marked [CHECK] need an answer from Tenshi Systems. Found while drafting: the live pages load Google Tag Manager (GTM-TCHHHSVR) and Google Analytics, so the old \"no tracking cookies\" line can't be kept as is. Not legal advice.",
+ "privacy": {
+  "title": "Privacy (DRAFT)",
+  "seo_description": "How Only Trains handles your data: no accounts, no ads, no tracking cookies.",
+  "banner": "DRAFT for review: not published, not legal advice. Items marked [CHECK] need confirming before this goes live.",
+  "sections": [
+   [
+    "Short version",
+    "<p>Only Trains has no accounts and no advertising. [CHECK: the pages load Google Tag Manager (GTM-TCHHHSVR) and Google Analytics, which set cookies and measure visits. Either say so here, with a cookie notice where the law asks for one, or remove the tag before publishing a \"no tracking\" promise.] What you save on the site (your spotting log, the trains you've seen, map settings) stays in your own browser. Contributors' contact details are never published.</p>"
+   ],
+   [
+    "Who runs the site",
+    "<p>Only Trains is a free public project from Tenshi Systems. The site is published by the Tenshi CMS on a server Tenshi Systems runs. Contact: use the <a href=\"contact.html\">contact page</a>.</p>"
+   ],
+   [
+    "Server logs",
+    "<p>Like every website, the server keeps standard access logs (your IP address, the page asked for, the time and your browser's name) to keep the site running and secure. [CHECK: how long the logs are kept, e.g. 14 days.]</p>"
+   ],
+   [
+    "Measuring visits",
+    "<p>[CHECK: describe the analytics actually in use.] The pages currently load Google Tag Manager, which loads Google Analytics. Google receives your IP address, the page you visit and a cookie identifier, and gives us counts of visits and pages. We don't use this for advertising. You can block it with your browser's tracking protection or Google's opt-out add-on. [CHECK: retention period, IP anonymisation, consent banner for visitors in the EU/UK.]</p>"
+   ],
+   [
+    "What your browser loads from others",
+    "<p>To show the site, your browser also asks other services directly, and they see your IP address as any website would:</p><ul><li>Wikimedia Commons (upload.wikimedia.org, commons.wikimedia.org) for most photos;</li><li>GitHub (raw.githubusercontent.com) for some data files, such as the daily railcam list and news;</li><li>the map tiles of the live map (OpenFreeMap and OpenRailwayMap);</li><li>YouTube's privacy-enhanced player (youtube-nocookie.com) when you play a railcam;</li><li>the railways' own public feeds for the live map. Some feeds are fetched by our server for you, so those railways see our server, not you.</li></ul>"
+   ],
+   [
+    "The live map",
+    "<p>If you press the locate button, your location stays in your browser and is only used to center the map. It is never sent to us.</p>"
+   ],
+   [
+    "Stored in your browser",
+    "<p>The site keeps a few settings in your browser's local storage: your spotting log and \"I've seen it\" list, the trains you're comparing, and map layers. Nothing of this is sent to us. Clearing your browser's site data removes it.</p>"
+   ],
+   [
+    "Forms",
+    "<p>When you send a record, a correction or a message, it goes to the Only Trains inbox in the Tenshi CMS. We use your email address only to reply about that message or record. It is never published or sold, and the public data never contains it. [CHECK: how long messages are kept.]</p>"
+   ],
+   [
+    "Records about people",
+    "<p>Public records never include contact details or the exact location of a private home or collection. To change or remove anything about you, use the <a href=\"contact.html\">contact page</a>.</p>"
+   ],
+   [
+    "Your rights",
+    "<p>You can ask what we hold about you, and ask us to correct or delete it, through the <a href=\"contact.html\">contact page</a>. [CHECK: wording for GDPR/UK GDPR and US state laws, if needed.]</p>"
+   ],
+   [
+    "Changes",
+    "<p>If this policy changes, the date below changes too. Last updated: [CHECK: date of publication].</p>"
+   ]
+  ]
+ },
+ "terms": {
+  "title": "Terms of use (DRAFT)",
+  "seo_description": "Plain terms for Only Trains, a free public railway database and live map.",
+  "banner": "DRAFT for review: not published, not legal advice. Items marked [CHECK] need confirming before this goes live.",
+  "sections": [
+   [
+    "What Only Trains is",
+    "<p>Only Trains is a free public database, directory and live map of the world's railways, run by Tenshi Systems. It is not a railway, a ticket seller, a dispatcher or an operating authority, and it is not affiliated with any railway whose trains, photos or data appear here. It takes no payments.</p>"
+   ],
+   [
+    "Live train positions",
+    "<p>Train positions, times and delays come from the railways' public feeds and can be late, wrong or missing. Don't rely on them for travel or for anything to do with safety. For schedules and service changes, check the railway itself.</p>"
+   ],
+   [
+    "Records and photos",
+    "<p>World records come from Wikidata and Wikipedia; photos from Wikimedia Commons, each credited with its author, title and license. We don't verify every fact. Hours, schedules and access change: check with the museum, railway or agency before you go.</p>"
+   ],
+   [
+    "Railway property",
+    "<p>Nothing on Only Trains gives permission to enter railway property. Tracks, yards and rights-of-way are private property and dangerous. Only Trains lists only public, legal places to watch trains. Read <a href=\"safety.html\">Rail safety</a>.</p>"
+   ],
+   [
+    "No warranty",
+    "<p>The site, the map and the data are provided as they are, without warranty of any kind. To the extent the law allows, Tenshi Systems is not liable for losses arising from their use. [CHECK: governing law.]</p>"
+   ],
+   [
+    "Contributing",
+    "<p>By submitting a record you confirm it is accurate to the best of your knowledge and that you have the right to share it. Its public fields join the database under the Open Database License 1.0 and your original text is licensed under CC BY 4.0. Photos keep the license you give them, as long as it allows public display. We may edit, decline or remove any record.</p>"
+   ],
+   [
+    "Using the data and photos",
+    "<p>Our own records may be reused under the licenses on the <a href=\"data.html\">open data</a> page, with credit to Only Trains. Wikidata facts are CC0; Wikipedia text is CC BY-SA 4.0; each photo keeps its own license, shown in its credit line.</p>"
+   ],
+   [
+    "Embedding",
+    "<p>You may embed the live map or a railcam on your own site with the embed code we provide, with its credit line kept. [CHECK: the site's frame-ancestors policy currently allows only Only Trains itself to frame its pages; decide whether embeds of whole pages are offered.]</p>"
+   ],
+   [
+    "Takedowns",
+    "<p>To report a record or ask for something to be removed, use the <a href=\"contact.html\">contact page</a>. Reports about safety, trespassing and privacy are handled first.</p>"
+   ],
+   [
+    "Changes",
+    "<p>Last updated: [CHECK: date of publication].</p>"
+   ]
+  ]
+ }
+}

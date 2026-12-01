@@ -24,6 +24,53 @@
   var TR = {"Train and locomotive classes": {"de": "Zug- und Lokomotivbaureihen", "ja": "車両形式"}, "Individual locomotives": {"de": "Einzelne Lokomotiven", "ja": "個々の機関車"}, "Named trains": {"de": "Zugläufe mit Namen", "ja": "愛称列車"}, "Railway companies": {"de": "Bahngesellschaften", "ja": "鉄道会社"}, "Major stations": {"de": "Große Bahnhöfe", "ja": "主要駅"}, "Heritage railways and museums": {"de": "Museumsbahnen und Museen", "ja": "保存鉄道と博物館"}, "records from": {"de": "Einträge aus", "ja": "件・"}, "countries": {"de": "Ländern", "ja": "か国"}, "Search by name, e.g. Shinkansen, Flying Scotsman, Class 66": {"de": "Nach Namen suchen, z. B. Shinkansen, Flying Scotsman, Baureihe 66", "ja": "名前で検索（例：新幹線、フライング・スコッツマン、Class 66）"}, "Every country": {"de": "Alle Länder", "ja": "すべての国"}, "Every type": {"de": "Alle Arten", "ja": "すべての種類"}, "Any era": {"de": "Jede Epoche", "ja": "すべての年代"}, "Before 1850": {"de": "Vor 1850", "ja": "1850年以前"}, "1850 to 1899": {"de": "1850 bis 1899", "ja": "1850〜1899年"}, "1900 to 1944": {"de": "1900 bis 1944", "ja": "1900〜1944年"}, "1945 to 1979": {"de": "1945 bis 1979", "ja": "1945〜1979年"}, "1980 to 1999": {"de": "1980 bis 1999", "ja": "1980〜1999年"}, "2000 and later": {"de": "Ab 2000", "ja": "2000年以降"}, "A to Z": {"de": "A bis Z", "ja": "名前順"}, "Oldest first": {"de": "Älteste zuerst", "ja": "古い順"}, "Newest first": {"de": "Neueste zuerst", "ja": "新しい順"}, "With a photo": {"de": "Mit Foto", "ja": "写真あり"}, "Full Only Trains page": {"de": "Ganze Only-Trains-Seite", "ja": "Only Trains の詳細ページ"}, "Official site": {"de": "Offizielle Website", "ja": "公式サイト"}, "Map": {"de": "Karte", "ja": "地図"}, "Everywhere": {"de": "Überall", "ja": "すべて"}, "Watch on YouTube": {"de": "Auf YouTube ansehen", "ja": "YouTubeで見る"}, "I’ve seen it": {"de": "Gesehen!", "ja": "見た！"}, "✓ Seen it": {"de": "✓ Gesehen", "ja": "✓ 見た"}, "Train one": {"de": "Erster Zug", "ja": "1つ目の列車"}, "Train two": {"de": "Zweiter Zug", "ja": "2つ目の列車"}, "Choose two trains to compare.": {"de": "Wähle zwei Züge zum Vergleichen.", "ja": "比較する列車を2つ選んでください。"}, "Choose a train": {"de": "Zug wählen", "ja": "列車を選択"}, "Open all sections": {"de": "Alle Abschnitte öffnen", "ja": "すべて開く"}, "Close all sections": {"de": "Alle Abschnitte schließen", "ja": "すべて閉じる"}, "Steam whistles": {"de": "Dampfpfeifen", "ja": "汽笛"}, "Steam at work": {"de": "Dampf in Aktion", "ja": "走る蒸気機関車"}, "Horns": {"de": "Signalhörner", "ja": "警笛"}, "Trains passing": {"de": "Vorbeifahrende Züge", "ja": "通過する列車"}, "Diesels and electrics": {"de": "Diesel- und Elektroloks", "ja": "ディーゼル・電気機関車"}, "Crossings": {"de": "Bahnübergänge", "ja": "踏切"}, "Stations": {"de": "Bahnhöfe", "ja": "駅"}, "On board": {"de": "An Bord", "ja": "車内"}, "in railway history": {"de": "in der Eisenbahngeschichte", "ja": "の鉄道史"}, "Search": {"de": "Suche", "ja": "検索"}, "Live map": {"de": "Live-Karte", "ja": "ライブマップ"}, "Around the world": {"de": "Rund um die Welt", "ja": "世界の鉄道"}};
   function L(s) { return (TR[s] && TR[s][LANG]) || s; }
 
+  // ---------------------------------------------------------------- 0. one credit line for every photo
+  // "Photo: <author>, <title linked to its Commons page>, <license linked to its deed>, via Wikimedia Commons". The same
+  // markup tools/cms_phase2.js writes under Img Bot's figures and the pages' photo strips. window.OT_CREDIT for other code.
+  function licUrl(l) {
+    l = String(l || "").trim();
+    var m = /^CC[- ]BY(-SA)?[- ](\d\.\d)(?:[- ]([a-z]{2}))?$/i.exec(l);
+    if (m) return "https://creativecommons.org/licenses/by" + (m[1] ? "-sa" : "") + "/" + m[2] + "/" + (m[3] ? m[3].toLowerCase() + "/" : "");
+    if (/^CC0/i.test(l)) return "https://creativecommons.org/publicdomain/zero/1.0/";
+    if (/^(public domain|PD\b)/i.test(l)) return "https://creativecommons.org/publicdomain/mark/1.0/";
+    if (/^GFDL/i.test(l)) return "https://www.gnu.org/licenses/fdl-1.3.html";
+    return "";
+  }
+  function commonsPage(file) { return "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(String(file || "").replace(/ /g, "_")).replace(/%2F/g, "/"); }
+  function fileTitle(file) { var f = String(file || ""); try { f = decodeURIComponent(f); } catch (e) { /* keep */ } return f.replace(/_/g, " ").replace(/\.[a-z0-9]{2,4}$/i, ""); }
+  function splitCredit(c) {
+    var m = /^(.*?),\s*((?:CC|Public domain|GFDL|FAL|PD|Copyrighted free|Attribution|No restrictions)[^,]*)$/i.exec(String(c || "").trim());
+    return m ? { author: m[1], license: m[2] } : { author: String(c || "").trim(), license: "" };
+  }
+  function credit(o) {
+    var title = o.title || (o.file ? fileTitle(o.file) : ""), src = o.source_url || (o.file ? commonsPage(o.file) : ""), lu = o.license_url || licUrl(o.license);
+    var author = String(o.author || "").replace(/^Photo:\s*/i, "") || "Wikimedia Commons";
+    return '<span class="ot-credit">Photo: ' + esc(author) + (title ? ", " + (src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener">' + esc(title) + "</a>" : esc(title)) : "") +
+      (o.license ? ", " + (lu ? '<a href="' + esc(lu) + '" target="_blank" rel="license noopener">' + esc(o.license) + "</a>" : esc(o.license)) : "") + ", via Wikimedia Commons</span>";
+  }
+  function creditC(c, file) { var x = splitCredit(c); return credit({ author: x.author, license: x.license, file: file }); }
+  function fileOf(p) { return String(p || "").split("/").slice(2).join("/"); }
+  // a Commons photo at Wikimedia's standard thumbnail sizes, with its displayed size reserved (3:2 unless told otherwise)
+  function sizedFP(file, w, sizes, ratio) {
+    var u = "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(file) + "?width=";
+    var ws = [330, 500, 960].filter(function (x) { return x <= Math.max(500, w * 2); });
+    return ' src="' + u + w + '" srcset="' + ws.map(function (x) { return u + x + " " + x + "w"; }).join(", ") + '" sizes="' + esc(sizes || w + "px") + '" width="' + w + '" height="' + Math.round(w / (ratio || 1.5)) + '"';
+  }
+  window.OT_CREDIT = credit;
+
+  // ---------------------------------------------------------------- 0b. data files: the site's own copy first
+  // The data (data/ in the GitHub repository) is also published with the site under data/ (tools/cms_phase2.js copies it
+  // into the template). Big, slow-changing files come from the site itself and fall back to GitHub; the few files GitHub
+  // Actions refresh every day come from GitHub first and fall back to the site's copy. window.OT_DATA_OFF = true: GitHub only.
+  var RAW = "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/";
+  var FRESH = /^(railcams|news|latest|rail-news|stations-live)\.json$/;
+  function otFetch(u, o) {
+    if (typeof u !== "string" || u.indexOf(RAW) !== 0 || window.OT_DATA_OFF) return fetch(u, o);
+    var rel = u.slice(RAW.length), own = siteRoot() + "data/" + rel, first = FRESH.test(rel) ? u : own, second = first === u ? own : u;
+    return fetch(first, o).then(function (r) { if (!r.ok) throw new Error(r.status); return r; }).catch(function () { return fetch(second, o); });
+  }
+  window.OT_FETCH = otFetch;
+
   // ---------------------------------------------------------------- 38. faster Wikimedia photos
   // Photos linked as commons.wikimedia.org/wiki/Special:FilePath/<file>?width=N cost two requests (a redirect, then the
   // picture). They are rewritten to the thumbnail's direct address on upload.wikimedia.org, at Wikimedia's standard sizes
@@ -54,17 +101,19 @@
     }
     window.OT_MD5 = md5;
     var SIZES = [250, 330, 500, 960, 1280, 1920], RE = /^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/([^?#]+)\?width=(\d+)$/;
-    function direct(src) {
+    function direct(src, exact) {
       var m = RE.exec(src || ""); if (!m) return null;
       var name; try { name = decodeURIComponent(m[1]).replace(/ /g, "_"); } catch (e) { return null; }
       var want = +m[2], w = SIZES.filter(function (s) { return s >= want; })[0] || 1920;
-      if (window.devicePixelRatio > 1.5 && want <= 500) w = SIZES.filter(function (s) { return s >= want * 1.6; })[0] || w;   // sharp on high-density screens
+      if (!exact && window.devicePixelRatio > 1.5 && want <= 500) w = SIZES.filter(function (s) { return s >= want * 1.6; })[0] || w;   // sharp on high-density screens
       var h = md5(name), enc = encodeURIComponent(name).replace(/%2F/g, "/");
       var ext = /\.(svg|tiff?|pdf|djvu|webm|ogv)$/i.test(name) ? (/\.svg$/i.test(name) ? ".png" : ".jpg") : "";
       return "https://upload.wikimedia.org/wikipedia/commons/thumb/" + h[0] + "/" + h.slice(0, 2) + "/" + enc + "/" + w + "px-" + enc + ext;
     }
     function fix(img) {
       if (img.dataset.otFp) return;
+      var ss = img.getAttribute("srcset");
+      if (ss && ss.indexOf("Special:FilePath") >= 0) img.setAttribute("srcset", ss.split(/,\s*/).map(function (part) { var b = part.split(/\s+/); return (direct(b[0], true) || b[0]) + (b[1] ? " " + b[1] : ""); }).join(", "));
       var src = img.getAttribute("src"), d = direct(src); if (!d) return;
       img.dataset.otFp = src; img.setAttribute("src", d);
     }
@@ -479,7 +528,7 @@
     var SETS = [["stock", L("Train and locomotive classes")], ["locos", L("Individual locomotives")], ["services", L("Named trains")],
       ["railways", L("Railway companies")], ["stations", L("Major stations")], ["places", L("Heritage railways and museums")]];
     var SETNAME = {}; SETS.forEach(function (s) { SETNAME[s[0]] = s[1]; });
-    var json = {}; function load(u) { return json[u] || (json[u] = fetch(BASE + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); }
+    var json = {}; function load(u) { return json[u] || (json[u] = otFetch(BASE + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); }
     function flag(cc) { return cc && cc !== "ZZ" && /^[A-Z]{2}$/.test(cc) ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : "🌐"; }
     function pic(p, w) { var f = p.split("/").slice(2).join("/"); return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=" + w; }
     function filePage(p) { return "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(p.split("/").slice(2).join("/")); }
@@ -516,7 +565,7 @@
         '<p class="otw-count" aria-live="polite"></p><div class="otw-grid"></div><p class="otw-more-wrap"><button type="button" class="btn otw-more" hidden>Show more</button></p>' +
         '<p class="otw-credit">Facts: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0). Photos: Wikimedia Commons, credited on each record. Updated ' + esc(meta.built) + ".</p>" +
         '<dialog class="otw-dlg" aria-label="Record"><div class="otw-dlg-in"></div></dialog>';
-      var st = { set: "stock", q: "", c: "", t: "", e: "", s: "az", p: false, n: 48 }, rows = [], shown = [];
+      var st = { set: "stock", q: "", c: "", t: "", e: "", s: "az", p: false, n: 48 }, rows = [], shown = [], PAGED = null;
       var grid = $(".otw-grid", box), count = $(".otw-count", box), more = $(".otw-more", box), dlg = $(".otw-dlg", box);
       function readHash() {
         var h = new URLSearchParams(location.hash.slice(1));
@@ -550,11 +599,14 @@
         count.textContent = shown.length ? nf(shown.length) + " " + SETNAME[st.set].toLowerCase() + where + "." : "Nothing matches" + where + ". Try another spelling, type or era.";
         draw(); writeHash();
       }
+      // records with a page of their own (paged.json, tools/world_batch.py) say so; the others are "search only": a card with
+      // the facts, photo and credit, and no page yet
+      function tag(q) { return !PAGED ? "" : PAGED[q] ? '<i class="otw-tag otw-pg">' + L("Page") + "</i>" : '<i class="otw-tag otw-so" title="' + esc(L("Search only: facts, photo and credit on this card; no page of its own yet")) + '">' + L("Search only") + "</i>"; }
       function card(r) {
         var T = meta.types[st.set] || [], cc = r[2].split("|");
         return '<button type="button" class="otw-card" data-q="' + r[0] + '" data-cc="' + esc(cc[0]) + '">' +
           (r[5] ? '<img loading="lazy" alt="" src="' + esc(pic(r[5], 330)) + '">' : '<span class="otw-nopic" aria-hidden="true">' + flag(cc[0]) + "</span>") +
-          "<b>" + esc(r[1]) + "</b><span>" + cc.slice(0, 3).map(flag).join(" ") + " " + esc(T[r[3]] || "") + (r[4] ? " · " + r[4] : "") + "</span></button>";
+          tag(r[0]) + "<b>" + esc(r[1]) + "</b><span>" + cc.slice(0, 3).map(flag).join(" ") + " " + esc(T[r[3]] || "") + (r[4] ? " · " + r[4] : "") + "</span></button>";
       }
       function draw() {
         grid.innerHTML = shown.slice(0, st.n).map(card).join("");
@@ -564,7 +616,7 @@
         st.set = s; st.n = 48;
         box.querySelectorAll(".otw-tabs button").forEach(function (b) { b.setAttribute("aria-selected", String(b.getAttribute("data-set") === s)); });
         count.textContent = "Loading " + SETNAME[s].toLowerCase() + "…"; grid.innerHTML = ""; more.hidden = true;
-        return load(s + ".json").then(function (d) { if (st.set !== s) return; rows = d.filter(function (r) { return r[5]; }); types(); run(); })
+        return Promise.all([load(s + ".json"), load("paged.json").catch(function () { return null; })]).then(function (res) { var d = res[0]; PAGED = res[1]; if (st.set !== s) return; rows = d.filter(function (r) { return r[5]; }); types(); run(); })
           .catch(function () { count.textContent = "This list didn’t load. Please refresh the page."; });
       }
       function shut() { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); }
@@ -576,12 +628,12 @@
         load(st.set + "/" + cc + ".json").then(function (d) {
           var x = d[q] || { f: {} }, im = x.img || x.logo;
           inner.innerHTML = X +
-            (im ? '<figure><img alt="' + esc(r[1]) + '" src="' + esc(pic(im.p, 960)) + '"><figcaption>Photo: <a href="' + esc(filePage(im.p)) + '" target="_blank" rel="noopener">' + esc(im.a || "Wikimedia Commons") + "</a>" + (im.l ? ", " + esc(im.l) : "") + "</figcaption></figure>" : "") +
+            (im ? '<figure><img alt="' + esc(r[1]) + '" src="' + esc(pic(im.p, 960)) + '"><figcaption>' + credit({ author: im.a, license: im.l, file: fileOf(im.p) }) + "</figcaption></figure>" : "") +
             "<h2>" + esc(r[1]) + "</h2>" + '<p class="otw-where">' + r[2].split("|").map(function (c) { return flag(c) + " " + esc((meta.countries[c] || ["Unknown country"])[0]); }).join(", ") + "</p>" +
             (x.d ? '<p class="otw-desc">' + esc(x.d.charAt(0).toUpperCase() + x.d.slice(1)) + "</p>" : "") +
             "<dl>" + Object.keys(x.f).map(function (k) { return "<div><dt>" + esc(k) + "</dt><dd>" + esc(x.f[k]) + "</dd></div>"; }).join("") + "</dl>" +
             '<p class="otw-links"><button type="button" class="ot-seen" data-key="' + esc(q) + '" data-name="' + esc(r[1]) + '" data-set="' + esc(st.set) + '" data-cc="' + esc(r[2].split("|")[0]) +
-            '" data-type="' + esc((meta.types[st.set] || [])[r[3]] || "") + '"></button> ' + (x.page ? '<a class="btn" href="' + esc(x.page) + '">' + L("Full Only Trains page") + '</a> ' : "") +
+            '" data-type="' + esc((meta.types[st.set] || [])[r[3]] || "") + '"></button> ' + ((x.page || (PAGED && PAGED[q])) ? '<a class="btn" href="' + esc(x.page || PAGED[q]) + '">' + L("Full Only Trains page") + '</a> ' : (PAGED ? '<span class="otw-sonote">' + L("Search only: no page of its own yet.") + "</span> " : "")) +
             (x.w ? '<a href="' + esc(x.w) + '" target="_blank" rel="noopener">Wikipedia</a> ' : "") +
             '<a href="https://www.wikidata.org/wiki/' + esc(q) + '" target="_blank" rel="noopener">Wikidata</a> ' +
             (x.web ? '<a href="' + esc(x.web) + '" target="_blank" rel="noopener nofollow">' + L("Official site") + '</a> ' : "") +
@@ -615,7 +667,7 @@
     var BASE = window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/";
     function flag(cc) { return /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
     box.innerHTML = '<p class="otc-count">Finding the cameras…</p>';
-    fetch(BASE + "railcams.json").then(function (r) { return r.json(); }).then(function (d) {
+    otFetch(BASE + "railcams.json").then(function (r) { return r.json(); }).then(function (d) {
       var cams = d.cams || [], by = {};
       cams.forEach(function (c) { by[c.country] = (by[c.country] || 0) + 1; });
       var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }), cur = "";
@@ -753,7 +805,7 @@
     var day = d.toLocaleDateString(LANG === "en" ? "en-US" : LANG, { month: "long", day: "numeric" });
     var SETNAME = { stock: "Train class", locos: "Locomotive", services: "Named train", railways: "Railway", stations: "Station", places: "Heritage line or museum" };
     function hide() { var s = box.closest("section"); if (!s) return; s.hidden = true; var h = s.previousElementSibling; if (h && /On this day/.test(h.textContent.slice(0, 80))) h.hidden = true; }
-    fetch(BASE + "onthisday/" + mm + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (M) {
+    otFetch(BASE + "onthisday/" + mm + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (M) {
       var list = (M[dd] || []).filter(function (e) { return e[5]; }); if (!list.length) { hide(); return; }
       var pick = list.slice(0, 40), seed = +(mm + dd), shown = [];
       for (var i = 0; i < pick.length && shown.length < 6; i++) { var e = pick[(i * 7 + seed) % pick.length]; if (shown.indexOf(e) < 0) shown.push(e); }   // the same six for everyone today
@@ -782,7 +834,7 @@
     function flag(cc) { return /^[A-Z]{2}$/.test(cc || "") && cc !== "ZZ" ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
     function run() {
       var q = inp.value.trim().toLowerCase(); if (q.length < 2) { box.innerHTML = ""; return; }
-      if (!N) { loading = loading || fetch(BASE + "names.json").then(function (r) { return r.json(); }).then(function (d) { N = d; run(); }).catch(function () {}); return; }
+      if (!N) { loading = loading || otFetch(BASE + "names.json").then(function (r) { return r.json(); }).then(function (d) { N = d; run(); }).catch(function () {}); return; }
       var hits = [];
       for (var i = 0; i < N.length && hits.length < 400; i++) { var k = N[i][0].toLowerCase().indexOf(q); if (k >= 0) hits.push([k === 0 ? 0 : 1, N[i][4] ? 0 : 1, N[i]]); }
       hits.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1] || a[2][0].length - b[2][0].length; });
@@ -806,11 +858,8 @@
     var file = decodeURIComponent(a.getAttribute("href").split("/wiki/File:")[1] || ""); if (!file) return;
     var credit = [].filter.call(e.querySelectorAll("dt"), function (d) { return d.textContent.trim() === "Photo credit"; })[0];
     var fig = document.createElement("figure"); fig.className = "ot-world-photo";
-    fig.innerHTML = '<img alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(file) + '?width=1280"><figcaption>Photo: <a target="_blank" rel="noopener"></a></figcaption>';
-    var h = $("h1", e);
-    $("img", fig).alt = h ? h.textContent.trim() : "";
-    var fa = $("figcaption a", fig); fa.href = a.getAttribute("href");
-    fa.textContent = credit && credit.nextElementSibling ? credit.nextElementSibling.textContent.trim() : "Wikimedia Commons";
+    var h = $("h1", e), ctext = credit && credit.nextElementSibling ? credit.nextElementSibling.textContent.trim().replace(/\s*via Wikimedia Commons$/i, "") : "";
+    fig.innerHTML = "<img alt=\"" + esc(h ? h.textContent.trim() : "") + "\"" + sizedFP(file, 960, "(max-width: 1000px) 100vw, 960px") + "><figcaption>" + creditC(ctext, file) + "</figcaption>";
     if (h) h.parentNode.insertBefore(fig, h.nextSibling); else e.insertBefore(fig, e.firstChild);
     var row = a.closest("div"); if (row && row.querySelector("dt")) row.hidden = true;
     if (credit && credit.parentNode) credit.parentNode.hidden = true;
@@ -974,7 +1023,7 @@
     var box = $(".ot-compare"); if (!box) return;
     var BASE = window.OT_WORLD || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/world/";
     var rows = null, meta = null, shard = {}, pick = { a: null, b: null };
-    function J(u) { return shard[u] || (shard[u] = fetch(BASE + u).then(function (r) { return r.json(); })); }
+    function J(u) { return shard[u] || (shard[u] = otFetch(BASE + u).then(function (r) { return r.json(); })); }
     function flag(c) { return /^[A-Z]{2}$/.test(c || "") && c !== "ZZ" ? String.fromCodePoint(127397 + c.charCodeAt(0), 127397 + c.charCodeAt(1)) : ""; }
     function num(s) { var m = /([\d,]+(?:\.\d+)?)/.exec(String(s || "")); return m ? parseFloat(m[1].replace(/,/g, "")) : null; }
     box.innerHTML = '<div class="otc2-pick">' + ["a", "b"].map(function (k) {
@@ -1010,7 +1059,7 @@
         var im = P.d.img, f = im ? im.p.split("/").slice(2).join("/") : "";
         return '<div class="otc2-card">' + (f ? '<img alt="" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=500">' : "<span class=\"otc2-nopic\"></span>") +
           "<h3>" + esc(P.row[1]) + "</h3><p>" + P.row[2].split("|").map(function (c) { return flag(c) + " " + esc((meta.countries[c] || [""])[0]); }).join(", ") + "</p>" +
-          (im ? '<small>Photo: ' + esc(im.a || "Wikimedia Commons") + (im.l ? ", " + esc(im.l) : "") + "</small>" : "") + "</div>";
+          (im ? "<small>" + credit({ author: im.a, license: im.l, file: fileOf(im.p) }) + "</small>" : "") + "</div>";
       };
       var BARS = [["Top speed", "km/h"], ["Power", "kW"], ["Number built", ""], ["In service from", ""], ["Retired", ""]];
       var keys = []; [A, B].forEach(function (P) { if (P) Object.keys(P.d.f).forEach(function (k) { if (keys.indexOf(k) < 0) keys.push(k); }); });
@@ -1031,7 +1080,7 @@
   (function () {
     var box = $(".ot-sounds"); if (!box) return;
     var BASE = window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/";
-    fetch(BASE + "sounds.json").then(function (r) { return r.json(); }).then(function (S) {
+    otFetch(BASE + "sounds.json").then(function (r) { return r.json(); }).then(function (S) {
       var groups = {}; S.forEach(function (s) { (groups[s.group] = groups[s.group] || []).push(s); });
       var order = ["Steam whistles", "Steam at work", "Horns", "Trains passing", "Diesels and electrics", "Crossings", "Stations", "On board"].filter(function (g) { return groups[g]; });
       Object.keys(groups).forEach(function (g) { if (order.indexOf(g) < 0) order.push(g); });
@@ -1220,13 +1269,13 @@
       }
       box.innerHTML = '<div class="otq-card otq-start"><p>' + pool.length.toLocaleString("en-US") + " trains with photos from " + countries.length + " countries. The daily five is the same for everyone today.</p>" + menu() + "</div>";
     }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>The quiz didn’t load. Please refresh the page.</p>"; });
-    function J2(u) { return fetch(u).then(function (r) { return r.json(); }); }
+    function J2(u) { return otFetch(u).then(function (r) { return r.json(); }); }
   })();
 
   // ---------------------------------------------------------------- 21. Timeline (.ot-timeline): railway history decade by decade
   (function () {
     var box = $(".ot-timeline"); if (!box) return;
-    fetch(WROOT + "timeline.json").then(function (r) { return r.json(); }).then(function (T) {
+    otFetch(WROOT + "timeline.json").then(function (r) { return r.json(); }).then(function (T) {
       T = T.filter(function (t) { return t[5]; });
       var by = {}; T.forEach(function (t) { var d = Math.floor(t[0] / 10) * 10; (by[d] = by[d] || []).push(t); });
       var decs = Object.keys(by).sort();
@@ -1243,7 +1292,7 @@
   (function () {
     var box = $(".ot-journeys"); if (!box) return;
     box.innerHTML = '<div class="otj-map" role="region" aria-label="Map of the journeys"></div><div class="otj-list"></div>';
-    Promise.all([fetch(WROOT + "journeys.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+    Promise.all([otFetch(WROOT + "journeys.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
       var J = res[0].filter(function (j) { return j.img; }), map = baseMap($(".otj-map", box)).setView([25, 10], 2), layers = {};
       J.forEach(function (j, i) {
         var col = j.scenic ? "#F47F00" : "#1C2B3A", g = window.L.featureGroup();
@@ -1260,7 +1309,7 @@
           (j.lead ? "<p>" + esc(j.lead) + "</p>" : "") + '<p class="otj-links"><button type="button" class="otj-show" data-i="' + i + '">Show on the map</button>' +
           (j.book ? ' <a class="btn" href="' + esc(j.book) + '" target="_blank" rel="noopener nofollow">Tickets' + (j.operator ? " (" + esc(j.operator) + ")" : "") + "</a>" : "") +
           (j.page ? ' <a href="' + esc(j.page) + '">Full page</a>' : "") + (j.w ? ' <a href="' + esc(j.w) + '" target="_blank" rel="noopener">Wikipedia</a>' : "") + "</p>" +
-          (j.img && (j.img.a || j.img.l) ? '<p class="otj-credit">Photo: ' + esc(j.img.a || "Wikimedia Commons") + (j.img.l ? ", " + esc(j.img.l) : "") + "</p>" : "") + "</div></article>";
+          (j.img && (j.img.a || j.img.l) ? '<p class="otj-credit">' + credit({ author: j.img.a, license: j.img.l, file: fileOf(j.img.p) }) + "</p>" : "") + "</div></article>";
       };
       var sc = J.filter(function (j) { return j.scenic; }).length;
       $(".otj-list", box).innerHTML = "<h2>Scenic journeys</h2>" + J.map(function (j, i) { return j.scenic ? card(j, i) : ""; }).join("") +
@@ -1279,7 +1328,7 @@
   (function () {
     var box = $(".ot-wherenow"); if (!box) return;
     box.innerHTML = '<form class="otw2-find" role="search"><input type="search" placeholder="Find a locomotive or a museum, e.g. Flying Scotsman, Big Boy" aria-label="Find a locomotive or a museum"></form><div class="otj-map otw2-map" role="region" aria-label="Map of preserved locomotives"></div><p class="otw2-count" aria-live="polite"></p><ul class="otw2-list"></ul>';
-    Promise.all([fetch(WROOT + "where-now.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+    Promise.all([otFetch(WROOT + "where-now.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
       var W = res[0].filter(function (w) { return w[7]; }), map = baseMap($(".otw2-map", box)).setView([35, 0], 2), marks = [];
       W.forEach(function (w) {
         var m = window.L.circleMarker([w[3], w[4]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#F47F00", fillOpacity: .95 });
@@ -1313,7 +1362,7 @@
       '<label class="ote-code-l">Copy this code into your page<textarea class="ote-code" rows="4" readonly></textarea></label><p><button type="button" class="btn ote-copy">Copy code</button></p>' +
       '<div class="ote-prev"></div><p class="ote-note">Free to use on any website, with the Only Trains credit link left in. The map shows passenger trains from the railways’ public feeds; railcams play in YouTube’s player and belong to their owners.</p>';
     var cams = [];
-    fetch("https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/railcams.json").then(function (r) { return r.json(); }).then(function (d) {
+    otFetch("https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/railcams.json").then(function (r) { return r.json(); }).then(function (d) {
       cams = d.cams || []; $(".ote-cam select", box).innerHTML = cams.map(function (c) { return '<option value="' + esc(c.v) + '">' + esc(c.country + ": " + c.t.slice(0, 70)) + "</option>"; }).join(""); update();
     }).catch(function () {});
     function update() {
@@ -1335,7 +1384,7 @@
     var onCountry = /^railways-of-/.test(file) && !box;
     if (!box && !onCountry) return;
     var NROOT = (window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/");
-    fetch(NROOT + "news.json").then(function (r) { return r.json(); }).then(function (d) {
+    otFetch(NROOT + "news.json").then(function (r) { return r.json(); }).then(function (d) {
       var items = d.items || [];
       var day = function (s) { return new Date(s * 1000).toLocaleDateString(LANG === "en" ? "en-US" : LANG, { month: "short", day: "numeric" }); };
       var li = function (x) { return '<li><a href="' + esc(x.link) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a> <small>' + esc(x.source) + (x.official ? " · official" : "") + " · " + day(x.at) + " " + x.cc.map(flagOf).join("") + "</small></li>"; };
@@ -1366,8 +1415,8 @@
     var now = new Date(), months = {}, days = [];
     for (var i = 0; i < 7; i++) { var d = new Date(now.getTime() + i * 864e5); var mm = ("0" + (d.getMonth() + 1)).slice(-2); months[mm] = 1; days.push([mm, ("0" + d.getDate()).slice(-2), d]); }
     var week = Math.floor((now - new Date(now.getFullYear(), 0, 1)) / 6048e5);
-    Promise.all([Promise.all(Object.keys(months).map(function (m) { return fetch(WROOT + "onthisday/" + m + ".json").then(function (r) { return r.json(); }).then(function (j) { return [m, j]; }); })),
-      fetch(WROOT + "countries.json").then(function (r) { return r.json(); }), fetch(NROOT + "news.json").then(function (r) { return r.json(); }), fetch(NROOT + "railcams.json").then(function (r) { return r.json(); })]).then(function (R) {
+    Promise.all([Promise.all(Object.keys(months).map(function (m) { return otFetch(WROOT + "onthisday/" + m + ".json").then(function (r) { return r.json(); }).then(function (j) { return [m, j]; }); })),
+      otFetch(WROOT + "countries.json").then(function (r) { return r.json(); }), otFetch(NROOT + "news.json").then(function (r) { return r.json(); }), otFetch(NROOT + "railcams.json").then(function (r) { return r.json(); })]).then(function (R) {
       var OTD = {}; R[0].forEach(function (p) { OTD[p[0]] = p[1]; });
       var C = R[1], news = (R[2].items || []).slice(0, 8), cams = R[3].cams || [];
       var pool = []; Object.keys(C).forEach(function (cc) { (C[cc].top.locos || []).forEach(function (r) { if (r[3] && r[4]) pool.push([r, cc]); }); });
@@ -1467,7 +1516,10 @@
     var strip = $(".ot-strip", main), own = [];
     if (strip) own = Array.prototype.map.call(strip.querySelectorAll("figure"), function (f) {
       var a = f.querySelector("a"), im = f.querySelector("img"), b = f.querySelector("figcaption b"), cap = f.querySelector("figcaption");
-      return { src: im && im.getAttribute("src"), t: b ? b.textContent : (im ? im.alt : ""), c: cap ? cap.textContent.replace(b ? b.textContent : "", "").replace(/^Photo:\s*/, "") : "", h: a ? a.getAttribute("href") : "" };
+      var fp = im && /Special:FilePath\/([^?]+)/.exec(im.dataset.otFp || im.getAttribute("src") || "");
+      var c = cap ? (cap.querySelector(".ot-credit") ? cap.querySelector(".ot-credit").textContent : cap.textContent.replace(b ? b.textContent : "", "")).replace(/^Photo:\s*/, "").replace(/,\s*via Wikimedia Commons$/, "") : "";
+      if (fp && cap && cap.querySelector(".ot-credit")) { var parts = c.split(", "); c = parts.length > 2 ? parts[0] + ", " + parts[parts.length - 1] : c; }
+      return { src: im && im.getAttribute("src"), f: fp ? decodeURIComponent(fp[1]) : "", t: b ? b.textContent : (im ? im.alt : ""), c: c, h: a ? a.getAttribute("href") : "" };
     }).filter(function (x) { return x.src; });
     fetch(siteRoot() + "strip-photos.json").then(function (r) { return r.json(); }).then(function (P) {
       var seed = 0; for (var i = 0; i < path.length; i++) seed = (seed * 31 + path.charCodeAt(i)) >>> 0;
@@ -1475,10 +1527,13 @@
       var pool = P.slice(); for (var j = pool.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)), t = pool[j]; pool[j] = pool[k]; pool[k] = t; }
       var have = {}, list = own.slice();
       own.forEach(function (x) { have[x.t] = 1; });
-      pool.forEach(function (x) { if (list.length < 24 && !have[x.t] && x.h !== path) { have[x.t] = 1; list.push({ src: "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(x.f) + "?width=640", t: x.t, c: x.c, h: x.h, k: x.k }); } });
+      pool.forEach(function (x) { if (list.length < 24 && !have[x.t] && x.h !== path) { have[x.t] = 1; list.push({ f: x.f, t: x.t, c: x.c, h: x.h, k: x.k }); } });
       if (list.length < 6) return;
       var fig = function (x, i, copy) {
-        return '<figure data-i="' + i + '"' + (copy ? ' aria-hidden="true"' : "") + '><a href="' + esc(x.h) + '"' + (copy ? ' tabindex="-1"' : "") + '><img loading="lazy" alt="' + (copy ? "" : esc(x.t)) + '" src="' + esc(x.src) + '"><figcaption><b>' + esc(x.t) + "</b>" + (x.k ? '<span class="otbd-k">' + esc(x.k) + "</span>" : "") + '<span class="otbd-c">Photo: ' + esc(x.c) + "</span></figcaption></a></figure>";
+        var img = x.f ? '<img loading="lazy" decoding="async" alt="' + (copy ? "" : esc(x.t)) + '"' + sizedFP(x.f, 330, "(max-width: 900px) 240px, 300px") + ">"
+          : '<img loading="lazy" decoding="async" alt="' + (copy ? "" : esc(x.t)) + '" src="' + esc(x.src) + '" width="330" height="220">';
+        var cr = x.f ? creditC(x.c, x.f) : '<span class="ot-credit">Photo: ' + esc(x.c) + "</span>";
+        return '<figure data-i="' + i + '"' + (copy ? ' aria-hidden="true"' : "") + '><a href="' + esc(x.h) + '"' + (copy ? ' tabindex="-1"' : "") + ">" + img + "</a><figcaption><b>" + esc(x.t) + "</b>" + (x.k ? '<span class="otbd-k">' + esc(x.k) + "</span>" : "") + '<span class="otbd-c">' + cr + "</span></figcaption></figure>";
       };
       var band = document.createElement("div"); band.className = "ot-band"; band.setAttribute("role", "region"); band.setAttribute("aria-label", "Photos from Only Trains");
       band.innerHTML = '<div class="otbd-track">' + list.map(function (x, i) { return fig(x, i, false); }).join("") + (still ? "" : list.map(function (x, i) { return fig(x, i, true); }).join("")) + "</div>";
@@ -1557,7 +1612,7 @@
         pick.forEach(function (x) { used[x.f] = 1; });
         var g = document.createElement("div"); g.className = "ot-fold-pics";
         g.innerHTML = pick.map(function (x) {
-          return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(x.f) + '?width=480"></a><figcaption><b>' + esc(x.t) + "</b>Photo: " + esc(x.c) + "</figcaption></figure>";
+          return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" decoding="async" alt="' + esc(x.t) + '"' + sizedFP(x.f, 500, "(max-width: 700px) 90vw, 480px") + "></a><figcaption><b>" + esc(x.t) + "</b>" + creditC(x.c, x.f) + "</figcaption></figure>";
         }).join("");
         g.addEventListener("error", function (e) { if (e.target.tagName === "IMG") { var f = e.target.closest("figure"); if (f) f.remove(); } }, true);
         var first = body.querySelector(":scope > p");
@@ -1626,7 +1681,7 @@
         var x = list[k];
         var src = x.src || ("https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(x.f) + "?width=640");
         var f = document.createElement("figure"); f.className = "ot-fig " + (k % 2 ? "l" : "r");
-        f.innerHTML = '<a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(src) + '"></a><figcaption><b>' + esc(x.t) + "</b>" + (x.d ? esc(x.d) + "<br>" : "") + "Photo: " + esc(x.c) + "</figcaption>";
+        f.innerHTML = '<a href="' + esc(x.h) + '"><img loading="lazy" decoding="async" alt="' + esc(x.t) + '"' + (x.src ? ' src="' + esc(src) + '"' : sizedFP(x.f, 500, "(max-width: 700px) 90vw, 500px")) + "></a><figcaption><b>" + esc(x.t) + "</b>" + (x.d ? esc(x.d) + "<br>" : "") + (x.f ? creditC(x.c, x.f) : '<span class="ot-credit">Photo: ' + esc(x.c) + "</span>") + "</figcaption>";
         p.parentNode.insertBefore(f, p);
       });
       var end = document.createElement("div"); end.style.clear = "both"; prose.appendChild(end);
@@ -1671,7 +1726,7 @@
   (function () {
     var box = $(".ot-stockdb"); if (!box) return;
     var RS = (window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/") + "rollingstock/";
-    var cache = {}, get = function (f) { return cache[f] || (cache[f] = fetch(RS + f).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); };
+    var cache = {}, get = function (f) { return cache[f] || (cache[f] = otFetch(RS + f).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })); };
     var img = function (f, w) { return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=" + w; };
     var page = function (f) { return "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(f.replace(/ /g, "_")); };
     var nf = function (n) { return Number(n).toLocaleString("en-US"); };
@@ -1704,7 +1759,7 @@
       function card(r, i) {
         var meta = [r.o, r.n].filter(Boolean).join(" · "), where = [r.c, r.y].filter(Boolean).join(" · ");
         return '<figure class="otsd-card"><button type="button" class="otsd-open" data-i="' + i + '" aria-label="' + esc(r.t) + ': details"><img loading="lazy" alt="' + esc(r.t) + '" src="' + esc(img(r.f, 480)) + '"></button><figcaption><b>' + esc(r.t) + "</b>" +
-          (meta ? '<span class="otsd-m">' + esc(meta) + "</span>" : "") + (where ? '<span class="otsd-w">' + esc(where) + "</span>" : "") + '<span class="otsd-cr">Photo: ' + esc(r.a) + ", " + esc(r.l) + "</span></figcaption></figure>";
+          (meta ? '<span class="otsd-m">' + esc(meta) + "</span>" : "") + (where ? '<span class="otsd-w">' + esc(where) + "</span>" : "") + '<span class="otsd-cr">' + credit({ author: r.a, license: r.l, file: r.f }) + "</span></figcaption></figure>";
       }
       function apply() {
         var q = ($(".otsd-q", view).value || "").toLowerCase().trim(), c = $(".otsd-c", view).value, o = $(".otsd-o", view).value, d = $(".otsd-d", view).value;
@@ -1765,7 +1820,7 @@
     var box = $(".ot-accidents"); if (!box) return;
     box.innerHTML = '<p class="otac-wait">Loading the map of railway accidents…</p>';
     whenNear(box, function () {
-      Promise.all([fetch(WROOT + "accidents.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+      Promise.all([otFetch(WROOT + "accidents.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
         var A = res[0], nf = function (n) { return Number(n).toLocaleString("en-US"); };
         var cs = {}; A.forEach(function (a) { if (a[6]) cs[a[6]] = (cs[a[6]] || 0) + 1; });
         var cname = function (cc) { try { return new Intl.DisplayNames(["en"], { type: "region" }).of(cc); } catch (e) { return cc; } };
@@ -1813,7 +1868,7 @@
     var SB = WROOT + "allstations/", nf = function (n) { return Number(n).toLocaleString("en-US"); };
     box.innerHTML = '<p class="otas-wait">Loading the stations of the world…</p>';
     whenNear(box, function () {
-      Promise.all([fetch(SB + "index.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
+      Promise.all([otFetch(SB + "index.json").then(function (r) { return r.json(); }), leaflet()]).then(function (res) {
         var I = res[0], C = I.countries, codes = Object.keys(C).sort(function (a, b) { return C[a][0].localeCompare(C[b][0]); });
         box.innerHTML = '<p class="otas-total"><b>' + nf(I.total) + "</b> railway stations in <b>" + codes.length + "</b> countries</p>" +
           '<div class="otas-bar"><select class="otas-c" aria-label="Country"><option value="">The whole world</option>' + codes.map(function (c) { return '<option value="' + c + '">' + esc(C[c][0]) + " (" + nf(C[c][1]) + ")</option>"; }).join("") + "</select>" +
@@ -1848,7 +1903,7 @@
           var q = $(".otas-q", box);
           if (!c) { q.disabled = true; map.addLayer(world); map.setView([25, 10], 2); $(".otas-n", box).textContent = "Choose a country on the map or in the list to see its stations."; return; }
           map.removeLayer(world); q.disabled = false; $(".otas-n", box).textContent = "Loading " + C[c][0] + "…";
-          fetch(SB + c + ".json").then(function (r) { return r.json(); }).then(function (S) {
+          otFetch(SB + c + ".json").then(function (r) { return r.json(); }).then(function (S) {
             cur = S;
             S.forEach(function (s) { markers[s[3]] = window.L.circleMarker([s[1], s[2]], { radius: 4, color: "#13202C", weight: 1, fillColor: "#F47F00", fillOpacity: .85 }).addTo(pts).bindPopup(popup(s)); });
             if (S.length) {                    // frame the middle 96% of the stations, so one stray point does not zoom the map out
@@ -1901,7 +1956,7 @@
         pick.forEach(function (x) { used[x.f] = 1; });
         var d = document.createElement("div"); d.className = "ot-four";
         d.innerHTML = pick.map(function (x) {
-          return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(x.f) + '?width=330"></a><figcaption><b>' + esc(x.t) + "</b>Photo: " + esc(x.c) + "</figcaption></figure>";
+          return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" decoding="async" alt="' + esc(x.t) + '"' + sizedFP(x.f, 330, "(max-width: 700px) 45vw, 330px") + "></a><figcaption><b>" + esc(x.t) + "</b>" + creditC(x.c, x.f) + "</figcaption></figure>";
         }).join("");
         d.addEventListener("error", function (e) { if (e.target.tagName === "IMG") { var f = e.target.closest("figure"); if (f) f.remove(); } }, true);
         // above any buttons that close the area ("Read more", calls to action)
@@ -1919,7 +1974,7 @@
     var e = $(".tw-entry"); if (!e) return;
     var m = /-(q\d+)\.html$/i.exec(location.pathname); if (!m) return;
     var qid = m[1].toUpperCase(), shard = qid.slice(-2).padStart(2, "0");
-    fetch(WROOT + "deep/q/" + shard + ".json").then(function (r) { return r.ok ? r.json() : {}; }).then(function (D) {
+    otFetch(WROOT + "deep/q/" + shard + ".json").then(function (r) { return r.ok ? r.json() : {}; }).then(function (D) {
       var d = D[qid]; if (!d || (!d.x && !(d.g || []).length)) return;
       var h = $("h1", e), name = h ? h.textContent.trim() : "this record";
       var sec = document.createElement("section"); sec.className = "ot-more-about";
@@ -1928,7 +1983,7 @@
         '<p class="ot-ma-src"><small>From the Wikipedia article <a target="_blank" rel="noopener" href="' + esc(d.u) + '">' + esc(decodeURIComponent((d.u || "").split("/wiki/")[1] || "").replace(/_/g, " ")) + "</a>, available under CC BY-SA 4.0.</small></p>";
       if ((d.g || []).length) html += '<h2>Gallery</h2><div class="ot-pics">' + d.g.map(function (g) {
         var cap = g[0].replace(/\.(jpe?g|png)$/i, "").replace(/_/g, " ").replace(/\s*\(\d{6,}\)\s*$/, "");
-        return '<figure><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(g[0].replace(/ /g, "_")) + '"><img loading="lazy" alt="' + esc(cap) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(g[0]) + '?width=500"><figcaption><b>' + esc(cap) + "</b>Photo: " + esc(g[1]) + ", " + esc(g[2]) + "</figcaption></a></figure>";
+        return '<figure><a target="_blank" rel="noopener" href="' + esc(commonsPage(g[0])) + '"><img loading="lazy" decoding="async" alt="' + esc(cap) + '"' + sizedFP(g[0], 500, "(max-width: 700px) 90vw, 330px") + "></a><figcaption><b>" + esc(cap) + "</b>" + credit({ author: g[1], license: g[2], file: g[0] }) + "</figcaption></figure>";
       }).join("") + "</div>";
       sec.innerHTML = html;
       sec.addEventListener("error", function (ev) { if (ev.target.tagName === "IMG") { var f = ev.target.closest("figure"); if (f) f.remove(); } }, true);

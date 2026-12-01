@@ -1,0 +1,1233 @@
+[
+ {
+  "qid": "Q129337",
+  "name": "TGV",
+  "page": "world-train-tgv-q129337.html",
+  "set": "stock",
+  "article": {
+   "title": "TGV",
+   "url": "https://en.wikipedia.org/wiki/TGV",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=TGV&oldid=1385649485",
+   "oldid": 1385649485,
+   "revision_time": "2026-11-14T13:47:01Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The TGV (French: [teʒeve] ; train à grande vitesse, [tʁɛ̃ a ɡʁɑ̃d vitɛs] , 'high-speed train') is the generic name of the trainsets used for the intercity high-speed rail service run by France's national rail operator, SNCF Voyageurs. It is also a quasi-generic initialism for high-speed trains in French, even when not operated by SNCF Voyageurs. With commercial operating speeds of up to 320 km/h (200 mph) on the newer lines, the TGV was conceived at the same period as other technological projects such as the Ariane 1 rocket and Concorde supersonic airliner; sponsored by the Government of France, those funding programmes were known as champion national ('national champion') policies. In 2025, the TGV network in France carried 168 million passengers.",
+   "The state-owned SNCF started working on a high-speed rail network in 1966. It presented the project to President Georges Pompidou in 1974 who approved it. Originally designed as turbotrains to be powered by gas turbines, TGV prototypes evolved into electric trains with the 1973 oil crisis. In 1976 the SNCF ordered 87 high-speed trains from Alstom. Following the inaugural service between Paris and Lyon in 1981 on the LGV Sud-Est, the network, centred on Paris, has expanded to connect major cities across France, including Marseille, Lille, Bordeaux, Strasbourg, Rennes and Montpellier, as well as in neighbouring countries on a combination of high-speed and conventional lines. The success of the first high-speed service led to a rapid development of lignes à grande vitesse (LGVs, 'high-speed lines') to the south (Rhône-Alpes, Méditerranée, Nîmes–Montpellier), west (Atlantique, Bretagne-Pays de la Loire, Sud Europe Atlantique), north (Nord, Interconnexion Est) and east (Rhin-Rhône, Est). Since it was launched, the TGV has not recorded a single passenger fatality in an accident on normal, high-speed service.",
+   "A specially modified TGV high-speed train known as Project V150, weighing only 265 tonnes, set the world record for the fastest wheeled train, reaching 574.8 km/h (357.2 mph) during a test run on 3 April 2007. In 2007, the world's fastest scheduled rail journey was a start-to-stop average speed of 279.4 km/h (173.6 mph) between the Gare de Champagne-Ardenne and Gare de Lorraine on the LGV Est, not surpassed until the 2013 reported average of 283.7 km/h (176.3 mph) express service on the Shijiazhuang to Zhengzhou segment of China's Shijiazhuang–Wuhan high-speed railway. During the engineering phase, the transmission voie-machine (TVM) cab-signalling technology was developed, as drivers would not be able to see signals along the track-side when trains reach full speed. It allows for a train engaging in an emergency braking to request within seconds all following trains to reduce their speed; if a driver does not react within 1.5 km (0.93 mi), the system overrides the controls and reduces the train's speed automatically. The TVM safety mechanism enables TGVs using the same line to depart every three minutes.",
+   "The TGV system itself extends to neighbouring countries, either directly (Italy, Spain, Belgium, Luxembourg and Germany) or through TGV-derivative networks linking France to Switzerland (Lyria), to Belgium, Germany and the Netherlands (former Thalys), as well as to the United Kingdom (Eurostar). Several future lines are under construction or planned, including extensions within France and to surrounding countries. The Mont d'Ambin Base Tunnel, part of the LGV Lyon–Turin which is currently under construction, is set to become the longest rail tunnel in the world. Cities such as Tours and Le Mans have become part of a \"TGV commuter belt\" around Paris; the TGV also serves Charles de Gaulle Airport and Lyon–Saint-Exupéry Airport. A visitor attraction in itself, it stops at Marne-la-Vallée–Chessy station serving Disneyland Paris and in southern tourist cities such as Avignon and Aix-en-Provence as well. Brest, Chambéry, Nice, Toulouse and Biarritz are reachable by TGVs running on a mix of LGVs and modernised lines. In 2007, the SNCF generated profits of €1.1 billion (approximately US$1.75 billion, £875 million) driven largely by higher margins on the TGV network."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "The idea of the TGV was first proposed in 1967, after Japan had begun construction of the Shinkansen in 1959. At the time the Government of France favoured new technology, exploring the production of hovercraft and the Aérotrain air-cushion vehicle. Simultaneously, the SNCF began researching high-speed trains on conventional tracks. In 1976, the administration agreed to fund the first line. By the mid-1990s, the trains were so popular that SNCF president Louis Gallois declared that the TGV was \"the train that saved French railways\".",
+     "It was originally planned that the TGV, then standing for très grande vitesse ('very high speed') or turbine grande vitesse ('high-speed turbine'), would be propelled by gas turbines, selected for their small size, good power-to-weight ratio and ability to deliver high power over an extended period. The first prototype, TGV 001, was the only gas-turbine TGV: following the increase in the price of oil during the 1973 energy crisis, gas turbines were deemed uneconomic and the project turned to electricity from overhead lines, generated by new nuclear power stations.",
+     "TGV 001 was not a wasted prototype: its gas turbine was only one of its many new technologies for high-speed rail travel. It also tested high-speed brakes, needed to dissipate the large amount of kinetic energy of a train at high speed, high-speed aerodynamics, and signalling. It was articulated, comprising two adjacent carriages sharing a bogie, allowing free yet controlled motion with respect to one another. It reached 318 km/h (198 mph), which remains the world speed record for a non-electric train. Its interior and exterior were styled by French designer Jacques Cooper, whose work formed the basis of early TGV designs, including the distinctive nose shape of the first power cars."
+    ]
+   },
+   {
+    "heading": "Rolling stock",
+    "paras": [
+     "All TGV trains are top and tailed with two locomotive-style power cars, one at each end, while traction equipment is concentrated in the end cars rather than distributed through the passenger coaches as in many electric multiple units. Between those power cars are a set of semi-permanently coupled articulated un-powered coaches. Cars are connected with a single bogie shared between the ends of two coaches (similar to Jacobs bogies, but strictly speaking not Jacobs bogies). The only exception are the end cars, which have a standalone bogie on the side closest to the power car, which is often motorized. Power cars also have two bogies. SNCF describes the articulated arrangement, in which two carriages share a bogie, as one of the TGV prototype programme's key innovations.",
+     "Trains can be lengthened by coupling two TGVs, using couplers hidden in the noses of the power cars.",
+     "The articulated design is advantageous during a derailment, as the passenger carriages are more likely to stay upright and in line with the track. Normal trains could split at couplings and jackknife, as seen in the Eschede train disaster. A disadvantage is that it is difficult to split sets of carriages. While power cars can be removed from trains by standard uncoupling procedures, specialized equipment is needed to split carriages, by lifting up cars off a bogie. Once uncoupled, one of the carriage ends is left without support, so a specialized frame is required."
+    ]
+   },
+   {
+    "heading": "TGV technology outside France",
+    "paras": [
+     "AVE (Alta Velocidad Española) in Spain with the Renfe Class 100 based on the TGV Atlantique.",
+     "Eurostar operates international high-speed services connecting France with Belgium, Germany, the Netherlands and the United Kingdom. Several trainsets use TGV technology (e300, PBA, PBKA).",
+     "KTX-I (based on the TGV Réseau) at the KTX (Korea Train eXpress) in South Korea."
+    ]
+   },
+   {
+    "heading": "Lines in operation",
+    "paras": [
+     "In June 2021, there were approximately 2,800 km (1,740 mi) of Lignes à Grande Vitesse (LGV), with four additional line sections under construction. The current lines and those under construction can be grouped into four routes radiating from Paris."
+    ]
+   },
+   {
+    "heading": "Accidents",
+    "paras": [
+     "In over four decades of operation, the TGV has not recorded a single passenger fatality in an accident on normal, high-speed service. There have been several accidents, including four derailments at or above 270 km/h (168 mph), but in only one of these—a test run on a new line—did carriages overturn.",
+     "This safety record is credited in part to the stiffness that the articulated design lends to the train. There have been fatal accidents involving TGVs on lignes classiques, where the trains are exposed to the same dangers as normal trains, such as level crossings. These include one terrorist bombing unrelated to the speed at which the train was traveling.",
+     "14 December 1992: TGV 920 from Annecy to Paris, operated by set 56, derailed at 270 km/h (168 mph) at Mâcon-Loché TGV station (Saône-et-Loire). A previous emergency stop had caused a wheel flat; the bogie concerned derailed while crossing the points at the entrance to the station. No one on the train was injured, but 25 passengers waiting on the platform for another TGV were slightly injured by ballast that was thrown up from the trackbed."
+    ]
+   },
+   {
+    "heading": "Protests against the TGV",
+    "paras": [
+     "The first environmental protests against the building of an LGV occurred in May 1990 during the planning stages of the LGV Méditerranée. Protesters blocked a railway viaduct to protest against the planned route, arguing that it was unnecessary, and that trains could keep using existing lines to reach Marseille from Lyon.",
+     "The Turin–Lyon high-speed railway (Lyon-Chambéry-Turin), which would connect the TGV network to the Italian TAV network, has been the subject of demonstrations in Italy. While most Italian political parties agree on the construction of this line, some inhabitants of the towns where construction would take place oppose it vehemently. The concerns put forward by the protesters centre on storage of dangerous materials mined during tunnel boring, like asbestos and perhaps uranium, in the open air. This health danger could be avoided by using more expensive techniques for handling radioactive materials. A six-month delay in the start of construction has been decided in order to study solutions. In addition to the concerns of the residents, RFB – a ten-year-old national movement – opposes the development of Italy's TAV high-speed rail network as a whole.",
+     "General complaints about the noise of TGVs passing near towns and villages have led the SNCF to build acoustic fencing along large sections of LGV to reduce the disturbance to residents, but protests still take place where SNCF has not addressed the issue."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "trademark, rolling stock class",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "France",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P17",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "SNCF Voyageurs",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P137",
+    "refs": []
+   },
+   {
+    "label": "Introduced",
+    "value": "1981-09-27",
+    "prop": "P571",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P571",
+    "refs": []
+   },
+   {
+    "label": "Top speed",
+    "value": "320 km/h",
+    "prop": "P2052",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P2052",
+    "refs": []
+   },
+   {
+    "label": "Track gauge",
+    "value": "standard-gauge railway",
+    "prop": "P1064",
+    "statement": "https://www.wikidata.org/wiki/Q129337#P1064",
+    "refs": []
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q129337",
+  "gallery": [
+   [
+    "Cd41-0015g.png",
+    "Boris Lux, Hamburg - Germany Mycdes",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "France TGV.png",
+    "Classical geographer",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "Gare de Paris-Gare-de-Lyon - 2018-05-15 - IMG 7493.jpg",
+    "Poudou99",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "Paris, Gare de Lyon with three TGV in 1985 (SIK 03-026269).jpg",
+    "Hans-Peter Bärtschi",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "SNCF TGV Duplex 2N2 4718 (8464339495).jpg",
+    "Nelso Silva",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "SNCF TGV Duplex Héricourt.jpg",
+    "Kabelleger / David Gubler",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "TGV-M 997 Premier passage à Montmélian - Retour (mai 2024).JPG",
+    "Florian Pépellin",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "TGV Atlantique La Rochelle.JPG",
+    "Aviator12",
+    "CC BY-SA 3.0"
+   ]
+  ],
+  "img": {
+   "p": "3/3e/Deux_TGV_à_Paris-Lyon.jpg",
+   "a": "S23725",
+   "l": "CC BY-SA 4.0"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q661561",
+  "name": "Glacier Express",
+  "page": "world-train-glacier-express-q661561.html",
+  "set": "services",
+  "article": {
+   "title": "Glacier Express",
+   "url": "https://en.wikipedia.org/wiki/Glacier_Express",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Glacier_Express&oldid=1388661192",
+   "oldid": 1388661192,
+   "revision_time": "2026-11-29T07:46:03Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The Glacier Express is a named train in Switzerland, running as a Panorama Express (PE), which directly connects railway stations of the two major mountain resorts of Zermatt and St. Moritz via Andermatt in the central Swiss Alps. The train provides a one-seat ride for an 8-hour end-to-end 291-kilometre (181 mi) journey, and omits stops made by local trains. The Glacier Express has been called the 'slowest express train in the world'. As St. Moritz and Zermatt are home to two well-known mountains, the Glacier Express is also said to travel from Matterhorn to Piz Bernina.",
+   "The journey from Zermatt starts at the dead end of an Alpine valley, the Mattertal, just below the Matterhorn at an elevation of 1,606 m (5,269 ft) before it descends to the huge valley of the Valais in Brig. It journeys 291 kilometres (181 mi) through the center of the Swiss Alps, over 291 bridges, through 91 tunnels — such as the 15.4 km-long (9.6 mi) Furka Tunnel at an elevation of 1,500 m (4,900 ft), which circumvents the Furka Pass — makes an intermediate stop at Andermatt in a secluded high Alpine valley, and traverses its high point on the Oberalp Pass at 2,033 m (6,670 ft) before descending to its low point at Chur at 585 m (1,919 ft). From Chur, the capital of the canton of Graubünden, the Glacier Express regains altitude, stopping at Filisur — where travelers can change for a connecting train to reach Davos to the east — and then traverses the Albula Range via a tunnel at 1,800 metres (5,900 ft) to reach the resort St. Moritz in a valley to the south.",
+   "Since 2017, the train has been operated by the Glacier Express AG, a cooperation jointly owned by the former operators Matterhorn Gotthard Bahn (MGB) and Rhaetian Railway (RhB). For much of its journey, it also passes along and through the World Heritage Site known as the \"Rhaetian Railway in the Albula / Bernina Landscapes\".",
+   "The first Glacier Express started on 30 June 1930 at 07:30 in Zermatt. Initially, it was operated by three railway companies: the Visp-Zermatt-Bahn (VZ), the Furka Oberalp Bahn (FO), and the Rhätische Bahn (RhB). From 2003 to 2017, the train was operated by Rhätische Bahn (RhB) and the Matterhorn Gotthard Bahn (MGB), which arose from a merger between the BVZ and the FO.",
+   "The entire line is metre gauge (narrow gauge), with 23.9 kilometres (14.9 mi) using the rack-and-pinion system both for ascending steep grades and to control descent.",
+   "The entire journey can also be made on comfortable regular passenger trains operated by RhB (IR38, RE7) and MGB (R45, R43, R41/42) which do not require seat reservations, taking just over eight hours and changing trains at Reichenau-Tamins, Disentis/Mustér, Andermatt and Brig stations."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "The completion of the final portion of the FO in 1926 opened up the cantons of Valais and Graubünden to further tourist development. In particular, a pathway was laid for the introduction of Kurswagen (through coaches) between Brig and Chur, and between Brig and St. Moritz.",
+     "In early June 1930, the then Visp–Zermatt Bahn was extended to Brig by the opening of a metre gauge line along the Rhone Valley between Visp and Brig. For the first time, it was feasible to operate through coaches all the way from Zermatt to St. Moritz and return. On 25 June 1930 (1930-06-25), the first train of such coaches set out from Zermatt to St. Moritz, under the name Glacier Express. The new train's name honoured the Rhone Glacier, which is near Gletsch, on the Furka Pass.",
+     "Until 1982, the Glacier Express operated only in the summer months, because the Furka Pass and the Oberalp Pass were both snowed over in winter. Initially, the train was made up of first to third class salon and passenger coaches, supplied by all three of the participating railway companies. Between Chur and Disentis/Mustér, passengers could enjoy a hot lunch in a Mitropa dining car. From 1933, the Glacier Express through coaches were attached to normal passenger trains between Brig and Zermatt."
+    ]
+   },
+   {
+    "heading": "Itinerary",
+    "paras": [
+     "Shortly after leaving St. Moritz station (1,775 m or 5,823 ft) in Graubünden, the train passes Samedan and Bever on the high Engadin plateau. There it continues in the Val Bever before entering the Albula Tunnel at 1,815 m (5,955 ft) under the Albula Pass. After the tunnel, the train passes through Preda, the first station in the Albula Valley and continues toward Bergün/Bravuogn. Between these two villages, the train has to go through many spirals because of the high difference of altitude within a short distance (400 m [1,300 ft] for 5 km [3.1 mi]).",
+     "After another spiral, the train reaches Filisur at the end of the valley at (1,032 m or 3,386 ft). From there, the train passes on the Landwasser Viaduct, the most emblematic landmark of the railway line and continues toward Thusis (720 m or 2,360 ft) where it reaches the Posterior Rhine and follows it to the city of Chur (585 m or 1,919 ft).",
+     "From Chur, the train follows back the course of the Rhine through the gorge of Ruinaulta and climbs slowly the valley toward Ilanz (698 m or 2,290 ft), Disentis/Mustér (1,142 m or 3,747 ft) and Sedrun (1,404 m or 4,606 ft). From Sedrun the line becomes steeper to finally reach its summit, the Oberalp Pass at 2,033 m (6,670 ft). From there the train enters the Canton of Uri in Central Switzerland and continues down to Andermatt (1,447 m or 4,747 ft)."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "named passenger train service",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q661561#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "Switzerland",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q661561#P17",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "Rhaetian Railway",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q661561#P137",
+    "refs": [
+     {
+      "imported": "Dutch Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Terminus",
+    "value": "Zermatt railway station, Davos Platz railway station, St. Moritz railway station",
+    "prop": "P559",
+    "statement": "https://www.wikidata.org/wiki/Q661561#P559",
+    "refs": []
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q661561",
+  "gallery": [
+   [
+    "CH Landwasser 2.jpg",
+    "Daniel Schwen",
+    "CC BY-SA 2.5"
+   ],
+   [
+    "Glacier Express in der Vorderrheinschlucht.jpg",
+    "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+    "Public domain"
+   ],
+   [
+    "Oberalp.jpg",
+    "Gio 2000",
+    "Public domain"
+   ]
+  ],
+  "img": {
+   "p": "e/e5/GlacierLandwasser.jpg",
+   "a": "Champer",
+   "l": "CC BY-SA 3.0"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q597981",
+  "name": "0 Series Shinkansen",
+  "page": "world-train-0-series-shinkansen-q597981.html",
+  "set": "stock",
+  "article": {
+   "title": "0 Series Shinkansen",
+   "url": "https://en.wikipedia.org/wiki/0_Series_Shinkansen",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=0_Series_Shinkansen&oldid=1384924771",
+   "oldid": 1384924771,
+   "revision_time": "2026-11-10T21:02:22Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The 0 series (Japanese: 0系) was a Shinkansen high-speed train type introduced by Japanese National Railways (JNR) in October 1964 for use on the newly opened Tōkaidō Shinkansen line, the first Shinkansen route. They were later used on the San'yō Shinkansen after it opened in 1972 and the Hakataminami Line after it opened in 1990. A total of 3,216 vehicles, arranged into 201 sets, were built between 1963 and 1986 by Hitachi, Kawasaki Sharyo, Kinki Sharyo, Kisha Seizo, Nippon Sharyo, and the Tokyu Car Corporation.",
+   "Following JNR's privatization in 1987, the trains were transferred to the Central Japan Railway Company (JR Central) and West Japan Railway Company (JR West), and many sets were refurbished during their service lives before being withdrawn in 2008 after 44 years of service."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "The 0 series trains (which were not originally classified, as there was no need to distinguish classes of trainset until later) entered service with the start of Tōkaidō Shinkansen operations in October 1964. These units were white with a blue stripe along the windows and another at the bottom of the car body, including the front pilot.",
+     "Unlike previous Japanese trains on the national network, the Tōkaidō Shinkansen and all subsequent Shinkansen lines are 1,435 mm (4 ft 8+1⁄2 in) standard gauge between the rails. The trains were powered by 25 kV AC electricity at 60 Hz with all axles of all cars powered by 185 kW (248 hp) traction motors, giving a 220 km/h (137 mph) operation top speed.",
+     "The original trains were introduced as 12-car sets, with some sets later lengthened to 16 cars. Later, shorter trains of six and even four cars were assembled for lesser duties."
+    ]
+   },
+   {
+    "heading": "Set formations",
+    "paras": [
+     "The initial shinkansen fleet delivered for use on Hikari and Kodama services on the Tōkaidō Shinkansen from 1 October 1964 consisted of 30 12-car sets formed of 1st- and 2nd-batch cars. Six sets, H1 to H6, were built by Hitachi between April and August 1964; six sets, K1 to K6, were built by Kisha between July and September 1964; six sets, N1 to N6, were built by Nippon Sharyo between March and September 1964; six sets, R1 to R6, were built by Kawasaki Sharyo between July and September 1964; and six sets, S1 to S6, were built by Kinki Sharyo between April and August 1964. These sets were allocated to Tokyo and Osaka depots.",
+     "A further ten 12-car sets (H7/8, K7/8, N7/8, R7/8, S7/8) were delivered between April and July 1965, formed of 120 3rd-batch cars; five 4th-batch sets were delivered between June and July 1966, and five 5th-batch sets were delivered between October and November 1966.",
+     "The original 12-car sets were formed as follows, with two first-class cars (type 15 and 16) and two buffet cars (type 35):"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "multiple unit class",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P31",
+    "refs": []
+   },
+   {
+    "label": "Built by",
+    "value": "Hitachi",
+    "prop": "P176",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P176",
+    "refs": [
+     {
+      "imported": "English Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Operated by",
+    "value": "Japanese National Railways",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P137",
+    "refs": [
+     {
+      "imported": "Japanese Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Entered service",
+    "value": "1964-10-01",
+    "prop": "P729",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P729",
+    "refs": [
+     {
+      "imported": "Japanese Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Number built",
+    "value": "3,216",
+    "prop": "P1092",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P1092",
+    "refs": [
+     {
+      "imported": "Portuguese Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Top speed",
+    "value": "220 km/h",
+    "prop": "P2052",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P2052",
+    "refs": [
+     {
+      "imported": "German Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Track gauge",
+    "value": "standard-gauge railway",
+    "prop": "P1064",
+    "statement": "https://www.wikidata.org/wiki/Q597981#P1064",
+    "refs": [
+     {
+      "imported": "German Wikipedia"
+     }
+    ]
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q597981",
+  "gallery": [
+   [
+    "0-yk-green.jpg",
+    "DRAGONBALLXYZ",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "089-SFEC-YORK-20070827.JPG",
+    "Steve F-E-Cameron",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 Q4 Kodama Hakata 19980700.jpg",
+    "DAJF",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 series NH restaurant car 19920817.jpg",
+    "DAJF",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 series R61 interior 20030719.JPG",
+    "DAJF",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 series R62 37-7302 Himeji 20020518.jpg",
+    "DAJF",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 series SK5 West Hikari Nishi-Akashi 199703.jpg",
+    "DAJF",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "0 series Yurakucho 19670505.jpg",
+    "Roger Wollstadt",
+    "CC BY-SA 2.0"
+   ]
+  ],
+  "img": {
+   "p": "9/90/Shinkansen_Series0_R67_JNRcolor.jpg",
+   "a": "ナダテ at Japanese Wikipedia (Nadate)",
+   "l": "CC BY 3.0"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q1002185",
+  "name": "Flying Scotsman",
+  "page": "world-train-flying-scotsman-q1002185.html",
+  "set": "services",
+  "article": {
+   "title": "Flying Scotsman (railway service)",
+   "url": "https://en.wikipedia.org/wiki/Flying_Scotsman_%28railway_service%29",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Flying_Scotsman_%28railway_service%29&oldid=1381562706",
+   "oldid": 1381562706,
+   "revision_time": "2026-10-23T10:03:47Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The Flying Scotsman is an express passenger train service that operates between Edinburgh and London, the capitals of Scotland and England, respectively, via the East Coast Main Line. The service began in 1862 as the Special Scotch Express until it was officially adopted in 1924. It is currently operated by London North Eastern Railway and is one of the oldest continuously operating named railway services in the world."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "The East Coast Main Line over which the Flying Scotsman service runs was built in the 19th century by many small railway companies, but mergers and acquisitions led to only three companies controlling the route; the North British Railway (NBR), the North Eastern Railway (NER) and the Great Northern Railway (GNR). In 1860 the three companies established the East Coast Joint Stock for through services using common vehicles, and it is from this agreement that the Flying Scotsman came about.",
+     "The first Special Scotch Express ran in 1862, with simultaneous departures at 10:00 from the GNR's London King's Cross and the NBR's Edinburgh Waverley. The original journey took 10+1⁄2 hours, including a half-hour stop at York for lunch. Increasing competition and improvements in railway technology saw this time reduced to 8+1⁄2 hours by the time of the Race to the North in 1888.",
+     "From 1896, the train was modernised, introducing such features as corridors between carriages, heating, and dining cars. As passengers could now take lunch on the train, the York stop was reduced to 15 minutes, but the end-to-end journey time remained 8+1⁄2 hours. Like the earlier carriages built for the service, this rolling stock was jointly owned by the three operating companies, and formed part of the pool known as the East Coast Joint Stock."
+    ]
+   },
+   {
+    "heading": "The Flying Scotswoman",
+    "paras": [
+     "To celebrate International Women's Day on 6 March 2020, LNER rebranded the service the Flying Scotswoman for a month. On 6 March 2020 the service was staffed entirely by women, displayed a special International Women's Day livery and hosted a range of women from a variety of organisations in the rail industry as well as from LNER."
+    ]
+   },
+   {
+    "heading": "Locomotives",
+    "paras": [
+     "As a major link between the capital cities of England and Scotland, the Flying Scotsman was an extremely long and heavy train, especially in the days before road and air transport became common. As such, it has required very powerful locomotives. Locomotives used to haul (and in some cases, specifically designed to haul) the Flying Scotsman have included:",
+     "Gresley A1 and A3 Class Pacifics (LNER 1922), including the locomotive named after the train",
+     "Gresley A4 Class Pacifics (LNER 1935), the holder of the steam rail-speed record"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "train service, passenger train service",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q1002185#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "United Kingdom",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q1002185#P17",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "London North Eastern Railway",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q1002185#P137",
+    "refs": [
+     {
+      "imported": "English Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Introduced",
+    "value": "1862",
+    "prop": "P571",
+    "statement": "https://www.wikidata.org/wiki/Q1002185#P571",
+    "refs": [
+     {
+      "imported": "English Wikipedia"
+     }
+    ]
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q1002185",
+  "gallery": [
+   [
+    "D9013 The Black Watch(8191899366).jpg",
+    "Hugh Llewelyn",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "Flying Scotsman - Nicola Sturgeon and David Horne.jpg",
+    "Virgin Trains East Coast",
+    "CC BY 3.0"
+   ],
+   [
+    "Flying Scotsman express, 2547, Doncaster (CJ Allen, Steel Highway, 1928).jpg",
+    "Andy Dingley (scanner)",
+    "Public domain"
+   ],
+   [
+    "Kings Cross Flying Scotsman geograph-2282803-by-Ben-Brooksbank.jpg",
+    "Ben Brooksbank",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "York - Virgin 91101 arriving from the north.JPG",
+    "Geof Sheppard",
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "img": {
+   "p": "b/b6/Durham_station_down_Flying_Scotsman_geograph-2827249-by-Ben-Brooksbank.jpg",
+   "a": "Ben Brooksbank",
+   "l": "CC BY-SA 2.0"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q191985",
+  "name": "Orient Express",
+  "page": "world-train-orient-express-q191985.html",
+  "set": "services",
+  "article": {
+   "title": "Orient Express",
+   "url": "https://en.wikipedia.org/wiki/Orient_Express",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Orient_Express&oldid=1386795732",
+   "oldid": 1386795732,
+   "revision_time": "2026-11-20T17:20:51Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The Orient Express was a long-distance passenger luxury train service created in 1883 by the Belgian company Compagnie Internationale des Wagons-Lits (CIWL) that operated until 2009. The train traveled the length of continental Europe, with terminal stations in Paris in the northwest and Istanbul in the southeast, and branches extending service to Athens, Brussels, and London.",
+   "The Orient Express embarked on its initial journey on 5 June 1883, from Paris to Vienna, eventually extending to Istanbul, thus connecting the western and eastern extremities of Europe. The route saw alterations and expansions, including the introduction of the Simplon Orient Express following the opening of the Simplon Tunnel in 1919, enhancing the service's allure and importance. Several routes concurrently used the Orient Express name, or variations. Although the original Orient Express was simply a normal international railway service, the name became synonymous with intrigue and luxury rail travel. The city names most prominently served and associated with the Orient Express are Paris and Istanbul, the original termini of the timetabled service. The rolling stock of the Orient Express changed many times.",
+   "Following World War II, the Orient Express struggled to maintain its preeminence amid changing geopolitical landscapes and the rise of air travel. The route stopped serving Istanbul in 1977, cut back to a through overnight service from Paris to Bucharest, which was cut back further in 1991 to Budapest, then in 2001 to Vienna, before departing for the last time from Paris on 8 June 2007. After this, the route, still called the Orient Express, was shortened to start from Strasbourg, leaving daily after the arrival of a TGV from Paris. On 14 December 2009, the Orient Express ceased to operate entirely and the route disappeared from European railway timetables, a \"victim of high-speed trains and cut-rate airlines.\"",
+   "In contemporary times, the legacy of the Orient Express has been revived through private ventures such as the Venice Simplon-Orient-Express, initiated by James Sherwood in 1982, which offers nostalgic journeys through Europe in restored 1920s and 1930s CIWL carriages, including the original route from Paris to Istanbul. An ÖBB Nightjet service was restored between Paris and Vienna in December 2021, although this was not branded as Orient Express, and it was cancelled again in December 2025 when the French Government withdrew financial support. In late 2022, Accor announced plans to launch its own Orient Express in late 2026 with journeys from Paris to Istanbul."
+  ],
+  "sections": [
+   {
+    "heading": "Train Eclair de lux (the \"test\" train)",
+    "paras": [
+     "In 1882, Georges Nagelmackers, a Belgian banker's son, invited guests to a railway trip of 2,000 km (1,243 mi) on his Train Eclair de luxe (\"lightning luxury train\"). The train left Paris Gare de l'Est on Tuesday, 10 October 1882, just after 18:30 and arrived in Vienna the next day at 23:20. The return trip left Vienna on Friday, 13 October at 16:40 and, as planned, re-entered the Gare de Strasbourg at 20:00 on Saturday 14 October.",
+     "Georges Nagelmackers was the founder of Compagnie Internationale des Wagons-Lits (CIWL), which expanded its luxury trains, travel agencies and hotels all over Europe, Asia, and North Africa. Its most famous train remains the Orient Express.",
+     "The first menu on board (10 October 1882): oysters, soup with Italian pasta, turbot with green sauce, chicken ‘à la chasseur’, fillet of beef with ‘château’ potatoes, ‘chaud-froid’ of game animals, lettuce, chocolate pudding, buffet of desserts."
+    ]
+   },
+   {
+    "heading": "History",
+    "paras": [
+     "On 5 June 1883, the first Express d'Orient left Paris for Vienna via Munich. Vienna remained the terminus until 4 October 1883, when the route was extended to Giurgiu, Romania. At Giurgiu, passengers were ferried across the Danube to Ruse, Bulgaria, to pick up another train to Varna. They then completed their journey to Constantinople, as the city was still commonly called in the west at the time, by ferry. In 1885, another route began operations, this time reaching Constantinople via rail from Vienna to Belgrade and Niš, carriage to Plovdiv, and rail again to Istanbul.",
+     "On 1 June 1889, the first direct train to Constantinople left Paris from Gare de l'Est. Istanbul, as it became known in English by the 1930s, remained its easternmost stop until 19 May 1977. The eastern terminus was the Sirkeci Terminal by the Golden Horn. Ferry service from piers next to the terminal would take passengers across the Bosphorus to Haydarpaşa Terminal, the terminus of the Asian lines of the Ottoman Railways.",
+     "The onset of the First World War in 1914 saw Orient Express services suspended. They resumed at the end of hostilities in 1918, and in 1919 a more southerly route via the Simplon Tunnel, Milan, Venice, and Trieste opened. Before the war Austria had allowed international services through its territory (which included Trieste at the time) only if they ran via Vienna, but the new route passed entirely south of Austria's postwar borders. The service via Italy was known as the Simplon Orient Express, and it ran in addition to continuing services on the old route. It soon became the most important rail route between Paris and Istanbul."
+    ]
+   },
+   {
+    "heading": "Privately run trains using the name",
+    "paras": [
+     "In 1976, the Swiss travel company Intraflug AG first rented, then later bought several CIWL-carriages. They were operated as the Nostalgic Istanbul Orient Express by Seattle-based Society Expeditions. The route went first from Zürich to Istanbul, following the route of the Arlberg Orient Express. In 1983, the 100th anniversary of the Orient Express was celebrated by extending the route to run from Paris to Istanbul. The train ceased operations in 2007.",
+     "In 1982, the Venice Simplon-Orient-Express was established by businessman James Sherwood as a private venture and is currently owned and operated by Belmond. It operates restored 1920s and 1930s carriages on routes around Europe. It also offered a connecting service from London to Folkestone on the British Pullman, using similarly restored vintage British Pullman cars, but it was announced in April 2023 that due to complications ensuing from Brexit this would cease, and travelers from London would have to take Eurostar to Paris in order to join the Orient Express. The Venice Simplon-Orient-Express operates from March to December and is aimed at leisure travellers. Tickets start at US$3,262 per person and it operates on multiple different routes most notably Paris-Istanbul via Vienna and Budapest. Despite its name, the train runs via the Brenner Pass instead of the Simplon tunnel. Belmond also offers a similarly themed luxury train in Singapore, Malaysia and Thailand, called the Eastern & Oriental Express. Sherwood also operated a chain of Orient Express-branded luxury hotels, licensed from SNCF, owner of the Orient Express branding. The chain was renamed Belmond in 2014 when the branding license ended.",
+     "In 2017, Accor purchased a 50% stake in the Orient Express brand from SNCF for the right to use the name. In 2018, Accor began renovation work on 17 CIWL carriages from the defunct Nostalgie Istanbul Orient Express, which date back to the 1920s and 1930s. In early 2026, the carriages were displayed at the Musée des Arts Décoratifs within the Louvre in Paris. Accor will carry passengers between Paris and Istanbul beginning in 2027."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "inter-city rail, train service, luxury train, international train",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q191985#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "Turkey",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q191985#P17",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "Compagnie Internationale des Wagons-Lits",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q191985#P137",
+    "refs": []
+   },
+   {
+    "label": "Terminus",
+    "value": "Gare de Paris-Est, Giurgiu",
+    "prop": "P559",
+    "statement": "https://www.wikidata.org/wiki/Q191985#P559",
+    "refs": []
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q191985",
+  "gallery": [
+   [
+    "L'Orient Express vers 1930 (c) wagons-lits diffusion.jpg",
+    "WLDiffusion",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "Orient.Express.in.Poland.02.jpg",
+    "floorek Lucaok",
+    "CC BY-SA 2.5"
+   ],
+   [
+    "Orient Express Buchs.jpg",
+    "Murdockcrc",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "Orient Express Spoorwegmuseum.jpg",
+    "Tman11S",
+    "CC0"
+   ],
+   [
+    "Orientexpress1883.JPG",
+    "Unknown authorUnknown author",
+    "Public domain"
+   ],
+   [
+    "Sirkeci-station Orient Express.JPG",
+    "No machine-readable author provided. Briain assumed (based on copyright claims).",
+    "Public domain"
+   ]
+  ],
+  "img": {
+   "p": "a/a7/Aff_ciwl_orient_express4_jw.jpg",
+   "a": "Jules Chéret",
+   "l": "Public domain"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q777026",
+  "name": "Stephenson's Rocket",
+  "page": "world-train-stephenson-s-rocket-q777026.html",
+  "set": "locos",
+  "article": {
+   "title": "Stephenson's Rocket",
+   "url": "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Stephenson%27s_Rocket&oldid=1382431573",
+   "oldid": 1382431573,
+   "revision_time": "2026-10-28T17:41:52Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "Stephenson's Rocket is an early steam locomotive of 0-2-2 wheel arrangement. It was built for and won the Rainhill Trials of the Liverpool and Manchester Railway (L&MR), held in October 1829 to show that improved locomotives would be more efficient than stationary steam engines.",
+   "Rocket was designed and built by Robert Stephenson in 1829, and built at the Forth Street Works of his company in Newcastle upon Tyne.",
+   "Though Rocket was not the first steam locomotive, it was the first to bring together several innovations that produced the most advanced locomotive of its day. It is the most famous example of an evolving design of locomotives by Stephenson, and became the template for most steam engines in the following 150 years.",
+   "The locomotive was displayed in the Science Museum in London until 2018, after which it was briefly exhibited at sites around the UK, ultimately at National Railway Museum in York. Between 2023 and September 2025, it was based at the Locomotion Museum in Shildon in County Durham. As of May 2026 it is now based in the National Railway Museum, York."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "Rocket was built at a time of rapid development of steam engine technology. It was based on experience gained from earlier designs by George and Robert Stephenson, including the Killingworth locomotive Blücher (1814) Locomotion (1825), and Lancashire Witch (1828).",
+     "There have been differences in opinion on who should be given the credit for designing Rocket. George Stephenson had designed several locomotives before but none as advanced as Rocket. At the time that Rocket was being designed and built at the Forth Banks Works, he was living in Liverpool overseeing the building of the Liverpool and Manchester Railway. His son Robert had recently returned from a stint working in South America and resumed as managing director of Robert Stephenson and Company. He was in daily charge of designing and constructing the new locomotive. Although he was in frequent contact with his father in Liverpool and probably received advice from him, it is difficult not to give the majority of the credit for the design to Robert. A third person who may deserve a significant amount of credit is Henry Booth, the treasurer of the Liverpool and Manchester Railway. He is believed to have suggested to Robert Stephenson that a multi-tube boiler should be used.",
+     "Stephenson designed Rocket for the Rainhill trials, and the specific rules of that contest. As the first railway intended for passengers more than freight, the rules emphasised speed and would require reliability, but the weight of the locomotive was also tightly restricted. Six-wheeled locomotives were limited to six tons, four-wheeled locomotives to four and a half tons. In particular, the weight of the train expected to be hauled was to be no more than three times the actual weight of the locomotive. Stephenson realised that whatever the size of previously successful locomotives, this new contest would favour a fast, light locomotive of only moderate hauling power."
+    ]
+   },
+   {
+    "heading": "Design",
+    "paras": [
+     "The locomotive had a 16 ft (4.9 m) smokestack chimney at the front, a cylindrical boiler in the middle, and a separate firebox at the rear.",
+     "The large front pair of wooden wheels was driven by two external cylinders set at an angle of 38°. The smaller rear wheels were not coupled to the driving wheels, giving an 0-2-2 wheel arrangement. One of the cylinders drove a small 1.25 in (32 mm) diameter feedwater pump which pumped water from the tender to the boiler; a valve could be adjusted to control the amount of water needed.",
+     "Stephenson's most visible choice was to use a single pair of driving wheels, with a small carrying axle behind. This was the first 0-2-2 and first single driver locomotive. The use of single drivers gave several advantages. The weight of coupling rods was avoided and the second axle could be smaller and lightweight, as it only carried a small portion of the weight. Rocket placed just over 2+1⁄2 tons of its 4+1⁄2 ton total weight onto its driving wheels, a higher axle load than Sans Pareil, even though the 0-4-0 was heavier overall at 5 ton, and officially disqualified by being over the 4+1⁄2 ton limit. Early locomotive designers had been concerned that the adhesion of a locomotive's driving wheels would be inadequate, but Stephenson's past experience convinced him that this would not be a problem, particularly with the light trains of the trials contest."
+    ]
+   },
+   {
+    "heading": "Other Rocket-type locomotives",
+    "paras": [
+     "Rocket was followed by a number of other engines of similar 0-2-2 layout with rear-mounted cylinders built for the L&MR before it opened on 15 September 1830, culminating in the Northumbrian (1830), by which time the cylinders were horizontal. Other engines of the Rocket design which were delivered to the Liverpool and Manchester railway included Arrow, Comet, Dart and Meteor, all being delivered to the railway during 1830."
+    ]
+   },
+   {
+    "heading": "Subsequent designs",
+    "paras": [
+     "At around the same time, Stephenson experimented with front-mounted cylinders. The unsuccessful 0-4-0 Invicta, built in 1829 immediately after Rocket, still had them at an angle. The successful 2-2-0 locomotive Planet (1830) had internal front-mounted cylinders set to the horizontal.",
+     "Engines built to the Planet design and the subsequent 2-2-2 Patentee design of 1833 made the design of Rocket obsolete."
+    ]
+   },
+   {
+    "heading": "Replicas",
+    "paras": [
+     "In 1923, Buster Keaton had a functioning replica built for the film Our Hospitality. Two years later, the replica was used again in the Al St. John film, The Iron Mule, directed by Keaton's mentor, Roscoe \"Fatty\" Arbuckle. The subsequent whereabouts of the replica are unknown. There are, however, at least two other replicas of Rocket in the US, both built by Robert Stephenson and Hawthorns in 1929; one is at the Henry Ford Museum in the Metro Detroit suburb of Dearborn, Michigan, the other at the Museum of Science and Industry, Chicago.",
+     "The earliest full-size replica of Rocket seems to have been one depicted on a London and North Western Railway postcard (therefore pre-1923).",
+     "A cut-away static replica was built in 1935 and displayed for many years next to the original at London's Science Museum. As of 2026, this is on display at the National Railway Museum in York."
+    ]
+   },
+   {
+    "heading": "Models",
+    "paras": [
+     "In 1963, Tri-ang Railways released a 00 Gauge model of Rocket containing three coaches and crew members. It was produced until 1969 by Tri-ang Hornby.",
+     "It was re-introduced to the Hornby range in 1982 until 1983 in Hornby Railways packaging. However this 1982 re-introduced model was un-catalogued, and it was only available through exclusive retailers and from Hornby directly.",
+     "In 1980, as part of the Rocket 150 anniversary, Hornby launched a 3+1⁄2 in (89 mm) gauge live steam Rocket locomotive, with additional track and coaches available separately."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "tender locomotive",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "United Kingdom of Great Britain and Ireland, United Kingdom",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P17",
+    "refs": []
+   },
+   {
+    "label": "Built by",
+    "value": "Robert Stephenson and Company",
+    "prop": "P176",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P176",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "Liverpool and Manchester Railway",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P137",
+    "refs": []
+   },
+   {
+    "label": "Owned by",
+    "value": "Science Museum",
+    "prop": "P127",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P127",
+    "refs": []
+   },
+   {
+    "label": "Entered service",
+    "value": "1829",
+    "prop": "P729",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P729",
+    "refs": []
+   },
+   {
+    "label": "Top speed",
+    "value": "47 km/h",
+    "prop": "P2052",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P2052",
+    "refs": [
+     {
+      "imported": "German Wikipedia"
+     }
+    ]
+   },
+   {
+    "label": "Mass",
+    "value": "4.318 t, 3,000 kg",
+    "prop": "P2067",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P2067",
+    "refs": [
+     {
+      "imported": "French Wikipedia"
+     },
+     {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8084947/stephensons-rocket-steam-locomotive",
+      "work": ""
+     }
+    ]
+   },
+   {
+    "label": "Track gauge",
+    "value": "standard-gauge railway",
+    "prop": "P1064",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P1064",
+    "refs": []
+   },
+   {
+    "label": "Where it is now",
+    "value": "Science and Industry Museum",
+    "prop": "P276",
+    "statement": "https://www.wikidata.org/wiki/Q777026#P276",
+    "refs": []
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q777026",
+  "gallery": [
+   [
+    "Replica Rocket and coach.jpg",
+    "jimd2007",
+    "CC BY 2.0"
+   ],
+   [
+    "Rocket Cylinder.jpg",
+    "Swinsto101",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "Rocket and Albert Hall.jpg",
+    "Johnragla",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "York - National Railway Museum -The Rocket.jpg",
+    "Benjamin Smith",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "York - National Railway Museum - 1934 replica of Rocket - 1.jpg",
+    "Benjamin Smith",
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "img": {
+   "p": "3/3f/Stephenson's_Rocket_drawing.jpg",
+   "a": "",
+   "l": "Public domain"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q933916",
+  "name": "Union Pacific Big Boy",
+  "page": "world-train-union-pacific-big-boy-q933916.html",
+  "set": "stock",
+  "article": {
+   "title": "Union Pacific Big Boy",
+   "url": "https://en.wikipedia.org/wiki/Union_Pacific_Big_Boy",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Union_Pacific_Big_Boy&oldid=1388439133",
+   "oldid": 1388439133,
+   "revision_time": "2026-11-28T05:28:19Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "The Union Pacific Big Boy is a type of simple articulated 4-8-8-4 steam locomotive manufactured by the American Locomotive Company (ALCO) in Schenectady, New York, between 1941 and 1944 and operated by the Union Pacific Railroad in revenue service until July 1959.",
+   "The 25 Big Boy locomotives were built to haul freight over the Wasatch Range between Ogden, Utah, and Green River, Wyoming. In the late 1940s, they were reassigned to Cheyenne, Wyoming, where they hauled freight over Sherman Hill to Laramie, Wyoming. They were the only locomotives to use a 4-8-8-4 wheel arrangement: four-wheel leading truck for stability entering curves, two sets of eight driving wheels, and a four-wheel trailing truck to support the large firebox.",
+   "Eight Big Boys survive, with most on static display at museums across the United States. One of them, No. 4014, was restored by Union Pacific and returned to excursion service in 2019, making it the world's largest and most powerful steam locomotive in operation."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "In 1936, Union Pacific introduced the Challenger-type (4-6-6-4) locomotives on its main line over the Wasatch Range between Green River and Ogden. For most of the route, the maximum grade is 0.82% in either direction, but the climb eastward from Ogden, into the Wasatch Range, reached 1.14%. Hauling a 3,600-short-ton (3,300 t; 3,200-long-ton) freight train demanded double heading and helper operations, which slowed service. Union Pacific therefore decided to design a new locomotive that could handle the run by itself: faster and more powerful than the compound 2-8-8-0s that UP tried after World War I, able to pull long trains at a sustained speed of 60 miles per hour (100 km/h) once past mountain grades.",
+     "A Union Pacific design team led by Otto Jabelmann, the head of the Research and Mechanical Standards section of the Union Pacific's Mechanical Department, worked with ALCO (the American Locomotive Company) to re-examine their Challenger locomotives. The team found that the railroad's goals could be achieved by enlarging the Challenger firebox to about 235 by 96 inches (5.97 m × 2.44 m) (about 150 sq ft or 14 m2), increasing boiler pressure to 300 psi (2.1 MPa), adding four driving wheels, and reducing the size of the driving wheels from 69 to 68 in (1,753 to 1,727 mm). The new locomotive was carefully designed not to exceed an axle loading of 67,800 lb (30,800 kg), and it achieved the maximum possible starting tractive effort with a factor of adhesion of 4.0. It was designed to travel smoothly and safely at 80 miles per hour (130 km/h).",
+     "To achieve these new engineering goals, the Challenger locomotive was \"comprehensively redesigned from first principles\", wrote locomotive historian Tom Morrison. The overall design simplified some aspects of previous locomotive designs and added complexity elsewhere. Compounding, booster, and feed water heaters were eliminated, as were Baker valve gear and limited cut-off. But the \"proliferation of valves and gauges on the backhead showed that running a Big Boy was an altogether more complicated and demanding task for the crew than running previous existing locomotives\", Morrison wrote."
+    ]
+   },
+   {
+    "heading": "No. 4005 accident",
+    "paras": [
+     "On April 27, 1953, No. 4005 was pulling a freight train through southern Wyoming when it jumped a switch track at 50 mph (80 km/h), throwing the engine onto its left side and derailing its tender and the first 18 freight cars of its 62-car train. Engineer Leo Murry and fireman Lawrence Edward Endres were killed on impact; brakeman James Anderton died of severe burns in a hospital a few days later. The tender destroyed the cab of the locomotive, and the loads from the 18 derailed cars were scattered. The locomotive was repaired by Union Pacific at its Cheyenne facility and returned to service; it served until 1962."
+    ]
+   },
+   {
+    "heading": "Preservation",
+    "paras": [
+     "Most of the 25 Big Boys were scrapped, but seven remain on static display: two indoors and five outdoors. An eighth locomotive, Union Pacific 4014, was rebuilt to operating condition by Union Pacific's steam program."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "locomotive class",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "United States",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P17",
+    "refs": []
+   },
+   {
+    "label": "Built by",
+    "value": "American Locomotive Company",
+    "prop": "P176",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P176",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     },
+     {
+      "url": "https://www.trains.com/wp-content/uploads/2023/09/Big-Boy-On-the-Road-to-Restoration.pdf",
+      "work": ""
+     }
+    ]
+   },
+   {
+    "label": "Operated by",
+    "value": "Union Pacific Railroad",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P137",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     }
+    ]
+   },
+   {
+    "label": "Introduced",
+    "value": "1941",
+    "prop": "P571",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P571",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     }
+    ]
+   },
+   {
+    "label": "Entered service",
+    "value": "1941",
+    "prop": "P729",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P729",
+    "refs": []
+   },
+   {
+    "label": "Withdrawn",
+    "value": "1959-07",
+    "prop": "P730",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P730",
+    "refs": []
+   },
+   {
+    "label": "Number built",
+    "value": "25",
+    "prop": "P1092",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P1092",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     },
+     {
+      "url": "https://www.up.com/about-us/history/steam/big-boy-4014",
+      "work": ""
+     }
+    ]
+   },
+   {
+    "label": "Top speed",
+    "value": "130 km/h",
+    "prop": "P2052",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P2052",
+    "refs": []
+   },
+   {
+    "label": "Length",
+    "value": "26,772 mm",
+    "prop": "P2043",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P2043",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     }
+    ]
+   },
+   {
+    "label": "Mass",
+    "value": "345,640 kg, 350,170 kg",
+    "prop": "P2067",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P2067",
+    "refs": [
+     {
+      "url": "",
+      "work": "1950-52 Locomotive Cyclopedia of American Practice"
+     }
+    ]
+   },
+   {
+    "label": "Track gauge",
+    "value": "standard-gauge railway",
+    "prop": "P1064",
+    "statement": "https://www.wikidata.org/wiki/Q933916#P1064",
+    "refs": [
+     {
+      "url": "https://www.up.com/heritage/steam/4014/index.htm",
+      "work": ""
+     }
+    ]
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q933916",
+  "gallery": [
+   [
+    "Big Boy 4006.jpg",
+    "RFM57",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "Big Boy 4023.jpg",
+    "MONGO",
+    "Public domain"
+   ],
+   [
+    "Big Boy X4017.jpg",
+    "SignalPAD",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "UP 4014 Porta Road Altoona PA.jpg",
+    "Fan Railer",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "UP Big Boy 4017 whistle.jpg",
+    "Dual Freq",
+    "CC BY 3.0"
+   ],
+   [
+    "UP Big Boy 4019.JPG",
+    "Union Pacific Railroad",
+    "Public domain"
+   ],
+   [
+    "Union Pacific \"Big Boy\" No. 4004 at Holliday Park - December 2018.jpg",
+    "Juan Enrique Gilardi",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "Union Pacific 4005-a.jpg",
+    "Didier Duforest",
+    "CC BY-SA 4.0"
+   ]
+  ],
+  "img": {
+   "p": "4/45/UP_Big_Boy_4014.jpg",
+   "a": "Morven",
+   "l": "CC BY-SA 3.0"
+  },
+  "retrieved": "2026-12-01"
+ },
+ {
+  "qid": "Q156013",
+  "name": "Eurostar",
+  "page": "world-train-eurostar-q156013.html",
+  "set": "services",
+  "article": {
+   "title": "Eurostar",
+   "url": "https://en.wikipedia.org/wiki/Eurostar",
+   "permalink": "https://en.wikipedia.org/w/index.php?title=Eurostar&oldid=1386173053",
+   "oldid": 1386173053,
+   "revision_time": "2026-11-17T02:49:18Z",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lead": [
+   "Eurostar is an international high-speed rail service in Western Europe, connecting Belgium, France, Germany, the Netherlands, and the United Kingdom through the Channel Tunnel.",
+   "The service is operated by the Eurostar Group which was formed from the merger of Eurostar, which operated trains through the Channel Tunnel to the United Kingdom, and Thalys which operated entirely within continental Europe.",
+   "Eurostar has transported over 400 million passengers since services began in 1994, including a record 20 million passengers in 2025. The operator is exploring future network expansions and aims to double passenger numbers between 2022 and 2030.",
+   "Since 1998, Eurostar has won multiple World Travel Awards, including the World's Leading Passenger Rail Operator on 15 consecutive occasions, alongside awards recognising its environmental and sustainability practices from organisations including Network Rail, The Sunday Times, PETA, and the Chartered Institution of Railway Operators."
+  ],
+  "sections": [
+   {
+    "heading": "History",
+    "paras": [
+     "Proposals for a cross-Channel tunnel date back to as early as 1802, but concerns over national security delayed development. The modern project was initiated following the 1986 Treaty of Canterbury between France and the UK, with the creation of Eurotunnel to manage and own the tunnel. Tunnelling began in 1988.",
+     "In addition to the tunnel's shuttle trains carrying cars and lorries between Folkestone and Calais, the tunnel opened up the possibility of through passenger and freight train services between places further afield. British Rail and France's SNCF contracted with Eurotunnel to use half the tunnel's capacity for this purpose. In 1987, Britain, France and Belgium set up an international project group to specify a train to provide an international high-speed passenger service through the tunnel. French TGV technology was chosen as the basis for the new trains. An order for 30 train sets, to be manufactured in France but with some British and Belgian components, was placed in December 1989.",
+     "France had been operating high-speed TGV services since 1981, and following the Treaty of Canterbury, began preparations for a new, 333 km-long (207 mi) high-speed line headed north from Paris, to speed up connections to the tunnel, as well as to Brussels. The LGV Nord (French: Ligne à Grande Vitesse Nord, English: north high-speed line) opened in 1993."
+    ]
+   },
+   {
+    "heading": "Routes and infrastructure",
+    "paras": [
+     "Following Eurostar's merger with Thalys in 2023, Eurostar serves the following destinations as of January 2026 [daily frequencies in each direction specified for the week of 2 February 2026]:",
+     "Lille-Europe [6 weekday, 8 weekend services] (with structured connections to Bourg-Saint-Maurice on Saturdays in the winter, as part of Eurostar Snow),",
+     "Amsterdam-Central via Rotterdam-Central [4-5 services] and via Antwerp Central [4-5 services starting December 2026. Direct service only on cross-Channel routes coming from London],"
+    ]
+   },
+   {
+    "heading": "Corporate structure",
+    "paras": [
+     "From its origins in 1994, Eurostar was originally operated as a collaboration of three separate French, British and Belgian corporate entities.",
+     "In June 2009 London and Continental Railways, and the Eurostar UK operations they held ownership of, became fully nationalised by the UK government. On 1 September 2010, Eurostar was incorporated as a single corporate entity, Eurostar International Limited (EIL), replacing the joint operation between EUKL, SNCF and SNCB/NMBS. Once all Eurostar assets were transferred to EIL, the holdings in the company were amended to SNCF (55%), LCR (40%), and NMBS/SNCB (5%).",
+     "In 2014, the British Government transferred LCR's 40% stake in EIL to HM Treasury to enable its sale. The following year, the shareholding was sold for £760 million (€943 million), leading to the following ownership structure: SNCF (55%), Caisse de dépôt et placement du Québec (CDPQ) (30%), Hermes Infrastructure (10%) and SNCB (5%)."
+    ]
+   },
+   {
+    "heading": "Performance and market position",
+    "paras": [
+     "In 2024, T&E ranked Eurostar last among 27 European train companies based on a number of service-related indicators. Eurostar landed 26th in terms of prices, tied last for cycling friendliness, and scored below average in terms of reliability, its traveller experience, and its compensation policies. On pricing in particular, the report called on the EU to make international rail travel cheaper by dropping international tolls, and VAT on international trips.",
+     "Over the years, Eurostar has changed its travel classes a number of times. As of January 2026, there are three classes: Standard, Plus and Premier. In Plus, passengers benefit from \"extra comfy seating,\" additional work space, and a meal service. Premier passengers benefit from additional ticket flexibility, dedicated priority boarding lanes, premium food, and lounge access.",
+     "Eurostar's fares were significantly higher in its early years; the cheapest fare in 1994 was £99 (€128) return. In 2002, Eurostar was planning cheaper fares, an example of which was an offer of £50-day returns from London to Paris or Brussels. By March 2003, the cheapest fare from the UK was £59 return, available all year around. In June 2009 it was announced that one-way single fares would be available at £31 at the cheapest. Competition between Eurostar and airline services was a large factor in ticket prices being reduced from the initial levels. As of January 2026, adult single tickets start from £39, though Eurostar Snap (a last-minute, non-refundable service) may offer cheaper tickets. Interrail and Eurail passes can be used on Eurostar services for a special fare."
+    ]
+   },
+   {
+    "heading": "Environmental initiatives",
+    "paras": [
+     "In 2006, Eurostar's Environment Group was set up, with the aim of making changes in the Eurostar services' daily running to decrease negative environmental impact. In 2007, Eurostar said they would become the world's first carbon-neutral train service through its launch of \"Tread Lightly,\" an environmental programme with the goal of reducing the service's carbon-dioxide emissions by 25% by 2012. In the grand opening ceremony of London St Pancras International, one of the Eurostar trains was given the name 'Tread Lightly', said to symbolise their smaller impact on the environment compared to planes.",
+     "The programme included: reducing power consumption on its rolling stock; sourcing more electricity from lower-emission generators; adding new controls on lighting, heating, and air conditioning; reducing paper usage via electronic tickets; recycling water and employee uniforms; sourcing all food on board from Britain, France, or Belgium. Drivers were trained in techniques to achieve maximum energy efficiency, and lighting was minimised; the provider of the bulk of the energy for the Channel Tunnel was switched to nuclear power stations in France. Eurostar also funded three renewable energy projects in developing regions around the world: a windfarm in Tamil Nadu, India; a micro-hydropower project in China; and a plan specifying improvements on fuel consumption of three-wheeler taxis in Indonesia. By 2008, Eurostar's environmental credentials had become a key branding component.",
+     "In 2019, Eurostar removed all single-use plastics from its trains between London and Paris. Now the trains serve only wooden cutlery, recyclable cans of water, glass wine bottles, paper-based coffee cups, and eco-friendly food packaging. Eurostar partnered with the Woodland Trust, ReforestAction, and Trees for All in 2020, with the goal of planting 20,000 trees each year in woodlands along its routes across the UK, Belgium, and the Netherlands."
+    ]
+   },
+   {
+    "heading": "Records and awards",
+    "paras": [
+     "The Channel Tunnel used by Eurostar services holds the record for having the longest underwater section of any tunnel in the world, and is the third-longest railway tunnel (behind the Seikan Tunnel and the Gotthard Base Tunnel) in the world.",
+     "On 30 July 2003, a Eurostar train set a new British speed record of 334.7 km/h (210 mph) on the first section of the \"High Speed 1\" railway between the Channel Tunnel, and Fawkham Junction in north Kent, two months before official public services began running.",
+     "On 16 May 2006, Eurostar set a new record for the longest non-stop high-speed journey, a distance of 1,421 km (883 mi) from London to Cannes taking 7 hours 25 minutes."
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "label": "What it is",
+    "value": "rail brand, train service, passenger train service",
+    "prop": "P31",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P31",
+    "refs": []
+   },
+   {
+    "label": "Country",
+    "value": "United Kingdom, Belgium, France, Netherlands",
+    "prop": "P17",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P17",
+    "refs": []
+   },
+   {
+    "label": "Operated by",
+    "value": "Eurostar International, THI Factory",
+    "prop": "P137",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P137",
+    "refs": [
+     {
+      "url": "",
+      "work": "Sustainability Report 2024"
+     },
+     {
+      "url": "https://www.brusselstimes.com/belgium/713022/nicotine-pouches-thalys-and-social-tariffs-what-changes-in-belgium-on-1-october",
+      "work": "The Brussels Times"
+     }
+    ]
+   },
+   {
+    "label": "Introduced",
+    "value": "1994-11-14",
+    "prop": "P571",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P571",
+    "refs": []
+   },
+   {
+    "label": "Track gauge",
+    "value": "standard-gauge railway",
+    "prop": "P1064",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P1064",
+    "refs": []
+   },
+   {
+    "label": "Terminus",
+    "value": "Amsterdam Central station, St Pancras railway station, Gare du Nord, Dortmund Central Station",
+    "prop": "P559",
+    "statement": "https://www.wikidata.org/wiki/Q156013#P559",
+    "refs": []
+   }
+  ],
+  "wikidata": "https://www.wikidata.org/wiki/Q156013",
+  "gallery": [
+   [
+    "3015 at Calais Frethun.jpg",
+    "Andrewrabbott",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "37603 at North Pole A.jpg",
+    "Oxyman",
+    "CC BY 2.5"
+   ],
+   [
+    "73130 eurostar 73 on railtour 28956614145.jpg",
+    "Justin Foulger",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "British Rail Class 374 (eurostar e320).jpg",
+    "ChilternSam",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "British Rail Class 92 92018 at Bescot.jpg",
+    "Matthew Black from London, UK",
+    "CC BY-SA 2.0"
+   ],
+   [
+    "Croisement Thalys-Eurostar Neige en Savoie (février 2023).JPG",
+    "Florian Pépellin",
+    "CC BY-SA 4.0"
+   ],
+   [
+    "DSC 7230-voies-de-la-gare-d.jpg",
+    "Pline",
+    "CC BY-SA 3.0"
+   ],
+   [
+    "Eurostar (SNCF TGV-TMST - British Rail Class 373) - Flickr - skinnylawyer.jpg",
+    "skinnylawyer from Los Angeles, California, USA",
+    "CC BY-SA 2.0"
+   ]
+  ],
+  "img": {
+   "p": "7/70/2_Eurostar_e320_St_Pancras_Station_2024-04-22.jpg",
+   "a": "Amanda Slater",
+   "l": "CC BY-SA 2.0"
+  },
+  "retrieved": "2026-12-01"
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "long_addresses_fixed": 0,
+ "search_index": 29093,
+ "with_page": 5885,
+ "search_only": 23208,
+ "candidates_checked": 22324,
+ "passed_qa": 802,
+ "rejected": {
+  "no English Wikipedia introduction of 400+ characters": 19975,
+  "fewer than 4 Wikidata facts": 901,
+  "photo license not clearly free": 361,
+  "introduction doesn't name the record": 261,
+  "no country": 24
+ },
+ "passed_by_group": {
+  "trains": 747,
+  "railways": 40,
+  "stations": 15
+ },
+ "batches": [
+  {
+   "n": 1,
+   "file": "data/world/batch/batch-01.json",
+   "pages": {
+    "trains": 1223,
+    "railways": 120,
+    "stations": 157
+   },
+   "total": 1500,
+   "min_score": 18.6
+  }
+ ]
+}

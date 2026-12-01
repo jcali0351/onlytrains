@@ -61,11 +61,13 @@
     return id;
   }
   const meta = JSON.parse(await raw("data/world/meta.json"));
-  const total = Object.values(meta.sets).reduce((a, b) => a + b, 0), nc = Object.keys(meta.countries).filter((c) => c !== "ZZ").length;
+  // the figures the pages show: records with a photo (the search index) and the countries those come from, as in
+  // tools/cms_world_identity.js; "total" (every record, with or without a photo) only where the text says so
+  const total = Object.values(meta.pics || meta.sets).reduce((a, b) => a + b, 0), nc = (meta.pic_countries || Object.keys(meta.countries).filter((c) => c !== "ZZ")).length;
   const fmt = (n) => n.toLocaleString("en-US");
   await page("world-trains", "World trains", [
     nb("text", { heading: "The World Trains Database", body: "<p>" + fmt(total) + " trains, locomotives, named trains, railways, stations, heritage lines and railway museums from " + nc +
-      " countries. Search by name, choose a country, a type or an era, and open any record for its facts and photo. Every country has its own view: <a href=\"world-countries.html\">browse by country</a>.</p>" }),
+      " countries, every one with a photo. Search by name, choose a country, a type or an era, and open any record for its facts and photo. Every country has its own view: <a href=\"world-countries.html\">browse by country</a>.</p>" }),
     nb("html", { html: '<div class="ot-world"></div>' }),
   ], { in_menu: true, seo_description: "Every train class, locomotive, named train, railway company, major station, heritage railway and railway museum in the world, by country." });
   await page("world-countries", "Trains by country", [

@@ -3,7 +3,7 @@
    Entries under "en" update the English page itself. Run in a signed-in CMS tab:
      window.OTI = { raw: "https://raw.githubusercontent.com/jcali0351/onlytrains/<commit>/", deploy: true };
      eval(await (await fetch(OTI.raw + "tools/cms_i18n.js")).text())
-   Progress: window.OTI_LOG; window.OTI_DONE. Safe to run again: each translation is refilled from the English page. */
+   OTI.only = ["index"] fills just those pages. Progress: window.OTI_LOG; window.OTI_DONE. Safe to run again: each translation is refilled from the English page. */
 (async () => {
   const OTI = Object.assign({ site: 59, langs: ["de", "ja"], deploy: false }, window.OTI || {});
   const LOG = (window.OTI_LOG = []); window.OTI_DONE = false;
@@ -34,12 +34,29 @@
   };
   let pages = await pageIds();
   const builder = async (id) => JSON.parse((await doc("/sites/" + sid + "/builder/" + id)).querySelector("#builder-data").textContent);
-  const fill = (blocks, over) => blocks.map((b, i) => {
-    const c = JSON.parse(JSON.stringify(b)); c.id = Math.random().toString(16).slice(2, 10);
-    if (over && over[String(i)]) c.data = Object.assign({}, c.data, over[String(i)]);
-    return c;
-  });
+  // a translation names its blocks by position ("3"), or by the English heading ("h:Around the world") or type ("type:hero",
+  // the first block of that type). With names, the translated page keeps only the named blocks, plus an empty widget holder
+  // (an html block with no text, e.g. <div class="ot-today"></div>) right after a kept one, so no English section is left in it.
+  const norm = (h) => String(h || "").replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim().toLowerCase();
+  const named = (over) => !!over && Object.keys(over).some((k) => /^(h|type):/.test(k));
+  const clone = (b) => { const c = JSON.parse(JSON.stringify(b)); c.id = Math.random().toString(16).slice(2, 10); return c; };
+  const fill = (blocks, over) => {
+    if (!named(over)) return blocks.map((b, i) => { const c = clone(b); if (over && over[String(i)]) c.data = Object.assign({}, c.data, over[String(i)]); return c; });
+    const O = {}; for (const [k, v] of Object.entries(over)) O[k.startsWith("h:") ? "h:" + norm(k.slice(2)) : k] = v;
+    const seen = {}, out = []; let prev = false;
+    for (const b of blocks) {
+      const keys = []; const h = norm((b.data || {}).heading);
+      if (h) keys.push("h:" + h);
+      if (!seen[b.type]) { seen[b.type] = 1; keys.push("type:" + b.type); }
+      const k = keys.find((x) => O[x]);
+      if (k) { const c = clone(b); c.data = Object.assign({}, c.data, O[k]); out.push(c); prev = true; }
+      else if (prev && b.type === "html" && !String((b.data || {}).html || "").replace(/<[^>]*>/g, "").trim()) out.push(clone(b));
+      else prev = false;
+    }
+    return out;
+  };
   for (const [slug, langs] of Object.entries(T)) {
+    if (OTI.only && !OTI.only.includes(slug)) continue;
     if (slug.startsWith("_") || !pages[slug]) { if (!slug.startsWith("_")) say("no page: " + slug); continue; }
     if (langs.en) {
       const bd = await builder(pages[slug]);

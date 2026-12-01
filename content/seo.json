@@ -1,13 +1,13 @@
 {
- "_about": "Search titles, descriptions, corrections and added guide and FAQ blocks for Only Trains' English pages, applied by tools/cms_seo.js. 'replace' swaps exact text in a page's existing blocks; 'after' blocks are added at the end (and replaced on the next run, matched by heading).",
+ "_about": "Search titles, descriptions, corrections and added guide and FAQ blocks for Only Trains' English pages, applied by tools/cms_seo.js. Figures are tokens ({{pics}}, {{countries}}, {{stockPics}} ...) counted from data/ when applied. 'replace' swaps exact text in a page's existing blocks; 'after' blocks are added at the end (and replaced on the next run, matched by heading).",
  "index": {
   "seo_title": "Only Trains: Live Train Map and World Railway Database",
-  "seo_description": "Watch passenger trains move on a live map, explore 29,000 trains, railways and stations from 132 countries with photos, and watch live railcams.",
+  "seo_description": "Watch passenger trains move on a live map, explore {{pics}} trains, railways and stations from {{countries}} countries with photos, and watch live railcams.",
   "replace": [
-   ["Explore 45,581 trains, railways and stations from 150 countries", "Explore more than 29,000 trains, railways and stations from 132 countries, every one with a photo"],
-   ["<strong>17,745</strong> train and locomotive classes, <strong>10,977</strong> named trains, <strong>4,998</strong> railway companies and <strong>6,278</strong> major stations from 150 countries", "<strong>12,473</strong> train and locomotive classes, <strong>5,154</strong> named trains, <strong>1,726</strong> railway companies and <strong>6,231</strong> major stations from 132 countries, each with a photo"],
-   ["45,581 train classes, locomotives, named trains, railways, stations and heritage lines from 150 countries", "29,093 train classes, locomotives, named trains, railways, stations and heritage lines from 132 countries, each with a photo"],
-   ["from America's great union stations to the railways of 150 countries", "from America's great union stations to the railways of 132 countries"]
+   ["Explore 45,581 trains, railways and stations from 150 countries", "Explore {{pics}} trains, railways and stations from {{countries}} countries, every one with a photo"],
+   ["<strong>17,745</strong> train and locomotive classes, <strong>10,977</strong> named trains, <strong>4,998</strong> railway companies and <strong>6,278</strong> major stations from 150 countries", "<strong>{{stockPics}}</strong> train and locomotive classes, <strong>{{servicesPics}}</strong> named trains, <strong>{{railwaysPics}}</strong> railway companies and <strong>{{stationsPics}}</strong> major stations from {{countries}} countries, each with a photo"],
+   ["45,581 train classes, locomotives, named trains, railways, stations and heritage lines from 150 countries", "{{pics}} train classes, locomotives, named trains, railways, stations and heritage lines from {{countries}} countries, each with a photo"],
+   ["from America's great union stations to the railways of 150 countries", "from America's great union stations to the railways of {{countries}} countries"]
   ],
   "after": [
    {"type": "faq", "data": {"heading": "Questions about Only Trains", "items": [
@@ -20,9 +20,9 @@
   ]
  },
  "world-trains": {
-  "seo_title": "World Trains Database: 29,000 Trains, Railways and Stations",
-  "seo_description": "Search the world's train classes, preserved locomotives, named trains, railway companies, stations and heritage railways from 132 countries, with photos.",
-  "replace": [["45,581 trains, locomotives, named trains, railways, stations, heritage lines and railway museums from 150 countries", "29,093 trains, locomotives, named trains, railways, stations, heritage lines and railway museums from 132 countries, every one with a photo"]],
+  "seo_title": "World Trains Database: {{pics}} Trains, Railways and Stations with Photos",
+  "seo_description": "Search {{pics}} train classes, preserved locomotives, named trains, railway companies, stations and heritage railways from {{countries}} countries, with photos.",
+  "replace": [["45,581 trains, locomotives, named trains, railways, stations, heritage lines and railway museums from 150 countries", "{{pics}} trains, locomotives, named trains, railways, stations, heritage lines and railway museums from {{countries}} countries, every one with a photo"]],
   "after": [
    {"type": "text", "data": {"heading": "How to use the World Trains Database", "body": "<p>The database is split into six collections. <strong>Train and locomotive classes</strong> are the designs, such as the Shinkansen N700 or British Rail Class 66. <strong>Individual locomotives</strong> are single engines with their own story, like Flying Scotsman or Union Pacific Big Boy 4014. <strong>Named trains</strong> are services such as the Orient Express, the Glacier Express or the Indian Pacific. <strong>Railway companies</strong>, <strong>major stations</strong> and <strong>heritage railways and museums</strong> complete the picture.</p><p>Search by name, then narrow the list by country, type or era. Sort oldest first to walk through railway history, or newest first to see what is running today. Open any card for its facts, its photo with credit, and links to Wikipedia, Wikidata, the official site and the map.</p><p>Many records have a page of their own, with an introduction and every fact in full; the best-known trains, railways and stations of each country are gathered on the <a href=\"world-countries.html\">country pages</a>. Want to see two designs side by side? Use <a href=\"compare.html\">Compare trains</a>.</p>"}},
    {"type": "faq", "data": {"heading": "Questions about the database", "items": [
@@ -160,7 +160,7 @@
  "compare": {"seo_title": "Compare Trains: Speed, Power and Numbers Built", "seo_description": "Put any two locomotives or train classes side by side: top speed, power, how many were built and when they ran. 12,000 classes with photos."},
  "sounds": {"seo_title": "Train Sounds: Horns, Whistles, Steam and Crossings", "seo_description": "Listen to freely licensed railway sounds: train horns, steam locomotives at work, level-crossing bells and station announcements, all credited."},
  "where-now": {"seo_title": "Where Is It Now? Preserved Locomotives on a Map", "seo_description": "Where famous preserved locomotives and trains are today: museums, heritage railways and parks on a world map. Search for Flying Scotsman, Big Boy and more."},
- "world-countries": {"seo_title": "Trains and Railways by Country", "seo_description": "The railways of 132 countries: train classes, locomotives, named trains, railway companies, stations and heritage lines with photos.", "replace": [["The railways of 150 countries.", "The railways of 132 countries."]]},
+ "world-countries": {"seo_title": "Trains and Railways by Country", "seo_description": "The railways of {{countries}} countries: train classes, locomotives, named trains, railway companies, stations and heritage lines with photos.", "replace": [["The railways of 150 countries.", "The railways of 132 countries."]]},
  "embed": {"seo_title": "Free Live Train Map and Railcam Embeds", "seo_description": "Put a live train map or a railcam on your museum, club or blog website for free: choose what to show and copy the code."},
  "rail-news": {"seo_title": "Rail News: Railway Headlines from Around the World", "seo_description": "Daily railway news headlines from railways, transport agencies and the railway press, by country, each linking to its source."},
  "this-week": {"seo_title": "This Week in Railways: Anniversaries, Railcam and News", "seo_description": "The locomotive and railcam of the week, this week's railway anniversaries and the latest rail news from around the world."},
