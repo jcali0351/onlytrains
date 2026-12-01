@@ -490,3 +490,13 @@ body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 .ot-pics figcaption b { display: block; font-size: .9rem; color: #1C2B3A; }
 @media (max-width: 640px) { .ot-fig.r, .ot-fig.l { float: none; width: 100%; margin: 6px 0 16px; } }
 @media (prefers-reduced-motion: reduce) { .ot-pics figure { transition: none; } .ot-pics figure:hover { transform: none; } }
+
+/* a strip of three photos under each page's introduction (tools/cms_content.js) */
+.ot-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 4px; }
+.ot-strip figure { margin: 0; position: relative; border-radius: 12px; overflow: hidden; background: #111; box-shadow: 0 18px 34px -24px rgba(0,0,0,.6); }
+.ot-strip img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .6s ease; }
+.ot-strip figure:hover img { transform: scale(1.05); }
+.ot-strip figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 10px 8px; font-size: .72rem; color: rgba(255,255,255,.85); background: linear-gradient(180deg, transparent, rgba(0,0,0,.75)); }
+.ot-strip figcaption b { display: block; font-size: .9rem; color: #fff; }
+@media (max-width: 640px) { .ot-strip { grid-template-columns: 1fr 1fr; } .ot-strip figure:nth-child(3) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .ot-strip img { transition: none; } .ot-strip figure:hover img { transform: none; } }

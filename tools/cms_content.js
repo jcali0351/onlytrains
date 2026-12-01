@@ -31,7 +31,7 @@
 
   const list = await (await fetch("/sites/" + sid + "/pages")).text();
   const pages = {}; list.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pages[s || "index"] = +id; return ""; });
-  const MINE = /class="ot-deep"|class="ot-pics"/;
+  const MINE = /class="ot-deep"|class="ot-pics"|class="ot-strip"/;
   const slugs = [...new Set(Object.keys(MORE).concat(Object.keys(PH)))].filter((s) => !s.startsWith("_") && pages[s]);
   let n = 0;
   await pool(slugs, 3, async (slug) => {
@@ -42,19 +42,19 @@
     if (sec.length) {
       let side = 0;
       const html = '<div class="ot-deep">' + sec.map((s) => {
-        const f = photos.shift();
-        const paras = s.p.map((t) => "<p>" + t + "</p>");
-        if (f) paras.splice(1, 0, fig(f, side++ % 2 ? "l" : "r"));
-        return "<h2>" + esc(s.h) + "</h2>" + paras.join("");
+        // a photo beside every paragraph, alternating sides
+        return "<h2>" + esc(s.h) + "</h2>" + s.p.map((t) => { const f = photos.shift(); return (f ? fig(f, side++ % 2 ? "l" : "r") : "") + "<p>" + t + "</p>"; }).join("");
       }).join("") + "</div>";
       add.push(nb("html", { html }));
     }
-    const rest = photos.slice(0, 9);
+    const rest = photos.slice(3, 18);
     if (rest.length >= 3) add.push(nb("html", { html: '<h2 class="ot-pics-h">In pictures</h2><div class="ot-pics">' + rest.map((x) =>
       '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(img(x.p, 500)) + '"><figcaption><b>' + esc(x.t) + "</b>" + esc([x.type, x.y].filter(Boolean).join(", ")) + "<br>" + credit(x) + "</figcaption></a></figure>").join("") + "</div>" }));
-    if (!add.length) return;
+    const strip = photos.length >= 3 ? nb("html", { html: '<div class="ot-strip">' + photos.splice(0, 3).map((x) => '<figure><a href="' + href(x) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(img(x.p, 640)) + '"></a><figcaption><b>' + esc(x.t) + "</b>" + credit(x) + "</figcaption></figure>").join("") + "</div>" }) : null;
+    if (!add.length && !strip) return;
     const at = blocks.findIndex((b) => b.type === "faq" || b.type === "cta");       // before the FAQ / call to action, else at the end
     if (at >= 0) blocks.splice(at, 0, ...add); else blocks.push(...add);
+    if (strip) { const first = blocks.findIndex((b) => b.type === "text"); blocks.splice(first >= 0 ? first + 1 : 0, 0, strip); }
     await api("PATCH", "/api/pages/" + pages[slug], { blocks }); n++;
   });
   say("pages with new content and photos: " + n);

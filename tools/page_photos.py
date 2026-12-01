@@ -28,7 +28,7 @@ def photo(s, r):
     return {"q": r[0], "p": im["p"], "t": r[1], "a": im.get("a", ""), "l": im.get("l", ""), "page": page.get(r[0], ""), "set": s,
             "type": meta["types"][s][r[3]], "cc": r[2].split("|")[0], "y": r[4]}
 
-def pick(test, n=12, key=None):
+def pick(test, n=30, key=None):
     METRO = re.compile(r"metro|subway|underground|tram|light rail|u-bahn|s-bahn station|monorail|yamanote|marmaray|lineb", re.I)
     c = [(s, r) for s, r in rows if r[5] and test(s, r) and not r[1][:1].islower()
          and not (s != "places" and METRO.search(meta["types"][s][r[3]] + " " + r[1]))]
