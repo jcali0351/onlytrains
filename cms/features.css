@@ -524,3 +524,6 @@ body .otl-tile img, body .otl-tile:hover img { filter: none !important; opacity:
 .ot-gfig img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .ot-gfig figcaption { padding: 6px 9px; font-size: .72rem; color: #565D69; line-height: 1.3; }
 @media (max-width: 640px) { .ot-gfig { float: none; width: 100%; margin: 6px 0 12px; } }
+
+/* the glossary and the in-depth sections use the full content width, so their right edge lines up with the photos */
+body .ot-gloss, body .ot-deep { max-width: none; }
