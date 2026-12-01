@@ -500,3 +500,13 @@ body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 .ot-strip figcaption b { display: block; font-size: .9rem; color: #fff; }
 @media (max-width: 640px) { .ot-strip { grid-template-columns: 1fr 1fr; } .ot-strip figure:nth-child(3) { display: none; } }
 @media (prefers-reduced-motion: reduce) { .ot-strip img { transition: none; } .ot-strip figure:hover img { transform: none; } }
+
+/* hero and banner text: in the middle of the picture, aligned left, on every page */
+body .ot-banner { align-items: center !important; }
+body .ot-banner .otb-in { padding-top: 40px; padding-bottom: 40px; }
+body .otb-slides::before { content: ""; position: absolute; inset: 0; z-index: 3; background: linear-gradient(90deg, rgba(10,12,15,.62) 0%, rgba(10,12,15,.3) 45%, rgba(10,12,15,0) 75%); pointer-events: none; }
+body .hero.ot-slideshow, body .hero.at-hero { align-items: center; justify-content: flex-start; }
+body .hero.ot-slideshow > .hero-in, body .hero.at-hero > .hero-in { text-align: left !important; margin-left: auto; margin-right: auto; width: 100%; max-width: 1200px; box-sizing: border-box; padding-left: clamp(20px, 4vw, 40px); padding-right: clamp(20px, 4vw, 40px); }
+body .hero.ot-slideshow .hero-in > *, body .hero.at-hero .hero-in > * { margin-left: 0 !important; margin-right: 0 !important; text-align: left !important; }
+body .hero.ot-slideshow .hero-in .lead, body .hero.at-hero .hero-in p { max-width: 640px; }
+body .hero.ot-slideshow .actions, body .hero.at-hero .actions { justify-content: flex-start !important; }
