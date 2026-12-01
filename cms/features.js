@@ -1303,6 +1303,38 @@
     }).catch(function (e) { if (window.console) console.error("Only Trains:", e); box.innerHTML = "<p>This week’s page didn’t load. Please refresh the page.</p>"; });
   })();
 
+  // ---------------------------------------------------------------- 28. the logo parade above the footer (logos.json, written by tools/cms_content.js)
+  // Railway company logos drifting in two rows; each links to its railway. Paused on hover and focus; still for reduced motion.
+  (function () {
+    if (window.self !== window.top) return;
+    var foot = $("footer"); if (!foot || $(".ot-logos")) return;
+    fetch(siteRoot() + "logos.json").then(function (r) { return r.json(); }).then(function (Lg) {
+      if (!Lg || Lg.length < 8) return;
+      var half = Math.ceil(Lg.length / 2), rows = [Lg.slice(0, half), Lg.slice(half)];
+      var tile = function (x) {
+        return '<a class="otl-tile" href="' + esc(x.href) + '" title="' + esc(x.t) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
+      };
+      var sec = document.createElement("section"); sec.className = "ot-logos"; sec.setAttribute("aria-label", "Railway companies in Only Trains");
+      sec.innerHTML = '<div class="wrap"><p class="otl-h"><b>' + Lg.length + " railways</b> from around the world, past and present " + '<a href="railroads.html">US railroads</a> · <a href="world-trains.html#set=railways">World railways</a></p></div>' +
+        rows.map(function (r, i) { return '<div class="otl-row' + (i ? " rev" : "") + '"><div class="otl-track">' + r.map(tile).join("") + r.map(tile).join("").replace(/<a /g, '<a aria-hidden="true" tabindex="-1" ') + "</div></div>"; }).join("");
+      foot.parentNode.insertBefore(sec, foot);
+    }).catch(function () { /* no logos file */ });
+  })();
+
+  // ---------------------------------------------------------------- 27. full-height slideshows: a "scroll down" cue on the hero and the banner
+  (function () {
+    function cue(host) {
+      if (!host || host.querySelector(".ot-cue")) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "ot-cue"; b.setAttribute("aria-label", "Scroll to the content");
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      b.addEventListener("click", function () { var n = host.nextElementSibling; while (n && n.offsetHeight === 0) n = n.nextElementSibling; if (n) n.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" }); });
+      if (getComputedStyle(host).position === "static") host.style.position = "relative";
+      host.appendChild(b);
+    }
+    cue($(".hero"));
+    var t = 0, w = setInterval(function () { var b = $(".ot-banner"); if (b) { cue(b); clearInterval(w); } else if (++t > 20) clearInterval(w); }, 250);   // the banner is added once its photo list loads
+  })();
+
   // ---------------------------------------------------------------- 7. record pages: no repeated facts
   (function () {
     var e = $(".tw-entry"); if (!e) return;

@@ -1,0 +1,152 @@
+{
+ "_about": "In-depth sections for Only Trains' pages, applied by tools/cms_content.js: each page gets an 'In depth' block (these sections with photos from content/page-photos.json woven in) and an 'In pictures' gallery.",
+ "index": {"sections": [
+  {"h": "Why trains still matter", "p": [
+   "Railways move more people and goods with less energy than almost any other kind of transport. A single freight train can carry the load of several hundred trucks; a busy high-speed line carries as many people as a sixteen-lane motorway. In the two centuries since George Stephenson's Rocket won the Rainhill Trials in 1829, trains have tied continents together, set the world's clocks and built its cities.",
+   "Railways are also living history. In one afternoon you can ride behind a steam locomotive older than your grandparents, then watch a 300 km/h Shinkansen on a live camera in Japan. Only Trains brings both worlds together: what is running right now, and the stories, machines and places that made it possible."]},
+  {"h": "Start exploring", "p": [
+   "New here? Open the <a href=\"live-map.html\">live map</a> to watch passenger trains move across North America, Finland and Norway, then switch on Railcams to see live video from more than a hundred lineside cameras. Browse the <a href=\"world-trains.html\">World Trains Database</a> by country, type or era; plan a trip with <a href=\"rail-journeys.html\">Great rail journeys</a> and <a href=\"heritage-railways.html\">heritage railways</a>; or test yourself with the <a href=\"quiz.html\">daily train quiz</a>.",
+   "Railfans will find the deep end too: <a href=\"train-radio.html\">railroad radio channels</a>, <a href=\"crossings.html\">grade crossing data</a>, a <a href=\"light-planner.html\">photography light planner</a>, <a href=\"unit-lookup.html\">locomotive number lookup</a> and <a href=\"family-trees.html\">railroad family trees</a>. Everything is free, and every record says where its facts come from."]}
+ ]},
+ "world-trains": {"sections": [
+  {"h": "Thirty thousand trains, one place", "p": [
+   "The World Trains Database brings together what the world's railway enthusiasts, historians and archivists have recorded about trains on Wikidata, the free knowledge base behind Wikipedia, and pairs every record with a freely licensed photograph from Wikimedia Commons. Only records with a photo are shown, so every card is something you can see.",
+   "The result is the broadest picture of railways anywhere online: steam engines from the 1820s and maglevs of the 2020s, commuter trains and luxury expresses, Japanese stations and Swiss heritage lines. Use the country menu to explore one nation's railways, or sort by year to watch railway technology evolve decade by decade."]},
+  {"h": "What each record tells you", "p": [
+   "Each card opens a record with the facts Wikidata holds: who built it and who ran it, when it entered service and when it was retired, top speed and power, wheel arrangement, track gauge, and the classes it replaced or was replaced by. Stations add their opening year, platforms and yearly passengers; heritage railways and museums add their location on the map.",
+   "The best-known trains, railways and stations have full pages of their own, with an introduction from Wikipedia. From any record you can jump to its Wikipedia article, its Wikidata entry and its official site, or press I've seen it to add it to your own spotting log in <a href=\"my-trains.html\">My trains</a>."]}
+ ]},
+ "locomotives": {"sections": [
+  {"h": "Three ages of the locomotive", "p": [
+   "For more than a century the steam locomotive was the railway. Coal or oil heated water in a boiler; steam pushed pistons; rods turned the driving wheels. Steam engines were simple to repair and could be pushed far beyond their nominal power for short bursts, but they were thirsty, dirty and needed constant attention, and they rarely turned more than a tenth of their fuel's energy into motion.",
+   "Diesel-electric locomotives, which took over in North America in the 1950s and most of the world soon after, use a diesel engine to make electricity for motors on the axles. They can run for days between servicing and work in multiple, several units driven from one cab. Electric locomotives go further still: drawing power from overhead wires or a third rail, they can pull harder and accelerate faster than anything carrying its own fuel, which is why the world's fastest trains are electric."]},
+  {"h": "Famous engines you can still see", "p": [
+   "Many of history's great locomotives survive. Stephenson's Rocket is in the Science Museum Group collection in Britain; the record-breaking LNER A4 Mallard is at the National Railway Museum in York; Pennsylvania Railroad GG1 electrics are preserved at several American museums. A few still work: Union Pacific's Big Boy 4014, restored in 2019, tours the Union Pacific network.",
+   "Find where any famous engine lives today with <a href=\"where-now.html\">Where is it now?</a>, or look one up by its number with the <a href=\"unit-lookup.html\">unit lookup</a>."]}
+ ]},
+ "railroads": {"sections": [
+  {"h": "How America's railroads were built", "p": [
+   "The first common-carrier railroad in the United States, the Baltimore and Ohio, was chartered in 1827. Within thirty years a web of short lines covered the East, built by hundreds of separate companies, often to different gauges. The first transcontinental railroad, completed at Promontory Summit, Utah, on 10 May 1869, joined the Central Pacific and Union Pacific and cut the journey from coast to coast from months to about a week.",
+   "Land grants, private capital and fierce competition produced a vast network: about 254,000 miles at its peak around 1916. Then came competition from cars, trucks and airlines, a wave of bankruptcies in the 1960s and 1970s, the creation of Amtrak in 1971 and Conrail in 1976, and the Staggers Act of 1980, which deregulated freight railroads and set off the mergers that produced today's big systems."]},
+  {"h": "Reading a railroad's record", "p": [
+   "Each railroad record shows its reporting marks, headquarters and track gauge, when it was founded and, for former railroads, when it ended. Predecessors and successors show where it came from and what it became, and many records list the locomotives in Only Trains that ran on it. Follow those links and you can trace a modern system such as CSX back through Chessie and Seaboard to the Baltimore and Ohio itself.",
+   "Only railroads with a logo or a train photo are listed. Know of a photo with a free license? <a href=\"submit.html\">Send it in</a>."]}
+ ]},
+ "stations": {"sections": [
+  {"h": "The golden age of station building", "p": [
+   "Between about 1890 and 1930, American railroads competed to build the grandest gateways to their cities. New York's Grand Central Terminal of 1913, Washington Union Station of 1907, Chicago Union Station of 1925 and Los Angeles Union Station of 1939 used marble, vaulted ceilings and vast waiting rooms to announce that the railroad had arrived. Smaller cities built handsome brick and stone depots in the styles of the day.",
+   "When passenger trains declined after the Second World War, many great stations were demolished; the loss of New York's original Pennsylvania Station in 1963 helped launch the modern historic preservation movement. Others were saved and restored, and today some, like Denver Union Station, are busy transport hubs again."]},
+  {"h": "Stations around the world", "p": [
+   "The world's busiest stations are in Japan, where Shinjuku in Tokyo handles millions of passengers a day across railway and subway lines. Europe's great termini, from Paris Gare du Nord to Milano Centrale and Antwerpen-Centraal, are architectural landmarks in their own right. Explore them in the <a href=\"world-trains.html#set=stations\">World Trains Database</a>, and see live departures for stations in Finland, Norway and Switzerland on the <a href=\"departures.html\">departure boards</a>."]}
+ ]},
+ "museums": {"sections": [
+  {"h": "What railway museums keep", "p": [
+   "Railway museums preserve more than locomotives. Their collections hold passenger cars from royal saloons to third-class coaches, signal boxes and lever frames, station furniture and tickets, uniforms, timetables, posters and the drawings engineers used to build it all. Many museums occupy historic railway buildings themselves: roundhouses with turntables, engine sheds and old stations.",
+   "Some of the world's largest are national institutions: the National Railway Museum in York, the Cité du Train in Mulhouse, the Railway Museum in Saitama near Tokyo and the California State Railroad Museum in Sacramento. Others are small volunteer-run collections that open on summer weekends and know their local line better than anyone."]},
+  {"h": "Getting the most from a visit", "p": [
+   "Check the museum's calendar before you go: many hold steam days, cab visits and workshop tours a few times a year, and these are the best days to visit. Ask whether the restoration shop is open to visitors, and look for brake-van or footplate rides. Families should look for museums with miniature railways and play areas.",
+   "Use <a href=\"where-now.html\">Where is it now?</a> to find which museum keeps a particular locomotive, and the map's Places layer to find museums near a trip you are planning."]}
+ ]},
+ "heritage-railways": {"sections": [
+  {"h": "How the heritage railway movement began", "p": [
+   "The heritage railway movement began in Wales in 1951, when volunteers took over the narrow-gauge Talyllyn Railway to save it from closure. The idea spread: the Ffestiniog followed, then the Bluebell Railway in Sussex, the first standard-gauge line saved by volunteers, which reopened in 1960. Britain now has well over a hundred heritage lines, and the movement spread across Europe, North America, Australia and beyond.",
+   "In the United States, tourist railroads such as the Strasburg Rail Road in Pennsylvania, the Durango and Silverton in Colorado and the Cass Scenic Railroad in West Virginia carry hundreds of thousands of passengers a year. Many are run by non-profit societies; some are commercial operators; all depend on skills that have otherwise disappeared, from boiler-making to firing a steam locomotive."]},
+  {"h": "Choosing a ride", "p": [
+   "Short rides of under an hour suit young children; full-day trips through mountains suit everyone else. Look for gala days, when several locomotives work at once, and for special trains such as dinner trains, autumn foliage trips and holiday services, which often sell out weeks ahead. Many lines also offer driver-experience courses where you can take the controls of a locomotive under supervision.",
+   "For longer journeys on main-line trains, see <a href=\"rail-journeys.html\">Great rail journeys</a>."]}
+ ]},
+ "rail-trails": {"sections": [
+  {"h": "From railroad to trail", "p": [
+   "The rail-trail idea grew in the United States in the 1960s as thousands of miles of branch lines closed. Their gentle grades, wide curves and engineered bridges made ready-made paths for walking, cycling and horse riding. The National Trails System Act of 1983 introduced railbanking, which lets an out-of-service corridor be used as a trail while keeping it available for possible future rail use.",
+   "Today there are tens of thousands of miles of rail-trails in the United States alone, many of them long-distance routes that cross whole states, and the idea has spread across Canada, Europe and beyond."]},
+  {"h": "Railroad history along the way", "p": [
+   "Rail-trails are outdoor railway museums. Look for mileposts and whistle posts, concrete culverts stamped with their building dates, stone abutments, tunnels and cuttings dug by hand, and depots restored as trailheads. Some trails keep sections of track or display a locomotive or caboose at the trailhead.",
+   "Every record here lists the railroad that built the line, so you can look it up in the <a href=\"railroads.html\">railroads database</a> and find out what ran there."]}
+ ]},
+ "model-trains": {"sections": [
+  {"h": "A hobby as old as the railway", "p": [
+   "Model trains appeared almost as soon as real ones. Early toys were floor runners with clockwork or live steam; Märklin introduced standardized track gauges in 1891, and electric trains followed in the early 1900s. In the United States, Lionel trains became a fixture under Christmas trees for generations of families.",
+   "The hobby split into two traditions that still exist: toy trains built for play and durability, and scale models built to match real locomotives in every detail. Today digital command control lets one operator run many trains independently, with realistic sound recorded from real locomotives."]},
+  {"h": "Modelling real railways", "p": [
+   "Many modellers recreate a particular railway, place and era, which is where Only Trains helps: the World Trains Database records when classes entered and left service, who ran them and what they looked like, and the railroad records show logos, reporting marks and family histories. Famous prototypes such as Flying Scotsman, Mallard and Big Boy are among the most modelled locomotives in the world.",
+   "Use <a href=\"compare.html\">Compare trains</a> to check the size and dates of two locomotive classes, and the <a href=\"world-trains.html\">World Trains Database</a> to see photos of the real thing."]}
+ ]},
+ "live-map": {"sections": [
+  {"h": "Where the live data comes from", "p": [
+   "Every train on the map is real and reports its own position. Amtrak, Brightline and VIA Rail positions come through the open Amtraker service; MBTA, the Long Island Rail Road and Metro-North publish their own realtime feeds; SEPTA's TrainView reaches the map through Only Trains' own relay; Finland's Fintraffic and Norway's Entur publish every train in their countries as open data.",
+   "Freight railroads keep their train positions private, so they don't appear. To watch freight, switch on Railcams: many cameras overlook busy freight main lines, and some are in places where you can watch several hundred trains a day."]},
+  {"h": "The map's layers", "p": [
+   "The orange rail lines come from OpenStreetMap and cover the whole world. Track owners and Crossings use US government data: the North American Rail Network shows which railroad owns each line, and the Federal Railroad Administration's inventory shows every grade crossing with its warning devices. Places adds stations, heritage railways and museums worldwide; Electrification and Gauge, from OpenRailwayMap, color every line by its power system or track width."]}
+ ]},
+ "railcams": {"sections": [
+  {"h": "The best places to watch", "p": [
+   "Some of the busiest railcams overlook places railfans travel across the world to see: the junctions of the American Midwest, where BNSF and Union Pacific main lines carry more than a hundred trains a day; mountain grades such as Cajon Pass in California, where freight trains climb slowly enough to study; and the busy approaches to Tokyo, Osaka and Nagoya, where Shinkansen pass every few minutes.",
+   "In Europe, Dutch and Czech cameras show some of the densest passenger timetables anywhere, and British cameras watch heritage lines where steam still runs. Use the country chips to find them."]},
+  {"h": "How the list is kept fresh", "p": [
+   "Live streams come and go, so Only Trains checks every morning which railway cameras are streaming, keeps only the ones live at that moment, and places each one on the map from the location in its title. That means the list is always short of dead links, and new cameras appear within a day of starting."]}
+ ]},
+ "rail-journeys": {"sections": [
+  {"h": "What makes a journey great", "p": [
+   "The great rail journeys share three things: landscapes no road reaches, engineering that is part of the show, and time to enjoy both. The Glacier Express crosses the Landwasser Viaduct into a tunnel in a cliff face; the Flåm Line descends more than 800 metres in twenty kilometres; the Indian Pacific crosses the Nullarbor Plain on 478 kilometres of dead-straight track.",
+   "Long-distance trains add the pleasure of the journey itself: a dining car with white tablecloths, an observation car with glass roofs, and the rhythm of a sleeping car at night. Many travellers say the people they meet on board are the best part."]},
+  {"h": "Before you book", "p": [
+   "Prices and classes vary widely, from a regular second-class seat on a scenic main line to all-inclusive luxury trains. Check whether the train runs daily or only a few times a week, whether reservations are compulsory, and whether rail passes such as the Swiss Travel Pass or Eurail cover it. Only Trains links each journey to its operator, where you will find current timetables and fares."]}
+ ]},
+ "departures": {"sections": [
+  {"h": "Live boards from open data", "p": [
+   "Finland, Norway and Switzerland publish their railways' live departures as open data, so any website can show them. The boards here read those feeds directly in your browser every minute: Fintraffic's Digitraffic in Finland, Entur in Norway, and the Swiss open transport data platform. They show the scheduled time, the train, its destination, the platform and any delay or cancellation, in the station's own local time.",
+   "On world station pages for those countries, the board appears automatically, found by the station's map position. Switzerland's railways are famous for punctuality; watch a Swiss board for a while and you will see why."]}
+ ]},
+ "safety": {"sections": [
+  {"h": "Why trains are more dangerous than they look", "p": [
+   "Trains are deceptively quiet and fast. Modern electric trains make little noise until they are very close, and an optical illusion makes it hard to judge how fast a large object is approaching: a train that looks far away can arrive in seconds. Trains also overhang the rails by about a metre on each side, so standing near the track is not safe even if you are not on it.",
+   "Most rail deaths are not accidents involving trains and vehicles but trespassers on the track. The rule is simple: be on the track only at a designated crossing, and only when it is clear."]},
+  {"h": "Photographing trains responsibly", "p": [
+   "The best railway photographs are taken from public places: station platforms, public footpaths and bridges, parks and official viewpoints. Use a longer lens rather than getting closer, never use flash toward a train crew at night, and never block signals or crew sightlines. Railway police and staff may ask what you are doing; a friendly explanation almost always resolves things.",
+   "Plan your shot with the <a href=\"light-planner.html\">light planner</a> and find legal locations among the <a href=\"spotting.html\">spotting locations</a>."]}
+ ]},
+ "timeline": {"sections": [
+  {"h": "Two hundred years in brief", "p": [
+   "Railways began as wagonways in the mines of Europe, where horses pulled carts along wooden and then iron rails. The first public railway, the Surrey Iron Railway, opened in 1803 using horses; the Stockton and Darlington of 1825 was the first public railway to use steam locomotives; and the Liverpool and Manchester of 1830 was the first intercity line run entirely by steam, with timetabled passenger trains.",
+   "The 19th century spread railways across every continent. The 20th brought electrification, diesel power, and the decline of passenger rail in many countries as cars and planes took over, until Japan's Shinkansen of 1964 began a high-speed revival that now reaches from France to China, where the world's largest high-speed network carries millions of passengers a day."]}
+ ]},
+ "where-now": {"sections": [
+  {"h": "How locomotives survive", "p": [
+   "When railways retire locomotives, most are scrapped. The ones that survive were saved by museums, preservation societies, cities that displayed them in parks, and sometimes by railways themselves, which kept famous engines for heritage trains. Some were bought by enthusiasts for little more than their scrap value and restored over decades.",
+   "Preserved locomotives move: they are lent to other museums, sent to workshops for overhaul and taken on tours. Always check a museum's website before travelling to see a particular engine."]}
+ ]},
+ "quiz": {"sections": [
+  {"h": "How to get better at identifying trains", "p": [
+   "Railfans identify trains by details: the shape of the nose and cab, the number and arrangement of axles, the livery, and the style of the headlights and windows. High-speed trains are easiest to tell apart by their noses, designed for aerodynamics and noise; steam locomotives by their wheel arrangement and the shape of the smokebox and chimney.",
+   "Learn the classics first, then branch out by country. Every answer in the quiz links to the train's record, so you can read about the ones you missed."]}
+ ]},
+ "sounds": {"sections": [
+  {"h": "Why trains sound the way they do", "p": [
+   "A steam locomotive's chuff is the exhaust steam blasting up the chimney, twice per cylinder per wheel turn, so a two-cylinder engine beats four times per turn of the driving wheels. Its whistle is the crew's voice, and railways had codes for signalling with it. North American diesels use air horns with three to five chimes, tuned to chords; the famous Nathan K5LA is a five-chime horn heard across the continent.",
+   "Level-crossing bells and gongs, station announcements and the clatter of wheels over rail joints complete the soundscape of the railway, and each country's sounds are different."]}
+ ]},
+ "compare": {"sections": [
+  {"h": "What the numbers mean", "p": [
+   "Top speed is the maximum a class is designed for in service, not always its record speed. Power is the continuous output at the wheels or at the engine, given in kilowatts and horsepower; it matters for acceleration and for hauling heavy trains up grades. Number built tells you how successful a design was: a few dozen for a specialist locomotive, thousands for a standard type.",
+   "Compare a steam locomotive with a modern electric and you will see how far the technology has come: a modern electric locomotive can deliver several times the continuous power of the largest steam engines."]}
+ ]},
+ "world-countries": {"sections": [
+  {"h": "Every country's railways are different", "p": [
+   "Each country's railways reflect its history and geography. Japan built a dense network of fast, frequent passenger trains; the United States built the world's largest freight network; Switzerland mastered mountain railways and punctuality; India built one of the world's biggest passenger networks; China has built the largest high-speed network in history in less than two decades.",
+   "Each country page gathers its best-known trains, railways, stations and heritage lines, with photos. Countries with fewer records link to the database filtered to that country."]}
+ ]},
+ "spotting": {"sections": [
+  {"h": "What makes a good spotting location", "p": [
+   "The best places to watch trains are public, safe and busy: a station with fast through trains, a park beside a junction, a road bridge with a public sidewalk over a main line. Good locations have a clear view in both directions, somewhere to stand away from traffic, and light that suits the time of day you plan to visit.",
+   "Every location listed on Only Trains is checked to be public ground. Use the <a href=\"light-planner.html\">light planner</a> to see where the sun will be, and listen to the <a href=\"train-radio.html\">railroad radio</a> to hear trains coming."]}
+ ]},
+ "about": {"sections": [
+  {"h": "Our principles", "p": [
+   "Every fact has a source, every photo has its author and license, and nothing on the site encourages anyone onto railway property. The data is open, so others can build on it, and we prefer linking to original sources over copying them.",
+   "Only Trains is built and maintained by Tenshi Systems with data from Wikidata, Wikimedia Commons, OpenStreetMap, OpenRailwayMap, US government agencies and the open data services of railways around the world. Corrections are welcome from anyone."]}
+ ]},
+ "blog": {"sections": [
+  {"h": "What we write about", "p": [
+   "The blog covers railway history, from the golden spike to the Shinkansen; explainers on how railways work, from track gauge to reporting marks; guides to riding, watching and photographing trains; and news from the railway world, always with sources. Articles link into the database, the live map and the tools, so you can see what you are reading about."]}
+ ]}
+}
