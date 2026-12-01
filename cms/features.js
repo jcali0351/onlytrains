@@ -2249,7 +2249,10 @@
       used.push(hit.t);
       var bq = document.createElement("aside"); bq.className = "ot-pull"; bq.setAttribute("aria-hidden", "true");
       bq.innerHTML = "<p>" + esc(hit.t.replace(/^[“"]|[”"]$/g, "")) + "</p>";
-      ps2[hit.k].insertAdjacentElement("afterend", bq);                       // just after the paragraph it comes from
+      // a paragraph away from the sentence it repeats, so it never sits right under its own words
+      if (ps2[hit.k + 1]) ps2[hit.k + 1].insertAdjacentElement("afterend", bq);
+      else if (ps2[hit.k - 1]) ps2[hit.k - 1].insertAdjacentElement("beforebegin", bq);
+      else ps2[hit.k].insertAdjacentElement("afterend", bq);
     }
   })();
 
