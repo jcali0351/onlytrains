@@ -545,3 +545,63 @@ body .hero .hero-text .actions { justify-content: flex-start !important; }
 .ot-gloss dt a { color: inherit; text-decoration: none; border-bottom: 2px solid rgba(180,83,9,.35); }
 .ot-gloss dt a:hover { border-bottom-color: currentColor; }
 @media (max-width: 640px) { .ot-fig, .ot-fig.r, .ot-fig.l { float: none; width: 100%; margin: 6px 0 16px; } }
+
+/* the photo band (.ot-band, features.js 29): 24 photos gliding by; paused on hover and focus; still for reduced motion */
+.ot-band { position: relative; overflow: hidden; margin: 10px 0 6px; padding: 4px 0 10px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+.otbd-track { display: flex; gap: 14px; width: max-content; animation: otbd-run var(--otbd-dur, 144s) linear infinite; }
+.ot-band:hover .otbd-track, .ot-band:focus-within .otbd-track { animation-play-state: paused; }
+@keyframes otbd-run { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 7px)); } }
+.ot-band figure { flex: none; width: clamp(220px, 24vw, 300px); margin: 0; position: relative; border-radius: 12px; overflow: hidden; background: #111;
+  box-shadow: 0 18px 34px -24px rgba(0,0,0,.6); animation: otbd-in .7s both; }
+.ot-band a { color: inherit; text-decoration: none; display: block; }
+.ot-band img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .6s ease; }
+.ot-band figure:hover img, .ot-band a:focus-visible img { transform: scale(1.07); }
+.ot-band a:focus-visible { outline: 3px solid #F47F00; outline-offset: -3px; }
+.ot-band figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 11px 9px; font-size: .72rem; line-height: 1.35; color: rgba(255,255,255,.85);
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,.8)); }
+.ot-band figcaption b { display: block; font-size: .92rem; color: #fff; }
+.ot-band .otbd-k { display: block; color: #F9B66B; }
+.ot-band .otbd-c { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@keyframes otbd-in { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
+.ot-band-sec { padding-top: 0 !important; }
+@media (prefers-reduced-motion: reduce) {
+  .ot-band { overflow-x: auto; -webkit-mask-image: none; mask-image: none; scroll-snap-type: x mandatory; }
+  .otbd-track { animation: none; } .ot-band figure { animation: none; scroll-snap-align: start; } .ot-band img { transition: none; }
+}
+
+/* help improve this page (.ot-improve, features.js 30) */
+.ot-improve { padding: 34px 0; background: linear-gradient(135deg, #13202C, #1d3042); color: #F3EFE4; border-top: 3px solid #F47F00; }
+.otim-in { display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.otim-text { flex: 1 1 420px; }
+.otim-k { margin: 0 0 4px; font: 700 .75rem/1.2 var(--font-body, inherit); letter-spacing: .16em; text-transform: uppercase; color: #F9B66B; }
+.ot-improve h2 { margin: 0 0 8px; color: #fff; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+.ot-improve p { margin: 0; color: rgba(243,239,228,.85); line-height: 1.6; }
+.otim-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.otim-btn { display: inline-flex; align-items: center; gap: 9px; padding: 13px 20px; border-radius: 999px; font-weight: 700; text-decoration: none !important;
+  background: #F47F00; color: #13202C !important; box-shadow: 0 10px 24px -12px rgba(244,127,0,.9); transition: transform .2s, filter .2s; }
+.otim-btn.alt { background: transparent; color: #fff !important; box-shadow: inset 0 0 0 2px #F47F00; }
+.otim-btn:hover { transform: translateY(-2px); filter: brightness(1.07); }
+.otim-btn svg { width: 20px; height: 20px; flex: none; }
+.ot-imp-back { margin: 0 0 14px; font-weight: 700; }
+
+/* glossary: an orange "Read more" button under each term with an article */
+.ot-gloss .ot-gmore { margin: 10px 0 0; }
+.ot-readmore { display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 999px; background: #F47F00; color: #13202C !important;
+  font-weight: 800; font-size: .88rem; letter-spacing: .03em; text-decoration: none !important; box-shadow: 0 8px 20px -12px rgba(244,127,0,.9); transition: transform .2s, filter .2s, box-shadow .2s; }
+.ot-readmore::after { content: "→"; transition: transform .2s; }
+.ot-readmore:hover, .ot-readmore:focus-visible { transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 12px 24px -12px rgba(244,127,0,1); }
+.ot-readmore:hover::after { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .ot-readmore, .ot-readmore::after, .otim-btn { transition: none; } }
+
+/* photos in fold-out sections (.ot-fold-pics, features.js 31) */
+.ot-fold-pics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; margin: 14px 0 18px; }
+.ot-fold-pics figure { margin: 0; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid #DDD8CC; }
+.ot-fold.open .ot-fold-pics figure { animation: otbd-in .5s both; }
+.ot-fold.open .ot-fold-pics figure:nth-child(2) { animation-delay: .06s; } .ot-fold.open .ot-fold-pics figure:nth-child(3) { animation-delay: .12s; }
+.ot-fold.open .ot-fold-pics figure:nth-child(4) { animation-delay: .18s; } .ot-fold.open .ot-fold-pics figure:nth-child(5) { animation-delay: .24s; } .ot-fold.open .ot-fold-pics figure:nth-child(6) { animation-delay: .3s; }
+.ot-fold-pics img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .5s; }
+.ot-fold-pics figure:hover img { transform: scale(1.05); }
+.ot-fold-pics figcaption { padding: 7px 9px; font-size: .74rem; line-height: 1.35; color: #4B5563; }
+.ot-fold-pics figcaption b { display: block; color: #1C2B3A; font-size: .82rem; }
+@media (prefers-reduced-motion: reduce) { .ot-fold.open .ot-fold-pics figure { animation: none; } .ot-fold-pics img { transition: none; } }

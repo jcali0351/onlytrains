@@ -2,8 +2,9 @@
 /* ===================== ONLY TRAINS: THE RAILWAY MENU (menu.js) =====================
    Desktop: station-sign labels (Oswald capitals); a soft glass highlight with a brass line glides to the item you
    point at; items arrive one by one; the header slims on scroll; a brass progress rail fills along its foot. Live map is a brass button with a signal lamp.
-   Phones and narrow windows (1180px and less): a full-screen route map, each page a station on the line.
-   Reduced motion: everything still, no train. */
+   The data pages sit under "Data": a dropdown panel that fades and slides down on wide screens.
+   Phones and narrow windows (900px and less): a simple panel that drops down under the header, Data opening in place.
+   Reduced motion: everything still. Installed into the only-trains template by tools/cms_menu.js. */
 .top { transition: box-shadow .3s; }
 .top-in { position: relative; transition: min-height .3s; gap: 28px; }
 .brand { flex: none; }
@@ -12,14 +13,35 @@
 .ot-scrolled .top-in { min-height: 62px; }
 .ot-scrolled .brand img { height: 38px; }
 
-.menu { gap: 2px; position: relative; }
-.menu a { position: relative; z-index: 1; white-space: nowrap; font-family: var(--font-head, inherit); font-weight: 600; font-size: .9rem;
+.menu { gap: 2px; position: relative; align-items: center; }
+.menu a, .ot-dd-btn { position: relative; z-index: 1; white-space: nowrap; font-family: var(--font-head, inherit); font-weight: 600; font-size: .9rem;
   letter-spacing: .07em; text-transform: uppercase; padding: 10px 11px !important; border: 0 !important; border-radius: 999px;
   color: rgba(255,255,255,.78) !important; background: none !important; transition: color .25s, opacity .45s, transform .45s; }
-.menu a:hover, .menu a:focus-visible, .menu a.ot-hot, .menu a[aria-current="page"] { color: #fff !important; }
-.menu a:focus-visible { outline: 2px solid #F47F00; outline-offset: 2px; }
-.ot-menu-ready .menu a { opacity: 0; transform: translateY(-6px); }
-.ot-menu-ready.ot-menu-in .menu a { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 50ms); }
+.menu a:hover, .menu a:focus-visible, .menu a.ot-hot, .menu a[aria-current="page"],
+.ot-dd-btn:hover, .ot-dd-btn:focus-visible, .ot-dd-btn.ot-hot, .ot-dd-btn[data-current], .ot-dd.open .ot-dd-btn { color: #fff !important; }
+.menu a:focus-visible, .ot-dd-btn:focus-visible { outline: 2px solid #F47F00; outline-offset: 2px; }
+.ot-menu-ready .menu > a, .ot-menu-ready .menu > .ot-dd { opacity: 0; transform: translateY(-6px); transition: opacity .45s, transform .45s; }
+.ot-menu-ready.ot-menu-in .menu > a, .ot-menu-ready.ot-menu-in .menu > .ot-dd { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 50ms); }
+
+/* the Data dropdown */
+.ot-dd { position: relative; }
+.ot-dd-btn { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; font: inherit; font-family: var(--font-head, inherit); font-weight: 600; }
+.ot-dd-btn svg { transition: transform .3s; color: #F47F00; }
+.ot-dd.open .ot-dd-btn svg { transform: rotate(180deg); }
+.ot-dd-panel { position: absolute; left: 50%; top: calc(100% + 10px); z-index: 50; min-width: 250px; transform: translate(-50%, -8px); opacity: 0; visibility: hidden;
+  transition: opacity .22s, transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s .28s; }
+.ot-dd-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }   /* keeps the hover alive across the gap */
+.ot-dd.open .ot-dd-panel { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .22s, transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+.ot-dd-in { display: grid; gap: 2px; padding: 10px; background: #13202C; border: 1px solid rgba(255,255,255,.12); border-top: 3px solid #F47F00; border-radius: 12px;
+  box-shadow: 0 24px 50px -20px rgba(0,0,0,.75); }
+.ot-dd-in a { display: block; border-radius: 8px !important; padding: 10px 14px !important; font-size: .86rem; color: rgba(255,255,255,.85) !important; }
+.ot-dd-in a:hover, .ot-dd-in a:focus-visible { background: rgba(244,127,0,.16) !important; color: #fff !important; }
+.ot-dd-in a[aria-current="page"] { background: rgba(244,127,0,.24) !important; color: #fff !important; box-shadow: inset 3px 0 0 #F47F00; }
+.ot-dd.open .ot-dd-in a { animation: ot-dd-item .3s both; }
+.ot-dd.open .ot-dd-in a:nth-child(2) { animation-delay: .03s; } .ot-dd.open .ot-dd-in a:nth-child(3) { animation-delay: .06s; } .ot-dd.open .ot-dd-in a:nth-child(4) { animation-delay: .09s; }
+.ot-dd.open .ot-dd-in a:nth-child(5) { animation-delay: .12s; } .ot-dd.open .ot-dd-in a:nth-child(6) { animation-delay: .15s; } .ot-dd.open .ot-dd-in a:nth-child(7) { animation-delay: .18s; }
+.ot-dd.open .ot-dd-in a:nth-child(8) { animation-delay: .21s; }
+@keyframes ot-dd-item { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 
 /* the gliding highlight */
 .ot-glow { position: absolute; left: 0; top: 50%; height: 38px; width: 0; margin-top: -19px; border-radius: 999px; pointer-events: none; opacity: 0;
@@ -41,36 +63,43 @@
 .ot-rail { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; background: rgba(255,255,255,.06); }
 .ot-rail i { position: absolute; inset: 0; background: linear-gradient(90deg, #8E7333, #F47F00 60%, #E8CF93); transform-origin: left; transform: scaleX(var(--ot-p, 0)); }
 
-/* narrow windows and phones: the route map */
+/* narrow windows and phones: a simple drop-down panel under the header */
 .ot-burger { display: none; }
-@media (max-width: 1320px) {
+@media (max-width: 900px) {
   .menu-btn { display: none !important; }
   .ot-burger { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 9px 14px; font: 600 .85rem/1 var(--font-head, inherit);
-    letter-spacing: .14em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; cursor: pointer; z-index: 41; position: relative; }
+    letter-spacing: .14em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.25); border-radius: 999px; cursor: pointer; position: relative; z-index: 41; }
   .ot-burger i { position: relative; width: 18px; height: 12px; display: block; }
-  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: #F47F00; transition: transform .35s, opacity .2s, top .35s; }
+  .ot-burger i::before, .ot-burger i::after, .ot-burger i b { content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: #F47F00; transition: transform .3s, opacity .2s, top .3s; }
   .ot-burger i::before { top: 0; } .ot-burger i b { top: 5px; } .ot-burger i::after { top: 10px; }
   .ot-open .ot-burger i::before { top: 5px; transform: rotate(45deg); }
   .ot-open .ot-burger i::after { top: 5px; transform: rotate(-45deg); }
   .ot-open .ot-burger i b { opacity: 0; }
-  .menu, .menu.open { display: flex !important; position: fixed; inset: 0; z-index: 40; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px;
-    padding: 96px 28px 48px 82px; background: radial-gradient(120% 90% at 100% 0%, #26394c 0%, #13202C 55%, #0d161f 100%) !important;
-    clip-path: circle(0 at calc(100% - 60px) 40px); visibility: hidden; transition: clip-path .55s cubic-bezier(.7,0,.2,1), visibility 0s .55s; overflow-y: auto; }
-  .ot-open .menu { clip-path: circle(150% at calc(100% - 60px) 40px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
-  .menu::before { content: ""; position: absolute; left: 51px; top: 96px; bottom: 48px; width: 4px; border-radius: 2px;
-    background: repeating-linear-gradient(180deg, #F47F00 0 4px, transparent 4px 10px); opacity: .5; transform: scaleY(0); transform-origin: top; transition: transform .7s .15s; }
-  .ot-open .menu::before { transform: scaleY(1); }
-  .menu a, .menu a.tc-cta { font-size: clamp(1.3rem, 4.5vw, 1.9rem); letter-spacing: .06em; padding: 10px 4px !important; border-radius: 0; margin: 0;
-    background: none !important; box-shadow: none; color: #F3EFE4 !important; opacity: 0; transform: translateX(26px); transition: opacity .35s, transform .5s cubic-bezier(.2,.8,.2,1); }
-  .menu a.tc-cta { color: #E3C987 !important; }
-  .ot-open .menu a { opacity: 1; transform: none; transition-delay: calc(.2s + var(--i, 0) * 55ms); }
-  .menu a::before { content: ""; position: absolute; left: -38px; top: 50%; width: 14px; height: 14px; margin-top: -7px; border-radius: 50%; background: #13202C; border: 3px solid #F47F00; transition: background .2s, transform .2s; }
-  .menu a:hover::before, .menu a:focus-visible::before { background: #F47F00; transform: scale(1.15); }
-  .menu a[aria-current="page"]::before { background: #2E9E63; border-color: #2E9E63; box-shadow: 0 0 0 6px rgba(46,158,99,.25); }
-  .menu a[aria-current="page"]::after { content: "You are here"; display: block; font: 700 .68rem/1.4 var(--font-body, inherit); letter-spacing: .16em; color: #5FD39A; margin-top: 2px; }
-  .ot-open { overflow: hidden; }
+
+  .menu, .menu.open { display: flex !important; position: absolute; left: 0; right: 0; top: 100%; z-index: 40; flex-direction: column; align-items: stretch; gap: 0;
+    margin: 0; padding: 6px 16px 16px; background: #13202C !important; border-bottom: 3px solid #F47F00; box-shadow: 0 24px 40px -20px rgba(0,0,0,.8);
+    max-height: calc(100vh - 70px); overflow-y: auto; transform-origin: top; transform: translateY(-10px); opacity: 0; visibility: hidden; clip-path: inset(0 0 100% 0);
+    transition: clip-path .38s cubic-bezier(.2,.8,.2,1), opacity .25s, transform .38s cubic-bezier(.2,.8,.2,1), visibility 0s .38s; }
+  .ot-open .menu { opacity: 1; visibility: visible; transform: none; clip-path: inset(0 0 0 0); transition: clip-path .38s cubic-bezier(.2,.8,.2,1), opacity .25s, transform .38s cubic-bezier(.2,.8,.2,1), visibility 0s; }
+  .top-in { position: static; }
+  .menu > a, .ot-dd-btn, .menu a.tc-cta { display: flex; width: 100%; align-items: center; justify-content: space-between; font-size: 1rem; letter-spacing: .08em;
+    padding: 14px 6px !important; border-radius: 0 !important; margin: 0; border-bottom: 1px solid rgba(255,255,255,.08) !important; color: #F3EFE4 !important; box-shadow: none; }
+  .menu > a[aria-current="page"], .ot-dd-btn[data-current] { color: #F47F00 !important; }
+  .menu a.tc-cta { justify-content: center; margin-top: 12px; border-radius: 999px !important; border: 0 !important; color: #13202C !important; }
+  .menu a.ot-hsearch { justify-content: flex-start; gap: 10px; }
+  .ot-menu-ready .menu > a, .ot-menu-ready .menu > .ot-dd { opacity: 1; transform: none; }
+  .ot-open .menu > a, .ot-open .menu > .ot-dd { animation: ot-dd-item .35s both; animation-delay: calc(var(--i, 0) * 30ms); }
+  .ot-dd-panel, .ot-dd.open .ot-dd-panel { position: static; transform: none; min-width: 0; opacity: 1; visibility: visible; display: grid; grid-template-rows: 0fr;
+    transition: grid-template-rows .32s cubic-bezier(.2,.8,.2,1); }
+  .ot-dd.open .ot-dd-panel { grid-template-rows: 1fr; }
+  .ot-dd-panel::before { display: none; }
+  .ot-dd-in { overflow: hidden; min-height: 0; padding: 0 0 0 14px; background: none; border: 0; border-radius: 0; box-shadow: none; }
+  .ot-dd.open .ot-dd-in { padding: 4px 0 8px 14px; border-left: 2px solid #F47F00; margin: 4px 0 4px 6px; }
+  .ot-dd-in a { padding: 11px 10px !important; font-size: .92rem; }
   .ot-glow { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ot-glow, .menu a, .menu, .menu::before, .top-in, .brand img { transition: none !important; }
-  .ot-lamp,   }
+  .ot-glow, .menu a, .menu, .menu > .ot-dd, .ot-dd-panel, .ot-dd-btn svg, .top-in, .brand img { transition: none !important; animation: none !important; }
+  .ot-dd-in a, .ot-open .menu > a, .ot-open .menu > .ot-dd { animation: none !important; }
+  .ot-lamp { animation: none; }
+}

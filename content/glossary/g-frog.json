@@ -1,0 +1,74 @@
+{
+ "title": "The Frog: Where Rails Cross in a Switch",
+ "seo_title": "What Is a Railroad Frog? Turnout Frogs and Frog Numbers Explained",
+ "seo_description": "The railroad frog explained: the part of a switch where rails cross, frog numbers and turnout angles, rigid, spring and movable-point frogs, and why frogs make that clicking sound.",
+ "lead": "The frog is the part of a railroad switch, or turnout, where one rail crosses another. It provides a path for the wheel flanges through the point where the two routes diverge, and it is one of the most heavily stressed pieces of track on any railway. Its curious name has been used since the early days of railroading, and nobody is quite sure where it came from.",
+ "sections": [
+  {
+   "h": "Why switches need a frog",
+   "p": [
+    "Every railway wheel has a flange on its inner edge, which keeps it on the rails. Where a track divides at a switch, the inner rail of one route must cross the inner rail of the other. At that crossing point, the flanges of the wheels need a gap to pass through, whichever route the train is taking. The frog provides those gaps, called flangeways, while still supporting the wheels as they roll across.",
+    "A turnout therefore has three main parts: the switch points, the movable rails that guide the wheels onto one route or the other; the closure rails that lead from the points to the frog; and the frog itself, where the rails cross. Opposite the frog, guard rails on the outer running rails hold the wheel sets in line so that the flanges are steered through the correct flangeway and cannot strike the frog's point."
+   ]
+  },
+  {
+   "h": "Parts of a frog",
+   "p": [
+    "A frog has a pointed center section, called the point, where the two rails meet in a V, and two wing rails that flare out on either side. As a wheel runs through the frog, it rolls off a wing rail and onto the point, or the other way round, crossing a short gap where neither surface fully supports it. This gap is the frog's weak spot: the wheel drops slightly into it and strikes the point or the wing rail, which is why frogs wear quickly and why trains make a distinctive clicking or clunking sound as they pass through switches.",
+    "The narrowest part of the gap between the wing rails, just ahead of the point, is called the throat. The theoretical point of the frog, where the gauge lines of the two rails would meet, is slightly ahead of the actual point, which is cut back and blunted to give it strength."
+   ]
+  },
+  {
+   "h": "Frog numbers",
+   "p": [
+    "In North America, frogs and turnouts are described by number. The frog number is the ratio of the frog's length to its spread: a number 10 frog spreads one unit apart for every ten units of length. Higher numbers mean a gentler angle and a longer, smoother turnout, which allows higher speeds on the diverging route.",
+    "Yard and industry tracks often use number 7, 8 or 9 turnouts, allowing diverging speeds of only about 10 to 15 miles per hour. Main line crossovers and sidings commonly use number 10, 12, 15 or 20 turnouts, with diverging speeds of roughly 20 to 45 miles per hour. Very long turnouts, numbered 24 and above, allow trains to take the diverging route at 50 miles per hour or more, and high-speed lines use even longer designs. In Britain and Europe, frog angles are expressed in similar ratios, such as 1 in 8 or 1 in 15."
+   ]
+  },
+  {
+   "h": "Types of frogs",
+   "p": [
+    "The rigid frog is the most common and simplest type: a fixed assembly with permanent flangeways on both routes. Early rigid frogs were built up from pieces of rail bolted together. Modern ones are usually rail-bound manganese frogs, with a central casting of hard manganese steel, which work-hardens under the pounding of traffic, held between rails, or solid manganese frogs cast in a single piece.",
+    "A spring frog has a movable wing rail held against the point by a spring, closing the gap for trains on the main route. Wheels taking the diverging route push the wing rail aside. Spring frogs give a smooth ride on the main line where most traffic goes straight and are used where the diverging route is lightly used.",
+    "A movable-point frog, or swing-nose frog, eliminates the gap entirely. The point itself moves sideways, driven by a switch machine, to close against one wing rail or the other, giving the wheels continuous support on whichever route is set. Movable-point frogs are used on high-speed lines and heavy-haul freight routes, where the impact of wheels crossing a gap would cause severe wear or limit speeds. They are more complex and expensive, but they last much longer under heavy traffic."
+   ]
+  },
+  {
+   "h": "Crossings and diamonds",
+   "p": [
+    "Where two tracks cross each other at grade without connecting, the crossing is called a diamond, and it contains four frogs, one at each corner of the diamond shape. Diamonds take a terrible pounding, especially where heavy freight lines cross, and they are among the most maintenance-intensive pieces of track. Some railroads have replaced busy diamonds with flyovers, or with flange-bearing designs in which the wheels ride on their flanges across the gap. Railfans love diamonds, because trains of two railroads may pass the same spot, and some famous junctions, like the one at Rochelle, Illinois, attract visitors from far away."
+   ]
+  },
+  {
+   "h": "Maintaining frogs",
+   "p": [
+    "Frogs wear and crack under the constant impacts of heavy wheels. Track crews inspect them regularly, measuring the wear on the point and wing rails, checking for cracks and loose bolts, and maintaining the guard rails, whose correct spacing is critical. Worn manganese frogs can be rebuilt by welding new metal onto the running surfaces and grinding it back to shape, which extends their life considerably. When a frog is too worn to repair, it is replaced, usually during a planned track occupancy."
+   ]
+  },
+  {
+   "h": "Why is it called a frog?",
+   "p": [
+    "No one knows for certain. One theory holds that the triangular piece of rail resembles the frog, the V-shaped, horny pad on the underside of a horse's hoof. Another suggests the shape of the assembly, with its splayed wing rails, looks like a frog's legs. The term has been in use in North America and Britain since the nineteenth century, and it remains the standard word in railway engineering."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a frog on a railroad?",
+   "a": "The part of a switch where one rail crosses another, providing gaps for wheel flanges to pass through whichever route the train takes."
+  },
+  {
+   "q": "What does a frog number mean?",
+   "a": "The ratio of the frog's length to its spread. A higher number means a gentler angle, a longer turnout and a higher allowable speed on the diverging route."
+  },
+  {
+   "q": "Why do trains click when passing through switches?",
+   "a": "Because the wheels cross the small gap in the frog, dropping slightly onto the point or wing rail, which makes a distinctive click or thump."
+  }
+ ],
+ "links": [
+  ["Glossary: Switch", "glossary-switch.html"],
+  ["Glossary: Interlocking", "glossary-interlocking.html"],
+  ["Glossary: Junction", "glossary-junction.html"]
+ ]
+}

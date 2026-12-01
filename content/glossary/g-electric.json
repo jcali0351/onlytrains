@@ -1,0 +1,76 @@
+{
+ "title": "Electric Locomotives: Power From the Wire",
+ "seo_title": "How Electric Locomotives Work: History, Power and Famous Classes",
+ "seo_description": "Electric locomotives explained: how they draw power from catenary or third rail, why they are more powerful and efficient than diesels, the GG1, ACS-64 and electrification around the world.",
+ "lead": "An electric locomotive takes its power from an external supply, usually an overhead wire or a third rail, rather than carrying its own fuel. Freed from the weight of an engine and fuel tank, electric locomotives are more powerful for their size, more efficient and quieter than diesels, and they haul most of the world's fastest and heaviest trains.",
+ "sections": [
+  {
+   "h": "How an electric locomotive works",
+   "p": [
+    "On an overhead-wire railway, a pantograph on the locomotive's roof presses against the contact wire and collects current, which flows through the locomotive's electrical equipment to the traction motors and returns to the substation through the wheels and rails. On third-rail systems, shoes on the trucks slide along a rail beside the track. A main circuit breaker protects the locomotive, and on AC systems a heavy transformer steps the line voltage down to a level the electronics can use.",
+    "Modern electric locomotives use power electronics to convert the incoming supply into precisely controlled three-phase alternating current for AC traction motors, one on each axle. The same electronics allow regenerative braking: when the locomotive slows, its motors act as generators and feed electricity back into the overhead line for other trains to use, recovering a significant share of the energy used.",
+    "Because an electric locomotive draws from a supply far larger than any engine it could carry, it can briefly produce much more power than its continuous rating, which gives brisk acceleration. The ACS-64 locomotives that Amtrak uses on the Northeast Corridor are rated at about 8,600 horsepower, roughly twice the output of a large diesel."
+   ]
+  },
+  {
+   "h": "Why railways electrify",
+   "p": [
+    "Electric traction has many advantages. Electric locomotives are simpler mechanically than diesels, need less maintenance and last longer. They produce no exhaust at the point of use, which made them essential for long tunnels and underground city terminals. They can draw power from any source, including hydroelectric, nuclear, wind and solar generation, and they are more energy efficient overall. And they are powerful, which means faster acceleration and the ability to climb grades at higher speed.",
+    "The drawback is cost. Building and maintaining the overhead lines or third rail, substations and power feeds is expensive, so electrification pays off where traffic is heavy. That is why most of the world's busy main lines are electrified, while many lightly used lines remain diesel-worked."
+   ]
+  },
+  {
+   "h": "Early electric railways in North America",
+   "p": [
+    "Electric traction first proved itself in North America on city streetcars and in tunnels. The Baltimore and Ohio electrified its Howard Street Tunnel in Baltimore in 1895 to avoid smoke from steam engines, using some of the first main-line electric locomotives in the world. New York's ban on steam locomotives in Manhattan after a deadly 1902 collision in the smoky Park Avenue Tunnel led the New York Central and the New Haven to electrify their lines into Grand Central Terminal, and the Pennsylvania Railroad built its tunnels under the Hudson and East Rivers to Penn Station for electric trains from the start.",
+    "Some railroads electrified mountain routes. The Milwaukee Road electrified more than 600 miles of its Pacific Extension across Montana, Idaho and Washington between 1915 and 1927, the longest electrified main line in the country, using hydroelectric power. The Great Northern electrified its Cascade Tunnel, and the Virginian and Norfolk and Western electrified heavy coal lines in the Appalachians."
+   ]
+  },
+  {
+   "h": "The GG1 and the Pennsylvania Railroad",
+   "p": [
+    "The most famous American electric locomotive is the Pennsylvania Railroad's GG1. Introduced in 1934 for the newly electrified line between New York and Washington, the GG1's streamlined steel body, refined by industrial designer Raymond Loewy with welded construction and pinstripes, became an icon of American design. The class of 139 locomotives hauled passenger trains at up to 100 miles per hour and freight as well, and some served for nearly fifty years, with the last retired by New Jersey Transit in 1983. Several are preserved in museums."
+   ]
+  },
+  {
+   "h": "Electric locomotives today",
+   "p": [
+    "In the United States, electric locomotives are now found mainly on the Northeast Corridor and its branches, hauling Amtrak's Northeast Regional and Keystone trains, and on commuter railroads around New York and Philadelphia. Amtrak's Siemens-built ACS-64 Cities Sprinters, introduced in 2014, replaced older AEM-7 and HHP-8 locomotives. The new Acela trains built by Alstom, which entered service in 2025, are electric trainsets with power cars at each end.",
+    "Elsewhere, electric locomotives dominate. Europe's main lines are largely electrified, and families of locomotives such as Siemens' Vectron and Alstom's Traxx haul freight and passengers across national borders, handling several different voltages on one machine. China, India and Russia operate huge fleets of powerful electric freight locomotives, and India has electrified almost its entire broad gauge network in recent years."
+   ]
+  },
+  {
+   "h": "Freight electrics",
+   "p": [
+    "Electric freight locomotives can be enormously powerful. Multi-section locomotives in China, Russia and India deliver 10,000 to 13,000 horsepower and haul heavy coal and ore trains over long distances. In Sweden and Norway, electric locomotives work iron ore trains on the Ofotbanen and Malmbanan lines above the Arctic Circle, regenerating power on the long descent to the port of Narvik.",
+    "North American freight railroads gave up their electrifications in the twentieth century, as diesels became cheaper and more flexible, but interest in electrification has returned with efforts to cut emissions. Battery-electric locomotives, which can charge from regenerative braking or from overhead wire on part of a route, are being tested as a stepping stone."
+   ]
+  },
+  {
+   "h": "Identifying an electric",
+   "p": [
+    "An electric locomotive is easy to recognize: it has one or two pantographs on its roof, or contact shoes on its trucks, and no exhaust stacks or radiator fans. Watch for the pantograph's arm rising to meet the wire before departure, and listen for the hum of the electronics and the whine of the traction motors instead of the rumble of an engine."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are electric locomotives more powerful than diesels?",
+   "a": "Usually, yes. Because they draw power from an external supply instead of carrying an engine, electric locomotives can produce much more power for their weight. Amtrak's ACS-64 is rated at about 8,600 horsepower."
+  },
+  {
+   "q": "Why aren't more American railroads electrified?",
+   "a": "Building and maintaining overhead lines and substations is expensive, and North American freight railroads found diesels cheaper and more flexible over their vast networks."
+  },
+  {
+   "q": "What was the GG1?",
+   "a": "A famous Pennsylvania Railroad electric locomotive introduced in 1934 for the New York to Washington line, known for its streamlined design and long service life."
+  }
+ ],
+ "links": [
+  ["Glossary: Catenary", "glossary-catenary.html"],
+  ["Glossary: Pantograph", "glossary-pantograph.html"],
+  ["Glossary: Third rail", "glossary-third-rail.html"],
+  ["Glossary: Northeast Corridor", "glossary-northeast-corridor.html"]
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "The Locomotive Fireman: Keeping the Steam Up",
+ "seo_title": "What Did a Locomotive Fireman Do? Firing a Steam Locomotive Explained",
+ "seo_description": "The steam locomotive fireman explained: firing technique, watching the water, mechanical stokers, the path to engineer, the diesel era and the famous fireman controversy.",
+ "lead": "On a steam locomotive, the fireman tends the fire and the boiler, keeping steam pressure up and the water at the right level so that the engineer has the power needed. It was hard, skilled work, shoveling tons of coal on a single run while watching gauges and signals, and for generations the fireman's seat was the first step toward becoming an engineer.",
+ "sections": [
+  {
+   "h": "Firing a steam locomotive",
+   "p": [
+    "Firing is far more than throwing coal into a hole. A good fire is thin, even and bright, burning across the whole grate, and the fireman feeds it with small, frequent shovelfuls placed exactly where they are needed: along the sides, into the back corners, under the firebox door, wherever the fire is thinning. Too much coal at once smothers the fire and makes black smoke; too little lets holes form in the fire bed, sucking in cold air that cools the boiler.",
+    "The demand for steam changes constantly. Climbing a grade with the throttle wide open, the locomotive may burn coal as fast as the fireman can shovel it; drifting downhill, it needs very little. A skilled fireman reads the road ahead, building up the fire before a climb and easing off before a summit so the safety valves do not blow off wasted steam. Many railroads judged their firemen by how little coal they used and how rarely their engines made black smoke."
+   ]
+  },
+  {
+   "h": "Watching the water",
+   "p": [
+    "Equally important is the water. The fireman feeds water into the boiler with injectors, devices that use a jet of steam to force water in against boiler pressure, or with feedwater pumps on larger engines. The water level, shown in a glass gauge on the backhead and checked with try cocks, must always cover the crown sheet, the top of the firebox. If the water falls too low, the crown sheet overheats and can fail, causing a catastrophic boiler explosion that kills the crew.",
+    "Too much water is dangerous too: water carried over into the cylinders with the steam can damage them, a condition called priming. Balancing fire and water, while keeping pressure close to the maximum without blowing off, is the essence of the fireman's craft."
+   ]
+  },
+  {
+   "h": "More than shoveling",
+   "p": [
+    "The fireman sat on the left side of the cab in North America, opposite the engineer, and kept a lookout for signals and hazards on that side, especially on curves where the boiler blocked the engineer's view. The fireman called out signal indications, which the engineer repeated, and watched the train behind on curves for hot boxes or other trouble.",
+    "At stops, the fireman took water from water tanks or columns, handled the coal at coaling stations, cleaned the fire and raked out ashes, and helped the engineer oil around and inspect the locomotive. On oil-burning locomotives, common in the West, the fireman controlled the fire with valves rather than a shovel, but still managed the steam and water."
+   ]
+  },
+  {
+   "h": "Mechanical stokers",
+   "p": [
+    "As locomotives grew larger in the early twentieth century, their fireboxes became too big for any person to fire by hand. A large freight engine could burn five tons of coal an hour or more when working hard. The mechanical stoker, a steam-driven screw conveyor that carried coal from the tender into the firebox, where jets of steam scattered it across the grate, became standard on large locomotives from the 1920s. The fireman controlled the stoker's speed and the steam jets to distribute coal, and still used a shovel to fill in thin spots."
+   ]
+  },
+  {
+   "h": "The road to engineer",
+   "p": [
+    "On most North American railroads, the fireman's job was the apprenticeship for becoming an engineer. Firemen learned the road, the signals and the locomotive by working beside engineers for years, and after passing examinations they were promoted to engineer in order of seniority. Many firemen spent a decade or more firing before they ran their first train, and in slow times promoted engineers might return to firing.",
+    "The work was hot, dirty and physically demanding. Firemen worked in the heat of the open firebox in summer and the cold draft of an open cab in winter, and long hours of shoveling took a toll on backs and shoulders."
+   ]
+  },
+  {
+   "h": "Firemen on diesels",
+   "p": [
+    "When diesels replaced steam, there was no fire to tend, but labor agreements and state laws kept firemen, renamed firemen-helpers in some contracts, on many diesel locomotives. Railroads argued the position was no longer needed; the unions argued that a second person in the cab was essential for safety and lookout. The dispute became one of the most contentious labor issues in American railroading, and a presidential commission and federal arbitration in the early 1960s led to the gradual elimination of most firemen's positions on freight and yard diesels, with existing firemen protected until they retired or were promoted.",
+    "Today, the North American freight cab crew is usually an engineer and a conductor. Some railroads still use the title fireman for engineers in training, and the title survives on heritage steam railways, where volunteer and professional firemen keep the old skills alive."
+   ]
+  },
+  {
+   "h": "Firing on heritage railways",
+   "p": [
+    "At heritage railways around the world, firing a steam locomotive is one of the most coveted volunteer roles. New firemen begin as cleaners, learning to prepare engines, then move up to firing under supervision, and must pass examinations on boiler safety and firing technique. Some heritage railways offer footplate experience days, where visitors can try firing under the guidance of an experienced crew and discover just how skilled the job really is."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What did a fireman do on a train?",
+   "a": "On a steam locomotive, the fireman maintained the fire and the boiler's water level to keep steam pressure up, watched for signals on the left side of the cab and assisted the engineer."
+  },
+  {
+   "q": "Do trains still have firemen?",
+   "a": "Not on most modern freight trains in North America, where the cab crew is an engineer and a conductor. Firemen still work on steam locomotives at heritage railways."
+  },
+  {
+   "q": "What is a mechanical stoker?",
+   "a": "A steam-driven conveyor that carries coal from the tender to the firebox and scatters it across the fire, used on large steam locomotives that burned more coal than a person could shovel."
+  }
+ ],
+ "links": [
+  ["Glossary: Engineer", "glossary-engineer.html"],
+  ["Glossary: Steam locomotive", "glossary-steam-locomotive.html"],
+  ["Glossary: Tender", "glossary-tender.html"]
+ ]
+}

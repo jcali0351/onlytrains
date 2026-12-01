@@ -1,0 +1,75 @@
+{
+ "title": "Driving Wheels: Where Steam Met the Rail",
+ "seo_title": "Steam Locomotive Driving Wheels Explained: Drivers, Rods and Size",
+ "seo_description": "Driving wheels explained: how a steam locomotive's drivers turn, why their size mattered for speed and pulling power, counterweights, side rods, and drivers on diesels.",
+ "lead": "Driving wheels, or drivers, are the wheels that actually push a locomotive along the rails. On a steam locomotive they are the large spoked wheels turned by the pistons through the main and side rods, and their number and size define what kind of work a locomotive was built for.",
+ "sections": [
+  {
+   "h": "How the drivers are turned",
+   "p": [
+    "In a steam locomotive, steam from the boiler pushes a piston back and forth inside each cylinder. The piston rod is connected through a crosshead to the main rod, which is attached to a crank pin on one of the driving wheels, called the main driver. As the piston moves, the main rod turns the wheel, converting the back-and-forth motion of the piston into the rotation of the wheel.",
+    "The other driving wheels on the same side are connected to the main driver by side rods, also called coupling rods, so that all the drivers turn together. The cranks on the two sides of the locomotive are set a quarter turn apart, so that one side is always able to push even when the other is at the end of its stroke. That is why a steam locomotive can start from any position, and why its exhaust beats come four to each turn of the driving wheels."
+   ]
+  },
+  {
+   "h": "Big wheels and small wheels",
+   "p": [
+    "The size of the driving wheels was one of the most important decisions in designing a steam locomotive. Each turn of the drivers moves the locomotive forward by the circumference of the wheel, and each turn requires two strokes of each piston. Large drivers allow high speed without the pistons and rods moving dangerously fast, so passenger locomotives were given big wheels, often 80 inches in diameter or more. The Pennsylvania Railroad's T1 had drivers 80 inches across, and some nineteenth-century express engines in Britain had single drivers eight feet in diameter.",
+    "Small drivers give more pulling power at low speed, because the same piston force acts on a shorter lever. Freight locomotives, which needed to start heavy trains and climb grades rather than run fast, usually had drivers of 56 to 64 inches, and switchers and logging engines smaller still. Dual-service locomotives, built for both passengers and fast freight, compromised at around 69 to 74 inches.",
+    "Railfans often estimate a steam locomotive's purpose from its drivers before reading its specifications: tall, widely spaced wheels mean speed; small, closely spaced ones mean tonnage."
+   ]
+  },
+  {
+   "h": "The number of drivers",
+   "p": [
+    "A locomotive's pulling power is limited by its grip on the rails, which depends on the weight resting on the driving wheels, called the adhesive weight. Each axle can carry only so much weight before it damages the track, so to pull heavier trains, designers added more driving axles. Wheel arrangements in the Whyte notation describe this directly: a 4-6-2 Pacific has six drivers, a 2-8-2 Mikado eight, a 2-10-2 Santa Fe ten, and articulated locomotives such as Union Pacific's 4-8-8-4 Big Boy sixteen.",
+    "More drivers meant a longer rigid wheelbase, which made curves difficult. Designers responded with blind drivers that had no flanges, lateral motion devices that let axles slide sideways, and ultimately articulation, which divided the drivers into separate groups that could swivel."
+   ]
+  },
+  {
+   "h": "Counterweights and balancing",
+   "p": [
+    "The heavy rods and cranks on each side of a steam locomotive are attached off-center on the wheels, and as the wheels turn, their weight swings round, hammering the rail on each revolution. To offset this, driving wheels carry counterweights, the solid crescent-shaped sections cast between the spokes opposite the crank pins. Balancing was never perfect, because the back-and-forth motion of the pistons and rods cannot be fully balanced by a rotating weight, and the remaining force, called dynamic augment or hammer blow, could damage track and bridges at high speed.",
+    "Designers used lighter alloy-steel rods, roller bearings and careful balancing to reduce hammer blow on fast locomotives. Disc-type drivers, such as the Boxpok and Scullin designs, replaced spokes with stronger, lighter cast-steel wheel centers, and are recognizable on many late steam locomotives."
+   ]
+  },
+  {
+   "h": "Tires, flanges and sanding",
+   "p": [
+    "Steam locomotive driving wheels were made in two parts: a wheel center of cast iron or steel, and a separate steel tire shrunk onto its rim by heating it so it expanded, slipping it on and letting it cool. When the tire wore, it could be removed and replaced, rather than replacing the whole wheel. The tire's tread and flange were turned to a precise profile on a wheel lathe.",
+    "When drivers lost their grip, they spun wildly, a slip that could damage rods and track. Sanders, controlled by the engineer, dropped dry sand from a sand dome on top of the boiler through pipes onto the rail just ahead of the drivers to improve adhesion, especially on wet rail and when starting heavy trains."
+   ]
+  },
+  {
+   "h": "Drivers on diesels and electrics",
+   "p": [
+    "Diesel and electric locomotives have no rods: each axle is driven by its own traction motor, and all the axles under a typical modern locomotive are powered. Railroaders still speak of drivers or driving axles, and a locomotive's adhesive weight is simply its total weight. Computerized wheel slip control adjusts each motor individually to keep the wheels at the limit of adhesion, which allows a modern AC locomotive to pull far more than a steam locomotive of similar weight."
+   ]
+  },
+  {
+   "h": "Seeing driving wheels up close",
+   "p": [
+    "At museums and heritage railways, stand beside a preserved steam locomotive and you will appreciate how large drivers can be: a passenger engine's wheels often stand taller than an adult. Watch an operating steam locomotive start a train, and you will see the main rod turn the driver, the side rods carry the motion to the other wheels, and perhaps a burst of slipping if the rail is wet. Some museums display single driving wheel sets as sculptures."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why did passenger steam locomotives have larger driving wheels?",
+   "a": "Larger wheels cover more distance with each turn, so the pistons and rods move more slowly at a given speed, allowing higher top speeds. Smaller wheels give more pulling power at low speed, which suited freight."
+  },
+  {
+   "q": "What are the solid parts on steam locomotive wheels?",
+   "a": "Counterweights. They balance the weight of the rods and cranks attached to the wheels so the locomotive runs more smoothly and does less damage to the track."
+  },
+  {
+   "q": "Do diesel locomotives have driving wheels?",
+   "a": "Yes. Each powered axle is driven by its own electric traction motor, with no rods connecting them."
+  }
+ ],
+ "links": [
+  ["Glossary: Wheel arrangement", "glossary-wheel-arrangement.html"],
+  ["Glossary: Steam locomotive", "glossary-steam-locomotive.html"],
+  ["Glossary: Articulated locomotive", "glossary-articulated-locomotive.html"]
+ ]
+}

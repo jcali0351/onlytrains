@@ -1,0 +1,95 @@
+{
+ "title": "The Train Dispatcher: Air Traffic Control for Railroads",
+ "seo_title": "What Does a Train Dispatcher Do? Railroad Dispatching Explained",
+ "seo_description": "Train dispatchers explained: how they plan meets, issue track authorities, control signals and switches with CTC, and keep hundreds of miles of railroad moving safely.",
+ "lead": "A train dispatcher is the person responsible for the movement of every train over a section of railroad. Working from a control center, often hundreds of miles from the trains themselves, the dispatcher decides which trains go where and when, sets the signals and switches or issues written authorities, and keeps the railroad safe and fluid. Railroaders sometimes call it the most demanding job in the industry.",
+ "sections": [
+  {
+   "h": "What a dispatcher does",
+   "p": [
+    "On a single-track railroad, trains running in opposite directions can only pass each other at sidings. The dispatcher plans these meets, deciding which train will take the siding and wait, and which will hold the main track. Faster or higher-priority trains are given preference, but every decision has consequences down the line: a freight held twenty minutes for an Amtrak train may miss its own meet with another freight later, and the delays ripple outward.",
+    "The dispatcher also grants permission for track maintenance crews to occupy the track, protects work zones, arranges for trains to stop at industries and yards, handles emergencies such as broken rails, crossing accidents and equipment failures, and keeps a record of everything that happens. A dispatcher may manage dozens of trains and work groups at once over a territory of a hundred miles or more."
+   ]
+  },
+  {
+   "h": "Train orders and the telegraph",
+   "p": [
+    "Before modern signaling, dispatchers ran railroads by timetable and train orders. The timetable established the regular schedule and the superiority of trains by class and direction. When trains ran late, extra trains were added or meets had to change, the dispatcher sent written train orders by telegraph to operators at stations along the line, who copied them in a strict format, repeated them back for confirmation and handed them up to passing train crews.",
+    "The system was rigorous: every order was numbered, addressed to specific trains, written in standard forms and signed. A mistake in an order, or a crew that misread or forgot one, could put two trains on the same track, and some of the worst wrecks in railroad history resulted from such errors. Train orders were used on many lines into the 1980s and survive in heritage railroad operations today."
+   ]
+  },
+  {
+   "h": "Centralized traffic control",
+   "p": [
+    "In centralized traffic control, CTC, the dispatcher directly controls the signals and powered switches over a whole territory from a single panel. Introduced in the United States in 1927, CTC let one dispatcher route trains through sidings and junctions by setting the signals, with the trains simply obeying what the signals showed. It greatly increased the capacity of single-track lines and allowed railroads to remove second main tracks while handling the same traffic.",
+    "Early CTC machines were large panels of levers and lights showing a diagram of the track. Today, dispatchers work at computer workstations with several screens showing the track layout, the location of every train and the state of every signal and switch. Interlocking logic in the field ensures that the dispatcher cannot set up conflicting routes, even by mistake."
+   ]
+  },
+  {
+   "h": "Track warrants and dark territory",
+   "p": [
+    "Not every line has signals. On unsignaled lines, known as dark territory, dispatchers issue track warrants or direct traffic control authorities by radio. The crew copies the authority on a standard form and reads it back, and it gives their train exclusive permission to occupy a defined stretch of track, between two named points, until the authority is released. The dispatcher's computer system checks that no conflicting authorities are issued.",
+    "Positive train control, now installed on most North American main lines carrying passengers or certain hazardous materials, adds a safety net: the onboard computer knows the limits of the train's authority and the speed restrictions ahead, and will stop the train if the crew fails to comply."
+   ]
+  },
+  {
+   "h": "Life on the desk",
+   "p": [
+    "Dispatching is shift work around the clock, every day of the year. Dispatchers must be certified, typically after months of training on a specific territory, learning every siding, signal, grade and speed restriction. They work under federal rules on hours of service and must concentrate intensely for hours at a time, juggling radio calls, phone calls and computer alerts while planning several moves ahead.",
+    "Large railroads concentrate their dispatchers in a few big operations centers. BNSF runs its network from Fort Worth, Texas; Union Pacific from Omaha, Nebraska; CSX from Jacksonville, Florida; and Norfolk Southern from Atlanta. Amtrak dispatches the Northeast Corridor from centers including Wilmington, Delaware, and New York."
+   ]
+  },
+  {
+   "h": "Computer-aided dispatching",
+   "p": [
+    "Modern dispatching systems do more than display the railroad. Movement planners propose the best order of meets and passes based on each train's priority, length and schedule, and some can automatically set routes for trains following the plan. The dispatcher remains in charge, accepting, adjusting or overriding the computer's suggestions, especially when something unexpected happens.",
+    "Long freight trains have made the dispatcher's job harder. Trains longer than the sidings on a route cannot simply pull in and wait, so dispatchers must arrange meets where the long train holds the main and shorter trains take the siding, or where double-track sections allow trains to pass on the move."
+   ]
+  },
+  {
+   "h": "When things go wrong",
+   "p": [
+    "The dispatcher is the first person a crew calls when something goes wrong. If a train goes into emergency, the dispatcher stops or holds other trains nearby, warns trains on adjacent tracks to approach with caution until the stopped train has been inspected, and summons help. After a crossing collision, the dispatcher notifies police and emergency services and the railroad's own officers. When a detector reports a hot bearing or a dragging part, the dispatcher arranges for the crew to stop and inspect it, and decides whether a defective car can be moved to the next siding or must be set out where it stands.",
+    "Severe weather, floods, fires and derailments can close a line for hours or days. The dispatcher then reroutes trains, holds them in yards and sidings, coordinates with neighboring dispatchers and, when the line reopens, untangles the backlog. A good dispatcher's calm voice on the radio during a crisis is something train crews never forget."
+   ]
+  },
+  {
+   "h": "Listening in",
+   "p": [
+    "Railfans with scanners can often hear dispatchers on the radio, giving track warrants, lining routes and talking to crews. Listening to a busy dispatching channel for an hour is one of the best ways to understand how a railroad really works. Scanner frequencies for many lines are published by railfan groups, and the dispatcher's voice ties together everything you see trackside."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a train dispatcher do?",
+   "a": "Controls the movement of all trains over a section of railroad: planning meets and passes, setting signals and switches or issuing track authorities, protecting maintenance crews and handling emergencies."
+  },
+  {
+   "q": "What is CTC?",
+   "a": "Centralized traffic control: a system in which the dispatcher directly controls the signals and switches over a territory from a central office, and trains move by signal indication."
+  },
+  {
+   "q": "What is dark territory?",
+   "a": "A section of railroad without signals, where trains move under written authorities, such as track warrants, issued by the dispatcher by radio."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Signal",
+   "glossary-signal.html"
+  ],
+  [
+   "Glossary: Siding",
+   "glossary-siding.html"
+  ],
+  [
+   "Glossary: Interlocking",
+   "glossary-interlocking.html"
+  ],
+  [
+   "Glossary: Positive train control",
+   "glossary-positive-train-control.html"
+  ]
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "title": "The Locomotive Engineer: Driving the Train",
+ "seo_title": "What Does a Locomotive Engineer Do? Training, Skills and History",
+ "seo_description": "Locomotive engineers explained: what they do, how they train and get certified, train handling and slack, hours of service, famous engineers and how the job has changed.",
+ "lead": "In North America, the locomotive engineer is the person who drives the train. Called the driver in Britain and much of the world, the engineer operates the locomotive's throttle and brakes, obeys signals and speed limits and, above all, handles a train that may be more than two miles long and weigh fifteen thousand tons. It is a job that combines precise rules with a feel that comes only from experience.",
+ "sections": [
+  {
+   "h": "What the engineer does",
+   "p": [
+    "The engineer's core task is to move the train safely and on time. That means knowing the route in detail: every grade, curve, crossing, signal and speed restriction along the territory. It means watching the signals and the track ahead, obeying the authorities issued by the dispatcher, sounding the horn at crossings and following hundreds of operating rules. And it means handling the train: applying power and brakes smoothly so that the forces inside the train never become dangerous.",
+    "The engineer works with the conductor, who is in charge of the train and its paperwork and handles tasks on the ground. On passenger trains, the engineer also stops precisely at platforms, and on commuter lines may make dozens of station stops in a single trip."
+   ]
+  },
+  {
+   "h": "Train handling and slack",
+   "p": [
+    "A freight train is not a rigid object. Each coupler has a little free movement, called slack, and the draft gear behind each coupler compresses and stretches. Over a hundred or more cars, that adds up to many feet of slack. If the engineer applies power too quickly, the slack runs out violently from front to back; if the brakes are applied carelessly, the rear of the train can run in against the front. Slack action can break couplers, damage freight and, in extreme cases, derail cars.",
+    "Good engineers manage slack constantly, using the throttle, the train's air brakes and the locomotive's dynamic brakes together. On undulating terrain, part of a train may be climbing while another part is descending, and the engineer must keep the train either stretched or bunched as needed. The art of train handling is one of the reasons experienced engineers are so valued, and why railroads now provide training simulators and in-cab advice systems."
+   ]
+  },
+  {
+   "h": "Becoming an engineer",
+   "p": [
+    "In the United States, most engineers start as conductors or trainmen and later enter an engineer training program, which combines classroom instruction on rules, air brakes and locomotive systems with simulator sessions and many hours of supervised running on the road. Federal regulations require every locomotive engineer to be certified, with periodic recertification that includes knowledge tests, vision and hearing checks, a review of the engineer's record and observed rides.",
+    "Engineers must also qualify on the physical characteristics of each territory they work, learning it by riding with experienced engineers before they are allowed to run trains over it on their own. Many engineers spend years on the extra board, a pool of employees called to fill vacancies at short notice, before gaining a regular assignment."
+   ]
+  },
+  {
+   "h": "Hours and life on the road",
+   "p": [
+    "Railroading runs around the clock. Freight engineers are often called for work with only a couple of hours' notice, at any time of day or night, and may spend up to twelve hours on duty before they must be relieved under federal hours of service rules. At the end of a run, they may rest at a hotel far from home before working a train back. Unpredictable schedules and fatigue are among the toughest parts of the job, and they remain a subject of negotiation between railroads and the unions.",
+    "Passenger and commuter engineers usually have more regular schedules, though they may still work split shifts and early mornings. Engineers are represented by unions, most notably the Brotherhood of Locomotive Engineers and Trainmen, founded in 1863, one of the oldest labor unions in the United States."
+   ]
+  },
+  {
+   "h": "Engineers in history and legend",
+   "p": [
+    "The steam-era engineer was a figure of romance, at the controls of the fastest machines most people had ever seen. The most famous is John Luther Jones, known as Casey Jones, an Illinois Central engineer who died on April 30, 1900, when his passenger train struck the rear of a freight near Vaughan, Mississippi. He stayed at the controls to slow the train, and his fireman jumped clear and survived. Casey's story was told in a popular ballad and made him an American folk hero.",
+    "Engineers took pride in their engines and their skill. Many had their own whistle styles that people along the line recognized, and some railroads assigned locomotives to regular crews who looked after them as their own."
+   ]
+  },
+  {
+   "h": "The engineer and technology",
+   "p": [
+    "Today's engineer works in a cab full of computers. Positive train control monitors speed and authority and will stop the train if the crew fails to act. Energy management systems advise on throttle and braking or control them directly, and event recorders log every move. Alerters sound if the engineer does not touch a control for a set time, and apply the brakes if there is no response.",
+    "Railroads and regulators continue to debate how many people should be in the cab. In 2024 the Federal Railroad Administration issued a rule generally requiring two-person crews on most freight trains, with limited exceptions, reflecting how central the engineer and conductor team remains to safe operation."
+   ]
+  },
+  {
+   "h": "Watching an engineer at work",
+   "p": [
+    "Ride at the front of a commuter train with a view into the cab, or watch a freight start a heavy train up a grade, and you can see an engineer's skill: the gradual application of power, the pause while slack stretches out, the brief wheel slip caught and corrected. Wave from a safe place, and many engineers will wave back or give a toot of the horn."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between an engineer and a conductor?",
+   "a": "The engineer operates the locomotive and handles the train; the conductor is in charge of the train as a whole, its paperwork and its crew, and does work on the ground such as throwing switches and inspecting cars."
+  },
+  {
+   "q": "How long can a train engineer work?",
+   "a": "Under federal hours of service rules in the United States, generally up to 12 hours on duty, followed by a required rest period."
+  },
+  {
+   "q": "Who was Casey Jones?",
+   "a": "An Illinois Central engineer who died in a collision near Vaughan, Mississippi, in 1900 after staying at the controls to slow his train. He became a folk hero through a famous ballad."
+  }
+ ],
+ "links": [
+  ["Glossary: Cab", "glossary-cab.html"],
+  ["Glossary: Fireman", "glossary-fireman.html"],
+  ["Glossary: Dispatcher", "glossary-dispatcher.html"],
+  ["Glossary: Consist", "glossary-consist.html"]
+ ]
+}

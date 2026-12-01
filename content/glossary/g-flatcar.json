@@ -1,0 +1,89 @@
+{
+ "title": "Flatcars: The Railroad's Open Platform",
+ "seo_title": "Railroad Flatcars Explained: Types, Loads and How Cargo Is Secured",
+ "seo_description": "Flatcars explained: bulkhead flats, centerbeams, depressed-center and heavy-duty flats, TOFC, how loads are chained and blocked, and the giant Schnabel cars.",
+ "lead": "A flatcar is the simplest freight car of all: a strong deck on wheels, with no sides or roof. Its open platform carries anything too large, heavy or awkward to fit inside a boxcar, from steel beams and lumber to tanks, tractors, transformers and wind turbine blades, and specialized flatcars carry trailers, containers and vehicles across the continent.",
+ "sections": [
+  {
+   "h": "A deck on wheels",
+   "p": [
+    "A basic flatcar consists of a heavy steel underframe, a wooden or steel deck, two trucks and couplers at each end. Its strength lies in the underframe, built around a massive center sill running the length of the car, because there are no sides to help carry the load. Stake pockets along the edges hold upright stakes for lumber or poles, and tie-down points let loads be chained or strapped to the deck.",
+    "General-service flatcars in North America are often 60 to 89 feet long and can carry 70 to more than 100 tons, depending on their design. The deck height, typically about 3 feet 9 inches above the rail on conventional flats, limits how tall a load can be while staying within clearances."
+   ]
+  },
+  {
+   "h": "Bulkhead flats and centerbeams",
+   "p": [
+    "Loads that could slide forward in a sudden stop are dangerous, so many flatcars have bulkheads, strong upright walls at each end. Bulkhead flats carry pipe, steel products, poles and especially lumber and plywood, and the bulkheads keep the load from shifting into the next car.",
+    "The centerbeam flatcar takes the idea further. It has a tall steel partition running down the middle of the car from end to end, joining the two bulkheads, and the lumber is stacked on each side and strapped to it. Centerbeams carry bundles of finished lumber, wallboard and other building products from mills in the Pacific Northwest, the South and Canada to distribution yards across North America, and long strings of them are a familiar sight on western railroads, often carrying wrapped lumber printed with the mill's name."
+   ]
+  },
+  {
+   "h": "Heavy and oversized loads",
+   "p": [
+    "Some loads are simply enormous. Depressed-center flatcars have a deck that drops down between the trucks, giving extra height for tall loads such as transformers, industrial vessels and machinery. Heavy-duty flats ride on four or more trucks, with span bolsters linking them, to spread a great weight along the track.",
+    "The largest of all are Schnabel cars, in which the load itself forms part of the car. The two halves of the car are attached to either end of the load, such as a large transformer or reactor vessel, which carries the forces between them. Schnabel cars can carry loads of several hundred tons and can shift the load sideways or raise and lower it to squeeze past obstacles. Moves of such loads are planned for months, with clearances checked along every mile of the route.",
+    "Railroads also carry military equipment on flatcars, including tanks and armored vehicles, using cars designed for the heavy, concentrated weight of tracked vehicles. Wind turbine blades and tower sections, some longer than any single car, are carried on several flatcars coupled together, with the load supported only on certain cars and allowed to overhang the others."
+   ]
+  },
+  {
+   "h": "Securing the load",
+   "p": [
+    "Everything on a flatcar is exposed to the forces of the train: the jolts of slack action, the sway of curves, wind and vibration. Loads are secured with chains, steel bands, cables and wooden blocking nailed to the deck, according to loading rules published by the Association of American Railroads. These rules specify, for each kind of load, exactly how it must be positioned, how many tie-downs it needs and how strong they must be.",
+    "Cars carrying oversized loads must also be checked for clearance. Railroads maintain records of the height and width available on every route, and loads that exceed normal limits are classed as high-wide loads, routed carefully, and sometimes run at reduced speed or with restrictions on meeting other trains."
+   ]
+  },
+  {
+   "h": "Flatcars for trailers and containers",
+   "p": [
+    "Flatcars made modern intermodal freight possible. From the 1950s, railroads carried highway trailers on flatcars, a service known as piggyback or trailer-on-flatcar, TOFC. Long 89-foot flatcars, fitted with hitches that hold the trailers' kingpins, could carry two trailers each. Containers were carried on flatcars too, a service called container-on-flatcar, COFC.",
+    "Most North American container traffic has since moved to double-stack well cars, but flatcars still carry trailers and some containers, and in much of the world container flat wagons are the standard way containers travel by rail. TTX, the railcar pool owned by North American railroads, operates large fleets of intermodal and general-service flatcars that are shared by all the major railroads."
+   ]
+  },
+  {
+   "h": "Flatcars around the world",
+   "p": [
+    "Every railway has flat wagons, from small four-wheel wagons for timber to long bogie wagons for steel and containers. In Europe they carry classification letters such as R for bogie flat wagons and S for special flat wagons, and there are many specialized types, such as wagons for steel coils with cradles in the deck. Military railways and industrial lines have built flatcars of every imaginable kind for their own particular loads."
+   ]
+  },
+  {
+   "h": "Spotting flatcars",
+   "p": [
+    "Because their loads are visible, flatcars are some of the most interesting cars to watch for. In a passing manifest train, look for centerbeams stacked with lumber, bulkhead flats with pipe, empty flats returning to their home roads, and sometimes a high-wide load such as a giant piece of machinery or a wind turbine blade. Each load tells you something about the industries along the line.",
+    "Look closely at an empty flatcar too. The deck shows years of history: nail holes from blocking, worn stake pockets, chain marks and patched planks. Its stencils give the load limit and the length of the deck, and an X-ending reporting mark tells you it belongs to a leasing company or pool rather than a railroad."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a flatcar used for?",
+   "a": "Carrying loads too large, heavy or awkward to fit inside an enclosed car: steel, lumber, pipe, machinery, vehicles, military equipment, wind turbine parts and, on specialized cars, trailers and containers."
+  },
+  {
+   "q": "What is a centerbeam flatcar?",
+   "a": "A flatcar with a tall partition running down its center between the end bulkheads, used mainly to carry bundled lumber and building products strapped on each side."
+  },
+  {
+   "q": "What is a Schnabel car?",
+   "a": "A specialized car for extremely heavy loads, in which the load itself is attached between the two halves of the car and forms part of its structure."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Intermodal",
+   "glossary-intermodal.html"
+  ],
+  [
+   "Glossary: Well car",
+   "glossary-well-car.html"
+  ],
+  [
+   "Glossary: Autorack",
+   "glossary-autorack.html"
+  ],
+  [
+   "Glossary: Boxcar",
+   "glossary-boxcar.html"
+  ]
+ ]
+}

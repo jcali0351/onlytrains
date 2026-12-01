@@ -1,0 +1,75 @@
+{
+ "title": "Geared Locomotives: Shays, Climaxes and Heislers",
+ "seo_title": "Geared Steam Locomotives Explained: Shay, Climax and Heisler",
+ "seo_description": "Geared steam locomotives explained: why loggers and miners used Shays, Climaxes and Heislers, how gearing and powered trucks worked, and where to ride behind one today.",
+ "lead": "A geared locomotive is a steam engine that drives its wheels through gears rather than the direct rods of a conventional locomotive. Geared engines were slow, but they were extraordinarily strong for their size and could climb steep grades and crawl over rough, temporary track that would have defeated any rod engine. They were the workhorses of logging railroads, mines and industrial lines.",
+ "sections": [
+  {
+   "h": "Why gear a locomotive?",
+   "p": [
+    "Logging railroads were built quickly and cheaply into forests, with steep grades, sharp curves and track laid on uneven ground, often moved as the cutting advanced. A conventional rod locomotive, with its rigid frame of driving wheels, could not cope: it would slip on steep grades and derail on the sharp curves and rough track.",
+    "The geared locomotive solved both problems. Its cylinders drove a high-speed shaft that turned the wheels through reduction gears, so the engine could exert great pulling force at low speed, rather like a truck in low gear. Its wheels were mounted in swiveling trucks, every one of them powered, so it could round tight curves and keep all its weight on driving wheels for maximum grip. Geared engines typically ran at no more than 10 to 15 miles per hour, but they could haul heavy loads of logs up grades of 6 percent or more, far steeper than any main line."
+   ]
+  },
+  {
+   "h": "The Shay",
+   "p": [
+    "The most famous and numerous geared locomotive was the Shay, invented by Ephraim Shay, a Michigan logger, in the 1870s, and built by the Lima Locomotive Works of Lima, Ohio, from 1880 until 1945. About 2,770 Shays were built. They are instantly recognizable by their lopsided appearance: the boiler is offset to the left, and two or three vertical cylinders are mounted on the right-hand side, driving a long horizontal shaft that runs along the side of the locomotive.",
+    "The shaft has flexible joints and sliding couplings so that it can follow the trucks as they swivel, and it drives the wheels through bevel gears on the outside of each wheel. Watching a Shay work, you see the shaft spinning rapidly and the cylinders pumping furiously while the locomotive crawls along, chattering loudly. Shays came in sizes from small two-truck engines of about ten tons to giant three-truck locomotives weighing over 150 tons."
+   ]
+  },
+  {
+   "h": "The Climax and the Heisler",
+   "p": [
+    "The Climax, built by the Climax Manufacturing Company of Corry, Pennsylvania, from the late 1880s to about 1928, used two inclined cylinders, one on each side, driving a crosswise shaft geared to a central driveshaft running beneath the locomotive, which powered each axle through gears. Around a thousand were built. Climaxes were known for their rough ride and their pulling power.",
+    "The Heisler, designed by Charles Heisler and built mainly by the Stearns Manufacturing Company and later the Heisler Locomotive Works of Erie, Pennsylvania, from the 1890s to 1941, had two cylinders arranged in a V beneath the boiler, driving a central longitudinal shaft. Heislers were the fastest of the three types and often regarded as the most refined. Several hundred were built.",
+    "Other builders tried variations, and some loggers built their own geared engines, but the Shay, Climax and Heisler were the three principal types in North America."
+   ]
+  },
+  {
+   "h": "Where geared locomotives worked",
+   "p": [
+    "Geared locomotives were found wherever trains had to climb steep, rough track: in the forests of the Pacific Northwest, California, the Great Lakes states, Appalachia and the South, at mines and quarries, on sugar plantations in Hawaii and the Caribbean, and in forests and mines around the world. Some common carrier railroads used them on steep branches; the Cass Scenic Railroad's line in West Virginia was built to haul logs to the mill at Cass.",
+    "As trucks and bulldozers took over logging after the Second World War, logging railroads closed, and geared locomotives were retired. Many survived in remote places, however, and a good number were preserved."
+   ]
+  },
+  {
+   "h": "Geared locomotives today",
+   "p": [
+    "The best place to see geared locomotives at work is the Cass Scenic Railroad State Park in West Virginia, which operates the largest collection of operating Shays in the world, including the last Shay built, Western Maryland No. 6, a three-truck giant completed in 1945. Its trains climb grades as steep as 11 percent up Back Allegheny Mountain, with switchbacks where the train reverses direction to gain height.",
+    "Other operating geared locomotives can be found on heritage railways and logging museums in California, Oregon, Washington, British Columbia, Michigan and beyond. The Roaring Camp and Big Trees Railroad near Santa Cruz, California, operates narrow gauge Shays and a Heisler through redwood forest, and Mount Rainier Scenic Railroad in Washington has run Shays, Climaxes and Heislers in a setting much like their original working life."
+   ]
+  },
+  {
+   "h": "Gearing in modern locomotives",
+   "p": [
+    "In a sense, every modern diesel and electric locomotive is geared: its traction motors drive the axles through reduction gears, and the ratio chosen determines whether the locomotive is better suited to heavy, slow freight or faster passenger work. But the term geared locomotive refers specifically to the steam engines that used shafts and gears in place of rods, a distinct and fascinating branch of steam history."
+   ]
+  },
+  {
+   "h": "How to recognize each type",
+   "p": [
+    "A Shay is easy: look for the vertical cylinders on one side and the exposed spinning shaft. A Climax has cylinders angled up on each side, like a pair of elbows. A Heisler has its cylinders hidden low beneath the boiler in a V, giving it a cleaner appearance than its rivals. All three ride on swiveling trucks with no visible side rods connecting a set of large driving wheels, which instantly distinguishes them from rod engines."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a Shay locomotive?",
+   "a": "A geared steam locomotive with vertical cylinders on one side driving a longitudinal shaft geared to every wheel, invented by Ephraim Shay and built by the Lima Locomotive Works from 1880 to 1945."
+  },
+  {
+   "q": "Why did logging railroads use geared locomotives?",
+   "a": "Geared locomotives could climb very steep grades, round sharp curves and cope with rough, temporary track, because every wheel was powered and mounted on swiveling trucks."
+  },
+  {
+   "q": "Where can I ride behind a Shay?",
+   "a": "Cass Scenic Railroad State Park in West Virginia operates the world's largest collection of operating Shays, and other heritage railways in the West also run geared locomotives."
+  }
+ ],
+ "links": [
+  ["Glossary: Steam locomotive", "glossary-steam-locomotive.html"],
+  ["Glossary: Grade", "glossary-grade.html"],
+  ["Heritage railways", "heritage-railways.html"]
+ ]
+}

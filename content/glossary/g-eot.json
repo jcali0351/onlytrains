@@ -1,0 +1,84 @@
+{
+ "title": "The End-of-Train Device: The Box That Replaced the Caboose",
+ "seo_title": "End-of-Train Devices Explained: FREDs, Brake Pressure and Two-Way EOTs",
+ "seo_description": "What the end-of-train device on the last car of a freight train does: brake pipe pressure, motion detection, the flashing marker, two-way emergency braking and why it replaced the caboose.",
+ "lead": "Look at the last car of almost any North American freight train and you will see a small box hanging from the coupler, with a flashing red light on top. That is the end-of-train device, or EOT, sometimes called a FRED. It reports the condition of the rear of the train to the locomotive by radio, and its arrival in the 1980s made the caboose largely unnecessary.",
+ "sections": [
+  {
+   "h": "What the device does",
+   "p": [
+    "An end-of-train device fits into the knuckle of the last car's coupler and connects to the end of the train's brake pipe with a short hose. It measures the air pressure in the brake pipe at the very rear of the train and sends that reading by radio to a display in the locomotive cab, so the engineer can confirm that air is reaching the whole train and that the brakes will work.",
+    "The device also contains a motion sensor that tells the crew whether the rear of the train is moving, which matters when starting a long train or after an emergency stop. Its flashing red light, powered by batteries or a small air-driven generator, marks the end of the train for following trains and for people at crossings, and is required by federal rules."
+   ]
+  },
+  {
+   "h": "One-way and two-way devices",
+   "p": [
+    "Early end-of-train devices only reported to the locomotive. They were known as one-way devices. Later, two-way devices added the ability to receive a command from the cab: if the engineer makes an emergency brake application, the cab sends a signal to the rear unit, which opens a valve and vents the brake pipe from the rear as well.",
+    "This matters because brake pipe air takes time to travel along a long train, and if the brake pipe is blocked somewhere, by a kinked hose or a closed angle cock, the cars behind the blockage would not get the brake application at all. Venting from both ends applies the brakes on the whole train much faster and works even if the pipe is blocked. After runaway accidents caused by blocked brake pipes, Congress directed the Federal Railroad Administration to require two-way devices, and its rules took effect in the late 1990s for most freight trains running on heavy grades or at higher speeds."
+   ]
+  },
+  {
+   "h": "Why it is called FRED",
+   "p": [
+    "Railroaders gave the device several nicknames. FRED is usually said to stand for flashing rear-end device, though crew members have their own, less polite expansions of the letters. Other names include ETD, for end-of-train device, and the term EOT, which is used in the industry and in railroad rulebooks. The unit at the locomotive end, which displays the readings and sends emergency commands, is called the head-of-train device or HTD."
+   ]
+  },
+  {
+   "h": "Replacing the caboose",
+   "p": [
+    "Before the EOT, the rear of every freight train was watched by crew members riding in a caboose. They checked the train for trouble, communicated with the head end and could apply the brakes in an emergency. By the 1980s, radios, wayside detectors and air brakes controlled from the locomotive had taken over most of these duties, and the end-of-train device provided the remaining ones: confirming air pressure at the rear, marking the end of the train and, in its two-way form, providing a rear emergency brake application.",
+    "Through the 1980s, railroads and the operating unions reached agreements that removed cabooses from most through freights and reduced crew sizes. The EOT's arrival changed railroad operations, cut costs and ended a much-loved tradition, though railroaders still argue about what was gained and lost."
+   ]
+  },
+  {
+   "h": "Arming and handling the device",
+   "p": [
+    "When a train is built in a yard, a crew member or carman hangs the EOT on the rear coupler, connects its hose to the brake pipe, opens the angle cock and arms it, linking the rear unit to the head end so that it will only respond to that train's locomotive. Each EOT has a unique identification code, which the engineer enters at the cab. An initial terminal brake test then confirms that the brakes apply and release throughout the train, including at the rear.",
+    "EOT units weigh about 30 pounds and are carried by hand; on many railroads they are recharged or have their batteries changed at terminals, and newer designs use high-efficiency LED marker lights and longer-life batteries. When a train is broken up in a yard, the device is removed and sent to be used on another train.",
+    "Communication between the two units is checked continually. If the cab loses contact with the rear unit, an alarm warns the engineer, and operating rules restrict the train, for example by limiting its speed or keeping it off steep grades, until the link is restored or the device is replaced at the next terminal."
+   ]
+  },
+  {
+   "h": "Distributed power and other end markers",
+   "p": [
+    "Some long trains carry a locomotive at the rear as distributed power. In that case, the rear locomotive itself can monitor and control the brake pipe from the rear, and the train may not need a separate EOT; many railroads still place a marker on the last car if the locomotive is not at the very end. On passenger trains, the rear marker is usually a pair of red lights built into the last car or cab car.",
+    "Outside North America, freight trains carry tail lamps or reflective plates rather than full end-of-train devices, although electronic brake-pressure monitors are also used on long freight trains in Australia and elsewhere."
+   ]
+  },
+  {
+   "h": "Spotting an EOT",
+   "p": [
+    "Watch the last car as a freight train passes. The EOT is a small, usually yellow or orange box mounted on the coupler, with a red or amber light flashing on top and often a whip antenna. On a train that has just stopped, it may be the only sign of life at the rear: its light keeps flashing, a small reminder that the train is still under control from more than a mile away."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the box on the back of a freight train?",
+   "a": "An end-of-train device. It measures brake pipe pressure at the rear, reports it to the locomotive by radio, detects motion, carries the flashing rear marker light and, on two-way devices, can apply the brakes from the rear in an emergency."
+  },
+  {
+   "q": "What does FRED stand for?",
+   "a": "It is usually said to stand for flashing rear-end device, a nickname for the end-of-train device."
+  },
+  {
+   "q": "Why did end-of-train devices replace cabooses?",
+   "a": "They provided the remaining safety functions the rear crew performed, such as monitoring brake pressure and marking the end of the train, at much lower cost."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Caboose",
+   "glossary-caboose.html"
+  ],
+  [
+   "Glossary: Air brake",
+   "glossary-air-brake.html"
+  ],
+  [
+   "Glossary: Head end",
+   "glossary-head-end.html"
+  ]
+ ]
+}

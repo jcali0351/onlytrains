@@ -1363,4 +1363,116 @@
       if (st && at.indexOf(st.slice(0, 120)) === 0) sum.remove();
     }
   })();
+  // ---------------------------------------------------------------- 29. the photo band: 24 photos gliding by on every page
+  // A page's own three-photo strip (.ot-strip, written by tools/cms_content.js) becomes a moving band of 24: its own photos
+  // first, then photos from across Only Trains (strip-photos.json), a different selection on each page. Pages without a
+  // strip get one after their opening text. Paused on hover and focus; a photo that fails to load is taken out; reduced
+  // motion: a still row you can scroll sideways. Not on the homepage, full-screen maps or in the editor's preview.
+  (function () {
+    if (window.self !== window.top || $(".live-full") || $(".ot-band")) return;
+    var path = location.pathname.replace(/^.*\//, "") || "index.html";
+    if (/^(live-map\.html|improve\.html|search\.html)$/.test(path)) return;
+    var main = $("main"); if (!main) return;
+    var strip = $(".ot-strip", main), own = [];
+    if (strip) own = Array.prototype.map.call(strip.querySelectorAll("figure"), function (f) {
+      var a = f.querySelector("a"), im = f.querySelector("img"), b = f.querySelector("figcaption b"), cap = f.querySelector("figcaption");
+      return { src: im && im.getAttribute("src"), t: b ? b.textContent : (im ? im.alt : ""), c: cap ? cap.textContent.replace(b ? b.textContent : "", "").replace(/^Photo:\s*/, "") : "", h: a ? a.getAttribute("href") : "" };
+    }).filter(function (x) { return x.src; });
+    fetch(siteRoot() + "strip-photos.json").then(function (r) { return r.json(); }).then(function (P) {
+      var seed = 0; for (var i = 0; i < path.length; i++) seed = (seed * 31 + path.charCodeAt(i)) >>> 0;
+      var rnd = function () { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+      var pool = P.slice(); for (var j = pool.length - 1; j > 0; j--) { var k = Math.floor(rnd() * (j + 1)), t = pool[j]; pool[j] = pool[k]; pool[k] = t; }
+      var have = {}, list = own.slice();
+      own.forEach(function (x) { have[x.t] = 1; });
+      pool.forEach(function (x) { if (list.length < 24 && !have[x.t] && x.h !== path) { have[x.t] = 1; list.push({ src: "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(x.f) + "?width=640", t: x.t, c: x.c, h: x.h, k: x.k }); } });
+      if (list.length < 6) return;
+      var fig = function (x, i, copy) {
+        return '<figure data-i="' + i + '"' + (copy ? ' aria-hidden="true"' : "") + '><a href="' + esc(x.h) + '"' + (copy ? ' tabindex="-1"' : "") + '><img loading="lazy" alt="' + (copy ? "" : esc(x.t)) + '" src="' + esc(x.src) + '"><figcaption><b>' + esc(x.t) + "</b>" + (x.k ? '<span class="otbd-k">' + esc(x.k) + "</span>" : "") + '<span class="otbd-c">Photo: ' + esc(x.c) + "</span></figcaption></a></figure>";
+      };
+      var band = document.createElement("div"); band.className = "ot-band"; band.setAttribute("role", "region"); band.setAttribute("aria-label", "Photos from Only Trains");
+      band.innerHTML = '<div class="otbd-track">' + list.map(function (x, i) { return fig(x, i, false); }).join("") + (still ? "" : list.map(function (x, i) { return fig(x, i, true); }).join("")) + "</div>";
+      band.style.setProperty("--otbd-dur", (list.length * 6) + "s");
+      band.addEventListener("error", function (e) {
+        if (e.target.tagName !== "IMG") return;
+        var f = e.target.closest("figure"); if (f) band.querySelectorAll('figure[data-i="' + f.getAttribute("data-i") + '"]').forEach(function (x) { x.remove(); });
+      }, true);
+      if (strip) { strip.parentNode.replaceChild(band, strip); return; }
+      var host = main.querySelector(":scope > section.text-block") || main.querySelector(":scope > section:not(.ot-banner):not(.hero)");
+      if (!host || path === "index.html") return;     // the homepage keeps its own layout
+      var sec = document.createElement("section"); sec.className = "band html-block ot-band-sec"; sec.innerHTML = '<div class="wrap"></div>';
+      sec.firstChild.appendChild(band); host.parentNode.insertBefore(sec, host.nextSibling);
+    }).catch(function () { /* the page keeps its own strip */ });
+  })();
+
+  // ---------------------------------------------------------------- 30. help improve this page: send a photo or information
+  // A box above the footer on every page, linking to improve.html with the page filled in; improve.html's form
+  // (a CMS contact form with photo uploads) gets the page and the kind of contribution from the address.
+  (function () {
+    if (window.self !== window.top) return;
+    var path = location.pathname.replace(/^.*\//, "") || "index.html";
+    var q = new URLSearchParams(location.search);
+    if (path === "improve.html") {
+      var title = q.get("title") || "", pg = q.get("page") || "", kind = q.get("kind") || "";
+      var field = function (re) {
+        var lab = Array.prototype.filter.call(document.querySelectorAll("form label"), function (l) { return re.test(l.textContent); })[0];
+        if (!lab) return null;
+        return lab.control || lab.querySelector("input, textarea, select") || (lab.parentNode && lab.parentNode.querySelector("input, textarea, select"));
+      };
+      var tries = 0, fill = function () {
+        var f = field(/Page you are improving/i);
+        if (!f) { if (++tries < 20) setTimeout(fill, 250); return; }
+        if (pg && !f.value) f.value = (title ? title + " — " : "") + location.origin + "/" + pg.replace(/^\//, "");
+        if (kind) Array.prototype.forEach.call(document.querySelectorAll('form input[type="radio"]'), function (r) {
+          if ((kind === "photo" && /photo/i.test(r.value)) || (kind === "info" && /information/i.test(r.value))) r.checked = true;
+        });
+        if (pg && /^[\w.#&=%-]+$/.test(pg)) { var back = document.createElement("p"); back.className = "ot-imp-back"; back.innerHTML = '<a href="' + esc(pg) + '">← Back to ' + esc(title || "the page") + "</a>"; var form = f.closest("form"); if (form) form.parentNode.insertBefore(back, form); }
+      };
+      fill(); return;
+    }
+    if (/^(live-map\.html|search\.html|contact\.html|contribute\.html|submit\.html)$/.test(path) || $(".live-full") || $(".ot-improve")) return;
+    var foot = $("footer"); if (!foot) return;
+    var name = ($("h1") && $("h1").textContent.trim()) || document.title.split(/\s+[|·—]\s+/)[0];
+    var link = function (kind) { return "improve.html?page=" + encodeURIComponent(path + location.hash) + "&amp;title=" + encodeURIComponent(name) + "&amp;kind=" + kind; };
+    var box = document.createElement("section"); box.className = "ot-improve"; box.setAttribute("aria-label", "Help improve this page");
+    box.innerHTML = '<div class="wrap otim-in"><div class="otim-text"><p class="otim-k">Help improve this page</p><h2>Have a photo, a correction or more to tell?</h2>' +
+      "<p>Only Trains grows with the people who know these railways best. Send a photo you took, fix a fact, or add history and details about <b>" + esc(name) + "</b>. An editor reads every contribution, and photos are published with your credit.</p></div>" +
+      '<div class="otim-btns"><a class="otim-btn" href="' + link("photo") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Send a photo</a>' +
+      '<a class="otim-btn alt" href="' + link("info") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z M13 7l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Add or correct information</a></div></div>';
+    var logos = $(".ot-logos");
+    (logos || foot).parentNode.insertBefore(box, logos || foot);
+  })();
+
+  // ---------------------------------------------------------------- 31. photos in every fold-out section
+  // Each dropdown section of a long article (10. above) gets a gallery of six photos that fit its subject: photos from
+  // fold-photos.json (tools/fold_photos.py) are scored by how many of their tags the section's heading and text use
+  // (the heading counts most), and no photo is repeated on a page. Placed after the section's first paragraph.
+  (function () {
+    var folds = document.querySelectorAll(".ot-fold"); if (!folds.length) return;
+    fetch(siteRoot() + "fold-photos.json").then(function (r) { return r.json(); }).then(function (P) {
+      var used = {};
+      var has = function (text, tag) { var i = text.indexOf(tag); while (i >= 0) { var a = text.charAt(i - 1), b = text.charAt(i + tag.length); if (!/[a-z0-9]/.test(a) && !/[a-z0-9]/.test(b)) return true; i = text.indexOf(tag, i + 1); } return false; };
+      Array.prototype.forEach.call(folds, function (sec, si) {
+        var body = sec.querySelector(".ot-fold-body"); if (!body || body.querySelector(".ot-fold-pics")) return;
+        var head = " " + sec.querySelector(".ot-fold-t").textContent.toLowerCase() + " ", text = " " + body.textContent.toLowerCase().replace(/\s+/g, " ") + " ";
+        var scored = [];
+        P.forEach(function (x, i) {
+          if (used[x.f]) return;
+          var s = 0; (x.g || []).forEach(function (t) { if (has(head, t)) s += 3; else if (has(text, t)) s += 1; });
+          if (s) scored.push([s + ((i * 7 + si * 13) % 10) / 100, x]);      // a little variety between equal scores
+        });
+        scored.sort(function (a, b) { return b[0] - a[0]; });
+        var pick = scored.slice(0, 6).map(function (s) { return s[1]; });
+        if (pick.length < 6) { var k = (si * 37) % P.length; for (var n = 0; n < P.length && pick.length < 6; n++) { var y = P[(k + n * 7) % P.length]; if (!used[y.f] && pick.indexOf(y) < 0) pick.push(y); } }
+        pick.forEach(function (x) { used[x.f] = 1; });
+        var g = document.createElement("div"); g.className = "ot-fold-pics";
+        g.innerHTML = pick.map(function (x) {
+          return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(x.f) + '?width=480"></a><figcaption><b>' + esc(x.t) + "</b>Photo: " + esc(x.c) + "</figcaption></figure>";
+        }).join("");
+        g.addEventListener("error", function (e) { if (e.target.tagName === "IMG") { var f = e.target.closest("figure"); if (f) f.remove(); } }, true);
+        var first = body.querySelector(":scope > p");
+        if (first) first.parentNode.insertBefore(g, first.nextSibling); else body.insertBefore(g, body.firstChild);
+      });
+    }).catch(function () { /* the sections stay as text */ });
+  })();
+
 })();

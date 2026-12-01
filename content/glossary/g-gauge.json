@@ -1,0 +1,84 @@
+{
+ "title": "Track Gauge: The Distance Between the Rails",
+ "seo_title": "Railway Track Gauge Explained: Standard, Broad and Narrow Gauge",
+ "seo_description": "What track gauge is, why standard gauge is 4 feet 8.5 inches, the Gauge Wars of Britain and the American South, broad and narrow gauge railways, and break-of-gauge solutions.",
+ "lead": "Track gauge is the distance between the inner faces of the two rails. It sounds like a minor detail, but it decides which trains can run on which tracks, and it has shaped the history of railways across the world. Most of the world's railways, including almost all of North America's, use standard gauge: 4 feet 8 and a half inches, or 1,435 millimeters.",
+ "sections": [
+  {
+   "h": "Why 4 feet 8 and a half inches?",
+   "p": [
+    "Standard gauge is an odd number, and its origin lies in the colliery wagonways of northeast England, where horse-drawn wagons ran on wooden and then iron rails. These wagonways had gauges of around 4 feet 8 inches, derived from the local wagons. George Stephenson used that gauge for the Stockton and Darlington Railway of 1825 and the Liverpool and Manchester Railway of 1830, adding half an inch to give the wheels a little more freedom on curves.",
+    "Because Stephenson and his engineers built many of the early railways in Britain and abroad, and because British locomotives were exported widely, his gauge spread. A popular story traces it back to the wheel spacing of Roman chariots, but historians regard the connection as a myth: the gauge came from practical colliery wagons, which may share a common heritage with carts of all kinds, but there is no direct line from Rome."
+   ]
+  },
+  {
+   "h": "The gauge wars",
+   "p": [
+    "Stephenson's gauge was not the only choice. Isambard Kingdom Brunel built the Great Western Railway from London to Bristol to a broad gauge of 7 feet and a quarter inch, arguing that it allowed larger, faster and more stable trains. He was right in engineering terms, but where broad and standard gauge lines met, passengers and goods had to be transferred between trains, causing chaos. A Royal Commission in 1845 favored the standard gauge, and the Gauge Act of 1846 required new passenger lines in Great Britain to be built to it. The Great Western finally converted its last broad gauge lines in a single weekend in May 1892.",
+    "In the United States, gauges varied widely in the early years. Most northern railroads used standard gauge or close to it, but much of the South used 5 feet. After the Civil War, the need for through traffic grew, and over two days, May 31 and June 1, 1886, southern railroads moved one rail of about 13,000 miles of track inward to a gauge of 4 feet 9 inches, close enough to standard to allow interchange. It was one of the great feats of railroad history, and tracks were later adjusted to the exact standard."
+   ]
+  },
+  {
+   "h": "Broad gauge railways today",
+   "p": [
+    "Several large networks use gauges wider than standard. Russia, the former Soviet republics, Finland and Mongolia use 1,520 millimeters, close to five feet. Spain and Portugal built their networks to the Iberian gauge of 1,668 millimeters, although Spain's high-speed lines use standard gauge to connect with France. India, Pakistan, Bangladesh, Sri Lanka, Argentina and Chile use 1,676 millimeters, often called Indian gauge, and parts of Australia and Ireland use 1,600 millimeters.",
+    "These gauges make through running impossible where networks meet. At the borders between Russia's network and standard gauge Europe or China, freight is transferred between wagons, or wagons are lifted onto new bogies, and some passenger trains have variable-gauge wheelsets that adjust as the train passes slowly through a gauge-changing installation."
+   ]
+  },
+  {
+   "h": "Narrow gauge",
+   "p": [
+    "Railways narrower than standard gauge are called narrow gauge. They were cheaper to build, needing less land, smaller earthworks, sharper curves and lighter equipment, which made them attractive for mountains, mining districts and lightly populated regions. In the United States, the three-foot gauge flourished in the Rocky Mountains, and the Denver and Rio Grande's narrow gauge lines survive as the Durango and Silverton and the Cumbres and Toltec Scenic Railroads.",
+    "Elsewhere, narrow gauge became national standards. Much of Japan's conventional network and southern Africa use 1,067 millimeters, known as Cape gauge, and large parts of Southeast Asia, East Africa and South America use meter gauge."
+   ]
+  },
+  {
+   "h": "Gauge in track maintenance",
+   "p": [
+    "For track engineers, gauge is also a measurement to be maintained. Under traffic, rails can spread apart or tighten as ties decay, spikes loosen or rail wears. Wide gauge is dangerous: if the rails spread far enough, a wheel can drop between them and derail the train. Track inspectors measure gauge with hand gauges and with automated track geometry cars that record it continuously at speed, and safety standards in the United States set limits on how far gauge may deviate from standard for each class of track.",
+    "On sharp curves, gauge is sometimes deliberately widened slightly so that long rigid wheelbases can pass without binding, a practice that was more common in the steam era."
+   ]
+  },
+  {
+   "h": "Gauge and loading gauge",
+   "p": [
+    "Track gauge should not be confused with loading gauge, which is the maximum height and width of trains allowed on a line, determined by bridges, tunnels, platforms and other structures. Two railways can share the same track gauge but have very different loading gauges: British trains are much smaller than North American ones, though both run on standard gauge track, because Britain's bridges and tunnels were built to tighter dimensions in the nineteenth century.",
+    "The loading gauge matters as much as the track gauge when trains cross borders. A Russian wagon on standard gauge bogies may still be too wide for the bridges of western Europe, and North America's tall double-stack trains would not fit through a single British tunnel."
+   ]
+  },
+  {
+   "h": "Seeing the difference",
+   "p": [
+    "Visit a narrow gauge heritage railway and the difference is obvious: the cars are smaller, the curves sharper and the track lighter. Some places have dual gauge track with three or four rails, allowing trains of two gauges to share the same route; a few examples survive in museums and on heritage lines. On Only Trains, heritage railways and lines list their gauge, so you can find the narrow gauge survivors."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is standard gauge?",
+   "a": "4 feet 8 and a half inches, or 1,435 millimeters, between the inside faces of the rails. It is used by most railways in North America, Europe, China and many other countries."
+  },
+  {
+   "q": "Is standard gauge based on Roman chariots?",
+   "a": "That is a popular myth. Standard gauge came from the colliery wagonways of northeast England, adopted by George Stephenson for early railways."
+  },
+  {
+   "q": "What is narrow gauge?",
+   "a": "Any track gauge narrower than standard. Common examples are three feet, meter gauge and 1,067 millimeters."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Narrow gauge",
+   "glossary-narrow-gauge.html"
+  ],
+  [
+   "Glossary: Ties",
+   "glossary-ties.html"
+  ],
+  [
+   "Heritage railways",
+   "heritage-railways.html"
+  ]
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "title": "The Diesel-Electric Locomotive: A Power Plant on Wheels",
+ "seo_title": "How Diesel-Electric Locomotives Work: Engine, Generator and Traction Motors",
+ "seo_description": "How a diesel-electric locomotive works, why it uses electric drive, the history from EMD's FT to the GE Evolution, dynamic braking, emissions tiers and the road switcher.",
+ "lead": "A diesel-electric locomotive uses a large diesel engine to turn an electrical generator, and the electricity drives motors geared to the axles. It is, in effect, a mobile power station. Diesel-electrics replaced steam on North American railroads in little more than fifteen years after the Second World War, and they still haul almost every freight train on the continent.",
+ "sections": [
+  {
+   "h": "Why not drive the wheels directly?",
+   "p": [
+    "A diesel engine produces its power over a limited range of speeds and cannot start under load from a standstill. A car solves the problem with a clutch and gearbox, but a locomotive must start a train weighing thousands of tons, and no practical mechanical transmission could handle that much power smoothly. Electric transmission solves it elegantly: the engine runs at whatever speed gives the power needed, the generator turns that power into electricity, and electric traction motors deliver enormous torque from a standstill, with no gear changes at all.",
+    "The result is a locomotive that can start the heaviest train smoothly, run efficiently at any speed and be controlled with a single throttle handle. The diesel engine itself never connects mechanically to the wheels."
+   ]
+  },
+  {
+   "h": "Inside a diesel-electric",
+   "p": [
+    "The prime mover is a large diesel engine, typically with 12 or 16 cylinders, producing between 3,000 and 4,400 horsepower on a modern road locomotive. It drives a main alternator, which produces alternating current. On older locomotives this was rectified to direct current to feed DC traction motors; on most modern locomotives, inverters convert it to precisely controlled alternating current of variable frequency to drive AC traction motors.",
+    "Each axle has its own traction motor, mounted in the truck and geared to the axle. A six-axle locomotive has six motors, and the control system adjusts each one to get the maximum grip on the rails without slipping. Other equipment fills the long hood: radiators and cooling fans, air compressors for the brakes, fuel and lube oil systems, auxiliary generators, electronic control cabinets and, on many locomotives, a dynamic brake grid.",
+    "The throttle in North America has eight notches, from notch 1 to notch 8, plus idle. Each notch sets the engine speed and power level, and the control computer handles everything else."
+   ]
+  },
+  {
+   "h": "Dynamic braking",
+   "p": [
+    "A traction motor can also work as a generator. When the engineer applies the dynamic brake, the motors are switched to act as generators, driven by the turning wheels, and the resistance of generating electricity slows the train. The electricity is fed to large resistor grids and turned into heat, which roof-mounted fans blow away.",
+    "Dynamic braking saves wear on the air brakes and wheels and gives much finer control descending long grades. It is one of the most important tools a freight engineer has in mountain territory. Electric locomotives can use the same principle, regenerative braking, to feed power back into the overhead line, but diesels have nowhere to send it, so it becomes heat."
+   ]
+  },
+  {
+   "h": "How diesels conquered the railroads",
+   "p": [
+    "Diesel-electric railcars and switchers appeared in the 1920s, and the streamlined passenger trains of the 1930s, such as the Burlington Zephyr of 1934, showed what diesels could do at speed. The turning point came in 1939, when the Electro-Motive Corporation, part of General Motors, sent its four-unit FT demonstrator on an 83,000-mile tour of twenty railroads. It hauled heavy freight over mountain grades with lower costs and far less servicing than steam.",
+    "After the war, railroads bought diesels as fast as builders could make them. Diesels needed no water stops, could run for days between servicing, required fewer workers to maintain, and several units could be coupled together and run by a single crew. Steam's last regular main-line runs on Class I railroads in the United States ended around 1960.",
+    "EMD and ALCO dominated the early market, with Baldwin, Lima and Fairbanks-Morse dropping out by the late 1950s. General Electric entered the road locomotive market in the 1960s and became the leading builder by the late 1980s. Today the North American market is shared between Wabtec, which acquired GE Transportation in 2019, and Progress Rail, owned by Caterpillar, which acquired EMD in 2010."
+   ]
+  },
+  {
+   "h": "The road switcher",
+   "p": [
+    "Early road diesels were streamlined cab units, but railroads soon preferred the road switcher, a locomotive with a narrow hood over the machinery and walkways along the sides, and a cab that gave good visibility in both directions. EMD's GP7 of 1949 and its successor, the GP9, were built by the thousands, and six-axle versions such as the SD40-2 became the backbone of American freight in the 1970s and 1980s.",
+    "The modern road locomotive is a six-axle road switcher with a safety cab, such as the GE ES44AC or Wabtec ET44AC, or EMD's SD70ACe. These locomotives weigh more than 200 tons and are built to haul heavy trains over long distances with remarkable reliability."
+   ]
+  },
+  {
+   "h": "Emissions and the future",
+   "p": [
+    "Diesel locomotives burn large amounts of fuel and produce nitrogen oxides and particulate emissions. In the United States, the Environmental Protection Agency introduced emissions standards for locomotives in tiers, from Tier 0 for older units to Tier 4, which took effect in 2015 and requires much cleaner engines with advanced fuel injection and exhaust treatment. Railroads also use automatic engine stop-start systems to avoid idling.",
+    "Builders and railroads are testing alternatives, including battery-electric locomotives that work alongside diesels and capture energy from braking, hydrogen fuel cell units and locomotives running on renewable diesel or biodiesel blends. For now, the diesel-electric remains the workhorse of the North American freight railroad, and rebuilt and upgraded older units often stay in service for forty years or more."
+   ]
+  },
+  {
+   "h": "Diesel-hydraulics and diesel-mechanicals",
+   "p": [
+    "Not every diesel uses electric transmission. Diesel-hydraulic locomotives, which transmit power through a fluid torque converter, were widely used in Germany and by the Western Region of British Railways, and a few were tried in the United States in the 1960s. Small diesel-mechanical locomotives and railcars use a gearbox like a truck. But for large, powerful locomotives, the diesel-electric has proved the most durable and adaptable design, and it dominates worldwide."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do diesel locomotives have gears?",
+   "a": "Not a gearbox. A diesel-electric locomotive's engine drives a generator, and electric traction motors geared to the axles turn the wheels, so there are no gear changes."
+  },
+  {
+   "q": "How much horsepower does a diesel locomotive have?",
+   "a": "Modern North American road locomotives typically produce between about 3,000 and 4,400 horsepower."
+  },
+  {
+   "q": "What is dynamic braking?",
+   "a": "Using the traction motors as generators to slow the train, with the electricity turned into heat in resistor grids. It saves wear on the air brakes, especially on long downgrades."
+  }
+ ],
+ "links": [
+  ["Glossary: Locomotive", "glossary-locomotive.html"],
+  ["Glossary: Electric locomotive", "glossary-electric-locomotive.html"],
+  ["Glossary: Multiple unit", "glossary-multiple-unit.html"],
+  ["Locomotives", "locomotives.html"]
+ ]
+}

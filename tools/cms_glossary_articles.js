@@ -72,7 +72,10 @@
     const slug = slugOf(dt.id), dd = dt.nextElementSibling;
     if (!live.has(slug)) return;
     dt.innerHTML = '<a href="' + slug + '.html">' + esc(names[dt.id]) + "</a>";
-    if (dd && !dd.querySelector(".ot-gmore")) { const p = gdoc.createElement("p"); p.className = "ot-gmore"; p.innerHTML = '<a href="' + slug + '.html">Read the full article on ' + esc(names[dt.id].replace(/\s*\(.*?\)/, "")) + " →</a>"; dd.appendChild(p); }
+    if (!dd) return;
+    let p = dd.querySelector(".ot-gmore");
+    if (!p) { p = gdoc.createElement("p"); p.className = "ot-gmore"; dd.appendChild(p); }
+    p.innerHTML = '<a class="ot-readmore" href="' + slug + '.html" aria-label="Read more about ' + esc(names[dt.id].replace(/\s*\(.*?\)/, "")) + '">Read more</a>';
   });
   gblk.data.html = gdoc.getElementById("x").innerHTML;
   await api("PATCH", "/api/pages/" + pages.glossary, { blocks: gbd.blocks });
