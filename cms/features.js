@@ -1316,6 +1316,7 @@
     var foot = $("footer"); if (!foot || $(".ot-logos")) return;
     fetch(siteRoot() + "logos.json").then(function (r) { return r.json(); }).then(function (Lg) {
       if (!Lg || Lg.length < 8) return;
+      var seenSrc = {}; Lg = Lg.filter(function (x) { var k = (x.src || "").replace(/\?.*$/, "").toLowerCase(); if (seenSrc[k]) return false; seenSrc[k] = 1; return true; });   // the same emblem once
       // one row; a logo whose picture doesn't load is taken out (both copies, so the loop stays seamless)
       var tile = function (x, i, copy) {
         return '<a class="otl-tile" data-i="' + i + '" href="' + esc(x.href) + '" title="' + esc(x.t) + '"' + (copy ? ' aria-hidden="true" tabindex="-1"' : "") + '><img loading="eager" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
