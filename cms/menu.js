@@ -1,6 +1,6 @@
 
 /* ===================== ONLY TRAINS: THE RAILWAY MENU (styles: menu.css block at the end of style.css) =====================
-   The data pages (Locomotives, Railroads, Heritage railways, Stations, Museums, Model trains, World trains, Glossary)
+   The data pages (Locomotives, Railroads, Rolling stock, Heritage railways, Stations, Museums, Model trains, World trains, Glossary)
    are grouped under one "Data" item: a dropdown on wide screens (hover, focus or click), a section that slides open on
    phones. Phones and narrow windows (900px and less): a simple menu that drops down under the header.
    Installed into the only-trains template by tools/cms_menu.js. */
@@ -13,7 +13,7 @@
   var kids = function (sel) { return Array.prototype.filter.call(menu.children, function (el) { return el.matches(sel); }); };
 
   // the Data group, placed where its first page was
-  var DATA = ["locomotives", "railroads", "heritage-railways", "stations", "museums", "model-trains", "world-trains", "glossary"];
+  var DATA = ["locomotives", "railroads", "rolling-stock", "heritage-railways", "stations", "museums", "model-trains", "world-trains", "glossary"];
   var slug = function (a) { return (a.getAttribute("href") || "").replace(/^\.?\//, "").replace(/\.html(#.*)?$/, ""); };
   var data = DATA.map(function (s) { return kids("a").filter(function (a) { return slug(a) === s; })[0]; }).filter(Boolean);
   var dd = null, ddBtn = null;

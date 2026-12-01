@@ -447,9 +447,10 @@ body .hero.ot-slideshow, body .hero.at-hero { min-height: calc(100vh - 107px); m
 body .ot-banner { min-height: calc(100vh - 107px); min-height: calc(100svh - 107px); align-items: flex-end; }
 body .ot-banner .otb-in { padding-bottom: 96px; }
 body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
-.ot-cue { position: absolute; left: 50%; bottom: 22px; z-index: 5; transform: translateX(-50%); width: 48px; height: 48px; border-radius: 50%; border: 2px solid rgba(255,255,255,.75); background: rgba(10,12,15,.35); color: #fff; cursor: pointer; display: grid; place-items: center; animation: ot-cue 2.2s ease-in-out infinite; }
-.ot-cue:hover, .ot-cue:focus-visible { background: #F47F00; border-color: #F47F00; color: #111; }
-.ot-cue svg { width: 22px; height: 22px; }
+.ot-cue { position: absolute; left: 50%; bottom: 282px; z-index: 5; transform: translateX(-50%); width: 58px; height: 58px; border-radius: 50%; border: 2px solid #FF8C00; background: #FF8C00; color: #111; cursor: pointer; display: grid; place-items: center; box-shadow: 0 0 0 6px rgba(255,140,0,.28), 0 12px 28px -8px rgba(255,140,0,.85); animation: ot-cue 2.2s ease-in-out infinite; }
+.ot-cue:hover, .ot-cue:focus-visible { background: #FFA733; border-color: #fff; color: #111; }
+@media (max-height: 760px) { .ot-cue { bottom: 30%; } }
+.ot-cue svg { width: 28px; height: 28px; }
 @keyframes ot-cue { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 8px); } }
 @media (max-width: 860px) { body .hero.ot-slideshow, body .hero.at-hero, body .ot-banner { min-height: calc(100svh - 86px); } }
 @media (prefers-reduced-motion: reduce) { .ot-cue { animation: none; } }
@@ -523,7 +524,8 @@ body .otl-tile img, body .otl-tile:hover img { filter: none !important; opacity:
 .ot-gfig { float: right; width: min(42%, 300px); margin: 2px 0 12px 20px; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid #DDD8CC; box-shadow: 0 14px 28px -22px rgba(0,0,0,.55); }
 .ot-gfig img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .ot-gfig figcaption { padding: 6px 9px; font-size: .72rem; color: #565D69; line-height: 1.3; }
-@media (max-width: 640px) { .ot-gfig { float: none; width: 100%; margin: 6px 0 12px; } }
+.ot-gfig.l { float: left; margin: 2px 20px 12px 0; }   /* every other term: photo on the left (features.js 37) */
+@media (max-width: 640px) { .ot-gfig, .ot-gfig.l { float: none; width: 100%; margin: 6px 0 12px; } }
 
 /* the glossary and the in-depth sections use the full content width, so their right edge lines up with the photos */
 body .ot-gloss, body .ot-deep { max-width: none; }
@@ -631,3 +633,69 @@ a.otcr-t:hover img, a.otcr-t:focus-visible img { transform: scale(1.08); }
 a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
 @media (max-width: 640px) { .otcr-t { width: 120px; height: 80px; } }
 @media (prefers-reduced-motion: reduce) { .otcr-row { overflow-x: auto; -webkit-mask-image: none; mask-image: none; } .otcr-track { animation: none; } .otcr-t img { transition: none; } }
+
+/* the Rolling Stock Photo Database (.ot-stockdb, features.js 36) */
+.otsd-total { font-size: 1.05rem; margin: 0 0 14px; }
+.otsd-kinds { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-bottom: 26px; }
+.otsd-kind { display: block; text-decoration: none !important; color: #1C2B3A !important; background: #fff; border: 1px solid #DDD8CC; border-radius: 10px; overflow: hidden; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.otsd-kind:hover, .otsd-kind:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 26px -18px rgba(0,0,0,.55); }
+.otsd-kind.on { border-color: #F47F00; box-shadow: 0 0 0 3px rgba(244,127,0,.35); }
+.otsd-kpic { display: block; aspect-ratio: 16 / 10; background: #eee; overflow: hidden; }
+.otsd-kpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.otsd-kind b { display: block; padding: 8px 10px 0; font-size: .92rem; line-height: 1.25; }
+.otsd-kind small { display: block; padding: 2px 10px 9px; color: #6B7280; font-size: .75rem; }
+.otsd-h { margin: 6px 0 8px; }
+.otsd-x-intro { max-width: 900px; line-height: 1.7; }
+.otsd-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 8px; }
+.otsd-filters input, .otsd-filters select { font: inherit; padding: 9px 11px; border: 1px solid #C9C3B5; border-radius: 8px; background: #fff; min-width: 0; }
+.otsd-filters input { flex: 1 1 260px; } .otsd-filters select { flex: 0 1 220px; }
+.otsd-count { color: #4B5563; font-size: .9rem; }
+.otsd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.otsd-card { margin: 0; background: #fff; border: 1px solid #DDD8CC; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.otsd-open { display: block; padding: 0; border: 0; background: #eee; cursor: zoom-in; aspect-ratio: 4 / 3; overflow: hidden; }
+.otsd-open img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+.otsd-card:hover .otsd-open img { transform: scale(1.05); }
+.otsd-open:focus-visible { outline: 3px solid #F47F00; outline-offset: -3px; }
+.otsd-card figcaption { padding: 9px 10px 11px; font-size: .8rem; line-height: 1.4; color: #4B5563; }
+.otsd-card figcaption b { display: block; color: #1C2B3A; font-size: .88rem; margin-bottom: 2px; }
+.otsd-card figcaption span { display: block; }
+.otsd-m { color: #9A4A00; font-weight: 700; }
+.otsd-cr { margin-top: 4px; font-size: .72rem; color: #6B7280; }
+.otsd-ov { position: fixed; inset: 0; z-index: 2000; background: rgba(10,14,20,.88); display: flex; align-items: center; justify-content: center; padding: 18px; }
+.otsd-box { position: relative; background: #fff; border-radius: 12px; max-width: 1100px; width: 100%; max-height: 94vh; overflow: auto; display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); }
+.otsd-box > img { width: 100%; height: 100%; max-height: 94vh; object-fit: contain; background: #111; }
+.otsd-info { padding: 20px 22px; font-size: .92rem; }
+.otsd-info h3 { margin: 0 0 8px; }
+.otsd-info dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 12px 0; }
+.otsd-info dt { font-weight: 700; color: #1C2B3A; } .otsd-info dd { margin: 0; color: #374151; }
+.otsd-x { position: absolute; top: 8px; right: 10px; z-index: 1; width: 38px; height: 38px; border-radius: 50%; border: 0; background: #F47F00; color: #13202C; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+@media (max-width: 760px) { .otsd-box { grid-template-columns: 1fr; } .otsd-box > img { max-height: 50vh; } }
+@media (prefers-reduced-motion: reduce) { .otsd-kind, .otsd-open img { transition: none; } }
+.ot-gloss dd::after { content: ""; display: block; clear: both; }
+
+/* railway accidents map (.ot-accidents, features.js 39) and every railway station (.ot-allstations, 40) */
+.otac-bar, .otas-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 10px; }
+.otac-bar select, .otas-bar select, .otas-bar input { font: inherit; padding: 9px 11px; border: 1px solid #C9C3B5; border-radius: 8px; background: #fff; }
+.otas-bar input { flex: 1 1 240px; }
+.otac-n { color: #4B5563; font-size: .9rem; }
+.otac-map, .otas-map { height: min(70vh, 560px); border-radius: 12px; border: 1px solid #DDD8CC; overflow: hidden; z-index: 0; }
+.otac-legend { font-size: .85rem; color: #4B5563; }
+.otac-dot { display: inline-block; width: var(--s); height: var(--s); border-radius: 50%; background: #DC2626; vertical-align: -1px; margin-right: 4px; }
+.otac-list { columns: 2 320px; padding-left: 1.4em; }
+.otac-list li { break-inside: avoid; margin: 0 0 6px; } .otac-list span { color: #6B7280; font-size: .88rem; }
+.otas-total { font-size: 1.05rem; }
+.otas-list { list-style: none; padding: 0; columns: 3 220px; margin: 8px 0; }
+.otas-list li { break-inside: avoid; padding: 3px 0; font-size: .92rem; }
+.otas-list button { font: inherit; background: none; border: 0; padding: 0; color: #9A4A00; text-decoration: underline; cursor: pointer; text-align: left; }
+.otas-list small { color: #6B7280; }
+
+/* four photos below every content area (features.js 41) */
+.ot-four { clear: both; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 22px 0 6px; }
+.ot-four figure { margin: 0; border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid #DDD8CC; box-shadow: 0 10px 22px -18px rgba(0,0,0,.5); }
+.ot-four a { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #e9e5db; }
+.ot-four img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+.ot-four figure:hover img { transform: scale(1.06); }
+.ot-four figcaption { padding: 6px 8px 8px; font-size: .72rem; line-height: 1.3; color: #6B7280; }
+.ot-four figcaption b { display: block; font-size: .8rem; color: #1C2B3A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 700px) { .ot-four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .ot-four img { transition: none; } }

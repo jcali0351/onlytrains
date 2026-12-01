@@ -84,14 +84,19 @@ def country_of(cats):
                 return {"England": "United Kingdom", "Scotland": "United Kingdom", "Wales": "United Kingdom", "Great Britain": "United Kingdom"}.get(n, n)
     if any(re.search(r"United States|\bUS\b|Railroad\b", c) for c in cats): return "United States"
     return ""
-NOT_OWNER = set(COUNTRIES) | {"Great Britain", "England", "Scotland", "Wales", "Europe", "North America", "Asia", "Africa"}
+NOT_OWNER = set(COUNTRIES) | {"Great Britain", "England", "Scotland", "Wales", "Europe", "North America", "Asia", "Africa", "China", "Queensland",
+             "New South Wales", "Victoria", "Tasmania", "Western Australia", "South Australia", "Bavaria", "Ontario", "Quebec", "British Columbia",
+             "Alberta", "California", "Japan", "Taiwan"}
 def owner_of(cats):
     for c in cats:
         m = re.search(r"\b(?:cars|cabooses|wagons|vans|coaches|stock|hoppers|boxcars|flatcars|gondolas|cars) of (?:the )?(.+)$", c, re.I)
         if m:
             o = m.group(1).strip()
             o = re.sub(r"^the ", "", o)
-            if o not in NOT_OWNER and not re.match(r"^\d", o) and not re.search(r"\b(by|in|at)\b|^\w+$(?<=s)", o) and len(o) < 60: return o
+            if o in NOT_OWNER or re.match(r"^\d|^WW\d", o) or len(o) >= 60: continue
+            if any(o.startswith(n + " ") or o.startswith(n + "(") for n in NOT_OWNER): continue      # "France VB 2N", "United Kingdom (bogie)": a place and a type
+            if re.search(r"\bused as\b|\b(by|in|at) [a-z]", o): continue
+            return o
     return ""
 MARK = re.compile(r"\b([A-Z]{2,4}X?)[ _-]?#?(\d{3,7})\b")
 def number_of(*texts):

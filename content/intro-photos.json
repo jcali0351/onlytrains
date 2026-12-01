@@ -49,5 +49,69 @@
    "h": "world-trains.html#set=places&q=Big%20South%20Fork%20Scenic%20Railway",
    "d": "American heritage railroad"
   }
+ ],
+ "stations": [
+  {
+   "f": "Great Hall, Washington Union Station (2024)-L1005585.jpg",
+   "t": "The Great Hall of Washington Union Station, opened in 1907",
+   "c": "Frank Schulenburg, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Great_Hall,_Washington_Union_Station_(2024)-L1005585.jpg"
+  },
+  {
+   "f": "Willcox-Building-Willcox Southern Pacific Railroad Depot-1881.jpg",
+   "t": "Southern Pacific depot at Willcox, Arizona, built in 1881",
+   "c": "Marine 69-71, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Willcox-Building-Willcox_Southern_Pacific_Railroad_Depot-1881.jpg"
+  },
+  {
+   "f": "Texas and Pacific Railroad Depot (Bunkie, Louisiana) 02.jpg",
+   "t": "Texas and Pacific depot at Bunkie, Louisiana",
+   "c": "Sue Eakin, Public domain",
+   "h": "https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Railroad_Depot_(Bunkie,_Louisiana)_02.jpg"
+  }
+ ],
+ "safety": [
+  {
+   "f": "Crossing in action (8514491684).jpg",
+   "t": "A grade crossing with gates down and lights flashing as a train approaches",
+   "c": "Loozrboy from Toronto, Canada, CC BY-SA 2.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Crossing_in_action_(8514491684).jpg"
+  },
+  {
+   "f": "Sign posted at crossing (21117864988).jpg",
+   "t": "Warning sign at a railroad crossing",
+   "c": "Oregon Department of Transportation, CC BY 2.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Sign_posted_at_crossing_(21117864988).jpg"
+  },
+  {
+   "f": "Sanford SunRail Station; North Pedestrian Level Crossing @ Freight Line-1.jpg",
+   "t": "Pedestrian crossing with gates at Sanford SunRail station, Florida",
+   "c": "DanTD, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Sanford_SunRail_Station;_North_Pedestrian_Level_Crossing_@_Freight_Line-1.jpg"
+  },
+  {
+   "f": "LIRR third rail with Al insert.agr.jpg",
+   "t": "Third rail on the Long Island Rail Road: always live",
+   "c": "ArnoldReinhold, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:LIRR_third_rail_with_Al_insert.agr.jpg"
+  },
+  {
+   "f": "Overhead Line NW England.jpg",
+   "t": "Overhead lines carry up to 25,000 volts",
+   "c": "GRALISTAIR, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Overhead_Line_NW_England.jpg"
+  },
+  {
+   "f": "Railway signal 2005-07 1122739453.jpg",
+   "t": "Signals keep trains apart",
+   "c": "Artyom Svetlov, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:Railway_signal_2005-07_1122739453.jpg"
+  },
+  {
+   "f": "PTC, Metrolink 891, ARTIC, night.jpg",
+   "t": "A Metrolink train equipped with positive train control",
+   "c": "Xnatedawgx, CC BY-SA 4.0",
+   "h": "https://commons.wikimedia.org/wiki/File:PTC,_Metrolink_891,_ARTIC,_night.jpg"
+  }
  ]
 }

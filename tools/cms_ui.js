@@ -91,6 +91,63 @@
     say("opening photos: " + Object.keys(photos).map((k) => k + " " + photos[k].length).join(", "));
   }
 
+  // 1d. the Rolling Stock Photo Database page (features.js 36 draws it from data/rollingstock/)
+  {
+    const list1 = await (await fetch("/sites/" + sid + "/pages")).text();
+    const pg = {}; list1.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pg[s || "index"] = +id; return ""; });
+    const blocks = [
+      nb("text", { heading: "Rolling stock of the world", body:
+        "<p>Locomotives get the attention, but the cars behind them do the railway's real work. This database gathers photographs of freight cars, passenger cars and cabooses from around the world, sorted into thirty kinds, from boxcars, hoppers and tank cars to sleeping cars, dome cars and rotary snowplows. Each kind opens with an introduction to what the cars carry, how they work and how to recognize them, followed by hundreds of photos you can search and filter by country, railway or owner, and the decade the photo was taken.</p>" +
+        "<p>Every photo is freely licensed on Wikimedia Commons and credited to its photographer. Open any photo to see everything known about it: the railway or company that owned the car, its reporting mark and number where the photographer recorded them, where and when it was taken, the photographer's own description and the license. Many photos show cars in everyday service; others show survivors at museums and heritage railways, where cabooses, stock cars, railway post office cars and wooden coaches that vanished from regular service can still be seen.</p>" +
+        "<p>Reading rolling stock is one of the pleasures of watching trains. A passing manifest freight is a lesson in what a region makes and buys: covered hoppers of grain and plastics, centerbeams of lumber, tank cars of chemicals, boxcars of paper. Use this database to learn the kinds, then see how many you can spot from a safe public place. The glossary explains each type in depth, and the reporting marks article shows how to read the letters and numbers on every car.</p>" +
+        "<p>The collection grows as photographers share their work. If you have photos of freight or passenger cars, especially rare types or cars from railroads that no longer exist, you can send them using the link at the bottom of any page.</p>" }),
+      nb("html", { html: '<div class="ot-stockdb"></div>' }),
+      nb("faq", { heading: "Questions about rolling stock", intro: "", open_first: false, structured_data: true, items: [
+        { question: "What is rolling stock?", answer: "All the vehicles that run on a railway: locomotives, freight cars, passenger cars and maintenance equipment. This database focuses on the cars rather than the locomotives." },
+        { question: "Where do the photos come from?", answer: "From Wikimedia Commons, the free media library, where photographers share their work under open licenses. Each photo is credited to its photographer with its license." },
+        { question: "Why do some photos show old or preserved cars?", answer: "Many kinds of cars, such as cabooses, stock cars and railway post office cars, left regular service decades ago and now survive at museums and heritage railways." },
+        { question: "How can I identify a freight car?", answer: "Look at its shape and features, then read its reporting mark and number. The glossary articles on boxcars, hoppers, tank cars, flatcars and reporting marks explain what to look for." } ] }),
+    ];
+    let id = pg["rolling-stock"];
+    if (!id) id = (await api("POST", "/api/sites/" + sid + "/pages", { title: "Rolling stock", slug: "rolling-stock" })).id;
+    await api("PATCH", "/api/pages/" + id, { title: "Rolling stock", blocks, in_menu: true, seo_title: "Rolling Stock Photo Database: Freight Cars, Passenger Cars and Cabooses",
+      seo_description: "Thousands of freely licensed photos of freight cars, passenger cars and cabooses from around the world, in 30 kinds, with owners, numbers, places, dates and photographers." });
+    say("rolling-stock.html: " + id);
+  }
+
+  // 1e. Safety (the 2,000-word guide in content/safety.json, the accident map, its FAQ; in the main menu) and the
+  //     Stations world map; Safety and Rolling stock join the menu order
+  {
+    const list2 = await (await fetch("/sites/" + sid + "/pages")).text();
+    const pg = {}; list2.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pg[s || "index"] = +id; return ""; });
+    const bdOf = async (slug) => JSON.parse((await doc("/sites/" + sid + "/builder/" + pg[slug])).querySelector("#builder-data").textContent);
+    if (pg.safety) {
+      const S = JSON.parse(await raw("content/safety.json")), bd = await bdOf("safety");
+      const faq = bd.blocks.filter((b) => b.type === "faq");
+      const blocks = [nb("text", { heading: S.heading, body: S.body }), nb("html", { html: '<h2>Railway accidents around the world</h2><div class="ot-accidents"></div>' })].concat(faq);
+      await api("PATCH", "/api/pages/" + pg.safety, { title: "Rail safety", blocks, in_menu: true, seo_title: "Rail Safety: Crossings, Tracks, Stations and a Map of Train Accidents Worldwide",
+        seo_description: "How to stay safe around railroad tracks, grade crossings, stations and electrified lines, how railways prevent accidents, and a map of railway accidents around the world." });
+      say("safety.html");
+    }
+    if (pg.stations) {
+      const bd = await bdOf("stations");
+      if (!bd.blocks.some((b) => b.type === "html" && /ot-allstations/.test(b.data.html || ""))) {
+        const at = bd.blocks.findIndex((b) => b.type === "collection");
+        bd.blocks.splice(at >= 0 ? at + 1 : bd.blocks.length, 0, nb("html", { html: '<h2>Every railway station in the world</h2><div class="ot-allstations"></div>' }));
+        await api("PATCH", "/api/pages/" + pg.stations, { blocks: bd.blocks });
+        say("stations: world map");
+      }
+    }
+    // menu order: the live menu's pages, with Rolling stock after Railroads and Safety after Railcams
+    const nav = (await doc("/sites/" + sid + "/preview/index")).querySelectorAll("#menu a[href]");
+    let order = [...nav].map((a) => (a.getAttribute("href") || "").replace(/^\.?\//, "").replace(/\.html.*$/, "") || "index").filter((s) => pg[s]);
+    order = order.filter((s) => s !== "rolling-stock" && s !== "safety");
+    const after = (s, x) => { const i = order.indexOf(s); order.splice(i >= 0 ? i + 1 : order.length, 0, x); };
+    if (pg["rolling-stock"]) after("railroads", "rolling-stock");
+    if (pg.safety) after("railcams", "safety");
+    await api("POST", "/api/sites/" + sid + "/pages/order", { ids: [...new Set(order)].map((s) => pg[s]) }).then(() => say("menu order: " + order.join(", "))).catch((e) => say("menu order: " + e.message));
+  }
+
   // 2. the photo band's pool
   await put("strip-photos.json", await raw("content/strip-photos.json"));
   await put("fold-photos.json", await raw("content/fold-photos.json"));
