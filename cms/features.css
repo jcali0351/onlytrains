@@ -742,3 +742,13 @@ a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
 .ot-mb-addr, .ot-mb-safe { flex-basis: 100%; margin: 0 0 4px; }
 .ot-mb-addr b { display: block; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: #6B7280; }
 .ot-mb-safe { margin-top: 6px; font-size: .9rem; color: #5A6270; }
+
+/* ---- no layout jump while the header is built (CLS) -------------------------------------------------------------------
+   menu.js groups the Data pages after the page has loaded, which used to make the header 3px taller and the nav narrower
+   and pushed the whole first screen down. On wide screens the header keeps its final height from the first paint, and the
+   links appear when the menu is ready (or after 1.2 s if the script never runs). */
+@media (min-width: 901px) {
+  header.top { min-height: 107px; }
+  html:not(.ot-menu-ready) header.top .menu { visibility: hidden; animation: otm-reveal 0s linear 1.2s forwards; }
+}
+@keyframes otm-reveal { to { visibility: visible; } }

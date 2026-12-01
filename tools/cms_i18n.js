@@ -12,7 +12,19 @@
   const api = async (m, u, b) => { const r = await fetch(u, { method: m, headers: H, body: b ? JSON.stringify(b) : undefined }); const t = await r.text(); if (!r.ok) throw new Error(m + " " + u + " " + r.status + " " + t.slice(0, 200)); try { return JSON.parse(t); } catch (e) { return t; } };
   const doc = async (u) => new DOMParser().parseFromString(await (await fetch(u, { cache: "no-store" })).text(), "text/html");
   const sid = OTI.site;
-  const T = JSON.parse(await (await fetch(OTI.raw + "content/i18n.json", { cache: "no-store" })).text());
+  let T = JSON.parse(await (await fetch(OTI.raw + "content/i18n.json", { cache: "no-store" })).text());
+  // {{pics}}, {{countries}} … in the translations are the figures counted from the data files, written in each language's number style
+  {
+    const jr = async (p) => JSON.parse(await (await fetch(OTI.raw + p, { cache: "no-store" })).text());
+    const meta = await jr("data/world/meta.json"), names = await jr("data/world/names.json"), cams = await jr("data/railcams.json");
+    const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0);
+    const F = { total: sum(meta.sets), pics: sum(meta.pics), pages: names.filter((x) => x[4]).length, countries: meta.pic_countries.length,
+      countriesAll: Object.keys(meta.countries).filter((c) => c !== "ZZ").length, cams: cams.cams.length, camCountries: new Set(cams.cams.map((c) => c.country)).size,
+      stockPics: meta.pics.stock, servicesPics: meta.pics.services, railwaysPics: meta.pics.railways, stationsPics: meta.pics.stations };
+    const loc = { en: "en-US", de: "de-DE", ja: "ja-JP" };
+    const sub = (v, lang) => typeof v === "string" ? v.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in F ? F[k].toLocaleString(loc[lang] || "en-US") : m)) : Array.isArray(v) ? v.map((x) => sub(x, lang)) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, sub(x, lang)])) : v;
+    T = Object.fromEntries(Object.entries(T).map(([slug, langs]) => [slug, slug.startsWith("_") ? langs : Object.fromEntries(Object.entries(langs).map(([lang, v]) => [lang, sub(v, lang)]))]));
+  }
   await api("PUT", "/api/sites/" + sid + "/languages", { extra: OTI.langs });
   say("languages on: " + OTI.langs.join(", "));
   const pageIds = async () => {

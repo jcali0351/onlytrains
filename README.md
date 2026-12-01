@@ -1,6 +1,6 @@
 # Only Trains
 
-The open database of American railways, with a live map of passenger trains.
+The open database of the world's railways, with a live map of passenger trains.
 
 The public site is built in the Tenshi CMS (cms.tenshisystems.com) at https://onlytrains.tenshisystems.com/ using its
 Live train map block. This repository holds the original static build, the record data and the photos it uses.

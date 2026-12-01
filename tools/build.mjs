@@ -15,7 +15,7 @@ import crypto from "node:crypto";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..");
 const SITE = "https://onlytrains.tenshisystems.com/";
 const NAME = "Only Trains";
-const TAGLINE = "The Open Database of American Railways";
+const TAGLINE = "The Open Database of the World's Railways";
 const CHECK = process.argv.includes("--check");
 
 const rd = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");

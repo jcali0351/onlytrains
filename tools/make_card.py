@@ -54,7 +54,7 @@ def card():
     d = ImageDraw.Draw(img)
     disp = font(["bahnschrift.ttf", "impact.ttf", "DejaVuSans-Bold.ttf"], 132, "Bold Condensed")
     d.text((76, 262), "ONLY TRAINS", font=disp, fill=(255, 255, 255))
-    d.text((82, 420), "The Open Database of American Railways", font=font(["bahnschrift.ttf", "arialbd.ttf"], 44, "SemiBold SemiCondensed"), fill=CREAM)
+    d.text((82, 420), "The Open Database of the World's Railways", font=font(["bahnschrift.ttf", "arialbd.ttf"], 44, "SemiBold SemiCondensed"), fill=CREAM)
     d.rectangle([84, 494, 264, 500], fill=BRASS)
     d.text((84, 520), "Live train map · Locomotives · Stations · Heritage railways", font=font(["segoeuib.ttf", "arialbd.ttf", "DejaVuSans-Bold.ttf"], 28), fill=(225, 222, 212))
     img.convert("RGB").save(os.path.join(ROOT, "img/card.jpg"), quality=86, optimize=True, progressive=True)

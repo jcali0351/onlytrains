@@ -84,12 +84,12 @@
   })();
 
   // load a section's data only when it comes near the screen
-  function whenNear(el, fn) {
+  function whenNear(el, fn, patient) {
     var done = false, go = function () { if (done) return; done = true; if (io) io.disconnect(); fn(); }, io = null;
     if (!("IntersectionObserver" in window)) { go(); return; }
     io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) go(); }, { rootMargin: "800px 0px" });
     io.observe(el);
-    setTimeout(go, 8000);           // in case the observer never reports (hidden tabs, unusual browsers)
+    if (!patient) setTimeout(go, 8000);           // in case the observer never reports (hidden tabs, unusual browsers)
   }
 
   // ---------------------------------------------------------------- 1. radio scanner
@@ -619,6 +619,11 @@
       var cams = d.cams || [], by = {};
       cams.forEach(function (c) { by[c.country] = (by[c.country] || 0) + 1; });
       var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }), cur = "";
+      // the page's own sentence ("146 railway cameras streaming live from 12 countries") follows the list, so it can't go stale
+      (function () {
+        var w = document.createTreeWalker($("main") || document.body, NodeFilter.SHOW_TEXT), n, re = /\b\d[\d,]* railway cameras streaming live from \d+ countries/;
+        while ((n = w.nextNode())) if (re.test(n.nodeValue)) { n.nodeValue = n.nodeValue.replace(re, cams.length + " railway cameras streaming live from " + names.length + " countries"); break; }
+      })();
       box.innerHTML = '<div class="otc-stage" hidden><div class="otc-frame"></div><p class="otc-now"></p></div>' +
         '<div class="otc-chips" role="group" aria-label="Country"><button type="button" aria-pressed="true" data-c="">' + L("Everywhere") + ' <small>' + cams.length + "</small></button>" +
         names.map(function (n) { var cc = cams.filter(function (c) { return c.country === n; })[0].cc; return '<button type="button" aria-pressed="false" data-c="' + esc(n) + '">' + flag(cc) + " " + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("") + "</div>" +
@@ -1386,19 +1391,26 @@
       if (!Lg || Lg.length < 8) return;
       var seenSrc = {}; Lg = Lg.filter(function (x) { var k = (x.src || "").replace(/\?.*$/, "").toLowerCase(); if (seenSrc[k]) return false; seenSrc[k] = 1; return true; });   // the same emblem once
       // one row; a logo whose picture doesn't load is taken out (both copies, so the loop stays seamless)
+      // a logo shows at most 208 x 64 px, so it loads the small WebP copy the published site makes of every picture
+      // (name-320.webp, name-800.webp for sharp screens); the original file is the fallback if a copy is missing
+      var small = function (u) { return /^media\/.+\.(png|jpe?g)$/i.test(u) ? u.replace(/\.(png|jpe?g)$/i, "") : ""; };
       var tile = function (x, i, copy) {
-        return '<a class="otl-tile" data-i="' + i + '" href="' + esc(x.href) + '" title="' + esc(x.t) + '"' + (copy ? ' aria-hidden="true" tabindex="-1"' : "") + '><img loading="eager" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
+        var b = small(x.src || ""), pic = b ? ' src="' + esc(b) + '-320.webp" srcset="' + esc(b) + "-320.webp 320w, " + esc(b) + '-800.webp 800w" sizes="208px" data-orig="' + esc(x.src) + '"' : ' src="' + esc(x.src) + '"';
+        return '<a class="otl-tile" data-i="' + i + '" href="' + esc(x.href) + '" title="' + esc(x.t) + '"' + (copy ? ' aria-hidden="true" tabindex="-1"' : "") + '><img loading="lazy" decoding="async" height="64" alt="' + esc(copy ? "" : x.t) + '"' + pic + "></a>";
       };
+      Lg = Lg.slice(0, 100);          // a hundred is plenty for a drifting row; the rest are on each railway's own page
       var sec = document.createElement("section"); sec.className = "ot-logos"; sec.setAttribute("aria-label", "Railway companies in Only Trains");
       sec.innerHTML =
         '<div class="otl-row"><div class="otl-track">' + Lg.map(function (x, i) { return tile(x, i, false); }).join("") + Lg.map(function (x, i) { return tile(x, i, true); }).join("") + "</div></div>";
       sec.addEventListener("error", function (e) {
         if (e.target.tagName !== "IMG") return;
+        var o = e.target.getAttribute("data-orig");          // the small copy is missing: try the original once
+        if (o) { e.target.removeAttribute("data-orig"); e.target.removeAttribute("srcset"); e.target.src = o; return; }
         var a = e.target.closest(".otl-tile"); if (!a) return;
         sec.querySelectorAll('.otl-tile[data-i="' + a.getAttribute("data-i") + '"]').forEach(function (x) { x.remove(); });
       }, true);
       foot.parentNode.insertBefore(sec, foot);
-    }).catch(function () { /* no logos file */ }); });
+    }).catch(function () { /* no logos file */ }); }, true);
   })();
 
   // ---------------------------------------------------------------- 27. full-height slideshows: a "scroll down" cue on the hero and the banner
