@@ -1,0 +1,86 @@
+{
+ "title": "Articulated Locomotives: Giants That Bend",
+ "seo_title": "Articulated Steam Locomotives: Mallets, Big Boy and Garratts",
+ "seo_description": "What an articulated locomotive is and why railroads built them: Mallet compounds, Union Pacific's Big Boy and Challenger, and the Beyer-Garratt designs of Africa.",
+ "lead": "An articulated locomotive carries two or more sets of driving wheels, each with its own cylinders, under one locomotive, with at least one set able to swing sideways. Articulation let railroads build enormously powerful steam engines that could still bend through curves, and it produced the largest steam locomotives ever built.",
+ "sections": [
+  {
+   "h": "The problem articulation solved",
+   "p": [
+    "A steam locomotive's pulling power depends on how much weight rests on its driving wheels. More weight means more grip, but there is a limit to how much weight each axle may carry without damaging track and bridges. The answer was to add more driving axles. But a long, rigid frame with many coupled axles cannot get round curves: the wheels bind against the rails.",
+    "Articulation splits the drivers into groups. Each group has its own frame and cylinders, and at least one group pivots beneath the boiler, so the locomotive can bend through curves like a long-wheelbase truck with a hinge. This allowed railroads to build engines with sixteen or more driving wheels that could run on lines built for much smaller locomotives."
+   ]
+  },
+  {
+   "h": "Anatole Mallet's compound engines",
+   "p": [
+    "The most famous articulated design takes its name from Anatole Mallet, a Swiss-born engineer working in France, who patented it in 1884. In a classic Mallet, the rear set of drivers is fixed to the main frame beneath the firebox, and the front set sits in a separate frame hinged to it, swinging under the front of the boiler.",
+    "Mallet's original idea was a compound engine: steam was used twice, first at high pressure in smaller cylinders driving the rear wheels, then again at low pressure in large cylinders driving the front wheels. Compounding saved fuel and water, and early Mallets were built for slow, heavy work on mountain railways in Europe."
+   ]
+  },
+  {
+   "h": "America's giants",
+   "p": [
+    "American railroads embraced the Mallet in the early twentieth century for hauling coal and freight over mountain grades. The Baltimore and Ohio's first American Mallet of 1904 was nicknamed Old Maud. Mallets grew ever larger, with wheel arrangements such as 2-6-6-2, 2-8-8-2 and even experimental triplexes with three sets of drivers.",
+    "Compound Mallets were powerful but slow. Later designs used simple expansion, feeding high-pressure steam to all cylinders, which allowed much higher speeds. These simple articulated locomotives powered fast freight trains across the West in the 1930s and 1940s. Norfolk and Western's Class A and Y6, Chesapeake and Ohio's Allegheny and Union Pacific's Challenger were among the most successful."
+   ]
+  },
+  {
+   "h": "Big Boy",
+   "p": [
+    "Union Pacific's 4000 class, built by the American Locomotive Company in 1941 and 1944, are the best-known articulated locomotives of all. Twenty-five were built to haul heavy freight trains over the Wasatch Range between Ogden, Utah, and Green River, Wyoming, without helper engines. Each is a 4-8-8-4: four leading wheels, two sets of eight driving wheels and four trailing wheels.",
+    "A Big Boy with its tender is about 132 feet long and weighs around 1.2 million pounds in working order. Eight survive in museums across the United States, and Big Boy 4014 was restored to working order by Union Pacific in 2019. It now operates on special trips, the largest steam locomotive in service anywhere."
+   ]
+  },
+  {
+   "h": "Garratts and other designs",
+   "p": [
+    "Outside North America, the most successful articulated design was the Garratt, patented by British engineer Herbert William Garratt and built mainly by Beyer, Peacock and Company of Manchester. A Garratt has two separate engine units, each with its own wheels and cylinders, carrying the water tank at the front and the coal bunker at the rear; the boiler hangs between them on a bridge-like frame.",
+    "Because the boiler is not limited by the wheels beneath it, a Garratt can have a large, deep firebox, and the whole locomotive bends easily round tight curves. Garratts were built in hundreds for railways in Africa, Australia, South America and Asia, and some of the largest worked heavy trains in East Africa and South Africa. Other articulated designs included the Fairlie, the Meyer and the Shay-style geared engines."
+   ]
+  },
+  {
+   "h": "Working an articulated locomotive",
+   "p": [
+    "Running a big articulated locomotive was demanding work. A crew of two, the engineer and the fireman, managed a machine with two engines that could slip independently: if one set of drivers lost grip, it would spin while the other held, and the engineer had to react quickly. Many were fitted with mechanical stokers, because no fireman could shovel coal fast enough to feed their enormous fireboxes.",
+    "Fuel and water consumption was immense. A Big Boy working hard could burn many tons of coal an hour and needed frequent water stops, so railroads built water towers and coaling stations at regular intervals along the routes they worked. Turntables and engine houses had to be enlarged to hold them, which is one reason articulated locomotives were confined to particular districts.",
+    "Maintenance was complex too: two sets of cylinders, valve gear and running gear meant twice the wearing parts of a conventional locomotive, and the flexible steam pipes feeding the front engine were a frequent source of trouble. That cost was a major reason railroads replaced them so quickly once diesels proved themselves."
+   ]
+  },
+  {
+   "h": "Articulation today",
+   "p": [
+    "Diesel and electric locomotives solved the problem differently: their wheels are mounted in swiveling trucks, so a long locomotive bends naturally, and several can be coupled together and controlled by one crew. Articulated steam engines disappeared from main-line service in the 1950s and 1960s, but the principle of an articulated frame lives on in many modern trains, where cars share pivoting trucks.",
+    "Find preserved Big Boys, Challengers and Garratts with Where is it now? on Only Trains, and compare their size and power with modern locomotives using Compare trains."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does articulated mean for a locomotive?",
+   "a": "It means the locomotive has two or more sets of driving wheels with their own cylinders, and at least one set can swing sideways, so the locomotive can bend through curves."
+  },
+  {
+   "q": "Is Big Boy a Mallet?",
+   "a": "Big Boy is an articulated locomotive of the Mallet layout, but it uses simple expansion rather than Mallet's original compound arrangement, so strictly it is a simple articulated locomotive."
+  },
+  {
+   "q": "What is a Garratt?",
+   "a": "An articulated steam locomotive with two engine units carrying the water tank and coal bunker, and the boiler slung between them. Garratts were widely used in Africa, Australia and South America."
+  }
+ ],
+ "links": [
+  [
+   "Where is it now?",
+   "where-now.html"
+  ],
+  [
+   "Glossary: Wheel arrangement",
+   "glossary-wheel-arrangement.html"
+  ],
+  [
+   "Glossary: Steam locomotive",
+   "glossary-steam-locomotive.html"
+  ]
+ ]
+}

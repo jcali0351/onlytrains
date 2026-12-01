@@ -1,0 +1,86 @@
+{
+ "title": "The Railway Air Brake: How Trains Stop",
+ "seo_title": "Railway Air Brakes Explained: How a Train Stops",
+ "seo_description": "How the railway air brake works: George Westinghouse's 1869 invention, the brake pipe, triple valves, fail-safe design, dynamic braking and modern ECP brakes.",
+ "lead": "Every freight car and passenger coach in North America carries its own brakes, and all of them are worked by one thing: air. The air brake, patented by George Westinghouse in 1869, made long, fast trains possible and remains one of the most important safety inventions in railway history.",
+ "sections": [
+  {
+   "h": "Before the air brake",
+   "p": [
+    "Early trains were stopped by hand. On freight trains, brakemen walked along the roofs of moving cars, turning a brake wheel on each one to tighten its brakes. It was slow, dangerous work in rain, ice and darkness, and many brakemen were killed or injured falling between cars. A train could only be as long and as fast as its crew could safely stop it.",
+    "Passenger trains had the same problem on a smaller scale. Engineers whistled for brakes and waited for the crew to respond, and a train could roll a long way before every brake was applied. As trains grew longer and faster in the decades after the American Civil War, a better system was urgently needed."
+   ]
+  },
+  {
+   "h": "Westinghouse's invention",
+   "p": [
+    "George Westinghouse, a young inventor from New York, patented his first air brake in 1869. A steam-driven compressor on the locomotive filled a pipe running the length of the train with compressed air, and each car carried a cylinder that pushed its brake shoes against the wheels. The engineer could now apply every brake on the train at once from the cab.",
+    "That first design had a flaw: it applied the brakes by sending air down the pipe, so if the pipe broke or a car came loose, the brakes on the cars behind the break could not work. In 1872 Westinghouse reversed the idea with the automatic air brake and the triple valve, and that principle is still in use today."
+   ]
+  },
+  {
+   "h": "How the automatic air brake works",
+   "p": [
+    "In the automatic system, the brake pipe running the length of the train is kept full of air under pressure, typically about 90 pounds per square inch on North American freight trains. Each car has its own reservoir of air and a control valve, historically called the triple valve because it does three jobs: charging the reservoir, applying the brakes and releasing them.",
+    "To apply the brakes, the engineer reduces the pressure in the brake pipe. Each car's control valve senses the drop and lets air from the car's own reservoir into its brake cylinder, pressing the brake shoes against the wheels. The bigger the reduction, the harder the brakes apply. To release them, the engineer recharges the brake pipe, the valves vent the cylinders, and the reservoirs refill.",
+    "The genius of the design is that it is fail-safe. If the train breaks in two, a hose bursts or someone pulls an emergency valve, the brake pipe pressure falls to zero and every car brakes as hard as it can on its own. A train that comes apart stops itself."
+   ]
+  },
+  {
+   "h": "Hoses, glad hands and angle cocks",
+   "p": [
+    "Between each pair of cars, flexible rubber hoses join the brake pipe, connected by couplings railroaders call glad hands because of their shape. Angle cocks at each end of a car open or close the pipe; the one at the rear of the last car is closed, and leaving one closed by mistake in the middle of a train is a classic and dangerous error, because the cars behind it would have no brakes.",
+    "When crews couple cars together they connect the hoses, open the angle cocks, and then test the brakes: a brake test checks that every car's brakes apply and release before the train leaves."
+   ]
+  },
+  {
+   "h": "Testing the brakes",
+   "p": [
+    "Because so much depends on them, air brakes are tested constantly. Before a freight train departs a terminal, carmen or the crew perform an initial terminal brake test: the brake pipe is charged, the brakes are applied, and someone walks the length of the train checking that every car's brake shoes are pressed against the wheels and that the piston on each brake cylinder has travelled the right distance. Then the brakes are released and checked again. Cars with defective brakes are set out of the train before it leaves.",
+    "On the road, the engineer watches the air flow meter and the pressure gauges in the cab. A sudden rush of air can mean a broken hose or a separation, and an unexpected emergency application, called going into emergency, stops the train wherever it is. Crews then walk the train to find the cause, which can take an hour or more on a two-mile train. When a new locomotive or block of cars is added en route, shorter set-and-release tests confirm the brakes on the added cars work.",
+    "Passenger railways test brakes too, and modern multiple-unit trains run automatic self-tests every time they start up, checking each car's brake controls electronically before the train is allowed to move."
+   ]
+  },
+  {
+   "h": "Independent, dynamic and electronic brakes",
+   "p": [
+    "Locomotives have a separate independent brake that controls only the locomotives, used for switching and for holding a train at low speed. Diesel-electric and electric locomotives also have dynamic brakes: their traction motors are turned into generators, and the electricity is burned off as heat in resistor grids on the roof, slowing the train without wearing out brake shoes. Electric trains can go further with regenerative braking, which feeds power back into the overhead line.",
+    "The newest development is electronically controlled pneumatic (ECP) brakes, which send the brake command to every car electrically instead of waiting for a pressure change to travel down a long pipe. Brakes apply and release on every car at the same moment, shortening stopping distances and reducing the forces in long trains. ECP brakes are used on some heavy-haul unit trains, but most North American freight cars still use the conventional automatic air brake Westinghouse would recognize."
+   ]
+  },
+  {
+   "h": "Why it matters",
+   "p": [
+    "In 1893 the United States Safety Appliance Act made air brakes and automatic couplers compulsory on trains in interstate commerce, and injuries to railroad workers fell sharply in the years that followed. The air brake made today's mile-long freight trains and fast passenger trains possible, and it is the reason a modern train can be stopped safely even when something goes badly wrong."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who invented the railway air brake?",
+   "a": "George Westinghouse patented the first railway air brake in 1869 and the automatic air brake with the triple valve in 1872."
+  },
+  {
+   "q": "Why are train air brakes called fail-safe?",
+   "a": "Because the brakes apply when air pressure in the brake pipe drops. If a hose breaks or the train separates, the pressure falls and every car brakes on its own."
+  },
+  {
+   "q": "How long does it take a freight train to stop?",
+   "a": "It depends on weight, speed and grade, but a heavy freight train at 55 mph can need a mile or more to stop, even with the brakes fully applied."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Knuckle coupler",
+   "glossary-knuckle-coupler.html"
+  ],
+  [
+   "Glossary: End-of-train device",
+   "glossary-end-of-train-device.html"
+  ],
+  [
+   "Rail safety",
+   "safety.html"
+  ]
+ ]
+}

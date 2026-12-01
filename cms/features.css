@@ -532,3 +532,16 @@ body .ot-gloss, body .ot-deep { max-width: none; }
 body .hero .hero-text { text-align: left !important; margin-left: 0 !important; max-width: 760px; }
 body .hero .hero-text > *, body .hero .hero-text .lead, body .hero .hero-text p { margin-left: 0 !important; margin-right: 0 !important; text-align: left !important; }
 body .hero .hero-text .actions { justify-content: flex-start !important; }
+
+/* glossary articles (glossary-*.html) and the glossary's "read the full article" links */
+.ot-article h2 { clear: both; margin-top: 1.6em; }
+.ot-article::after { content: ""; display: block; clear: both; }
+.ot-article p { line-height: 1.7; }
+.ot-pics-h { clear: both; margin-top: 1.4em; }
+.ot-art-more { clear: both; margin: 22px 0 6px; padding: 14px 16px; background: #F4F1EA; border: 1px solid #DDD8CC; border-radius: 10px; font-weight: 600; line-height: 1.9; }
+.ot-art-more a { white-space: nowrap; }
+.ot-art-src { color: #6B7280; }
+.ot-gloss .ot-gmore { margin: 6px 0 0; font-weight: 700; }
+.ot-gloss dt a { color: inherit; text-decoration: none; border-bottom: 2px solid rgba(180,83,9,.35); }
+.ot-gloss dt a:hover { border-bottom-color: currentColor; }
+@media (max-width: 640px) { .ot-fig, .ot-fig.r, .ot-fig.l { float: none; width: 100%; margin: 6px 0 16px; } }

@@ -1,0 +1,86 @@
+{
+ "title": "Ballast: The Stones That Hold the Railway Up",
+ "seo_title": "Railway Track Ballast Explained: What It Is and Why It Matters",
+ "seo_description": "What railway ballast is, why tracks sit on crushed stone, how ballast spreads the load, drains water and holds the ties in place, and how crews maintain it.",
+ "lead": "Look down at almost any railway track and you will see the rails and ties resting on a deep bed of crushed stone. That stone is ballast, and although it looks like nothing more than a pile of rocks, it is a carefully engineered part of the track that does three essential jobs: carrying the weight of trains, draining water away and holding the track in line.",
+ "sections": [
+  {
+   "h": "What ballast does",
+   "p": [
+    "A loaded freight car can weigh more than 130 tons, carried on just eight wheels, and each wheel presses on the rail through a contact patch about the size of a small coin. The rail spreads that load along its length to the ties, and the ties spread it further into the ballast. The ballast, in turn, spreads it over a wide area of the ground below, called the subgrade, so that the soil is never asked to carry more than it can bear. Without ballast, the ties would sink into the ground under the first heavy train.",
+    "Ballast also keeps the track in place. Its sharp, angular stones lock together around and between the ties, resisting the forces that try to push the track sideways on curves, shove it forward under braking, or lift it as rails expand in summer heat. The shoulders of ballast heaped beyond the tie ends are particularly important for stopping the track from buckling sideways in hot weather.",
+    "Finally, ballast drains. Water is the enemy of a railway: saturated soil loses its strength, and water trapped beneath the ties pumps mud up into the track with every passing train. The open spaces between ballast stones let rain run quickly away to ditches and drains, keeping the ties and the subgrade dry."
+   ]
+  },
+  {
+   "h": "Why the stones are sharp",
+   "p": [
+    "Good ballast is made of hard, durable rock such as granite, trap rock, basalt or hard limestone, crushed into angular pieces typically between about one and two and a half inches across. Angular stones interlock far better than rounded ones; river gravel, with its smooth pebbles, rolls under load and lets the track drift out of line, which is why it was abandoned on busy lines long ago.",
+    "The stones must also resist being ground down. Every train vibrates the ballast, and the stones rub against each other, slowly wearing into smaller particles. Soft rock breaks down quickly into fine material that clogs the spaces between the stones and stops drainage. Railways test ballast for hardness, toughness and resistance to weathering before approving a quarry."
+   ]
+  },
+  {
+   "h": "A short history of ballast",
+   "p": [
+    "The earliest railways laid their stone blocks or wooden sleepers directly on the ground or on whatever material was nearby: earth, sand, gravel, cinders from steam locomotive fireboxes, even broken bricks. The word ballast itself comes from the material sailing ships carried in their holds for stability, and early railway builders sometimes used ships' ballast unloaded at ports.",
+    "As trains grew heavier and faster in the nineteenth century, engineers learned that crushed hard rock gave by far the best results, and quarries were opened along railway lines specifically to supply it. Some railways used slag, a by-product of iron and steel making, which was cheap and plentiful in industrial regions. Others used local gravel on lighter lines for decades.",
+    "Modern specifications grew out of this experience, defining the rock type, the size range of the stones and how much they may wear. Today a major railway buys millions of tons of ballast a year, much of it from dedicated quarries with their own rail loading facilities."
+   ]
+  },
+  {
+   "h": "Layers beneath the track",
+   "p": [
+    "Beneath the ballast, many tracks have a layer of finer material called sub-ballast, which separates the coarse ballast from the soil below and stops mud from working its way up. Below that is the subgrade, the prepared ground or embankment on which the whole structure rests. On modern high-speed and heavy-haul lines, engineers may add geotextile fabrics or stabilized layers to strengthen weak ground.",
+    "The depth of ballast depends on the traffic. A light branch line may have only a few inches beneath its ties, while a busy main line carrying heavy freight or fast passenger trains needs a foot or more. The ballast profile, the cross-section shape of the ballast bed, is specified by each railway's track standards."
+   ]
+  },
+  {
+   "h": "Maintaining ballast",
+   "p": [
+    "Ballast slowly settles unevenly under traffic, leaving dips and bumps in the track. Track crews correct this with tamping machines, large yellow track vehicles that lift the track to the correct level, then drive vibrating tines into the ballast beneath each tie to pack the stones firmly underneath. A modern tamper can work along hundreds of feet of track an hour, guided by lasers or satellite positioning.",
+    "Over years, ballast becomes fouled with fine particles from worn stones, coal dust blown off trains, and mud pumped up from below. Fouled ballast drains poorly and holds the track badly. Railways renew it with ballast cleaners, which dig out the old stone, sieve it, return the good material and discard the fines, and with undercutters that excavate beneath the track. New ballast arrives in special hopper cars that drop it between and beside the rails as they move along.",
+    "Regulators, shaped like small snowploughs, then shape the ballast into its proper profile, and broom units sweep loose stones off the ties. Watch a track maintenance train at work and you will see this whole sequence in action."
+   ]
+  },
+  {
+   "h": "Ballastless track",
+   "p": [
+    "Not every railway uses ballast. Many high-speed lines, especially in Japan, China, Germany and on bridges and in tunnels elsewhere, use slab track, in which the rails are fastened to a continuous concrete slab. Slab track costs more to build but needs much less maintenance and holds its alignment precisely, which matters at very high speeds where flying ballast stones can also be a hazard. Most of the world's railways, however, still run on ballast, because it is cheap, forgiving and easy to adjust."
+   ]
+  },
+  {
+   "h": "Seeing ballast for yourself",
+   "p": [
+    "From a station platform you can see the ballast shoulders, the drainage ditches and the different stone colors that reveal where track has been renewed. Freshly ballasted track looks pale and clean; old track is darker and dusty. Look out too for the distinctive ballast hopper cars in work trains, often painted in bright maintenance-department colors."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are railway tracks laid on rocks?",
+   "a": "The crushed stone, called ballast, spreads the weight of trains over the ground, drains water away from the track, and locks the ties in place so the track stays straight and level."
+  },
+  {
+   "q": "What kind of rock is used for railway ballast?",
+   "a": "Hard, durable rock such as granite, trap rock, basalt or hard limestone, crushed into sharp, angular pieces that interlock. Smooth gravel is unsuitable because it rolls under load."
+  },
+  {
+   "q": "What is a tamping machine?",
+   "a": "A track maintenance machine that lifts the track to the correct level and packs the ballast firmly beneath each tie with vibrating tines."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Ties",
+   "glossary-ties.html"
+  ],
+  [
+   "Glossary: Right-of-way",
+   "glossary-right-of-way.html"
+  ],
+  [
+   "Glossary: Gauge",
+   "glossary-gauge.html"
+  ]
+ ]
+}

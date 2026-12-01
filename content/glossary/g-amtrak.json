@@ -1,0 +1,93 @@
+{
+ "title": "Amtrak: America's National Passenger Railroad",
+ "seo_title": "Amtrak Explained: History, Routes and How It Works",
+ "seo_description": "Amtrak, the US national passenger railroad: why it was created in 1971, the Northeast Corridor, long-distance trains like the Empire Builder, and how it runs.",
+ "lead": "Amtrak is the operator of almost every intercity passenger train in the United States. Created by Congress in 1971 to rescue a dying industry, it now carries tens of millions of passengers a year on a network reaching from Maine to Florida and from Chicago to the Pacific.",
+ "sections": [
+  {
+   "h": "Why Amtrak was created",
+   "p": [
+    "For a century, America's private railroads ran passenger trains alongside their freight. After the Second World War, interstate highways, private cars and airliners drew travellers away, and by the late 1960s passenger trains were losing hundreds of millions of dollars a year. Railroads were cutting services as fast as regulators allowed, and the Post Office's decision to move mail off trains removed one of the last sources of revenue.",
+    "Congress responded with the Rail Passenger Service Act of 1970, creating the National Railroad Passenger Corporation. On 1 May 1971 it took over most remaining intercity passenger services from the private railroads, which were relieved of the obligation to run them. The new company took the name Amtrak, a blend of America and track. It began with a fleet of second-hand equipment painted in many liveries, and about half the routes that existed the day before were dropped."
+   ]
+  },
+  {
+   "h": "How Amtrak is organized",
+   "p": [
+    "Amtrak is a federally chartered corporation, run as a for-profit company but owned largely by the federal government and dependent on federal and state funding for capital and some operations. Its board is appointed by the President and confirmed by the Senate.",
+    "Its routes fall into three groups. The Northeast Corridor between Boston, New York and Washington is Amtrak's busiest and most valuable line. State-supported routes under 750 miles, such as the Pacific Surfliner in California and the Hiawatha between Chicago and Milwaukee, are funded in partnership with states. The long-distance network keeps the overnight trains that cross the country."
+   ]
+  },
+  {
+   "h": "The Northeast Corridor",
+   "p": [
+    "Amtrak owns most of the Northeast Corridor, one of the few major rail lines in the country owned by a passenger railroad. The 457-mile electrified route links Washington, Baltimore, Philadelphia, New York and Boston, and carries Amtrak's high-speed Acela trains as well as Northeast Regional trains and several commuter railroads. Acela trains reach 150 mph on parts of the route, the fastest scheduled trains in the United States.",
+    "Much of the corridor's infrastructure is old: tunnels, bridges and the overhead power system date from the early twentieth century, and large rebuilding programs are under way to replace them. A new generation of Acela trains, built by Alstom, has been introduced to raise capacity."
+   ]
+  },
+  {
+   "h": "Long-distance trains",
+   "p": [
+    "Amtrak's long-distance trains are the heirs of the great named trains of the past. The California Zephyr runs from Chicago to the San Francisco Bay Area through the Rockies and the Sierra Nevada; the Empire Builder crosses the northern plains to Seattle and Portland past Glacier National Park; the Southwest Chief follows the Santa Fe route to Los Angeles; the Coast Starlight runs the Pacific coast from Seattle to Los Angeles.",
+    "These trains use double-deck Superliner cars in the West and single-level Viewliner sleeping cars in the East, with sleeping accommodation, dining cars and, on western routes, sightseer lounge cars with large windows. They run over track owned by freight railroads, which is why delays caused by freight traffic are a frequent complaint."
+   ]
+  },
+  {
+   "h": "Running on freight railroads",
+   "p": [
+    "Outside the Northeast Corridor and a few other lines, Amtrak owns little track. It runs over the lines of BNSF, Union Pacific, CSX, Norfolk Southern and other freight railroads, paying them for access. Federal law gives Amtrak trains preference over freight trains, but enforcing that preference has been a long-running dispute, and on-time performance on many long-distance routes depends heavily on the host railroad.",
+    "Amtrak locomotives include the Siemens ACS-64 electrics on the Northeast Corridor, GE Genesis diesels that have long hauled most long-distance trains, and Siemens Charger diesels on state-supported and newer long-distance services."
+   ]
+  },
+  {
+   "h": "Riding Amtrak",
+   "p": [
+    "Most Amtrak trains offer Coach class, with reclining seats, generous legroom by airline standards, power outlets and Wi-Fi on many routes. Business class adds wider seats and complimentary drinks on corridor trains, and Acela offers business and first class, with meals served at the seat in first class. Long-distance trains add private sleeping rooms: small Roomettes with two seats that convert to bunks, and larger Bedrooms with their own toilet and shower.",
+    "Sleeping car fares include meals in the dining car, where travelers share tables, a tradition that many passengers say is the best part of the journey. Café cars on most trains sell snacks, sandwiches and drinks. Bicycles can be carried on many routes, and checked baggage is available at larger stations.",
+    "Tickets are usually cheapest when bought early, and Amtrak sells rail passes that allow several journeys within a set period. Children travel at reduced fares, and discounts are available for seniors, students and veterans on many routes."
+   ]
+  },
+  {
+   "h": "Amtrak's stations",
+   "p": [
+    "Amtrak serves more than 500 stations in 46 states and the District of Columbia, plus a few in Canada. They range from great terminals such as New York Penn Station, Chicago Union Station and Washington Union Station, Amtrak's busiest stops, to simple shelters on small-town platforms. Many historic depots have been restored by their communities with federal and state help, and some double as museums and visitor centers.",
+    "Chicago is the hub of the long-distance network, where most western trains begin and end, and connections between eastern and western trains are made. Explore the great stations in the Only Trains station database, where each record lists the trains that still call."
+   ]
+  },
+  {
+   "h": "Amtrak today",
+   "p": [
+    "Amtrak has carried record numbers of passengers in recent years, helped by growth in corridors such as the Northeast and California, new state-supported routes and federal infrastructure funding. New trains are arriving for state routes, and services are being extended to cities that lost their trains decades ago.",
+    "You can follow Amtrak trains in real time on the Only Trains live map, which shows each train's route, speed, next stop and delay, and see the cars and locomotives behind them in the World Trains Database."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "When was Amtrak founded?",
+   "a": "Amtrak began operating on 1 May 1971, created by the Rail Passenger Service Act of 1970 to take over intercity passenger trains from private railroads."
+  },
+  {
+   "q": "Does Amtrak own its tracks?",
+   "a": "Mostly not. Amtrak owns most of the Northeast Corridor and a few other lines, but most of its routes run over track owned by freight railroads."
+  },
+  {
+   "q": "What is Amtrak's fastest train?",
+   "a": "Acela, on the Northeast Corridor, reaches up to 150 mph on parts of the route."
+  }
+ ],
+ "links": [
+  [
+   "Live train map",
+   "live-map.html"
+  ],
+  [
+   "Great rail journeys",
+   "rail-journeys.html"
+  ],
+  [
+   "Glossary: Northeast Corridor",
+   "glossary-northeast-corridor.html"
+  ]
+ ]
+}
