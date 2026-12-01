@@ -1876,7 +1876,10 @@
           return '<figure><a href="' + esc(x.h) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(x.f) + '?width=330"></a><figcaption><b>' + esc(x.t) + "</b>Photo: " + esc(x.c) + "</figcaption></figure>";
         }).join("");
         d.addEventListener("error", function (e) { if (e.target.tagName === "IMG") { var f = e.target.closest("figure"); if (f) f.remove(); } }, true);
-        el.appendChild(d);
+        // above any buttons that close the area ("Read more", calls to action)
+        var before = null, last = el.lastElementChild;
+        while (last && last !== d && last.querySelector && (last.matches("a.btn, .btn, button, .actions") || (last.matches("p, div") && last.querySelector("a.btn, .btn, button, .ot-readmore") && last.textContent.trim().length < 160))) { before = last; last = last.previousElementSibling; }
+        if (before) el.insertBefore(d, before); else el.appendChild(d);
       });
     }).catch(function () { /* the text stays as it is */ });
   })();
