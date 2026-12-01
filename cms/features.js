@@ -650,7 +650,7 @@
           var n = cams.filter(function (c) { return c.r === g.id; }).length, pic = cams.filter(function (c) { return c.r === g.id; })[0];
           return '<button type="button" role="tab" id="otc-tab-' + g.id + '" aria-controls="otc-panel" aria-selected="false" data-r="' + g.id + '"' + (n ? "" : " disabled") + ">" +
             (pic ? '<img alt="" loading="lazy" src="https://i.ytimg.com/vi/' + esc(pic.v) + '/mqdefault.jpg">' : "") +
-            '<span class="otc-rname"><i aria-hidden="true">' + g.icon + "</i> " + esc(L(g.name)) + "</span>" +
+            '<span class="otc-rname">' + esc(L(g.name)) + "</span>" +
             '<span class="otc-rmeta"><b>' + n + "</b> " + L(n === 1 ? "camera live" : "cameras live") + " · " + esc(L(g.long)) + "</span></button>";
         }).join("") + "</div>" +
         '<div id="otc-panel" class="otc-panel" role="tabpanel">' +
@@ -679,7 +679,7 @@
         chips.setAttribute("aria-label", L(st.r === "us" ? "State or province" : "Country"));
         chips.hidden = names.length < 2;
         chips.innerHTML = '<button type="button" aria-pressed="' + String(!st.s) + '" data-s="">' + L("All") + " <small>" + inRegion().length + "</small></button>" +
-          names.map(function (n) { return '<button type="button" aria-pressed="' + String(st.s === n) + '" data-s="' + esc(n) + '">' + (cc[n] !== "US" ? flag(cc[n]) + " " : "") + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("");
+          names.map(function (n) { return '<button type="button" aria-pressed="' + String(st.s === n) + '" data-s="' + esc(n) + '">' + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("");
       }
       function drawGrid() {
         grid.innerHTML = shown().map(function (c) {
