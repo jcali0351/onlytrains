@@ -616,3 +616,18 @@ body .hero .hero-text .actions { justify-content: flex-start !important; }
 .ot-blog-left .ot-feat-post .tw-post-body { padding: 18px 22px 20px; }
 .ot-blog-left .ot-feat-post h3 { font-size: 1.3rem; }
 @media (prefers-reduced-motion: reduce) { .ot-blog-left .ot-feat-post .tw-post-pic img { transition: none; } }
+
+/* the media library scrolling by in the call to action (features.js 35) */
+section.cta { overflow: hidden; }
+.ot-cta-roll { margin-top: 34px; display: grid; gap: 10px; }
+.otcr-row { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.otcr-track { display: flex; gap: 10px; width: max-content; animation: otcr-run var(--otcr-dur, 300s) linear infinite; }
+.otcr-row.rev .otcr-track { animation-direction: reverse; }
+.ot-cta-roll:hover .otcr-track, .ot-cta-roll:focus-within .otcr-track { animation-play-state: paused; }
+@keyframes otcr-run { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+.otcr-t { flex: none; display: block; width: 150px; height: 100px; border-radius: 8px; overflow: hidden; background: rgba(0,0,0,.15); box-shadow: 0 8px 18px -10px rgba(0,0,0,.6); }
+.otcr-t img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+a.otcr-t:hover img, a.otcr-t:focus-visible img { transform: scale(1.08); }
+a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
+@media (max-width: 640px) { .otcr-t { width: 120px; height: 80px; } }
+@media (prefers-reduced-motion: reduce) { .otcr-row { overflow-x: auto; -webkit-mask-image: none; mask-image: none; } .otcr-track { animation: none; } .otcr-t img { transition: none; } }

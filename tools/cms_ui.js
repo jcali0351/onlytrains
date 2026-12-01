@@ -64,7 +64,8 @@
     }
     const photos = JSON.parse(await raw("content/intro-photos.json"));
     const media = ((await api("GET", "/api/sites/" + sid + "/media")).items || []).filter((m) => /^rr-.+-train$/.test(m.title || ""));
-    const TOP = ["union-pacific", "bnsf", "csx", "norfolk-southern", "amtrak", "atchison", "pennsylvania-railroad", "new-york-central", "southern-pacific", "baltimore-and-ohio", "great-northern", "canadian-pacific"];
+    // chosen by eye from the media library's railroad photos: locomotives and trains clearly in view
+    const TOP = ["csx-transportation", "kansas-city-southern-railway", "brightline", "new-york-central-railroad", "burlington-northern-railroad", "baltimore-and-ohio-railroad"];
     const seen = new Set(), rr = [];
     for (const k of TOP) {
       const m = media.find((x) => x.title.replace(/^rr-|-train$/g, "").startsWith(k) && !seen.has(x.title));
@@ -75,6 +76,18 @@
     }
     if (rr.length) photos.railroads = rr.slice(0, 6);
     await put("intro-photos.json", JSON.stringify(photos));
+
+    // every photo in the media library (not logos, icons or small pictures), for the scrolling thumbnails in the
+    // homepage's call to action: Commons photos as small Commons thumbnails, the others as their 800-pixel copies
+    const all = ((await api("GET", "/api/sites/" + sid + "/media")).items || []).filter((m) => m.kind === "image" && !/logo|icon|herald|emblem|favicon/i.test((m.title || "") + " " + (m.filename || "")) && (m.width || 0) >= 600);
+    const tm = all.map((m) => {
+      const cm = /commons\.wikimedia\.org\/wiki\/File:([^\s"<]+)/.exec(m.caption || "");
+      const t = (m.alt || m.title || "").replace(/^An? /, "");
+      const h = /^rr-.+-train$/.test(m.title || "") ? "railroads-" + m.title.replace(/^rr-|-train$/g, "") + ".html" : "";
+      return cm ? { f: decodeURIComponent(cm[1]).replace(/_/g, " "), t, h } : { src: "media/" + ((m.variants && m.variants["800"]) || m.url).split("/").pop(), t, h };
+    });
+    await put("train-media.json", JSON.stringify(tm));
+    say("train media thumbnails: " + tm.length);
     say("opening photos: " + Object.keys(photos).map((k) => k + " " + photos[k].length).join(", "));
   }
 
