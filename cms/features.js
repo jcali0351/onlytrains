@@ -12,7 +12,7 @@
    8. .ot-world    The World Trains Database: train classes, locomotives, named trains, railways, stations, heritage lines
                    and museums of every country (data/world/ from tools/wd_world.py, read from GitHub; Commons photos).
       .ot-world-countries  The country index linking into it (world-trains.html#c=JP).
-   9. .ot-cams     Railcams: live railway video from the cameras' own YouTube channels (youtube-nocookie embeds).
+   9. .ot-cams     Railcams: live railway video in three regions (US, Europe, Asia), from the cameras' own YouTube channels.
    Everything runs in the visitor's browser; nothing is sent anywhere. */
 (function () {
   "use strict";
@@ -608,45 +608,102 @@
   })();
 
   // ---------------------------------------------------------------- 9. railcams (.ot-cams): live railway video from YouTube
-  // data/railcams.json (tools/railcams.py) lists streams that were live when it last ran. Each card shows YouTube's own
-  // thumbnail; the player (youtube-nocookie.com) loads only when a camera is opened, so the page stays light.
+  // data/railcams.json (tools/railcams.py) lists streams that were live when it last ran. Three regions, each a tab:
+  // US (with Canada), Europe and Asia (with Australia). Each region opens on a featured camera, then a row of states
+  // (US) or countries to narrow it, then the grid. Cards show YouTube's own thumbnail; the player (youtube-nocookie.com)
+  // loads only when a camera is opened, so the page stays light. railcams.html#us / #europe / #asia opens a region;
+  // #v=<video> (from a pin on the live map) opens that camera in its region.
   (function () {
     var box = $(".ot-cams"); if (!box) return;
     var BASE = window.OT_WORLD_ROOT || "https://raw.githubusercontent.com/jcali0351/onlytrains/main/data/";
     function flag(cc) { return /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(127397 + cc.charCodeAt(0), 127397 + cc.charCodeAt(1)) : ""; }
+    var REGIONS = [
+      { id: "us", name: "US", long: "United States and Canada", icon: "🇺🇸", cc: ["US", "CA"] },
+      { id: "europe", name: "Europe", long: "Britain to Finland, Spain to Czechia", icon: "🇪🇺",
+        cc: ["GB", "IE", "FR", "BE", "NL", "LU", "DE", "AT", "CH", "IT", "ES", "PT", "DK", "NO", "SE", "FI", "IS", "PL", "CZ", "SK", "HU", "SI", "HR", "RS", "BA", "ME", "MK", "AL", "GR", "BG", "RO", "MD", "UA", "LT", "LV", "EE", "BY"] },
+      { id: "asia", name: "Asia", long: "Japan, Asia and the Pacific", icon: "🌏", cc: null }   // everything else
+    ];
+    function regionOf(c) { for (var i = 0; i < 2; i++) if (REGIONS[i].cc.indexOf(c.cc) >= 0) return REGIONS[i].id; return "asia"; }
+    function sub(c) { return c.cc === "US" && c.where && c.where.indexOf(",") > 0 ? c.where.split(",").pop().trim() : c.country; }
     box.innerHTML = '<p class="otc-count">Finding the cameras…</p>';
     fetch(BASE + "railcams.json").then(function (r) { return r.json(); }).then(function (d) {
-      var cams = d.cams || [], by = {};
-      cams.forEach(function (c) { by[c.country] = (by[c.country] || 0) + 1; });
-      var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }), cur = "";
-      box.innerHTML = '<div class="otc-stage" hidden><div class="otc-frame"></div><p class="otc-now"></p></div>' +
-        '<div class="otc-chips" role="group" aria-label="Country"><button type="button" aria-pressed="true" data-c="">' + L("Everywhere") + ' <small>' + cams.length + "</small></button>" +
-        names.map(function (n) { var cc = cams.filter(function (c) { return c.country === n; })[0].cc; return '<button type="button" aria-pressed="false" data-c="' + esc(n) + '">' + flag(cc) + " " + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("") + "</div>" +
-        '<div class="otc-grid"></div><p class="otc-note">Live streams belong to the cameras’ owners and play in YouTube’s own player. A camera can go offline at any time; if one doesn’t play, try another. List checked ' + esc(d.checked || "") + ".</p>";
-      var grid = $(".otc-grid", box), stage = $(".otc-stage", box);
-      function draw() {
-        grid.innerHTML = cams.filter(function (c) { return !cur || c.country === cur; }).map(function (c) {
-          return '<button type="button" class="otc-card" data-v="' + esc(c.v) + '"><span class="otc-thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(c.v) + '/mqdefault.jpg"><i>LIVE</i></span>' +
-            "<b>" + esc(c.t) + "</b><span>" + flag(c.cc) + " " + esc(c.country) + " · " + esc(c.ch) + "</span></button>";
+      var cams = d.cams || [];
+      cams.forEach(function (c) { c.r = regionOf(c); c.s = sub(c); });
+      var st = { r: "us", s: "", v: "" };
+      box.innerHTML =
+        '<div class="otc-regions" role="tablist" aria-label="' + L("Region") + '">' + REGIONS.map(function (g) {
+          var n = cams.filter(function (c) { return c.r === g.id; }).length, pic = cams.filter(function (c) { return c.r === g.id; })[0];
+          return '<button type="button" role="tab" id="otc-tab-' + g.id + '" aria-controls="otc-panel" aria-selected="false" data-r="' + g.id + '"' + (n ? "" : " disabled") + ">" +
+            (pic ? '<img alt="" loading="lazy" src="https://i.ytimg.com/vi/' + esc(pic.v) + '/mqdefault.jpg">' : "") +
+            '<span class="otc-rname"><i aria-hidden="true">' + g.icon + "</i> " + esc(L(g.name)) + "</span>" +
+            '<span class="otc-rmeta"><b>' + n + "</b> " + L(n === 1 ? "camera live" : "cameras live") + " · " + esc(L(g.long)) + "</span></button>";
+        }).join("") + "</div>" +
+        '<div id="otc-panel" class="otc-panel" role="tabpanel">' +
+          '<div class="otc-feature"><div class="otc-frame"></div><div class="otc-now"></div></div>' +
+          '<div class="otc-chips" role="group"></div><div class="otc-grid"></div></div>' +
+        '<p class="otc-note">Live streams belong to the cameras’ owners and play in YouTube’s own player. A camera can go offline at any time; if one doesn’t play, try another. List checked ' + esc(d.checked || "") + ".</p>";
+      var grid = $(".otc-grid", box), chips = $(".otc-chips", box), frame = $(".otc-frame", box), now = $(".otc-now", box), panel = $(".otc-panel", box);
+      function inRegion() { return cams.filter(function (c) { return c.r === st.r; }); }
+      function shown() { return inRegion().filter(function (c) { return !st.s || c.s === st.s; }); }
+      function cue(c, autoplay) {      // the featured camera: a big thumbnail until it is played
+        if (!c) { frame.innerHTML = ""; now.innerHTML = ""; return; }
+        st.v = c.v;
+        frame.innerHTML = autoplay
+          ? '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.v) + '?autoplay=1&mute=1&playsinline=1&rel=0" title="' + esc(c.t) +
+            '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+          : '<button type="button" class="otc-play" data-v="' + esc(c.v) + '" aria-label="' + esc(L("Play") + ": " + c.t) + '"><img alt="" src="https://i.ytimg.com/vi/' + esc(c.v) +
+            '/hqdefault.jpg"><span class="otc-pbtn" aria-hidden="true"></span><i>LIVE</i></button>';
+        now.innerHTML = '<b>' + esc(c.t) + '</b><span>' + flag(c.cc) + " " + esc(c.where || c.country) + ' · <a href="https://www.youtube.com/watch?v=' + esc(c.v) + '" target="_blank" rel="noopener">' + L("Watch on YouTube") + "</a>" +
+          (c.chid ? ' · <a href="https://www.youtube.com/channel/' + esc(c.chid) + '" target="_blank" rel="noopener">' + esc(c.ch) + "</a>" : " · " + esc(c.ch || "")) + "</span>";
+        grid.querySelectorAll(".otc-card").forEach(function (b) { b.setAttribute("aria-current", String(b.getAttribute("data-v") === c.v)); });
+      }
+      function drawChips() {
+        var by = {}, cc = {};
+        inRegion().forEach(function (c) { by[c.s] = (by[c.s] || 0) + 1; cc[c.s] = c.cc; });
+        var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a] || a.localeCompare(b); });
+        chips.setAttribute("aria-label", L(st.r === "us" ? "State or province" : "Country"));
+        chips.hidden = names.length < 2;
+        chips.innerHTML = '<button type="button" aria-pressed="' + String(!st.s) + '" data-s="">' + L("All") + " <small>" + inRegion().length + "</small></button>" +
+          names.map(function (n) { return '<button type="button" aria-pressed="' + String(st.s === n) + '" data-s="' + esc(n) + '">' + (cc[n] !== "US" ? flag(cc[n]) + " " : "") + esc(n) + " <small>" + by[n] + "</small></button>"; }).join("");
+      }
+      function drawGrid() {
+        grid.innerHTML = shown().map(function (c) {
+          return '<button type="button" class="otc-card" data-v="' + esc(c.v) + '" aria-current="' + String(c.v === st.v) + '"><span class="otc-thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(c.v) + '/mqdefault.jpg"><i>LIVE</i></span>' +
+            "<b>" + esc(c.t) + "</b><span>" + flag(c.cc) + " " + esc(c.where || c.country) + " · " + esc(c.ch) + "</span></button>";
         }).join("");
       }
-      function play(v) {
-        var c = cams.filter(function (x) { return x.v === v; })[0]; if (!c) return;
-        stage.hidden = false;
-        $(".otc-frame", box).innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v) + '?autoplay=1&mute=1&playsinline=1&rel=0" title="' + esc(c.t) +
-          '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-        $(".otc-now", box).innerHTML = "<b>" + esc(c.t) + "</b> " + flag(c.cc) + " " + esc(c.country) + ' · <a href="https://www.youtube.com/watch?v=' + esc(v) + '" target="_blank" rel="noopener">' + L("Watch on YouTube") + '</a>' +
-          (c.chid ? ' · <a href="https://www.youtube.com/channel/' + esc(c.chid) + '" target="_blank" rel="noopener">' + esc(c.ch) + "</a>" : "");
-        stage.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+      function region(id, v, keepHash) {
+        st.r = id; st.s = "";
+        box.querySelectorAll(".otc-regions [role=tab]").forEach(function (b) { var on = b.getAttribute("data-r") === id; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; });
+        panel.setAttribute("aria-labelledby", "otc-tab-" + id); panel.setAttribute("data-r", id);
+        drawChips(); drawGrid();
+        var c = v && cams.filter(function (x) { return x.v === v; })[0];
+        cue(c || inRegion()[0], !!c);
+        if (!keepHash && history.replaceState) history.replaceState(null, "", "#" + id);
       }
       box.addEventListener("click", function (e) {
+        var t = e.target.closest(".otc-regions [role=tab]"); if (t) { region(t.getAttribute("data-r")); return; }
         var ch = e.target.closest(".otc-chips button");
-        if (ch) { cur = ch.getAttribute("data-c"); box.querySelectorAll(".otc-chips button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === ch)); }); draw(); return; }
-        var cd = e.target.closest(".otc-card"); if (cd) play(cd.getAttribute("data-v"));
+        if (ch) { st.s = ch.getAttribute("data-s"); drawChips(); drawGrid(); var f = shown()[0]; if (f && shown().every(function (c) { return c.v !== st.v; })) cue(f, false); return; }
+        var p = e.target.closest(".otc-play"); if (p) { cue(cams.filter(function (x) { return x.v === p.getAttribute("data-v"); })[0], true); return; }
+        var cd = e.target.closest(".otc-card");
+        if (cd) { cue(cams.filter(function (x) { return x.v === cd.getAttribute("data-v"); })[0], true); $(".otc-feature", box).scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" }); }
       });
-      draw();
-      var hv = (/[#&]v=([\w-]{6,20})/.exec(location.hash) || [])[1];      // railcams.html#v=<video>, from a pin on the live map
-      if (hv) play(hv);
+      $(".otc-regions", box).addEventListener("keydown", function (e) {   // arrow keys move between the region tabs
+        if (!/^(ArrowLeft|ArrowRight|Home|End)$/.test(e.key)) return;
+        var tabs = [].filter.call(box.querySelectorAll(".otc-regions [role=tab]"), function (b) { return !b.disabled; });
+        var i = tabs.indexOf(document.activeElement); if (i < 0) return; e.preventDefault();
+        i = e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : (i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[i].focus(); region(tabs[i].getAttribute("data-r"));
+      });
+      function fromHash() {
+        var h = location.hash.slice(1).toLowerCase(), hv = (/(?:^|&)v=([\w-]{6,20})/i.exec(location.hash.slice(1)) || [])[1];
+        var c = hv && cams.filter(function (x) { return x.v === hv; })[0];
+        if (c) { region(c.r, c.v, true); $(".otc-feature", box).scrollIntoView({ block: "start" }); return; }
+        var g = REGIONS.filter(function (x) { return x.id === h; })[0];
+        region(g ? g.id : "us", "", true);
+      }
+      window.addEventListener("hashchange", fromHash); fromHash();
     }).catch(function () { box.innerHTML = '<p class="otc-count">The camera list didn’t load. Please refresh the page.</p>'; });
   })();
 

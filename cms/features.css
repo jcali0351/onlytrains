@@ -192,6 +192,40 @@ body .tc-header .menu a.ot-hsearch { display: inline-flex; align-items: center; 
 .otc-card b { padding: 9px 11px 2px; font-size: .92rem; line-height: 1.25; color: #1C2B3A; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .otc-card > span:last-child { padding: 2px 11px 11px; font-size: .8rem; color: #565D69; }
 .otc-note { font-size: .82rem; color: #565D69; margin-top: 14px; }
+/* three regions: US, Europe, Asia */
+.otc-regions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.otc-regions [role=tab] { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 128px; padding: 14px 16px; border: 0; border-radius: 10px;
+  overflow: hidden; text-align: left; font: inherit; color: #fff; background: #1C2B3A; cursor: pointer; isolation: isolate; box-shadow: 0 0 0 1px rgba(0,0,0,.12); transition: transform .15s, box-shadow .15s; }
+.otc-regions [role=tab] img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; filter: saturate(.75) brightness(.8); transition: transform .4s, filter .2s; }
+.otc-regions [role=tab]::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(10,18,28,.05) 0%, rgba(10,18,28,.85) 78%); }
+.otc-regions [role=tab]:hover img { transform: scale(1.05); filter: saturate(1) brightness(.9); }
+.otc-regions [role=tab][aria-selected="true"] { box-shadow: 0 0 0 3px #F47F00, 0 14px 30px -18px rgba(0,0,0,.8); transform: translateY(-2px); }
+.otc-regions [role=tab][aria-selected="true"] img { filter: saturate(1.05) brightness(.95); }
+.otc-regions [role=tab]:focus-visible { outline: 3px solid #F47F00; outline-offset: 3px; }
+.otc-regions [role=tab][disabled] { opacity: .45; cursor: default; }
+.otc-rname { font-family: var(--font-head, inherit); font-size: clamp(1.35rem, 2.6vw, 2rem); font-weight: 800; line-height: 1.05; letter-spacing: -.01em; text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.otc-rname i { font-style: normal; }
+.otc-rmeta { margin-top: 4px; font-size: .84rem; opacity: .92; }
+.otc-rmeta b { color: #FFB25A; }
+.otc-regions [role=tab][aria-selected="true"] .otc-rname::after { content: ""; display: block; width: 44px; height: 4px; margin-top: 8px; border-radius: 2px; background: #F47F00; }
+.otc-feature { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 18px; align-items: end; margin-bottom: 18px; }
+.otc-feature .otc-now { margin: 0; display: grid; gap: 6px; padding-bottom: 6px; }
+.otc-feature .otc-now b { font-size: 1.15rem; line-height: 1.25; color: #1C2B3A; }
+.otc-feature .otc-now span { color: #565D69; font-size: .9rem; }
+.otc-play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
+.otc-play img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .88; transition: opacity .15s; }
+.otc-play:hover img, .otc-play:focus-visible img { opacity: 1; }
+.otc-play i { position: absolute; top: 12px; left: 12px; font-style: normal; font-size: .78rem; font-weight: 800; letter-spacing: .08em; padding: 4px 8px; border-radius: 3px; background: #D62020; color: #fff; }
+.otc-pbtn { position: absolute; left: 50%; top: 50%; width: 78px; height: 78px; margin: -39px 0 0 -39px; border-radius: 50%; background: #F47F00; box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+.otc-pbtn::before { content: ""; position: absolute; left: 31px; top: 23px; border-style: solid; border-width: 16px 0 16px 26px; border-color: transparent transparent transparent #111; }
+.otc-card[aria-current="true"] { border-color: #F47F00; box-shadow: 0 0 0 2px #F47F00; }
+@media (max-width: 760px) {
+  .otc-regions { gap: 8px; }
+  .otc-regions [role=tab] { min-height: 92px; padding: 10px; }
+  .otc-rmeta { font-size: .74rem; }
+  .otc-feature { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .otc-regions [role=tab], .otc-regions [role=tab] img { transition: none; } .otc-regions [role=tab]:hover img { transform: none; } .otc-regions [role=tab][aria-selected="true"] { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .otw-card, .otc-card { transition: none; } .otw-card:hover, .otc-card:hover { transform: none; } }
 
 /* 10. long articles fold into dropdown sections */
