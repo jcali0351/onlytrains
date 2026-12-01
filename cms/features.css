@@ -209,6 +209,7 @@ body .tc-header .menu a.ot-hsearch { display: inline-flex; align-items: center; 
 .otc-rmeta b { color: #FFB25A; }
 .otc-regions [role=tab][aria-selected="true"] .otc-rname::after { content: ""; display: block; width: 44px; height: 4px; margin-top: 8px; border-radius: 2px; background: #F47F00; }
 .otc-feature { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); gap: 18px; align-items: end; margin-bottom: 18px; }
+.otc-feature, .otc-regions { scroll-margin-top: 96px; }
 .otc-feature .otc-now { margin: 0; display: grid; gap: 6px; padding-bottom: 6px; }
 .otc-feature .otc-now b { font-size: 1.15rem; line-height: 1.25; color: #1C2B3A; }
 .otc-feature .otc-now span { color: #565D69; font-size: .9rem; }

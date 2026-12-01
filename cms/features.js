@@ -624,7 +624,22 @@
       { id: "asia", name: "Asia", long: "Japan, Asia and the Pacific", icon: "🌏", cc: null }   // everything else
     ];
     function regionOf(c) { for (var i = 0; i < 2; i++) if (REGIONS[i].cc.indexOf(c.cc) >= 0) return REGIONS[i].id; return "asia"; }
-    function sub(c) { return c.cc === "US" && c.where && c.where.indexOf(",") > 0 ? c.where.split(",").pop().trim() : c.country; }
+    // US and Canadian cameras narrow by state or province: "Ottumwa, IA" and "Cajon Pass California" both find their state
+    var STATES = { AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware", FL: "Florida", GA: "Georgia",
+      HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts",
+      MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico",
+      NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina",
+      SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+      DC: "District of Columbia", BC: "British Columbia", AB: "Alberta", SK: "Saskatchewan", MB: "Manitoba", ON: "Ontario", QC: "Quebec", NB: "New Brunswick", NS: "Nova Scotia" };
+    var TOWNS = { "san juan capistrano": "California", "barstow": "California", "belen": "New Mexico", "dundas": "Ontario" };
+    var LONG = Object.keys(STATES).map(function (k) { return STATES[k]; }).sort(function (a, b) { return b.length - a.length; });
+    function sub(c) {
+      if (c.cc !== "US" && c.cc !== "CA") return c.country;
+      var w = String(c.where || "").trim(), last = w.indexOf(",") > 0 ? w.split(",").pop().trim() : "";
+      if (STATES[last.toUpperCase()]) return STATES[last.toUpperCase()];
+      for (var i = 0; i < LONG.length; i++) if (new RegExp("(^|[ ,])" + LONG[i] + "$", "i").test(w)) return LONG[i];
+      return TOWNS[w.toLowerCase()] || (c.cc === "CA" ? "Canada" : L("Other places"));
+    }
     box.innerHTML = '<p class="otc-count">Finding the cameras…</p>';
     fetch(BASE + "railcams.json").then(function (r) { return r.json(); }).then(function (d) {
       var cams = d.cams || [];
@@ -660,7 +675,7 @@
       function drawChips() {
         var by = {}, cc = {};
         inRegion().forEach(function (c) { by[c.s] = (by[c.s] || 0) + 1; cc[c.s] = c.cc; });
-        var names = Object.keys(by).sort(function (a, b) { return by[b] - by[a] || a.localeCompare(b); });
+        var other = L("Other places"), names = Object.keys(by).sort(function (a, b) { return (a === other) - (b === other) || by[b] - by[a] || a.localeCompare(b); });
         chips.setAttribute("aria-label", L(st.r === "us" ? "State or province" : "Country"));
         chips.hidden = names.length < 2;
         chips.innerHTML = '<button type="button" aria-pressed="' + String(!st.s) + '" data-s="">' + L("All") + " <small>" + inRegion().length + "</small></button>" +
