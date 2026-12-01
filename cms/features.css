@@ -510,3 +510,7 @@ body .hero.ot-slideshow > .hero-in, body .hero.at-hero > .hero-in { text-align: 
 body .hero.ot-slideshow .hero-in > *, body .hero.at-hero .hero-in > * { margin-left: 0 !important; margin-right: 0 !important; text-align: left !important; }
 body .hero.ot-slideshow .hero-in .lead, body .hero.at-hero .hero-in p { max-width: 640px; }
 body .hero.ot-slideshow .actions, body .hero.at-hero .actions { justify-content: flex-start !important; }
+
+/* logo tiles size themselves to each logo: fixed height, width from the logo's own proportions, nothing cut off */
+body .otl-tile { display: flex; align-items: center; justify-content: center; width: auto; min-width: 96px; max-width: 240px; height: 84px; padding: 10px 16px; }
+body .otl-tile img { display: block; height: 100%; width: auto; max-width: 208px; max-height: 64px; object-fit: contain; }
