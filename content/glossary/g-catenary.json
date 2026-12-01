@@ -1,0 +1,71 @@
+{
+ "title": "Catenary: The Wires That Power Electric Trains",
+ "seo_title": "Railway Catenary Explained: Overhead Lines for Electric Trains",
+ "seo_description": "How railway catenary works: contact wire, messenger wire, tensioning weights, stagger, voltages, and why overhead lines power the world's fastest and busiest trains.",
+ "lead": "Catenary is the system of overhead wires that supplies electricity to electric trains. A pantograph on the train's roof presses up against a contact wire, drawing current that flows through the train's motors and back through the rails. Strung above tens of thousands of miles of track worldwide, catenary powers the fastest trains on earth and many of the busiest railways.",
+ "sections": [
+  {
+   "h": "Why it is called catenary",
+   "p": [
+    "In mathematics, a catenary is the curve a chain or cable makes when it hangs freely between two supports. A single wire hung between poles would sag in exactly that shape, and a pantograph running along it would bounce up and down. To keep the contact wire level, railway engineers hang it from a second wire above, the messenger wire, using short vertical wires called droppers. The messenger sags in a catenary curve, while the droppers are cut to different lengths so the contact wire beneath stays almost flat.",
+    "The name for the curve came to be used for the whole overhead system, and railway workers in North America speak of catenary, the wire, or the overhead. In Britain it is usually called overhead line equipment, often shortened to OLE."
+   ]
+  },
+  {
+   "h": "The parts of an overhead line",
+   "p": [
+    "The contact wire is usually made of hard-drawn copper or a copper alloy, with grooves along its sides so that clamps can grip it without interfering with the pantograph running underneath. It is supported by the messenger wire, which in turn hangs from cantilever arms attached to masts or from cross-spans and portal structures that reach across several tracks. Insulators separate the live wires from the supports.",
+    "The contact wire is not hung directly above the center of the track. It zigzags gently from side to side, a pattern called stagger, so that it sweeps across the width of the pantograph's carbon strip instead of wearing a groove in one spot. On curves, the wire is pulled into a series of straight chords by registration arms.",
+    "Wires expand in summer heat and contract in winter cold. If the contact wire sagged in summer, the pantograph would lose contact; if it tightened too much in winter, it could snap. On most modern systems the wires are kept at constant tension by weights or springs at the ends of each section. The stacks of concrete or iron weights hanging from pulleys on the masts, rising and falling with the seasons, are one of the most recognizable sights of an electrified railway."
+   ]
+  },
+  {
+   "h": "Voltages and power supply",
+   "p": [
+    "Railways have electrified at many different voltages. Early systems used direct current at around 600 to 3,000 volts, which suited the simple motors of the time. Many countries later adopted alternating current at high voltage, which can be carried long distances with lower losses and needs fewer substations. The most common standard for new main lines today is 25,000 volts AC at 50 or 60 hertz, used on high-speed lines across Europe and Asia and on the electrified sections of Amtrak's Northeast Corridor between New Haven and Boston.",
+    "Germany, Austria, Switzerland, Sweden and Norway use 15,000 volts at 16.7 hertz, a low frequency chosen in the early twentieth century when motors could not cope with higher frequencies. The Northeast Corridor south of New York still largely uses an old 11,000 to 12,000 volt, 25 hertz system inherited from the Pennsylvania Railroad, which Amtrak has been upgrading for decades.",
+    "Power reaches the catenary from substations along the line, fed from the public grid or from dedicated railway power plants. The wires are divided into electrically separate sections by insulated section breaks and neutral sections, so that faults can be isolated and different phases or supplies kept apart."
+   ]
+  },
+  {
+   "h": "Speed and the wire",
+   "p": [
+    "At high speed, the pantograph sends a wave along the contact wire, and if the train catches up with that wave the pantograph can lose contact and spark. High-speed catenary is therefore built under much higher tension, which makes waves travel faster, and with carefully tuned dropper spacing. The French TGV's world speed record of 574.8 kilometers per hour in 2007 was set with the catenary voltage raised and the wire tension increased for the attempt.",
+    "Catenary design is also shaped by the trains' pantographs. Only one or two pantographs are normally raised on a long high-speed train, and they are spaced so that the waves from the leading one do not disturb the trailing one."
+   ]
+  },
+  {
+   "h": "Catenary in North America",
+   "p": [
+    "North America once had extensive electrified freight lines, including the Milwaukee Road's electrified routes across the Rocky Mountains and Cascades, the Virginian, and the Pennsylvania Railroad's lines between New York, Washington and Harrisburg. Most were dismantled as diesels took over. Today catenary in the United States is concentrated on the Northeast Corridor, its Keystone branch to Harrisburg, commuter lines around New York, Philadelphia and Chicago, and new systems such as Caltrain's electrified Peninsula line in California, which began electric service in 2024.",
+    "Light rail and streetcar systems across North America also use overhead wire, usually simpler trolley wire rather than full catenary, at around 600 to 750 volts DC."
+   ]
+  },
+  {
+   "h": "Risks and safety",
+   "p": [
+    "Catenary carries enough voltage to kill instantly, and it does not need to be touched: electricity can arc across a gap to anyone who comes too close. That is why railways forbid climbing on rail cars or structures beneath the wires, and why fishing rods, kites, balloons and drones must be kept well away. Even when a line is not in use, the wires should always be treated as live. Railway staff follow strict procedures to isolate and earth a section of catenary before working on it."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between catenary and a third rail?",
+   "a": "Catenary is an overhead wire system reached by a pantograph on the roof; a third rail is an extra rail beside the running rails, reached by a shoe on the train's truck. Catenary suits higher voltages and speeds."
+  },
+  {
+   "q": "What voltage is railway catenary?",
+   "a": "It varies by system: 25,000 volts AC is the most common for modern main lines, 15,000 volts AC is used in parts of Europe, and older or urban systems use direct current from about 600 to 3,000 volts."
+  },
+  {
+   "q": "What are the weights hanging on railway masts?",
+   "a": "Tensioning weights. They keep the overhead wires at a constant tension as the wires expand and contract with temperature."
+  }
+ ],
+ "links": [
+  ["Glossary: Pantograph", "glossary-pantograph.html"],
+  ["Glossary: Electric locomotive", "glossary-electric-locomotive.html"],
+  ["Glossary: Third rail", "glossary-third-rail.html"],
+  ["Glossary: Northeast Corridor", "glossary-northeast-corridor.html"]
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "title": "Shipping Containers: The Steel Boxes That Changed the World",
+ "seo_title": "Shipping Containers on Railways: Sizes, History and How They Move",
+ "seo_description": "How standard shipping containers changed freight: 20 and 40-foot ISO boxes, North American 53-foot domestic containers, TEUs, and how containers move by rail.",
+ "lead": "A shipping container is a standardized steel box that can be moved between ships, trains and trucks without unloading what is inside. Containers transformed world trade in the second half of the twentieth century, and today long trains of them, often stacked two high, are among the most common sights on North American railroads.",
+ "sections": [
+  {
+   "h": "The problem containers solved",
+   "p": [
+    "Before containers, cargo moved as break-bulk: individual sacks, crates, barrels and bales loaded by hand into ships' holds, railcars and trucks. Every transfer meant unloading and reloading each item, which was slow, expensive and invited damage and theft. A ship might spend as long in port being loaded and unloaded as it spent at sea.",
+    "The modern container system is usually credited to Malcom McLean, an American trucking entrepreneur, whose converted tanker Ideal X carried 58 containers from Newark, New Jersey, to Houston in 1956. Putting the cargo in a sealed box that could be lifted by crane from one vehicle to another cut the cost of loading dramatically, and within two decades container shipping had spread across the world's major trade routes."
+   ]
+  },
+  {
+   "h": "Standard sizes",
+   "p": [
+    "For containers to work, every ship, crane, railcar and truck chassis must fit every box. The International Organization for Standardization agreed standard dimensions in the 1960s, and the international container fleet is built to them. The two most common lengths are 20 feet and 40 feet; both are 8 feet wide, and most are 8 feet 6 inches tall, with high-cube versions 9 feet 6 inches tall.",
+    "Container capacity is measured in twenty-foot equivalent units, or TEU: a 20-foot box counts as one TEU and a 40-foot box as two. The largest container ships now carry more than 24,000 TEU, and port and railway capacity is often quoted in TEU too.",
+    "Every container has a strong steel frame with corner castings at each of its eight corners. These castings, with oval holes in them, are the points by which containers are lifted, stacked and locked down. Twist locks, devices that fit into the castings and turn to lock, hold containers to each other, to ships' decks and to railcars."
+   ]
+  },
+  {
+   "h": "Domestic containers in North America",
+   "p": [
+    "North America also has its own domestic container fleet, used for freight moving within the continent rather than overseas. Domestic containers are usually 53 feet long, the same length as the largest highway trailers, and slightly wider than international boxes, giving them much more capacity. They are too large for most ocean ships, but they fit North American trucks and railcars, and they carry a large share of consumer goods moving between distribution centers.",
+    "Some freight that arrives from overseas in 40-foot international containers is unloaded near the ports and reloaded into 53-foot domestic containers or trailers for the journey inland, a practice called transloading, because three 40-foot boxes' worth of goods fits into roughly two 53-foot boxes."
+   ]
+  },
+  {
+   "h": "Containers on the railway",
+   "p": [
+    "Railroads carry containers on special cars. In North America, most travel in well cars, articulated cars with a depressed well between the trucks that allows containers to be stacked two high and still fit under bridges and through tunnels on cleared routes. A single double-stack train can carry several hundred containers. Elsewhere, containers usually travel on flat wagons in a single layer, because the loading gauge, the space around the track, is too small for stacking.",
+    "Containers are loaded at intermodal terminals, where gantry cranes or large rubber-tired lift machines called reach stackers or side loaders pick boxes off trucks and set them on railcars. Ports such as Los Angeles, Long Beach, Seattle, Tacoma, Savannah, Norfolk and Prince Rupert have on-dock or near-dock rail terminals where containers move directly between ship and train.",
+    "Much of the international freight arriving at West Coast ports reaches the Midwest by rail. The trip from Southern California to Chicago takes a few days by intermodal train, and the box may then be handed to another railroad or trucked to its final destination."
+   ]
+  },
+  {
+   "h": "Special containers",
+   "p": [
+    "Not every container is a plain box. Refrigerated containers, called reefers, have their own cooling units powered by electricity from a ship or a generator, and carry fruit, meat and medicines around the world. Tank containers fit a cylindrical tank inside a standard frame for liquids and gases. Open-top containers take tall cargo loaded by crane, and flat racks have ends but no sides or roof for machinery, vehicles and lumber.",
+    "Containers also carry identification. Each has an owner code of four letters, ending in U for freight containers, followed by a serial number and a check digit, under a system administered by the Bureau International des Containers. The codes are read by cameras at terminals and help track every box across the world."
+   ]
+  },
+  {
+   "h": "Empty boxes and the balance of trade",
+   "p": [
+    "Containers go where trade takes them, and trade is rarely balanced. North America imports far more manufactured goods in containers from Asia than it exports, so a large share of the boxes that arrive full at West Coast ports must travel back empty, or carry low-value exports such as hay, scrap paper and grain. Shipping lines and railroads spend considerable effort repositioning empty containers to where they are needed, and the flow of empties is a constant part of the traffic on intermodal main lines.",
+    "The same imbalance shapes rail operations inland. Railroads try to match import containers with export loads, and a box that delivers furniture to a warehouse in Chicago might be reloaded with soybeans or animal feed for its trip back to the coast."
+   ]
+  },
+  {
+   "h": "Watching container trains",
+   "p": [
+    "Container trains are easy to recognize: long strings of well cars or flatcars carrying colorful boxes lettered for shipping lines and leasing companies. Watch for 53-foot domestic boxes stacked on top of shorter international ones, for refrigerated containers with their machinery at one end, and for empty well cars traveling back to the ports. On busy main lines such as BNSF's Southern Transcon across Arizona and New Mexico, a container train may pass every half hour."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does TEU mean?",
+   "a": "Twenty-foot equivalent unit: a measure of container capacity in which a 20-foot container counts as one TEU and a 40-foot container as two."
+  },
+  {
+   "q": "Why are some containers 53 feet long?",
+   "a": "53-foot containers are North American domestic containers, built to the same length as the largest highway trailers. They are used for freight moving within the continent rather than on ocean ships."
+  },
+  {
+   "q": "How are containers held onto railcars?",
+   "a": "By their corner castings, locked to the car or to the container below with twist locks or interbox connectors."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Double-stack",
+   "glossary-double-stack.html"
+  ],
+  [
+   "Glossary: Well car",
+   "glossary-well-car.html"
+  ],
+  [
+   "Glossary: Intermodal",
+   "glossary-intermodal.html"
+  ]
+ ]
+}

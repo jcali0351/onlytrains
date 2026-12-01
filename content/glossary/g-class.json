@@ -1,0 +1,90 @@
+{
+ "title": "Locomotive Classes: How Railways Group Their Engines",
+ "seo_title": "What Is a Locomotive Class? Classification Systems Explained",
+ "seo_description": "Locomotive classes explained: how railroads grouped identical engines, the Pennsylvania's letter classes, British TOPS numbers, and how classes help you identify a locomotive.",
+ "lead": "A class is a group of locomotives or cars built to the same design, usually given a shared designation by the railway that owns them. Knowing a locomotive's class tells you its builder, its size and power, its wheel arrangement and the work it was meant to do, and it is the starting point for understanding any railway's fleet.",
+ "sections": [
+  {
+   "h": "Why railways use classes",
+   "p": [
+    "A large railway might own thousands of locomotives. To keep track of them, schedule maintenance, stock spare parts and assign the right engine to the right train, it needs to know which engines are alike. Grouping identical or nearly identical machines into a class does exactly that. Every engine in a class can use the same parts and the same maintenance procedures, pull the same tonnage on a given grade, and fit the same bridges and tunnels.",
+    "Classes also guide operations. Railways publish tonnage ratings by class, stating how heavy a train each class of locomotive can haul over a particular stretch of line, and timetables and operating rules often refer to classes when setting speed limits or restricting which engines may use a bridge or branch."
+   ]
+  },
+  {
+   "h": "How American railroads classed their engines",
+   "p": [
+    "In the steam era, each American railroad devised its own system, and they varied enormously. The Pennsylvania Railroad used letters for each wheel arrangement, so its Atlantics (4-4-2) were class E, its Pacifics (4-6-2) were class K and its Mikados (2-8-2) were class L, followed by numbers and letters for variations: the famous K4s Pacific was the K4 with a superheater, the s standing for superheated. Its T1 was a duplex 4-4-4-4 and its GG1 an electric locomotive.",
+    "Other railroads used different schemes. The New York Central gave each wheel arrangement a letter as well, with its Hudsons (4-6-4) in class J and its Niagaras (4-8-4) in class S. The Norfolk and Western used class letters such as J for its streamlined 4-8-4s, A for its 2-6-6-4 articulateds and Y for its 2-8-8-2 Mallets. Union Pacific identified many classes by wheel arrangement and the first engine's number, as in the 4000 class Big Boys and the 800 class Northerns.",
+    "In the diesel era, most American railroads identified locomotives simply by the builder's model, such as the EMD GP9, SD40-2 or GE ES44AC, though some kept their own class designations for internal use."
+   ]
+  },
+  {
+   "h": "British classes and TOPS",
+   "p": [
+    "In Britain, the big four railway companies of 1923 to 1947 each had their own classes, often named after the first engine built or the designer: the Great Western's Castles and Kings, the LNER's A4 Pacifics, including Mallard, the LMS Princess Coronations and the Southern's Merchant Navy class. After nationalization, British Railways built new Standard classes.",
+    "From the late 1960s, British Rail introduced the computer-based Total Operations Processing System, TOPS, which gave every class a number: diesel and electric locomotives were numbered in classes 01 to 99, and multiple units in the 100s to 900s. Under TOPS, each locomotive's number begins with its class, so 43 002 is a member of Class 43, the power cars of the InterCity 125 High Speed Train. The system is still in use, and British enthusiasts refer to trains by class number as a matter of course."
+   ]
+  },
+  {
+   "h": "Classes in other countries",
+   "p": [
+    "Most national railways have their own schemes. Germany's Deutsche Bahn uses three-digit class numbers, Baureihen, so that a Baureihe 101 is an electric intercity locomotive and a Baureihe 218 a diesel-hydraulic. Japan's railways use letter and number codes that describe the type of motive power and the number of driving axles, and Shinkansen trains are grouped into series such as the N700. In Russia and the former Soviet Union, class names often combine Cyrillic letters for the type and features, such as the VL80 electric locomotive.",
+    "These schemes look bewildering at first, but each follows its own logic, and learning one railway's system makes its fleet much easier to understand."
+   ]
+  },
+  {
+   "h": "Subclasses and modifications",
+   "p": [
+    "Locomotives in a class rarely stay identical for long. Railways rebuild some with new equipment, convert others for different work and order later batches with improvements. These variations are recorded as subclasses. A steam class might have subclasses for engines fitted with different tenders, boosters or feedwater heaters, while a diesel class might be divided by braking equipment, fuel tank size or cab design.",
+    "For historians and modelers, subclasses matter a great deal, because two locomotives in the same class may look noticeably different. Railway historical societies publish detailed rosters showing every engine's subclass and the changes made over its life."
+   ]
+  },
+  {
+   "h": "Classes for freight cars and coaches",
+   "p": [
+    "Rolling stock is classified too. In North America, the Association of American Railroads assigns every freight car a mechanical designation, a short code describing its type: XM for a general service boxcar, HT for an open-top hopper, FC for a flatcar, TM for a general service tank car, with further letters for special equipment. These codes appear in the industry's shared equipment register, so any railroad can tell what kind of car it is handling without seeing it.",
+    "In Europe, the International Union of Railways uses letter codes painted on every wagon: a capital letter for the basic type, such as H for a covered wagon with sliding walls or E for an open high-sided wagon, followed by small letters describing features such as the number of axles and the loading capacity. A wagon marked Habbins is a large covered wagon with sliding walls, and an experienced eye can read its main features from the code alone. Passenger coaches have similar codes describing their class of accommodation, seating and equipment."
+   ]
+  },
+  {
+   "h": "Using classes as a railfan",
+   "p": [
+    "When you identify a locomotive, its class or model is usually the first thing to establish. Look for distinguishing features such as the number of axles, the shape of the cab and nose, the arrangement of radiators and fans, and the length of the hood. Then the road number narrows it down to an individual engine.",
+    "On Only Trains, the Locomotives section groups preserved and operating engines by type and builder, and Compare trains lets you set classes side by side. Comparing two classes, such as a Pennsylvania K4s with a New York Central Hudson, is one of the best ways to understand how railways designed engines for their own needs."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does locomotive class mean?",
+   "a": "A group of locomotives built to the same design and given the same designation by their railway. Engines in a class share dimensions, power and parts."
+  },
+  {
+   "q": "What does the s mean in Pennsylvania Railroad K4s?",
+   "a": "It stands for superheated: the K4s was the superheated version of the Pennsylvania's K4 class of 4-6-2 Pacific locomotives."
+  },
+  {
+   "q": "What is a TOPS class?",
+   "a": "The two-digit or three-digit class number given to British locomotives and multiple units under British Rail's Total Operations Processing System, which is still used today."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Wheel arrangement",
+   "glossary-wheel-arrangement.html"
+  ],
+  [
+   "Glossary: Road number",
+   "glossary-road-number.html"
+  ],
+  [
+   "Glossary: Builder's plate",
+   "glossary-builders-plate.html"
+  ],
+  [
+   "Compare trains",
+   "compare.html"
+  ]
+ ]
+}

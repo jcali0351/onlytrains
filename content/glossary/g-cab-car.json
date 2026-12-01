@@ -1,0 +1,84 @@
+{
+ "title": "Cab Cars: Driving a Train From the Wrong End",
+ "seo_title": "What Is a Cab Car? Push-Pull Passenger Trains Explained",
+ "seo_description": "Cab cars explained: the passenger coaches with a driving cab that let a locomotive push its train, how they work, where they run and why they save time.",
+ "lead": "A cab car is a passenger coach with a driving cab at one end, from which the engineer can control a locomotive at the other end of the train. With a cab car on one end and a locomotive on the other, a train can run in either direction without turning the locomotive around, which is the basis of the push-pull trains used on commuter lines across North America and around the world.",
+ "sections": [
+  {
+   "h": "Why cab cars exist",
+   "p": [
+    "A conventional locomotive-hauled train has a problem at the end of its run. The locomotive is at the front, facing the buffer stops. To head back the other way, the locomotive must uncouple, run around the train on another track, and couple onto the other end, or the whole train must be turned on a wye or loop. Both moves take time, need spare track and tie up the crew.",
+    "A cab car removes the problem. Running in one direction, the locomotive pulls the train. In the other direction, the engineer simply walks to the cab car at the far end and drives from there, while the locomotive, still at its original end, pushes. A commuter train can arrive at a terminal and leave again within a few minutes, which lets railroads run frequent service with fewer locomotives, crews and tracks."
+   ]
+  },
+  {
+   "h": "How the cab car controls the locomotive",
+   "p": [
+    "The cab car's control stand looks much like a locomotive's, with a throttle, reverser, brake valves, horn, bell, headlight and speed display. When the engineer moves the throttle, the command travels down the train through control cables, the same multiple-unit wiring that lets several locomotives be driven from one cab, or in newer equipment through data networks. The locomotive at the other end responds exactly as it would to its own controls.",
+    "Braking works the same way it does on any train: the engineer's automatic brake valve reduces the pressure in the brake pipe running the length of the train, and every car's brakes apply. Because the brake pipe is continuous, the cab car can command the whole train's air brakes directly. Electronic links also carry alarms, so that a fault on the locomotive appears on the cab car's display."
+   ]
+  },
+  {
+   "h": "What a push-pull turnaround looks like",
+   "p": [
+    "At a busy terminal such as Chicago Union Station or Toronto Union Station, a commuter train may arrive, unload hundreds of passengers and leave again in the opposite direction in well under fifteen minutes. The engineer shuts down the controls in the leading cab, walks the length of the platform to the other end of the train and sets up the controls there, while the conductor checks the train and the doors. A brake test confirms that the brakes respond from the new controlling end before the train departs.",
+    "Because no locomotive has to run around the train, terminal tracks can be stub-ended, with buffer stops at the platform ends, and the throat tracks leading into the station are kept free for arriving and departing trains. That saves expensive space in the middle of cities, and it is why push-pull operation spread so quickly once railroads saw it working."
+   ]
+  },
+  {
+   "h": "A short history",
+   "p": [
+    "The idea of driving a train from a car at the rear is old: in the early twentieth century, railways in Britain and elsewhere used small push-pull trains, often a tank engine with one or two coaches fitted with a driving compartment connected to the locomotive by rods, cables or air-operated controls. In North America, the Chicago and North Western Railway pioneered large-scale modern push-pull commuter service in Chicago from 1959, using bilevel coaches with cab cars and diesel locomotives.",
+    "The success of the Chicago operation led commuter railroads across North America to adopt push-pull trains, including the services that became Metra, GO Transit in Toronto, Metrolink in Los Angeles, MBTA Commuter Rail in Boston and many more. Amtrak uses cab cars on several corridor services, including the Cascades, Pacific Surfliner, Hiawatha, Downeaster and Keystone trains, and has converted retired F40PH locomotives into cab-baggage cars, nicknamed cabbages, which carry baggage but have no engine."
+   ]
+  },
+  {
+   "h": "Types of cab cars",
+   "p": [
+    "Most cab cars are full passenger coaches with seats throughout and a compact cab at one end, so they carry nearly as many passengers as an ordinary coach. Bilevel commuter cab cars have their cab on the upper level, giving the engineer a high view of the line. Some cab cars include space for bicycles, wheelchairs or baggage, and a few are dedicated control cars with no passengers at all.",
+    "In Europe, the equivalent is often called a driving trailer or control car, and many intercity and regional trains are formed as push-pull sets with a locomotive at one end and a driving trailer at the other. Germany's Steuerwagen and Britain's Driving Van Trailers, used on intercity services, are examples."
+   ]
+  },
+  {
+   "h": "Safety questions",
+   "p": [
+    "When a push-pull train is being pushed, the lightweight cab car leads, and in a collision at a grade crossing or with another train it takes the impact that a heavy locomotive would otherwise absorb. Several serious accidents in North America, including the 2005 Glendale crash in California, led to studies of cab car crashworthiness. Newer cab cars are built with crash energy management, reinforced corner posts and crumple zones designed to protect passengers and the crew.",
+    "Some railroads have also explored running push-pull trains with the locomotive always facing the outer end of the route, or using locomotives at both ends, to reduce the risk where crossings are common. Positive train control now adds another layer of protection by enforcing speed limits and signal stops from either end of the train."
+   ]
+  },
+  {
+   "h": "Spotting a cab car",
+   "p": [
+    "At a commuter terminal, watch the end of the train furthest from the locomotive. A cab car has headlights, a horn, windshield wipers and a front window at its end, often with a ditch light below and a striped or brightly painted end for visibility. When the train departs, you will see the locomotive pushing from the rear while the engineer sits in the cab car at the front. It is one of the simplest ways to tell a push-pull train from a conventional one."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between a cab car and a locomotive?",
+   "a": "A locomotive has an engine or motors and pulls or pushes the train. A cab car has no engine; it is a passenger coach with a driving cab, from which the engineer remotely controls the locomotive at the other end of the train."
+  },
+  {
+   "q": "What is a cabbage car?",
+   "a": "Amtrak's nickname for a cab-baggage car, a retired F40PH locomotive with its engine removed, converted into a cab car with space for baggage."
+  },
+  {
+   "q": "Is it safe to ride in a cab car?",
+   "a": "Yes. Modern cab cars are built to crashworthiness standards with crumple zones and reinforced structures, and push-pull trains carry millions of passengers safely every year."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Push-pull",
+   "glossary-push-pull.html"
+  ],
+  [
+   "Glossary: Cab",
+   "glossary-cab.html"
+  ],
+  [
+   "Glossary: Multiple unit",
+   "glossary-multiple-unit.html"
+  ]
+ ]
+}

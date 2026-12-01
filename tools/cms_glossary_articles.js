@@ -29,7 +29,7 @@
   const gblk = gbd.blocks.find((b) => b.type === "html" && /class="ot-gloss"/.test(b.data.html || ""));
   const gdoc = new DOMParser().parseFromString("<div id=x>" + gblk.data.html + "</div>", "text/html");
   const names = {}; gdoc.querySelectorAll("dt[id]").forEach((dt) => { names[dt.id] = (dt.querySelector("a") || dt).textContent.trim(); });
-  const slugOf = (id) => "glossary-" + names[id].replace(/\s*\(.*?\)\s*/g, " ").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slugOf = (id) => "glossary-" + names[id].replace(/\s*\(.*?\)\s*/g, " ").replace(/['’]/g, "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
   // which articles exist (written and long enough)
   const want = O.terms.length ? O.terms : Object.keys(names);

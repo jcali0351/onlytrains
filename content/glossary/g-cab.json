@@ -1,0 +1,85 @@
+{
+ "title": "The Locomotive Cab: Where the Crew Works",
+ "seo_title": "Inside a Locomotive Cab: Controls, Comfort and History",
+ "seo_description": "The locomotive cab explained: steam backheads, diesel control stands, the North American safety cab, desktop controls, and what the crew sees and does from the cab.",
+ "lead": "The cab is the compartment of a locomotive from which the crew drives the train. It has changed from an open platform behind a steam boiler into an air-conditioned, crash-resistant office packed with computers, but its purpose remains the same: give the engineer a clear view ahead and every control needed to move thousands of tons safely.",
+ "sections": [
+  {
+   "h": "From open footplate to enclosed cab",
+   "p": [
+    "The first locomotives had no cab at all. The driver and fireman stood on an open platform, the footplate, exposed to rain, snow and smoke. In North America, with its long distances and harsh winters, railroads added wooden cabs early, and by the 1850s an enclosed cab with windows was standard. British railways were slower to provide full shelter, and many locomotives had only a front weatherboard and a small roof for decades.",
+    "On a steam locomotive the cab sits at the rear of the boiler, so the crew looks forward along the length of the boiler. The engineer sits on one side, traditionally the right in North America, and the fireman on the other, with the firebox door between them. Seeing past the boiler was difficult, especially on curves to the engineer's blind side, which is why the fireman also kept watch for signals."
+   ]
+  },
+  {
+   "h": "Inside a steam locomotive cab",
+   "p": [
+    "The rear of the boiler inside the cab is called the backhead, and it is covered with the controls and gauges for running the engine. The throttle lever opens the regulator valve that admits steam to the cylinders. The reverser, a lever or screw, sets the valve gear for forward or reverse and adjusts the cutoff, the point at which steam is shut off in each stroke, which works rather like a gear change.",
+    "Other controls include the brake valves for the train and the locomotive, injectors that force water into the boiler, the whistle cord, sanders that drop sand on the rails for grip, and, on large engines, the controls for a mechanical stoker. Gauges show the boiler pressure, the steam chest pressure and the air brake pressures, and the water glass shows the level of water in the boiler, the most important reading of all, because a boiler run dry can explode."
+   ]
+  },
+  {
+   "h": "Diesel and electric cabs",
+   "p": [
+    "Diesel and electric locomotives freed the cab from the boiler. Early North American road diesels came in two styles: cab units, with a streamlined nose and the cab at the front, such as EMD's E and F units, and road switchers, with a hood over the engine and a cab near one end, from which the crew could see well in both directions. The road switcher's practicality won, and by the 1960s it was the standard freight locomotive.",
+    "A diesel cab holds a control stand with the throttle, which on North American locomotives has eight notches of power plus idle, the reverser, the dynamic brake handle and the automatic and independent air brake valves. A speedometer, air gauges, load meters and alarm lights fill the panel. The engineer usually sits on the right-hand side, the conductor on the left."
+   ]
+  },
+  {
+   "h": "The safety cab",
+   "p": [
+    "Grade crossing collisions and head-on wrecks killed and injured many crew members in the cabs of road switchers, whose short hoods offered little protection. Canadian railways led the way with the Canadian comfort cab of the 1970s, and from the late 1980s railroads across North America adopted the wide-nose or safety cab, sometimes called the comfort cab or North American cab, with a reinforced nose in front of the crew, collision posts and an anti-climber to stop another vehicle riding over the frame.",
+    "Modern safety cabs are also quieter, better insulated and better heated and cooled, with sound-absorbing materials, improved seats, a refrigerator and a toilet in the nose. Federal standards in the United States set requirements for cab crashworthiness, and the cab's structure is designed to protect the crew in a collision."
+   ]
+  },
+  {
+   "h": "Desktop controls and computer screens",
+   "p": [
+    "Many newer locomotives replace the traditional control stand with a desktop console facing the engineer, similar to the controls of European and passenger locomotives. Computer displays show speed, power, braking, fuel and fault information, and on many freight railroads they also display positive train control, which shows the train's authority, speed limits and upcoming signals and will stop the train if the crew does not respond.",
+    "Energy management systems in some cabs advise the engineer, or even control the throttle directly, to save fuel over a known route, while event recorders log every control movement for analysis after an incident. Cameras facing forward, and on some railroads inward, record the view from the cab."
+   ]
+  },
+  {
+   "h": "Who does what in the cab",
+   "p": [
+    "On a North American freight train the crew is normally two people: the engineer, who operates the locomotive and handles the train, and the conductor, who is in charge of the train as a whole, keeps the paperwork listing every car, copies and confirms track authorities from the dispatcher, and gets down to throw switches, set out cars and inspect the train when something goes wrong. Both are expected to watch the signals and call them out to each other, a practice that catches mistakes before they become accidents.",
+    "The cab is also a communications post. The crew talks to the dispatcher, to other trains and to yard crews by radio, and hears automated reports from wayside defect detectors announcing hot bearings or dragging equipment. On a long day, a crew may spend up to twelve hours in the cab, the federal limit on duty time in the United States, which is one reason comfort, heating and noise levels matter so much."
+   ]
+  },
+  {
+   "h": "Cabs around the world",
+   "p": [
+    "Outside North America, locomotives and multiple-unit trains usually have full-width cabs at each end, so they never need to turn around. European cab design is standardized under rules that place controls within easy reach of a seated driver, and high-speed trains have cabs designed for the forces of a collision at speed as well as for aerodynamic noses. Japan's Shinkansen cabs sit high in long streamlined noses, and the driver relies on in-cab signalling, because lineside signals would flash by too quickly to read.",
+    "Whatever the country, the cab is where the crew's skill comes together: reading the road ahead, managing the train's forces, keeping to the timetable and watching for anything unexpected on the line."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which side of the cab does the engineer sit on?",
+   "a": "In North America the engineer traditionally sits on the right-hand side of the cab, facing forward. In Britain and many other countries the driver usually sits on the left."
+  },
+  {
+   "q": "What is a safety cab?",
+   "a": "A locomotive cab with a reinforced wide nose, collision posts and other structures designed to protect the crew in a collision. It became standard on North American road locomotives from the 1990s."
+  },
+  {
+   "q": "Is there a toilet in a locomotive?",
+   "a": "Modern North American road locomotives usually have a small toilet in the nose compartment below the cab."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Engineer",
+   "glossary-engineer.html"
+  ],
+  [
+   "Glossary: Cab car",
+   "glossary-cab-car.html"
+  ],
+  [
+   "Glossary: Positive train control",
+   "glossary-positive-train-control.html"
+  ]
+ ]
+}

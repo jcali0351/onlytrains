@@ -1,0 +1,90 @@
+{
+ "title": "The Consist: What Makes Up a Train",
+ "seo_title": "What Is a Train Consist? Locomotives, Cars and Train Makeup Explained",
+ "seo_description": "A train's consist explained: what the word means, how railroads build and record consists, why the order of cars matters for safety, and how railfans read a passing train.",
+ "lead": "In railroad language, a train's consist is its makeup: the locomotives and cars that form it, in order, along with their weights, contents and destinations. The word is pronounced with the stress on the first syllable, CON-sist, and it is used both for the train itself and for the document that lists everything in it.",
+ "sections": [
+  {
+   "h": "Two meanings of one word",
+   "p": [
+    "Railroaders use consist in two closely related ways. It can mean the physical makeup of a train, as in a consist of three locomotives and 110 loaded coal hoppers, or the locomotive consist, meaning just the group of locomotives working together at the head end. It also means the list or report that records the train's makeup, which the crew carries and the railroad's computer systems keep.",
+    "Railfans use the word the same way, describing a train they have seen by its consist: the locomotive numbers in order, followed by the types of cars and anything unusual among them. Many railfans record consists in notebooks or online databases, which over the years become valuable records of how railroads operated."
+   ]
+  },
+  {
+   "h": "What a consist report contains",
+   "p": [
+    "The train consist, sometimes called the train list or wheel report, lists every car in order from the head end. For each car it gives the reporting mark and number, the car type, whether it is loaded or empty, its weight, its length, its destination, and the contents. Cars carrying hazardous materials are flagged with their proper shipping names, hazard classes and identification numbers, and emergency response information is included so that firefighters and police know what they are dealing with if there is an accident.",
+    "In the United States, federal regulations require the crew to have an accurate, up-to-date document showing the position of every car containing hazardous materials, and railroads make that information available to emergency responders. Railroads have also developed apps that let authorized responders see a train's consist on a phone within minutes of an incident.",
+    "The consist report also gives the train's totals: the number of loads and empties, the total length in feet and the trailing tonnage, the weight of the cars behind the locomotives. Those totals determine how much power the train needs, how it should be handled and whether it will fit in a particular siding."
+   ]
+  },
+  {
+   "h": "Building a train in the right order",
+   "p": [
+    "Cars are not simply coupled up in any order. Long, heavy trains generate enormous forces as they pull up hills, brake and travel through curves, and those forces act on every coupler. If heavy loaded cars are placed at the rear of a train behind many light empties, the empties can be pulled off the rails on curves by the weight of the train pulling against them, a phenomenon called stringlining. If the train brakes hard, heavy cars at the rear can push lighter cars ahead of them off the track.",
+    "Railroads therefore have train makeup rules that govern where cars may be placed. Heavy cars generally go toward the front, long cars are not to be coupled to very short ones, and empty cars are limited in number at the head of a heavy train. Cars carrying certain hazardous materials must be kept a set number of cars away from the locomotives and from each other, and from cars carrying other incompatible hazards, under rules called placarded car placement or buffer car requirements.",
+    "Computer tools now check a proposed consist against these rules and model the forces expected on the route, before the train leaves the yard. On longer trains, railroads often place locomotives in the middle or at the rear, called distributed power, to reduce the forces on the couplers."
+   ]
+  },
+  {
+   "h": "The locomotive consist",
+   "p": [
+    "The group of locomotives that powers a train is also called its consist. North American freight trains are usually pulled by two to four locomotives coupled together and controlled from the leading cab through multiple-unit cables. The railroad assigns enough horsepower and tractive effort for the train's tonnage on the steepest grade it must climb, expressed as horsepower per trailing ton.",
+    "Locomotive consists are often a mixture of models and even owners, because railroads share power through run-through agreements and lease units from one another. A Union Pacific train may run with a Norfolk Southern unit trailing, and a CSX train may carry a leased locomotive in an unfamiliar paint scheme. Spotting these mixed consists is part of the fun of railfanning."
+   ]
+  },
+  {
+   "h": "Passenger train consists",
+   "p": [
+    "Passenger trains have consists too. A long-distance Amtrak train might include locomotives, a baggage car, a transition sleeper for crew, sleeping cars, a dining car, a Sightseer Lounge and coaches, arranged so that passengers can walk through the train to the dining and lounge cars. On trains that split or combine en route, such as the Empire Builder, which divides at Spokane into sections for Seattle and Portland, the consist is arranged so each section can be separated quickly.",
+    "Commuter and high-speed trains are usually formed from fixed consists or sets that rarely change, which simplifies operation and maintenance."
+   ]
+  },
+  {
+   "h": "Checking the consist automatically",
+   "p": [
+    "Getting a consist exactly right matters, so railroads verify it with technology. Since 1995, every freight car in North American interchange service has carried Automatic Equipment Identification tags, small radio-frequency tags mounted on each side of the car. Trackside readers at yard entrances and along main lines read the tags of every passing car and compare the result with the consist the railroad expects, flagging cars that are missing, out of order or on the wrong train.",
+    "Detectors along the line add to the picture, reporting each car's position when they find a defect, so a crew told of a hot bearing on axle 212 can count back to the right car. Together, these systems mean a modern consist is checked many times over the course of a journey."
+   ]
+  },
+  {
+   "h": "Reading a consist as it passes",
+   "p": [
+    "Watching a freight train go by, you can piece together its consist and often its purpose. A solid string of identical covered hoppers suggests a grain or plastics unit train; double-stack well cars mean intermodal; and a mix of boxcars, tank cars, centerbeams and gondolas marks a manifest freight heading for a classification yard. Note the locomotives at the front, any in the middle or at the rear, and the end-of-train device on the last car. With practice, the consist tells a story about what a region produces and where its goods are going."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do you pronounce consist?",
+   "a": "Railroaders stress the first syllable: CON-sist, unlike the ordinary verb con-SIST."
+  },
+  {
+   "q": "Why does the order of cars in a train matter?",
+   "a": "Because the forces in a long train act on every coupler. Placing heavy cars behind many light ones can pull the light cars off the track on curves or during braking, so railroads follow makeup rules about where heavy, long and hazardous cars may go."
+  },
+  {
+   "q": "What is a locomotive consist?",
+   "a": "The group of locomotives coupled together to power a train, usually controlled from the lead locomotive's cab."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Head end",
+   "glossary-head-end.html"
+  ],
+  [
+   "Glossary: Reporting mark",
+   "glossary-reporting-mark.html"
+  ],
+  [
+   "Glossary: Yard",
+   "glossary-yard.html"
+  ],
+  [
+   "Glossary: Multiple unit",
+   "glossary-multiple-unit.html"
+  ]
+ ]
+}

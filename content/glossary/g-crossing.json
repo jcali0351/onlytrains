@@ -1,0 +1,85 @@
+{
+ "title": "Grade Crossings: Where Road Meets Rail",
+ "seo_title": "Railroad Grade Crossings Explained: Signals, Gates and Safety",
+ "seo_description": "How railroad grade crossings work: crossbucks, flashing lights, gates, how trains trigger the warnings, why trains can't stop, and how to cross safely.",
+ "lead": "A grade crossing, called a level crossing in Britain and many other countries, is a place where a road or path crosses a railway on the same level. There are more than 200,000 of them in the United States alone, and they are where most people come closest to a moving train. Understanding how they work, and why trains always have the right of way, saves lives.",
+ "sections": [
+  {
+   "h": "Passive and active crossings",
+   "p": [
+    "Crossings are protected in two broad ways. Passive crossings have signs but no warning devices that respond to trains. The most familiar is the crossbuck, the white X-shaped sign reading Railroad Crossing, which legally means the same as a yield sign: drivers must slow down, look both ways and stop if a train is approaching. Many passive crossings also have stop or yield signs, and a sign below the crossbuck shows the number of tracks if there is more than one.",
+    "Active crossings have warning devices that switch on when a train approaches: flashing red lights, bells and, on many crossings, gates that lower across the road. Busy roads, crossings with multiple tracks and those on high-speed lines are more likely to have gates. Some crossings have four-quadrant gates, which block both sides of the road in both directions so drivers cannot weave around them, and some include median barriers for the same reason."
+   ]
+  },
+  {
+   "h": "How a train switches on the warnings",
+   "p": [
+    "Most active crossings detect trains through the rails themselves. The track on either side of the crossing is wired into a circuit, and a small electrical signal is sent through the rails. When a train's steel wheels and axles enter the circuit, they short it across the rails, and the crossing controller turns on the lights, bells and gates. When the train has cleared the crossing, the circuit is restored and the gates rise.",
+    "Simple circuits start the warning when a train reaches a fixed point, regardless of speed, which can mean long waits when slow trains approach. Modern crossings often use constant warning time predictors, which measure the train's speed and distance and start the warning so that drivers get roughly the same warning time, typically at least twenty seconds, whether the train is fast or slow. If a train stops before reaching the crossing, the gates can rise again.",
+    "Crossing equipment is designed to fail safe: if power fails or a component breaks, the lights flash and the gates come down. Battery backups keep the warnings working during power cuts, and crossings report faults to the railroad automatically."
+   ]
+  },
+  {
+   "h": "Why trains cannot stop",
+   "p": [
+    "A freight train of a hundred cars may weigh more than ten thousand tons. Traveling at fifty miles per hour, even with an emergency brake application, it can take a mile or more to stop, and there is nothing the crew can do to stop it in time once a vehicle is on the tracks ahead. A passenger train at seventy-nine miles per hour also needs well over half a mile. Trains cannot swerve, so the only way to avoid a collision is for road users to stay off the tracks.",
+    "The size of a train also makes its speed hard to judge. Because a locomotive is so large, it appears to be farther away and moving more slowly than it really is. That optical illusion is one reason drivers misjudge whether they have time to cross."
+   ]
+  },
+  {
+   "h": "Safety at crossings",
+   "p": [
+    "Grade crossing collisions kill and injure hundreds of people in the United States every year, though the numbers have fallen greatly since the 1970s thanks to engineering, enforcement and education. The nonprofit Operation Lifesaver, founded in 1972, teaches drivers and pedestrians how to stay safe around tracks, with a simple message: see tracks, think train.",
+    "The basic rules are straightforward. Never drive around lowered gates or ignore flashing lights. Never stop on the tracks; make sure there is room for your vehicle on the far side before you cross. If your vehicle stalls on the tracks, get everyone out immediately and move away from the tracks at an angle toward the approaching train, so you are not hit by debris, then call the emergency number on the blue Emergency Notification System sign posted at every crossing, which identifies the crossing to the railroad so it can stop trains."
+   ]
+  },
+  {
+   "h": "Pedestrians, private crossings and trespassing",
+   "p": [
+    "Not all crossings carry public roads. Thousands of private crossings serve farms, businesses and homes, often with only a crossbuck or a stop sign, and their users are responsible for looking out for trains. Pedestrian crossings at stations and on paths may have swing gates, mazes that force walkers to face oncoming trains before crossing, or their own lights and bells. Where two tracks are present, the danger of a second train hidden behind the first is especially serious, and signs warn of it.",
+    "In the United States, more people now die walking on railroad tracks away from crossings than in collisions at crossings. Railroad property is private, and walking along the tracks is trespassing as well as extremely dangerous: modern trains are quieter than many people expect, and they can approach from either direction on any track at any time."
+   ]
+  },
+  {
+   "h": "Eliminating crossings",
+   "p": [
+    "The safest crossing is one that does not exist. Railroads and public agencies close redundant crossings and replace busy ones with grade separations, bridges or underpasses that carry the road over or under the railway. Grade separation is expensive, often costing tens of millions of dollars for a single crossing, but it removes the risk entirely and ends traffic delays. In the United States, federal programs fund crossing improvements and closures every year.",
+    "Quiet zones are another tool. In a quiet zone, trains do not routinely sound their horns at crossings, which are instead fitted with additional safety measures such as four-quadrant gates or medians. Communities establish quiet zones to reduce noise in town centers while keeping crossings safe."
+   ]
+  },
+  {
+   "h": "The horn and the crossing",
+   "p": [
+    "Outside quiet zones, federal rules in the United States require locomotives to sound their horns at public crossings, beginning fifteen to twenty seconds before reaching the crossing. The standard pattern is two long blasts, one short and one long, with the final long blast held until the locomotive occupies the crossing. Railfans and residents alike recognize that pattern instantly, and it is one of the classic sounds of North American railroading."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the crossbuck sign mean?",
+   "a": "It marks a railroad crossing and legally means yield: slow down, look and listen, and stop if a train is coming."
+  },
+  {
+   "q": "How long does it take a train to stop?",
+   "a": "A loaded freight train at 50 mph can need a mile or more to stop, even in emergency. That is why drivers must never try to beat a train."
+  },
+  {
+   "q": "What should I do if my car stalls on the tracks?",
+   "a": "Get everyone out at once, move away from the tracks toward the direction the train is coming from, and call the number on the blue emergency sign at the crossing."
+  }
+ ],
+ "links": [
+  [
+   "Rail safety",
+   "safety.html"
+  ],
+  [
+   "Glossary: Right-of-way",
+   "glossary-right-of-way.html"
+  ],
+  [
+   "Glossary: Signal",
+   "glossary-signal.html"
+  ]
+ ]
+}

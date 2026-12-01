@@ -1,0 +1,86 @@
+{
+ "title": "The Depot: The Small-Town Railroad Station",
+ "seo_title": "Railroad Depots: History, Architecture and Preservation",
+ "seo_description": "The American railroad depot: what a depot was, the agent's work, combination depots, standard plans, architectural styles, and how thousands of depots survive today.",
+ "lead": "In North America, depot is the traditional word for a railroad station, especially the modest station in a small town. For a century the depot was the town's link to everywhere else: the place where passengers boarded, freight arrived, telegrams were sent and news came first. Thousands still stand, many lovingly restored.",
+ "sections": [
+  {
+   "h": "Depot, station and terminal",
+   "p": [
+    "Americans pronounce the word DEE-po, and its use in the railroad sense is distinctly North American; British railways speak of stations, and in Britain a depot is a place where locomotives or buses are kept. In the United States and Canada, depot and station were used interchangeably for the buildings where trains stopped, with station often preferred for large city buildings and depot for the small-town kind.",
+    "Large city stations, especially those shared by several railroads, are often called terminals or union stations. The depot was something more modest: a single building beside the tracks, usually owned by one railroad, serving a town or village and the farms around it."
+   ]
+  },
+  {
+   "h": "The heart of the town",
+   "p": [
+    "In the railroad era, the depot was often the busiest building in town. Passengers bought tickets and waited for trains in its waiting rooms, which were frequently divided into separate rooms for men and women, and in the segregated South, by race. Mail arrived and departed in sacks on the passenger trains, and the depot's express office handled parcels, cream cans, baby chicks and anything else that needed to travel quickly.",
+    "Freight came and went through the freight room or a separate freight house, from which merchants collected the goods they had ordered and farmers shipped their produce. The depot's telegraph was, for many years, the town's fastest connection to the world, and news of elections, wars and disasters often reached a community through the depot first."
+   ]
+  },
+  {
+   "h": "The station agent",
+   "p": [
+    "Every depot was run by the station agent, usually a railroad employee who lived in or near the building. The agent was a remarkable all-rounder: ticket clerk, freight clerk, express agent, baggage handler and, most importantly, telegraph operator. Agents copied train orders sent by telegraph from the dispatcher and handed them up to passing train crews, often on a hoop held up beside the track so the crew could catch the order without stopping.",
+    "Many depots were built with living quarters upstairs or at one end for the agent and family. A bay window projecting toward the tracks let the agent see trains approaching in both directions and operate the train order signal, a semaphore mounted on the depot that told crews whether they needed to stop for orders."
+   ]
+  },
+  {
+   "h": "Combination depots and standard plans",
+   "p": [
+    "The typical small-town depot was a combination depot, or combo, with a waiting room at one end, the agent's office with its bay window in the middle, and a freight room at the other end with a large sliding door and a raised platform at wagon height. This simple arrangement was repeated thousands of times across the continent.",
+    "Railroads built most depots to standard plans drawn by their engineering departments, which kept costs down and made buildings easy to recognize. A railroad's depots shared a recognizable style, color scheme and detailing, and an experienced eye could often tell which railroad built a depot from its design alone. Classes of plans covered different town sizes, from flag stops with a simple shelter to larger depots for county seats.",
+    "Some railroads and towns went further and built architect-designed depots in Romanesque, Mission Revival, Prairie, Tudor or Craftsman styles. The Santa Fe's Mission Revival stations across the Southwest, many associated with Fred Harvey's restaurants and hotels, are among the best known."
+   ]
+  },
+  {
+   "h": "The world around the depot",
+   "p": [
+    "The depot rarely stood alone. Around it grew the businesses that depended on the railroad: grain elevators, lumberyards, coal sheds, cattle pens and stockyards, creameries, feed mills and warehouses, each with its own siding. A railroad hotel or boarding house often stood across the street for travelers and train crews, and a water tower and coaling station served steam locomotives on busier lines. In many towns the main street ran straight up to the depot, or parallel to the tracks facing it.",
+    "The Railway Express Agency, formed in 1929 from earlier express companies, handled packages and valuable shipments carried on passenger trains, and its agent was often the depot agent. Before parcel services and trucking companies, almost everything a town ordered by mail, from tools to wedding dresses, arrived through the depot."
+   ]
+  },
+  {
+   "h": "Decline and rebirth",
+   "p": [
+    "As passenger trains disappeared from branch lines and freight moved to trucks, depots lost their purpose. Agents were withdrawn, the telegraph gave way to radio, and railroads closed and demolished thousands of depots from the 1950s to the 1980s to save on taxes and maintenance. Many others were sold and moved to new sites, becoming homes, barns, offices or storage sheds.",
+    "Since the 1970s, a strong preservation movement has saved many depots. Towns have bought and restored them as museums, visitor centers, libraries, restaurants, community halls and offices. Some still serve passengers: Amtrak stops at dozens of restored historic depots, often owned by the local town, and federal transportation funds have helped renovate many of them. Depots are among the most commonly preserved railroad buildings in North America, and a restored depot is often a town's proudest landmark.",
+    "Moved depots are a story of their own. Because most were wood-frame buildings, they could be jacked up and hauled away on trucks, and many were sold for a few hundred dollars when the railroad closed them. Some have been moved two or three times, and several have later returned to trackside, restored by heritage railways to serve passengers again."
+   ]
+  },
+  {
+   "h": "Visiting depots",
+   "p": [
+    "Restored depots are found in almost every state and province. Look for the telltale bay window facing the tracks, the wide overhanging eaves supported by brackets that sheltered waiting passengers, the freight door and platform, and the town's name on the end boards so that train crews could read it. Inside, many museums display the agent's desk with its telegraph key, ticket cases and train order hoops. Stations on Only Trains include many historic depots, with their railroad, architect and current use."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do you pronounce depot?",
+   "a": "In North America, DEE-po."
+  },
+  {
+   "q": "What is a combination depot?",
+   "a": "A small-town depot that combined a passenger waiting room, the agent's office and a freight room in one building."
+  },
+  {
+   "q": "What did a station agent do?",
+   "a": "Sold tickets, handled freight, express and mail, sent and received telegraph messages, and copied train orders from the dispatcher for passing trains."
+  }
+ ],
+ "links": [
+  [
+   "Stations",
+   "stations.html"
+  ],
+  [
+   "Glossary: Union station",
+   "glossary-union-station.html"
+  ],
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ]
+ ]
+}

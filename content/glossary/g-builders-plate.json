@@ -1,0 +1,70 @@
+{
+ "title": "Builder's Plates: A Locomotive's Birth Certificate",
+ "seo_title": "Locomotive Builder's Plates Explained: Reading Serial Numbers and Dates",
+ "seo_description": "What a builder's plate is, what its serial number and date tell you, how to read plates from Baldwin, ALCO, EMD and GE, and why collectors prize them.",
+ "lead": "A builder's plate is the small cast or stamped metal plate that a manufacturer fixes to a locomotive or railcar to record who built it, where and when, and its serial number. For historians, preservationists and railfans it is often the single most reliable clue to a machine's identity, because road numbers change but the builder's number never does.",
+ "sections": [
+  {
+   "h": "What a builder's plate records",
+   "p": [
+    "A typical builder's plate gives the builder's name and the city where the works stood, a construction number (also called a serial or builder's number), and the month and year the locomotive was completed. Many plates add other details: the model or class, a patent date, a works order number, or the name of the railway that ordered the engine.",
+    "The construction number is the key. Each builder numbered its products in sequence, so a serial number identifies one individual locomotive among everything that builder ever made. Railroads renumber their locomotives when they reorganize their rosters, merge with other companies or sell engines on, but the builder's number stays with the machine for life. Builders' own records, many of which survive in museums and archives, can be matched to that number to find the original buyer, specifications and delivery date."
+   ]
+  },
+  {
+   "h": "Plates of the great builders",
+   "p": [
+    "The Baldwin Locomotive Works of Philadelphia, the largest steam locomotive builder in the world, fixed round brass plates to the smokebox or cab of its engines, reading Burnham, Parry, Williams and Co. in its early days and later simply Baldwin Locomotive Works, with the construction number and date. Baldwin built more than 70,000 locomotives, and its serial numbers run in a single sequence from the 1830s to the 1950s.",
+    "The American Locomotive Company, ALCO, formed in 1901 by merging several builders, used plates naming the works where the engine was built, such as Schenectady, Brooks or Cooke, and later carried its own diamond-shaped and oval designs. Lima Locomotive Works in Ohio, builder of the geared Shay and of fast Super Power steam locomotives, had its own distinctive plates.",
+    "In the diesel era, Electro-Motive Division of General Motors, General Electric and others fixed plates to the frame or the inside of the cab. An EMD plate typically gives the order number, the serial number and the build date, and the model name is often cast on the plate too. Modern plates are usually stamped steel or aluminum rather than cast brass, and they are often less ornate, but they serve the same purpose."
+   ]
+  },
+  {
+   "h": "Reading the numbers",
+   "p": [
+    "Each builder had its own numbering conventions. Baldwin's single long sequence makes its numbers easy to date roughly: a number around 30,000 places a locomotive in the mid-1900s, and numbers above 60,000 point to the late 1920s. ALCO's works kept their own sequences before the merger and then shared a combined numbering. EMD serial numbers were tied to order numbers, so researchers can find every unit built on a given order, along with its original owner.",
+    "Plates are not the only place the number appears. Builders often stamped the construction number into major parts such as the frame, cylinders, side rods and axles, so that parts could be matched during assembly. Preservationists use these stampings to confirm a locomotive's identity when its plates are missing, and to discover when parts were swapped between engines during their working lives."
+   ]
+  },
+  {
+   "h": "Rebuilders and second plates",
+   "p": [
+    "Locomotives that were heavily rebuilt often received a second plate. Railroad shops that rebuilt steam locomotives, and companies that remanufactured diesels, added their own plates recording the rebuild date. A diesel that has been rebuilt by a contractor may carry both its original EMD plate and a newer plate from the rebuilder, sometimes with a new model designation.",
+    "Railways themselves sometimes built locomotives in their own shops, such as the Pennsylvania Railroad's Altoona Works or the Norfolk and Western's Roanoke Shops, and those engines carry the railway's own plates. In Britain, where many locomotives were built by the railways' own works at places like Crewe, Swindon, Derby and Doncaster, works plates are a familiar part of a locomotive's appearance."
+   ]
+  },
+  {
+   "h": "Collecting and preservation",
+   "p": [
+    "Builder's plates are among the most sought-after pieces of railroadiana. When steam locomotives were scrapped in the 1950s, many plates were removed and kept by railroad employees or sold to collectors, and original plates from famous builders can fetch high prices today. Because they are so valuable, plates are sometimes stolen from preserved locomotives, and many museums now display replicas on the engine and keep the originals safely indoors.",
+    "Reproduction plates are common and perfectly legitimate when sold as replicas, but collectors learn to examine casting quality, wear, mounting holes and lettering to tell an original from a copy. A plate whose number does not match any known locomotive, or whose style does not match the builder's practice for that year, is a warning sign."
+   ]
+  },
+  {
+   "h": "Finding the plate on a locomotive",
+   "p": [
+    "On steam locomotives, look on the sides of the smokebox at the front of the boiler, or on the side of the cab. On diesels, plates are often fixed to the frame below the cab, on the inside of the cab, or on the electrical cabinet. Some heritage railways keep a list of their locomotives with builder, serial number and date, which makes a visit a good opportunity to practise reading plates.",
+    "When you look up a locomotive on Only Trains, its builder and build date come from records like these. Comparing a locomotive's builder's plate with its road number and the history of the railroads that owned it is one of the most satisfying ways to understand where a machine has been."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a builder's number?",
+   "a": "The serial number a manufacturer gave each locomotive it built. It never changes, even when the railroad renumbers or sells the locomotive, so it is the most reliable way to identify an individual machine."
+  },
+  {
+   "q": "Where is the builder's plate on a steam locomotive?",
+   "a": "Usually on the sides of the smokebox at the front of the boiler, or on the cab sides. Diesels usually carry theirs on the frame or inside the cab."
+  },
+  {
+   "q": "Are builder's plates valuable?",
+   "a": "Original plates from well-known builders such as Baldwin, ALCO or Lima are prized by collectors and can be valuable; replicas are common and sold openly as reproductions."
+  }
+ ],
+ "links": [
+  ["Glossary: Road number", "glossary-road-number.html"],
+  ["Glossary: Class", "glossary-class.html"],
+  ["Glossary: Steam locomotive", "glossary-steam-locomotive.html"]
+ ]
+}
