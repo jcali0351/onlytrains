@@ -1924,4 +1924,214 @@
     }).catch(function () { /* the page keeps its facts */ });
   })();
 
+  // ---------------------------------------------------------------- shared: the facts of a record page, by label
+  function entryFacts() {
+    var f = {}, e = $(".tw-entry"); if (!e) return f;
+    [].forEach.call(e.querySelectorAll(".tw-entry-facts .tw-cl-f"), function (r) {
+      var dt = r.querySelector("dt"), dd = r.querySelector("dd"); if (dt && dd) f[dt.textContent.trim()] = dd.textContent.trim();
+    });
+    return f;
+  }
+  var PAGE = (location.pathname.split("/").pop() || "index.html");
+
+  // ---------------------------------------------------------------- 43. cards show the same facts in the same order
+  // In every card grid, the facts most cards have (three in ten or more) appear on every card in one order, with a dash
+  // where a fact isn't known yet; rarer facts follow where they exist. The summary becomes the card's opening line.
+  (function () {
+    [].forEach.call(document.querySelectorAll(".tw-cl.tw-cl-cards"), function (list) {
+      var cards = [].slice.call(list.querySelectorAll(".tw-cl-item")); if (cards.length < 3) return;
+      var order = [], count = {};
+      cards.forEach(function (c) {
+        var prev = -1;
+        [].forEach.call(c.querySelectorAll(".tw-cl-meta > .tw-cl-f > dt"), function (dt) {
+          var k = dt.textContent.trim(); if (k === "Summary") return;
+          count[k] = (count[k] || 0) + 1;
+          var i = order.indexOf(k);
+          if (i < 0) { order.splice(prev + 1, 0, k); i = prev + 1; }
+          prev = i;
+        });
+      });
+      var common = order.filter(function (k) { return count[k] >= cards.length * 0.3; });
+      cards.forEach(function (c) {
+        var body = c.querySelector(".tw-cl-body"); if (!body) return;
+        var dl = c.querySelector(".tw-cl-meta");
+        if (!dl) { dl = document.createElement("dl"); dl.className = "tw-cl-meta"; body.appendChild(dl); }
+        var rows = {};
+        [].forEach.call(dl.children, function (r) { var dt = r.querySelector("dt"); if (dt) rows[dt.textContent.trim()] = r; });
+        if (rows.Summary) {
+          var p = document.createElement("p"); p.className = "ot-cl-sum"; p.innerHTML = rows.Summary.querySelector("dd").innerHTML;
+          dl.parentNode.insertBefore(p, dl); rows.Summary.remove();
+        }
+        order.forEach(function (k) {
+          var r = rows[k];
+          if (!r && common.indexOf(k) >= 0) {
+            r = document.createElement("div"); r.className = "tw-cl-f ot-cl-none";
+            r.innerHTML = "<dt>" + esc(k) + '</dt><dd title="Not recorded yet">—</dd>';
+          }
+          if (r) dl.appendChild(r);
+        });
+      });
+    });
+  })();
+
+  // ---------------------------------------------------------------- 44. trains passing here (station and spotting pages)
+  // Station pages (by their Amtrak code) and pages with a latitude and longitude (the nearest Amtrak station within 40 km)
+  // list the passenger trains due in the next 12 hours, live from Amtrak's public feed through Amtraker, with a small map
+  // of where those trains are now. It refreshes every minute while the page is open. Freight trains publish no positions.
+  (function () {
+    if (window.self !== window.top || !$(".tw-entry")) return;
+    var F = entryFacts();
+    var code = /^stations-/.test(PAGE) && /^[A-Z]{3}$/.test(F["Station code"] || "") ? F["Station code"] : "";
+    var lat = parseFloat(F.Latitude), lon = parseFloat(F.Longitude);
+    if (!code && (isNaN(lat) || isNaN(lon))) return;
+    var e = $(".tw-entry"), grid = $(".tw-entry-grid", e);
+    var sec = document.createElement("section"); sec.className = "ot-passing";
+    sec.innerHTML = '<h2>Trains passing here</h2><p class="ot-ps-note">Checking Amtrak’s live feed…</p>';
+    (grid || e.firstElementChild).insertAdjacentElement("afterend", sec);
+    var API = "https://api-v3.amtraker.com/v3/";
+    var live = ($("a[href*='live-map']") || {}).getAttribute ? $("a[href*='live-map']").getAttribute("href").split("?")[0] : "live-map.html";
+    var map = null, layer = null, st = null, timer = null;
+    function km(a, b, c, d) { var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
+    function hm(iso, tz) { try { return new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZone: tz || undefined }); } catch (x) { return new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); } }
+    function station() {
+      if (st) return Promise.resolve(st);
+      if (code) return fetch(API + "stations/" + code).then(function (r) { return r.json(); }).then(function (d) { st = d[code] || { code: code }; st.code = code; return st; });
+      return fetch(API + "stations").then(function (r) { return r.json(); }).then(function (d) {
+        var best = null;
+        Object.keys(d).forEach(function (c) { var s = d[c]; if (typeof s.lat !== "number") return; var k = km(lat, lon, s.lat, s.lon); if (k < 40 && (!best || k < best.k)) best = { k: k, s: s, c: c }; });
+        if (!best) throw new Error("none");
+        st = best.s; st.code = best.c; st.km = best.k; return st;
+      });
+    }
+    function draw(T) {
+      var now = Date.now(), due = [];
+      Object.keys(T).forEach(function (route) {
+        (T[route] || []).forEach(function (t) {
+          (t.stations || []).forEach(function (s) {
+            if (s.code !== st.code || s.status === "Departed") return;
+            var at = s.arr || s.dep || s.schArr || s.schDep, sch = s.schArr || s.schDep, ms = new Date(at).getTime();
+            if (!(ms > now - 15 * 60000 && ms < now + 12 * 3600000)) return;
+            due.push({ t: t, s: s, at: at, ms: ms, d: s.arr && s.schArr ? Math.round((new Date(s.arr) - new Date(s.schArr)) / 60000) : (sch && at ? Math.round((new Date(at) - new Date(sch)) / 60000) : null) });
+          });
+        });
+      });
+      due.sort(function (a, b) { return a.ms - b.ms; });
+      var where = code ? "" : '<p class="ot-ps-near">Nearest Amtrak station: <b>' + esc(st.name) + "</b> (" + esc(st.code) + "), " + Math.round(st.km) + " km away.</p>";
+      var rows = due.slice(0, 10).map(function (x) {
+        var late = x.d == null ? "" : x.d > 1 ? '<em class="late">' + x.d + " min late</em>" : x.d < -1 ? '<em class="early">' + (-x.d) + " min early</em>" : '<em class="ok">On time</em>';
+        var now2 = x.s.status === "Station" ? '<b class="ot-ps-at">At the station</b>' : "";
+        return '<li><time>' + esc(hm(x.at, x.s.tz)) + "</time><span><b>" + esc(x.t.routeName) + " " + esc(x.t.trainNum) + "</b> to " + esc(x.t.destName) + (x.t.providerShort && x.t.providerShort !== "AMTK" ? " · " + esc(x.t.provider) : "") + "</span>" + now2 + late + "</li>";
+      }).join("");
+      sec.innerHTML = "<h2>Trains passing here</h2>" + where +
+        (rows ? '<div class="ot-ps-grid"><ol class="ot-ps-list">' + rows + '</ol><div class="ot-ps-map" role="img" aria-label="Where these trains are now"></div></div>'
+              : '<p class="ot-ps-note">No Amtrak, Brightline or VIA trains are due at ' + esc(st.name || st.code) + " in the next 12 hours.</p>") +
+        '<p class="ot-ps-src"><a class="ot-ps-live" href="' + esc(live) + "?at=" + (st.lat || lat).toFixed(3) + "," + (st.lon || lon).toFixed(3) + ',10">Watch them on the live map →</a>' +
+        "<small>Live from Amtrak’s public feed through Amtraker; times are the station’s local time and update every minute. Freight railroads don’t publish train positions.</small></p>";
+      var mel = $(".ot-ps-map", sec);
+      if (!mel || typeof st.lat !== "number") return;
+      leaflet().then(function () {
+        map = baseMap(mel, { zoomControl: true });
+        var pts = [[st.lat, st.lon]];
+        window.L.circleMarker([st.lat, st.lon], { radius: 8, color: "#1C2B3A", weight: 3, fillColor: "#fff", fillOpacity: 1 }).bindTooltip(esc(st.name || st.code)).addTo(map);
+        due.slice(0, 10).forEach(function (x) {
+          if (typeof x.t.lat !== "number") return;
+          pts.push([x.t.lat, x.t.lon]);
+          window.L.circleMarker([x.t.lat, x.t.lon], { radius: 7, color: "#fff", weight: 2, fillColor: "#F47F00", fillOpacity: 1 })
+            .bindTooltip(esc(x.t.routeName + " " + x.t.trainNum) + " · due " + esc(hm(x.at, x.s.tz))).addTo(map);
+        });
+        if (pts.length > 1) map.fitBounds(pts, { padding: [24, 24], maxZoom: 11 }); else map.setView(pts[0], 11);
+      });
+    }
+    function load() {
+      station().then(function () { return fetch(API + "trains").then(function (r) { return r.json(); }); }).then(function (T) {
+        if (map) { map.remove(); map = null; }
+        draw(T);
+        clearTimeout(timer); timer = setTimeout(function () { if (!document.hidden) load(); else document.addEventListener("visibilitychange", function v() { document.removeEventListener("visibilitychange", v); load(); }); }, 60000);
+      }).catch(function () { sec.remove(); });
+    }
+    whenNear(sec, load);
+  })();
+
+  // ---------------------------------------------------------------- 45. a railroad's family tree
+  // Railroad pages draw who merged into the railroad (and who merged into them) and what it became part of (and what that
+  // became), from the Predecessors and Became part of facts; every railroad with its own page is a link.
+  (function () {
+    if (!/^railroads-/.test(PAGE) || !$(".tw-entry")) return;
+    var F = entryFacts(); if (!F.Predecessors && !F["Became part of"]) return;
+    var me = ($(".tw-entry h1") || {}).textContent || "";
+    function facts(doc) { var f = {}; [].forEach.call(doc.querySelectorAll(".tw-entry-facts .tw-cl-f"), function (r) { var dt = r.querySelector("dt"), dd = r.querySelector("dd"); if (dt && dd) f[dt.textContent.trim()] = dd.textContent.trim(); }); return f; }
+    var SUFFIX = /(rail(way|road)s?|lines?|company|corporation|system|transportation|transit|line|co\.?|inc\.?|ltd\.?|authority|division)$/i;
+    function names(s, dict) {               // "Atchison, Topeka and Santa Fe Railway, Burlington Northern Railroad" → two names
+      var tok = String(s || "").split(/,\s*/).filter(Boolean), out = [];
+      for (var i = 0; i < tok.length;) {
+        var took = 0;
+        for (var j = tok.length; j > i + 1 && !took; j--) { var cand = tok.slice(i, j).join(", "); if (dict[cand.toLowerCase()]) { out.push(cand); took = j - i; } }
+        if (!took) {
+          var n = tok[i], k = i + 1;
+          while (k < tok.length && !SUFFIX.test(n.trim())) { n += ", " + tok[k]; k++; }
+          if (!SUFFIX.test(n.trim()) && k - i > 1) { n = tok[i]; k = i + 1; }
+          out.push(n); took = k - i;
+        }
+        i += took;
+      }
+      return out;
+    }
+    var sec = document.createElement("section"); sec.className = "ot-tree";
+    sec.innerHTML = "<h2>Family tree</h2><p class=\"ot-ps-note\">Tracing the mergers…</p>";
+    ($(".tw-entry-grid") || $(".tw-entry h1")).insertAdjacentElement("afterend", sec);
+    whenNear(sec, function () {
+      fetch("railroads.html").then(function (r) { return r.text(); }).then(function (html) {
+        var dict = {};
+        new DOMParser().parseFromString(html, "text/html").querySelectorAll("a[href^='railroads-']").forEach(function (a) { var t = a.textContent.trim(); if (t) dict[t.toLowerCase()] = a.getAttribute("href"); });
+        var parents = names(F.Predecessors, dict), kids = names(F["Became part of"], dict);
+        var get = function (n) { var h = dict[n.toLowerCase()]; return h ? fetch(h).then(function (r) { return r.text(); }).then(function (t) { return facts(new DOMParser().parseFromString(t, "text/html")); }).catch(function () { return {}; }) : Promise.resolve({}); };
+        return Promise.all([Promise.all(parents.slice(0, 8).map(get)), Promise.all(kids.slice(0, 3).map(get))]).then(function (r) {
+          var grand = [], later = [];
+          r[0].forEach(function (f) { names(f.Predecessors, dict).forEach(function (n) { if (grand.indexOf(n) < 0 && parents.indexOf(n) < 0 && n !== me) grand.push(n); }); });
+          r[1].forEach(function (f) { names(f["Became part of"], dict).forEach(function (n) { if (later.indexOf(n) < 0 && kids.indexOf(n) < 0 && n !== me) later.push(n); }); });
+          var node = function (n, cls) { var h = dict[n.toLowerCase()]; return '<li class="' + (cls || "") + '">' + (h ? '<a href="' + esc(h) + '">' + esc(n) + "</a>" : "<span>" + esc(n) + "</span>") + "</li>"; };
+          var row = function (label, list, cls) { return list.length ? '<div class="ot-tr-row ' + cls + '"><p class="ot-tr-l">' + label + '</p><ul>' + list.slice(0, 16).map(function (n) { return node(n); }).join("") + (list.length > 16 ? "<li><span>and " + (list.length - 16) + " more</span></li>" : "") + "</ul></div>" : ""; };
+          sec.innerHTML = "<h2>Family tree</h2>" +
+            row("Earlier railroads", grand, "g") + row("Merged to form it", parents, "p") +
+            '<div class="ot-tr-row me"><ul>' + node(me, "me") + "</ul></div>" +
+            row("Became part of", kids, "k") + row("Which became part of", later, "l") +
+            '<p class="ot-ps-src"><small>From the railroads’ Wikidata records (“replaces” and “replaced by”). A missing link usually means the record hasn’t been written yet: <a href="improve.html">tell us</a>.</small></p>';
+        });
+      }).catch(function () { sec.remove(); });
+    });
+  })();
+
+  // ---------------------------------------------------------------- 46. open in maps, and the station's address
+  // Places (stations, spotting locations, museums, heritage railways, rail-trails) get one-tap Google Maps, Apple Maps
+  // and directions buttons: by coordinates where the page has them, otherwise by name and town. Station pages also show
+  // the street address from Amtrak's station list.
+  (function () {
+    if (!/^(stations|spotting|museums|heritage-railways|rail-trails)-/.test(PAGE) || !$(".tw-entry")) return;
+    var F = entryFacts(), e = $(".tw-entry"), name = (($("h1", e) || {}).textContent || "").trim();
+    var lat = parseFloat(F.Latitude), lon = parseFloat(F.Longitude);
+    var osm = e.querySelector("a[href*='openstreetmap.org/?mlat=']");
+    if (isNaN(lat) && osm) { var m = /mlat=([-\d.]+)&(?:amp;)?mlon=([-\d.]+)/.exec(osm.getAttribute("href")); if (m) { lat = +m[1]; lon = +m[2]; } }
+    var q = [name, F["Town or place"], F.State].filter(Boolean).join(", ");
+    var box = document.createElement("div"); box.className = "ot-mapsbtn";
+    function draw(addr) {
+      var at = !isNaN(lat) && !isNaN(lon) ? lat.toFixed(5) + "," + lon.toFixed(5) : "";
+      var g = at ? "https://www.google.com/maps/search/?api=1&query=" + at : "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(addr || q);
+      var a = at ? "https://maps.apple.com/?ll=" + at + "&q=" + encodeURIComponent(name) : "https://maps.apple.com/?q=" + encodeURIComponent(addr || q);
+      var d = "https://www.google.com/maps/dir/?api=1&destination=" + (at || encodeURIComponent(addr || q));
+      box.innerHTML = (addr ? '<p class="ot-mb-addr"><b>Address</b> ' + esc(addr) + "</p>" : "") +
+        '<a class="ot-mb" target="_blank" rel="noopener" href="' + esc(g) + '">Google Maps</a><a class="ot-mb" target="_blank" rel="noopener" href="' + esc(a) + '">Apple Maps</a><a class="ot-mb ot-mb-go" target="_blank" rel="noopener" href="' + esc(d) + '">Directions</a>' +
+        (/^spotting-/.test(PAGE) ? '<p class="ot-mb-safe">Park only where it’s allowed, stay off the tracks and railroad property, and watch from public ground.</p>' : "");
+    }
+    draw("");
+    var facts = $(".tw-entry-facts", e);
+    if (facts) facts.insertAdjacentElement("afterend", box); else ($(".tw-entry-grid", e) || $("h1", e)).insertAdjacentElement("afterend", box);
+    var code = /^stations-/.test(PAGE) && /^[A-Z]{3}$/.test(F["Station code"] || "") ? F["Station code"] : "";
+    if (code) fetch("https://api-v3.amtraker.com/v3/stations/" + code).then(function (r) { return r.json(); }).then(function (d) {
+      var s = d[code]; if (!s) return;
+      if (isNaN(lat) && typeof s.lat === "number") { lat = s.lat; lon = s.lon; }
+      var addr = s.hasAddress ? [s.address1, s.address2, s.city, [s.state, s.zip].filter(Boolean).join(" ")].filter(Boolean).join(", ") : "";
+      draw(addr);
+    }).catch(function () { /* the name search stays */ });
+  })();
+
 })();

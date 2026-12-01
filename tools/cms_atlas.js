@@ -16,10 +16,12 @@
   const qOf = (e) => (((e.data && e.data.sources) || "").match(/wikidata\.org\/wiki\/(Q\d+)/) || [])[1] || "";
   const KINDS = [["Stations", "Station"], ["Museums", "Museum"], ["Heritage railways", "Heritage railway"], ["Spotting locations", "Spotting location"]];
   const places = [], need = {};
+  const codes = {};
   for (const [name, kind] of KINDS) {
     const { t, list } = await entries(name); if (!t) continue;
     for (const e of list) {
       const link = t.slug + "-" + e.slug + ".html";
+      if (kind === "Station" && /^[A-Z]{3}$/.test(e.data.station_code || "")) codes[e.data.station_code] = link;   // the live map links station names here
       const lat = parseFloat(e.data.latitude), lon = parseFloat(e.data.longitude);
       if (!isNaN(lat) && !isNaN(lon)) { places.push([kind, e.title, +lat.toFixed(4), +lon.toFixed(4), link]); continue; }
       const q = qOf(e); if (q) (need[q] = need[q] || []).push([kind, e.title, link]);
@@ -46,7 +48,7 @@
     const e = rr.find((x) => x.title === n); if (e && !marks[m]) marks[m] = { name: e.title, link: rt.slug + "-" + e.slug + ".html" };
   }
   say("reporting marks: " + Object.keys(marks).length);
-  await api("PUT", "/api/templates/" + OTA.tpl + "/file", { path: "rail-places.json", text: JSON.stringify({ places, marks }) });
+  await api("PUT", "/api/templates/" + OTA.tpl + "/file", { path: "rail-places.json", text: JSON.stringify({ places, marks, codes }) });
   // the Live map page: atlas buttons on, places file set
   const list = await (await fetch("/sites/" + sid + "/pages")).text();
   const pages = {}; list.replace(/data-id="(\d+)"[\s\S]*?<small>\/([a-z0-9-]*?)(?:\.html)? ·/g, (_, id, s) => { pages[s || "index"] = +id; return ""; });
