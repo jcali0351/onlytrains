@@ -1935,7 +1935,7 @@
   var PAGE = (location.pathname.split("/").pop() || "index.html");
 
   // ---------------------------------------------------------------- 43. cards show the same facts in the same order
-  // In every card grid, the facts most cards have (three in ten or more) appear on every card in one order, with a dash
+  // In every card grid, the facts cards commonly have (one in ten or more) appear on every card in one order, with a dash
   // where a fact isn't known yet; rarer facts follow where they exist. The summary becomes the card's opening line.
   (function () {
     [].forEach.call(document.querySelectorAll(".tw-cl.tw-cl-cards"), function (list) {
@@ -1951,7 +1951,7 @@
           prev = i;
         });
       });
-      var common = order.filter(function (k) { return count[k] >= cards.length * 0.3; });
+      var common = order.filter(function (k) { return count[k] >= cards.length * 0.1; });
       cards.forEach(function (c) {
         var body = c.querySelector(".tw-cl-body"); if (!body) return;
         var dl = c.querySelector(".tw-cl-meta");
@@ -2020,7 +2020,7 @@
       var rows = due.slice(0, 10).map(function (x) {
         var late = x.d == null ? "" : x.d > 1 ? '<em class="late">' + x.d + " min late</em>" : x.d < -1 ? '<em class="early">' + (-x.d) + " min early</em>" : '<em class="ok">On time</em>';
         var now2 = x.s.status === "Station" ? '<b class="ot-ps-at">At the station</b>' : "";
-        return '<li><time>' + esc(hm(x.at, x.s.tz)) + "</time><span><b>" + esc(x.t.routeName) + " " + esc(x.t.trainNum) + "</b> to " + esc(x.t.destName) + (x.t.providerShort && x.t.providerShort !== "AMTK" ? " · " + esc(x.t.provider) : "") + "</span>" + now2 + late + "</li>";
+        return '<li><time>' + esc(hm(x.at, x.s.tz)) + "</time><span><b>" + esc(x.t.routeName) + " " + esc(x.t.trainNum) + "</b> " + (x.t.destCode === st.code ? "from " + esc(x.t.origName) : "to " + esc(x.t.destName)) + (x.t.providerShort && x.t.providerShort !== "AMTK" ? " · " + esc(x.t.provider) : "") + "</span>" + now2 + late + "</li>";
       }).join("");
       sec.innerHTML = "<h2>Trains passing here</h2>" + where +
         (rows ? '<div class="ot-ps-grid"><ol class="ot-ps-list">' + rows + '</ol><div class="ot-ps-map" role="img" aria-label="Where these trains are now"></div></div>'
@@ -2060,12 +2060,12 @@
     var F = entryFacts(); if (!F.Predecessors && !F["Became part of"]) return;
     var me = ($(".tw-entry h1") || {}).textContent || "";
     function facts(doc) { var f = {}; [].forEach.call(doc.querySelectorAll(".tw-entry-facts .tw-cl-f"), function (r) { var dt = r.querySelector("dt"), dd = r.querySelector("dd"); if (dt && dd) f[dt.textContent.trim()] = dd.textContent.trim(); }); return f; }
-    var SUFFIX = /(rail(way|road)s?|lines?|company|corporation|system|transportation|transit|line|co\.?|inc\.?|ltd\.?|authority|division)$/i;
+    var SUFFIX = /(rail(way|road)s?|lines?|company|corporation|system|transportation|transit|line|co\.?|inc\.?|ltd\.?|authority|division)(\s*\([^)]*\))?$/i;
     function names(s, dict) {               // "Atchison, Topeka and Santa Fe Railway, Burlington Northern Railroad" → two names
       var tok = String(s || "").split(/,\s*/).filter(Boolean), out = [];
       for (var i = 0; i < tok.length;) {
         var took = 0;
-        for (var j = tok.length; j > i + 1 && !took; j--) { var cand = tok.slice(i, j).join(", "); if (dict[cand.toLowerCase()]) { out.push(cand); took = j - i; } }
+        for (var j = tok.length; j >= i + 1 && !took; j--) { var cand = tok.slice(i, j).join(", "); if (dict[cand.toLowerCase()]) { out.push(cand); took = j - i; } }
         if (!took) {
           var n = tok[i], k = i + 1;
           while (k < tok.length && !SUFFIX.test(n.trim())) { n += ", " + tok[k]; k++; }
