@@ -1,0 +1,89 @@
+{
+ "title": "Push-Pull Trains: One Locomotive, Two Directions",
+ "seo_title": "Push-Pull Trains Explained: How Commuter Trains Reverse Without Turning",
+ "seo_description": "What a push-pull train is, how a locomotive at one end and a cab car at the other let trains reverse instantly, where push-pull trains run in North America and Europe, and safety design.",
+ "lead": "A push-pull train has a locomotive at one end and a driving cab at the other, so it can run in either direction without turning around. In one direction the locomotive pulls; in the other it pushes, while the engineer drives from the cab at the front. Push-pull is the standard way of running locomotive-hauled commuter trains in North America and is common around the world.",
+ "sections": [
+  {
+   "h": "The idea",
+   "p": [
+    "A conventional train has its locomotive at the front, and at the end of the line the locomotive must run around to the other end or the whole train must be turned. That takes time, crew effort and extra track. A push-pull train avoids all of it. The driving cab at the far end, usually built into a passenger car called a cab car, has the controls needed to drive the locomotive remotely. When the train reaches the terminal, the engineer walks to the other end and drives the train back out.",
+    "Push-pull operation combines the flexibility of locomotive-hauled trains, in which coaches can be added or removed easily and a failed locomotive simply swapped, with the quick turnarounds of a multiple-unit train."
+   ]
+  },
+  {
+   "h": "How the controls reach the locomotive",
+   "p": [
+    "When the engineer drives from the cab car, the locomotive at the rear must respond to every command. Early push-pull systems used mechanical rods or cables; modern ones use electrical control cables running the length of the train, or data networks, to carry throttle, brake, horn and other commands to the locomotive. The air brakes are controlled directly through the train's brake pipe from whichever end is leading.",
+    "A push-pull train must also carry head-end power cables for heating, lighting and air conditioning in the coaches, so the train line includes both power and control circuits. Locomotives and cab cars must be designed to work together, and railroads specify compatible equipment when they order new cars."
+   ]
+  },
+  {
+   "h": "Push-pull in North America",
+   "p": [
+    "Modern push-pull commuter service in North America began in 1959, when the Chicago and North Western Railway introduced bilevel coaches with cab cars on its Chicago commuter lines. The idea spread quickly. Today Metra in Chicago, GO Transit in Toronto, Metrolink in Southern California, MBTA Commuter Rail in Boston, New Jersey Transit, MARC in Maryland, Virginia Railway Express, Exo in Montreal, Sounder in Seattle, Trinity Railway Express in Texas and many others run push-pull trains, often with powerful diesel locomotives and bilevel coaches.",
+    "Amtrak uses push-pull operation on several corridor routes, including the Pacific Surfliner, Cascades, Hiawatha, Downeaster and Keystone Service, and on some state-supported services. In the Keystone Service, electric locomotives push and pull trains between Philadelphia, New York and Harrisburg."
+   ]
+  },
+  {
+   "h": "Push-pull around the world",
+   "p": [
+    "Push-pull operation is widespread in Europe. Germany, Switzerland, Austria, the Netherlands, Ireland and Britain all run push-pull trains with control cars, called Steuerwagen in German and driving trailers in English. Britain's InterCity 225 trains on the East Coast Main Line paired an electric locomotive with a Driving Van Trailer for decades, and Switzerland's double-deck intercity trains often run as push-pull sets. Push-pull is also used for high-speed services in some countries, with locomotives at one end and a driving car at the other."
+   ]
+  },
+  {
+   "h": "Safety design",
+   "p": [
+    "When a push-pull train runs with the cab car leading, the lighter cab car takes the first impact in a collision, which raised safety concerns after accidents in which cab cars were crushed. In North America, the 2005 Glendale collision in California, in which a Metrolink train with its cab car leading struck a vehicle left on the track and derailed into other trains, prompted research into stronger cab cars. Federal crashworthiness standards now require cab cars with reinforced structures and crash energy management, crumple zones designed to absorb energy and protect occupied spaces.",
+    "Some railroads place a locomotive at each end for extra protection on routes with many grade crossings. Positive train control now prevents many collisions caused by signal or speed errors, whichever end of the train is leading."
+   ]
+  },
+  {
+   "h": "The locomotives that push",
+   "p": [
+    "Push-pull service puts unusual demands on locomotives. Commuter locomotives start and stop every few minutes, must supply head-end power to a long string of coaches, and run with the train behind or in front of them depending on the direction. North American builders developed dedicated commuter locomotives, from EMD's F40PH, the long-time standard of both Amtrak and commuter railroads, to the MPI MP36PH and the Siemens Charger, which now leads many commuter and state-supported corridor trains.",
+    "Some railroads use dual-mode locomotives that run on electric power under catenary and on diesel elsewhere, such as New Jersey Transit's ALP-45DP, so a push-pull train can travel from an unelectrified branch straight into an electrified terminal like New York Penn Station without changing locomotives."
+   ]
+  },
+  {
+   "h": "Push-pull and multiple units compared",
+   "p": [
+    "Railways choose between push-pull trains and multiple units based on their needs. Multiple units accelerate faster because more of their axles are powered, which matters on lines with frequent stops. Push-pull trains are often cheaper to buy, easier to lengthen at busy times and simpler to maintain, because the propulsion equipment is concentrated in one locomotive. Many North American commuter railroads have chosen push-pull for these reasons, while subways and high-frequency lines worldwide prefer multiple units."
+   ]
+  },
+  {
+   "h": "Spotting a push-pull train",
+   "p": [
+    "At a commuter terminal, watch an arriving train. If it comes in with a coach leading and a locomotive at the rear pushing, it is a push-pull train, and the coach at the front is its cab car, with headlights, a horn and a windshield. A few minutes later, the same train leaves with the locomotive leading the other way. Nothing turned around; only the engineer changed ends."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a push-pull train?",
+   "a": "A train with a locomotive at one end and a driving cab at the other, so it can run in either direction without turning, pushed by the locomotive one way and pulled the other."
+  },
+  {
+   "q": "Who started push-pull commuter service in North America?",
+   "a": "The Chicago and North Western Railway, which introduced push-pull bilevel trains on its Chicago commuter lines in 1959."
+  },
+  {
+   "q": "Is it safe to ride in the cab car of a push-pull train?",
+   "a": "Yes. Modern cab cars are built to crashworthiness standards with reinforced structures and crumple zones, and positive train control adds further protection."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Cab car",
+   "glossary-cab-car.html"
+  ],
+  [
+   "Glossary: Multiple unit",
+   "glossary-multiple-unit.html"
+  ],
+  [
+   "Glossary: Head end",
+   "glossary-head-end.html"
+  ]
+ ]
+}

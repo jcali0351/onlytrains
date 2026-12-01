@@ -32,6 +32,13 @@
    ]
   },
   {
+   "h": "The two-footers of Maine",
+   "p": [
+    "Maine had the most extensive two-foot gauge system in the United States. Between 1879 and the early twentieth century, several small railroads, including the Sandy River and Rangeley Lakes, the Bridgton and Saco River, the Monson Railroad and the Wiscasset, Waterville and Farmington, laid tiny two-foot track through farms and forests to haul lumber, slate, farm produce and passengers. Their locomotives and cars were so small that they looked almost like toys, yet they worked hard for decades.",
+    "The last of them closed in the 1930s and early 1940s, but enthusiasts saved much of their equipment. Today the Wiscasset, Waterville and Farmington Railway Museum operates over rebuilt track on part of its original route, and the Maine Narrow Gauge Railroad Museum and the Sandy River and Rangeley Lakes Railroad in Phillips preserve and run two-foot equipment, keeping a remarkable chapter of American railroading alive."
+   ]
+  },
+  {
    "h": "Narrow gauge around the world",
    "p": [
     "Some of the world's most remarkable railways are narrow gauge. The Darjeeling Himalayan Railway in India, opened in 1881 on a two-foot gauge, climbs into the Himalayan foothills with loops and zigzags and is a UNESCO World Heritage Site, as are India's Nilgiri Mountain Railway and Kalka-Shimla Railway. Switzerland's meter gauge Rhaetian Railway, whose Albula and Bernina lines are also World Heritage, runs the Glacier Express and Bernina Express through the Alps. In South Africa, Japan and New Zealand, the 3 foot 6 inch gauge carries entire national networks, including heavy freight and fast passenger trains."
@@ -66,8 +73,17 @@
   }
  ],
  "links": [
-  ["Glossary: Gauge", "glossary-gauge.html"],
-  ["Glossary: Heritage railway", "glossary-heritage-railway.html"],
-  ["Heritage railways", "heritage-railways.html"]
+  [
+   "Glossary: Gauge",
+   "glossary-gauge.html"
+  ],
+  [
+   "Glossary: Heritage railway",
+   "glossary-heritage-railway.html"
+  ],
+  [
+   "Heritage railways",
+   "heritage-railways.html"
+  ]
  ]
 }

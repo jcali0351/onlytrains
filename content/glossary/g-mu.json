@@ -38,6 +38,13 @@
    ]
   },
   {
+   "h": "Multiple units in North America",
+   "p": [
+    "North America has a long history with multiple units. Electric interurban railways of the early twentieth century ran self-propelled cars between towns across the Midwest and California, and commuter railroads around New York, Philadelphia and Chicago electrified with multiple units in the first half of the century. The Pennsylvania Railroad's MP54 cars served Philadelphia and New York commuters for decades, and Chicago's South Shore Line has run electric multiple units between Chicago and South Bend, Indiana, for a century.",
+    "The Budd Rail Diesel Car brought the idea to unelectrified lines after 1949. Hundreds were built, and railroads from the Boston and Maine to the Western Pacific used them on branch lines, commuter runs and secondary passenger trains. Some RDCs still run on tourist railroads, and modern diesel and battery multiple units are returning to American rails on new regional and commuter lines, often because they are cheaper to operate than a locomotive and coaches on routes with modest ridership."
+   ]
+  },
+  {
    "h": "Coupling multiple units",
    "p": [
     "Multiple units are designed to work in sets, and two or more sets can be coupled to make a longer train at busy times. Automatic couplers, such as the Scharfenberg type, join the mechanical, pneumatic and electrical connections in one movement, so units can be coupled or split in a station in a minute or two. Some services divide at junctions, with each part continuing to a different destination."
@@ -65,9 +72,21 @@
   }
  ],
  "links": [
-  ["Glossary: Push-pull", "glossary-push-pull.html"],
-  ["Glossary: Cab car", "glossary-cab-car.html"],
-  ["Glossary: Third rail", "glossary-third-rail.html"],
-  ["Glossary: Pantograph", "glossary-pantograph.html"]
+  [
+   "Glossary: Push-pull",
+   "glossary-push-pull.html"
+  ],
+  [
+   "Glossary: Cab car",
+   "glossary-cab-car.html"
+  ],
+  [
+   "Glossary: Third rail",
+   "glossary-third-rail.html"
+  ],
+  [
+   "Glossary: Pantograph",
+   "glossary-pantograph.html"
+  ]
  ]
 }

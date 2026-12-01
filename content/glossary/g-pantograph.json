@@ -1,0 +1,89 @@
+{
+ "title": "The Pantograph: How Electric Trains Touch the Wire",
+ "seo_title": "Railway Pantographs Explained: How Electric Trains Collect Power",
+ "seo_description": "What a pantograph is, how it presses against the overhead wire, diamond and half pantographs, carbon strips, high-speed pantograph design and why trains raise only one or two.",
+ "lead": "A pantograph is the hinged frame on the roof of an electric locomotive or train that presses a contact strip against the overhead wire to collect electricity. It looks simple, but keeping steady contact with a wire at 200 miles per hour, in wind, ice and heat, is one of the finest balancing acts in railway engineering.",
+ "sections": [
+  {
+   "h": "How a pantograph works",
+   "p": [
+    "A pantograph is a folding frame mounted on insulators on the roof of a train. At its top is a pan head carrying contact strips, usually made of carbon, which rub along the underside of the contact wire. Springs or an air-pressurized bellows push the frame upward with a controlled force, typically around 70 newtons, about 16 pounds, enough to keep firm contact as the wire rises and falls, but not so much that it lifts the wire and wears it out.",
+    "Current flows from the wire through the contact strips and down through the pantograph frame and a cable into the train's electrical equipment, returning to the power supply through the wheels and rails. When the train is not drawing power, or must pass through a neutral section, the pantograph can be lowered by releasing the air pressure, and on most trains it drops automatically if something goes wrong."
+   ]
+  },
+  {
+   "h": "Diamonds and half pantographs",
+   "p": [
+    "The name comes from the pantograph drawing instrument, a jointed device for copying drawings, whose linkage the early collectors resembled. The classic design is the diamond pantograph, with two frames meeting at the top in a diamond shape. It was standard for most of the twentieth century and is still seen on older locomotives and trams.",
+    "Most modern trains use the single-arm or half pantograph, invented in the 1950s by the French engineer Louis Faiveley. It has one hinged arm shaped like a Z or an elbow and is lighter, more aerodynamic and less likely to catch on the wire. It became the standard almost everywhere, and the angle of the arm, pointing forward or backward relative to travel, is chosen carefully for each train."
+   ]
+  },
+  {
+   "h": "Earlier ways of reaching the wire",
+   "p": [
+    "Before pantographs, streetcars collected power with a trolley pole, a long spring-loaded pole with a small wheel or shoe at its tip running along the wire. Trolley poles had to be swung around at the end of the line and frequently came off the wire at junctions. Bow collectors, a loop of metal pressed against the wire, were popular in Europe in the early twentieth century. The pantograph's ability to cope with high speeds, heavy currents and wire stagger made it the universal choice for main-line railways."
+   ]
+  },
+  {
+   "h": "Contact strips and wear",
+   "p": [
+    "The contact strip is the part that wears, and it is designed to wear instead of the wire, because replacing a strip is far cheaper than replacing miles of contact wire. Carbon strips conduct well, lubricate themselves and wear smoothly, and they are checked regularly. Many modern pantographs include an automatic dropping device: an air channel runs through the strip, and if the strip breaks or wears through, the pressure drops and the pantograph lowers itself before it can damage the overhead line.",
+    "The wire's zigzag stagger exists for the pantograph's sake, sweeping the contact point back and forth across the strip so that the wear is spread evenly instead of cutting a groove."
+   ]
+  },
+  {
+   "h": "Pantographs at high speed",
+   "p": [
+    "At high speed, the pantograph and wire behave like a vibrating system. Airflow pushes the pantograph up or down, the wire oscillates as the pantograph passes, and any loss of contact causes arcing, which damages both the strip and the wire. High-speed pantographs are designed with active control of the contact force, aerodynamic shapes and lightweight heads that follow the wire closely. Some trains in Japan have pantographs shaped by studying owl feathers, to reduce the noise they make at speed.",
+    "High-speed trains usually raise only one pantograph at a time, or two widely spaced, because a second pantograph running in the waves set off by the first may bounce and lose contact. Trains running in multiple, coupled together, connect their electrical systems with high-voltage cables along the roof so that only one or two pantographs need to be raised for the whole train."
+   ]
+  },
+  {
+   "h": "Ice, wind and other enemies",
+   "p": [
+    "Winter is hard on pantographs. Ice on the contact wire insulates it and makes the strip skip and arc, so some railways run special trains overnight in freezing weather to scrape ice off the wire, or raise a pantograph on a train just to keep the wire clear. Strong crosswinds can push the wire sideways beyond the edge of the pan head, which is why the width of the head and the stagger of the wire are designed together.",
+    "When a pantograph does snag the wire, the damage can be severe: the pantograph can be torn off, and the wire brought down over a long stretch of line, stopping all trains until repair crews can restore it. Monitoring systems now watch pantographs passing at speed with cameras and sensors, spotting damaged strips before they cause such an incident."
+   ]
+  },
+  {
+   "h": "Multi-system pantographs",
+   "p": [
+    "Trains that cross borders between different electrification systems may carry several pantographs, each with a pan head of the right width and material for a particular country's wires. Eurostar trains and many European locomotives can switch between systems, lowering one pantograph and raising another as they pass through neutral sections at a border. In North America, Amtrak's locomotives and trains on the Northeast Corridor change automatically between the different voltages and frequencies of the corridor's power systems."
+   ]
+  },
+  {
+   "h": "Spotting pantographs",
+   "p": [
+    "Watch an electric train arrive and look at its roof. You may see the pantograph rise smoothly before departure, a small spark at the contact strip when power is drawn on a frosty morning, or a double row of pantographs on a long multiple unit. Never approach a pantograph or the overhead wire: it carries thousands of volts and can kill without contact. Watching from a platform or public place is the only safe way to admire it."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a pantograph on a train?",
+   "a": "The hinged frame on the roof of an electric train that presses a contact strip against the overhead wire to collect electricity."
+  },
+  {
+   "q": "Why is it called a pantograph?",
+   "a": "The early diamond-shaped collectors resembled the pantograph, a jointed drawing instrument used to copy and scale drawings."
+  },
+  {
+   "q": "Why do electric trains spark?",
+   "a": "Sparks or arcs appear when the contact strip briefly loses contact with the wire, often because of ice, bounce at speed or a worn strip."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Catenary",
+   "glossary-catenary.html"
+  ],
+  [
+   "Glossary: Electric locomotive",
+   "glossary-electric-locomotive.html"
+  ],
+  [
+   "Glossary: Multiple unit",
+   "glossary-multiple-unit.html"
+  ]
+ ]
+}

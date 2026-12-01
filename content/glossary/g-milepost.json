@@ -26,10 +26,24 @@
    ]
   },
   {
+   "h": "Stations, signals and sidings by milepost",
+   "p": [
+    "Railroad timetables are, at heart, lists of mileposts. An employee timetable for a subdivision lists every station and siding with its milepost, the length of each siding in feet, the location of each signal, the speed limits between particular mileposts, and the places where special rules apply, such as a bridge with a weight restriction or a crossing where trains must sound their horns for longer than usual. Experienced crews know their territory by milepost the way a city driver knows street numbers.",
+    "Signals are often numbered after their milepost as well. On many North American railroads, an automatic signal at milepost 123.4 carries the number 1234 on a plate on its mast, so a crew can report exactly which signal they are stopped at, and the dispatcher and maintainers know immediately where it is. Detectors, bridges and culverts are numbered the same way, which ties the whole railway's records together."
+   ]
+  },
+  {
    "h": "Mileage equations",
    "p": [
     "Railways are not static. When a line is relocated to shorten a curve, a cutoff is built, or two lines are joined after a merger, the actual distance changes but the railroad usually keeps its existing mileposts elsewhere on the line. Where old and new measurements meet, the railroad publishes a mileage equation, a statement that one milepost number on one side equals another on the other side. A line may therefore jump from milepost 99.6 straight to milepost 101.2, or even repeat numbers.",
     "Some railroads have renumbered whole lines after mergers, while others still carry mileposts inherited from companies that disappeared generations ago. Railroad historians can often trace a line's history by reading its mileposts."
+   ]
+  },
+  {
+   "h": "Mileposts and emergency response",
+   "p": [
+    "When something goes wrong, mileposts guide help to the scene. Railway lines often run far from roads, and a train stopped in a remote canyon or forest may be miles from the nearest crossing. Crews report their location by milepost; the railroad's emergency desk translates that into directions for firefighters, paramedics or police, often using its records of the nearest access road and crossing. Many railroads share milepost maps with local emergency services for exactly this reason, and some publish crossing and milepost locations through government databases.",
+    "For the public, the blue Emergency Notification System signs at grade crossings perform a similar function. Each sign gives a crossing identification number and a telephone number for the railroad, so someone reporting a stalled vehicle or a damaged gate can tell the railroad precisely where the problem is, and the dispatcher can stop trains approaching that milepost."
    ]
   },
   {
@@ -66,8 +80,17 @@
   }
  ],
  "links": [
-  ["Glossary: Dispatcher", "glossary-dispatcher.html"],
-  ["Glossary: Hotbox", "glossary-hotbox.html"],
-  ["Glossary: Rail trail", "glossary-rail-trail.html"]
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ],
+  [
+   "Glossary: Hotbox",
+   "glossary-hotbox.html"
+  ],
+  [
+   "Glossary: Rail trail",
+   "glossary-rail-trail.html"
+  ]
  ]
 }

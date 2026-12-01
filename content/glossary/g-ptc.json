@@ -1,0 +1,92 @@
+{
+ "title": "Positive Train Control: The Safety Net Behind the Engineer",
+ "seo_title": "Positive Train Control (PTC) Explained: How It Prevents Train Accidents",
+ "seo_description": "What positive train control is, why Congress required it after the 2008 Chatsworth collision, how I-ETMS and ACSES work, what PTC can and cannot prevent, and how it changed American railroading.",
+ "lead": "Positive train control, or PTC, is a safety system that monitors a train's speed and location and stops it automatically if the crew fails to obey a signal, a speed limit or the boundaries of its authority. Required by law on most of the busiest railroads in the United States, it was completed on all mandated lines at the end of 2020, one of the largest safety projects in American railroad history.",
+ "sections": [
+  {
+   "h": "Why PTC was required",
+   "p": [
+    "For decades the National Transportation Safety Board recommended technology that would stop trains automatically when crews made mistakes. Many serious accidents, the board found, would have been prevented if a system had enforced signals and speed limits. Railroads had tested such systems, but progress was slow and costly.",
+    "The turning point came on September 12, 2008, when a Metrolink commuter train collided head-on with a Union Pacific freight train in Chatsworth, California, killing 25 people. The Metrolink engineer had passed a red signal. Weeks later, Congress passed the Rail Safety Improvement Act of 2008, requiring positive train control on main lines carrying passengers or certain toxic and poisonous hazardous materials. The original deadline of 2015 was extended, and railroads completed installation on about 58,000 route miles by December 2020."
+   ]
+  },
+  {
+   "h": "What PTC prevents",
+   "p": [
+    "The law set out four goals: preventing train-to-train collisions, preventing derailments caused by excessive speed, preventing trains from entering work zones where track workers are protected, and preventing a train from moving through a switch left in the wrong position. PTC does this by knowing where every train is allowed to go and how fast, and intervening when a train is about to break those limits.",
+    "When a train approaches a restriction, such as a red signal, a speed reduction or the end of its authority, the system warns the engineer on a cab display. If the engineer does not slow or stop the train in time, PTC applies the brakes automatically, bringing the train to a stop short of the danger."
+   ]
+  },
+  {
+   "h": "How it works",
+   "p": [
+    "PTC combines several parts. The onboard computer in each locomotive or cab car knows the train's position from satellite positioning and wheel sensors, and carries a detailed digital map of the track, with every signal, switch, curve and speed limit. Wayside units at signals and switches report their status by radio. A back office server at the railroad sends the train its movement authority and any temporary speed restrictions. The onboard computer constantly calculates a braking curve, the point by which the train must begin slowing to stop or slow in time, based on its speed, weight, length and the grade.",
+    "Freight railroads and most commuter railroads use a system called I-ETMS, Interoperable Electronic Train Management System, designed so that trains can run on each other's tracks and still be protected. Amtrak and commuter railroads on the Northeast Corridor use ACSES, Advanced Civil Speed Enforcement System, which works with the corridor's existing cab signals. Interoperability between railroads was one of the hardest parts of the project, because locomotives of many owners run over each other's lines every day."
+   ]
+  },
+  {
+   "h": "What PTC does not do",
+   "p": [
+    "PTC is a safety overlay, not an autopilot. The engineer still runs the train, handles the throttle and brakes and manages the train's forces; PTC only steps in to enforce limits. It does not prevent collisions with vehicles at grade crossings, trespasser strikes, or derailments caused by broken rails or equipment failures. It also does not cover every mile of railroad: lines that carry neither passengers nor the specified hazardous materials, and many yards, are not required to have it."
+   ]
+  },
+  {
+   "h": "Building it",
+   "p": [
+    "Installing PTC was an enormous engineering task. Railroads had to survey every mile of affected track to build precise digital maps, install tens of thousands of wayside radio units at signals and switches, equip more than 20,000 locomotives and cab cars with onboard computers, build back-office systems, acquire radio spectrum, and train every engineer and conductor. The freight railroads alone reported spending more than 10 billion dollars on the effort.",
+    "Smaller commuter railroads faced particular challenges, because the technology was designed primarily for the large freight networks and had to be adapted to dense commuter operations. Several needed federal loans and grants to finish, and some were among the last to complete their systems before the December 2020 deadline."
+   ]
+  },
+  {
+   "h": "Accidents PTC could have prevented",
+   "p": [
+    "Investigations of several serious accidents concluded that PTC would have prevented them. Among them were the 2008 Chatsworth collision, the 2013 Metro-North derailment at Spuyten Duyvil in the Bronx, where a train took a curve at 82 miles per hour in a 30 zone, the 2015 Amtrak derailment at Frankford Junction in Philadelphia, where a train entered a curve at 106 miles per hour, and the 2017 Amtrak Cascades derailment near DuPont, Washington, on a new route where PTC was not yet active. Each added urgency to the work of completing the system."
+   ]
+  },
+  {
+   "h": "PTC and other train control systems",
+   "p": [
+    "Similar systems exist around the world under different names. Europe is deploying the European Train Control System, ETCS, which provides continuous speed supervision and allows trains to cross borders with one standard system. Japan's railways use automatic train control, and many subways use communications-based train control, in which computers control train spacing very precisely. In the United States, earlier systems such as cab signals and automatic train stop provided partial protection on some routes long before PTC."
+   ]
+  },
+  {
+   "h": "Living with PTC",
+   "p": [
+    "For train crews, PTC has added a new screen to the cab and new procedures, from initializing the system at the start of a trip to handling enforcement events. For railroads, it brought billions of dollars in costs and a vast amount of data about their networks. Railroads are now building on PTC's foundation for further improvements, such as more efficient train spacing and better tracking of every train's location. For passengers and the public, it is an invisible but powerful safety net that has made American railroads safer."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does positive train control do?",
+   "a": "It monitors train speed and location and automatically stops a train before it can pass a red signal, exceed a speed limit, enter a work zone or run through a misaligned switch."
+  },
+  {
+   "q": "When was PTC required?",
+   "a": "The Rail Safety Improvement Act of 2008 required it, after the Chatsworth collision. Railroads completed it on all mandated lines by December 2020."
+  },
+  {
+   "q": "Does PTC drive the train?",
+   "a": "No. The engineer still operates the train. PTC only intervenes when the train is about to break a safety limit."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Signal",
+   "glossary-signal.html"
+  ],
+  [
+   "Glossary: Engineer",
+   "glossary-engineer.html"
+  ],
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ],
+  [
+   "Rail safety",
+   "safety.html"
+  ]
+ ]
+}

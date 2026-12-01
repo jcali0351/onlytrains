@@ -1,0 +1,95 @@
+{
+ "title": "On-Time Performance: Measuring Whether Trains Run on Schedule",
+ "seo_title": "Train On-Time Performance Explained: How Punctuality Is Measured",
+ "seo_description": "What on-time performance means for trains, how Amtrak and other railways measure it, why passenger trains are delayed, freight train interference, and the world's most punctual railways.",
+ "lead": "On-time performance, often shortened to OTP, is the measure of how reliably trains arrive when the timetable says they will. It is the number passengers care about most, the figure railways report to governments and the public, and a constant source of debate about how railways should be run.",
+ "sections": [
+  {
+   "h": "How on-time performance is measured",
+   "p": [
+    "On-time performance is usually expressed as the percentage of trains, or of passengers, that arrive within a set tolerance of their scheduled time. The tolerance matters. Amtrak considers a train on time if it arrives within a margin that grows with the length of the trip, while many European railways use five minutes for regional trains and fifteen for long-distance ones. Japan's railways count delays of as little as one minute.",
+    "Railways may measure at the final destination only, or at every station along the route. Measuring only at the end can flatter a long-distance train, because schedules often include padding, extra time near the end of a run that lets a late train catch up. Measuring at every station, which Amtrak now reports as customer on-time performance, better reflects the experience of passengers getting off at intermediate stops."
+   ]
+  },
+  {
+   "h": "Why trains are late",
+   "p": [
+    "Delays have many causes. Some come from the railway itself: equipment failures, crew shortages, signal problems and slow orders where track needs repair. Others come from outside: weather, trespassers, vehicles struck at crossings, police activity and medical emergencies on board. Delays also spread: a late train can delay others behind it, miss a meeting point on single track, or lose its scheduled path through a busy junction and fall further behind.",
+    "Long-distance trains are especially vulnerable because a delay early in the trip can compound over hundreds of miles. A train that loses its slot through a congested area may wait behind slower freight trains for hours."
+   ]
+  },
+  {
+   "h": "Freight train interference",
+   "p": [
+    "In the United States, most Amtrak routes outside the Northeast run on tracks owned by freight railroads. Federal law gives Amtrak trains preference over freight trains, but Amtrak and its passengers have long complained that freight railroads do not always give it. Long freight trains that cannot fit into passing sidings, freight trains held on the main track, and dispatching decisions that favor freight are among the leading causes of Amtrak delays on many routes, according to Amtrak's own reports.",
+    "Federal law requires the Federal Railroad Administration and Amtrak to develop on-time performance standards, and the Surface Transportation Board can investigate when a route falls below them. Disputes over preference, metrics and penalties have gone as far as the Supreme Court, and in recent years the Board opened its first formal investigation into the performance of an Amtrak route on a freight railroad. The issue remains one of the central questions in American passenger rail."
+   ]
+  },
+  {
+   "h": "Freight trains and punctuality",
+   "p": [
+    "Freight railroads measure punctuality too, though differently. Their customers care about whether a car arrives on the promised day, and railroads track trip plan compliance, the share of cars that reach their destination within the planned time, along with terminal dwell, the hours a car spends sitting in yards. These numbers are reported weekly to regulators and watched closely by shippers.",
+    "Freight and passenger punctuality are linked. On shared lines, a dispatcher holding a passenger train for a freight, or a freight for a passenger train, is trading one kind of delay for another, and railroads, passenger operators and regulators continue to argue about how those trade-offs should be made."
+   ]
+  },
+  {
+   "h": "Punctuality around the world",
+   "p": [
+    "Some railways are famous for their punctuality. Japan's Shinkansen measures its average delay in seconds per train, and its operators publicly apologize for delays of a minute or two. Switzerland's federal railways run a tightly integrated timetable in which trains meet at hub stations every half hour, and its punctuality is among the best in Europe. Spain's high-speed AVE once offered refunds for delays of just five minutes.",
+    "Other networks struggle with aging infrastructure and crowded lines, and punctuality there is a frequent political issue. Germany's long-distance trains, for example, have been criticized in recent years for low punctuality as the network carries more traffic than its infrastructure was built for."
+   ]
+  },
+  {
+   "h": "How railways improve punctuality",
+   "p": [
+    "Railways improve on-time performance in several ways. Investment in track and signaling removes slow orders and adds capacity, so that trains do not have to wait for each other. Building longer sidings and second tracks lets passenger trains overtake freight. Better maintenance reduces equipment failures, and timetables can be built with realistic running times and recovery margins.",
+    "Modern dispatching systems help too, by planning meets and overtakes in advance and predicting delays before they happen. Some railways publish detailed delay statistics and causes, which helps the public and policymakers understand where improvements are needed."
+   ]
+  },
+  {
+   "h": "What passengers can do",
+   "p": [
+    "Passengers can check their train's status before going to the station: Amtrak and most railways publish real-time train tracking, and Only Trains' live map shows passenger trains moving with their current delay. When connections are tight, allow extra time, especially when changing between long-distance trains. Many railways offer compensation or credits for significant delays, so it is worth checking the railway's policy after a late trip."
+   ]
+  },
+  {
+   "h": "Reading the numbers",
+   "p": [
+    "When you see a railway's on-time percentage, look at how it is measured: the tolerance, whether it counts every station or just the last, and whether it is the share of trains or of passengers. Two railways reporting 85 percent may be measuring very different things. The clearest reports also list the causes of delay, which reveal whether a railway's problems lie in its own operations, its infrastructure or factors outside its control.",
+    "It also helps to compare like with like. A commuter line with trains every ten minutes, a corridor service and a two-night long-distance train face very different challenges, and a single network-wide figure can hide very good and very poor routes behind one average."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does on-time performance mean?",
+   "a": "The share of trains or passengers arriving within a set tolerance of their scheduled time, used to measure how reliable a railway is."
+  },
+  {
+   "q": "Why are Amtrak trains often late?",
+   "a": "Common causes include delays from freight trains on host railroads' tracks, slow orders for track work, equipment problems, weather and incidents such as crossing collisions."
+  },
+  {
+   "q": "Which railways are the most punctual?",
+   "a": "Japan's Shinkansen is famous for average delays measured in seconds; Swiss railways are also among the most punctual in the world."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Dispatcher",
+   "glossary-dispatcher.html"
+  ],
+  [
+   "Glossary: Amtrak",
+   "glossary-amtrak.html"
+  ],
+  [
+   "Glossary: Long-distance train",
+   "glossary-long-distance-train.html"
+  ],
+  [
+   "Live map",
+   "live-map.html"
+  ]
+ ]
+}
