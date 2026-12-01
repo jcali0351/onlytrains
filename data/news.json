@@ -1,6 +1,14 @@
 {
- "checked": "2026-11-30 22:50 UTC",
+ "checked": "2026-12-01 08:36 UTC",
  "items": [
+  {
+   "t": "The Railway-News Magazine Issue 3 2026 Is Here!",
+   "link": "https://railway-news.com/the-railway-news-magazine-issue-3-2026-is-here/",
+   "at": 1796083832,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "East Midlands Railway to Transfer to Public Ownership in May 2027",
    "link": "https://railway-news.com/east-midlands-railway-to-transfer-to-public-ownership-in-may-2027/",
@@ -28,16 +36,6 @@
    "cc": []
   },
   {
-   "t": "CAF to deploy ETCS on Peruvian mountain line where reconstruction is to start next year",
-   "link": "https://www.railwaygazette.com/peru/2026/11/30/caf-to-deploy-etcs-on-peruvian-mountain-line-where-reconstruction-is-to-start-next-year/",
-   "at": 1796054431,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "PE"
-   ]
-  },
-  {
    "t": "EC sets out investment priorities for Mediterranean Corridor",
    "link": "https://www.railjournal.com/policy/ec-sets-out-investment-priorities-for-mediterranean-corridor/",
    "at": 1796050199,
@@ -54,14 +52,6 @@
    "cc": [
     "CM"
    ]
-  },
-  {
-   "t": "Alstom beats CRRC in Salvador metro retendering",
-   "link": "https://www.railwaygazette.com/brazil/2026/11/30/alstom-beats-crrc-in-salvador-metro-retendering/",
-   "at": 1796047259,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
   },
   {
    "t": "From Austria to Finland: CALIPRI X Expands with VR Fleetcare Deployment",
@@ -109,24 +99,6 @@
    ]
   },
   {
-   "t": "Funding secured for light rail tunnel in Den Haag",
-   "link": "https://www.railwaygazette.com/light-rail/2026/11/30/funding-secured-for-light-rail-tunnel-in-den-haag/",
-   "at": 1796032859,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Alliance formed to modernise Australia’s mission-critical railway communications",
-   "link": "https://www.railwaygazette.com/australia/2026/11/30/alliance-formed-to-modernise-australias-mission-critical-railway-communications/",
-   "at": 1796025658,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "AU"
-   ]
-  },
-  {
    "t": "Complex Infrastructures: Track the Evolution of Your 3D Data",
    "link": "https://railway-news.com/complex-infrastructures-track-the-evolution-of-your-3d-data/",
    "at": 1796023762,
@@ -143,14 +115,6 @@
    "cc": []
   },
   {
-   "t": "World rail contract news round-up",
-   "link": "https://www.railwaygazette.com/news/2026/11/30/world-rail-contract-news-round-up-5/",
-   "at": 1796018454,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Over 700,000 extra train seats every week on publicly owned services from December",
    "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
    "at": 1795996864,
@@ -161,36 +125,10 @@
    ]
   },
   {
-   "t": "Signalling: Understanding the complexity of retrofitting ETCS",
-   "link": "https://www.railwaygazette.com/ertms/2026/11/29/understanding-the-complexity-of-retrofitting-etcs/",
-   "at": 1795932028,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "India: Commuter rail link seeks to connect people to jobs ‘fast and affordably’",
-   "link": "https://www.railwaygazette.com/india/2026/11/28/india-connecting-people-to-jobs-fast-and-affordably/",
-   "at": 1795845648,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "IN"
-   ]
-  },
-  {
    "t": "Amtrak orders eight more Airo trains",
    "link": "https://www.railjournal.com/passenger/main-line/amtrak-orders-eight-more-airo-trains/",
    "at": 1795798335,
    "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Preferred bidder selected for second phase of Lisboa – Porto high speed line",
-   "link": "https://www.railwaygazette.com/portugal/2026/11/27/preferred-bidder-selected-for-second-phase-of-lisboa-porto-high-speed-line/",
-   "at": 1795794729,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -216,29 +154,10 @@
    ]
   },
   {
-   "t": "First wagons handed over for Tanzania – Zambia Railway revitalisation programme",
-   "link": "https://www.railwaygazette.com/tanzania/2026/11/27/first-wagons-handed-over-for-tanzania-zambia-railway-revitalisation-programme/",
-   "at": 1795788013,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "TZ",
-    "ZM"
-   ]
-  },
-  {
    "t": "Alstom Extends Maintenance Services for Ferrovalle Fleet to 2030",
    "link": "https://railway-news.com/alstom-extends-maintenance-services-for-ferrovalle-fleet-to-2030/",
    "at": 1795782738,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "The mole beneath the beach: Euskotren’s cross-city tunnel opens in San Sebastián",
-   "link": "https://www.railwaygazette.com/spain/2026/11/27/the-mole-beneath-the-beach-euskotrens-cross-city-tunnel-opens-in-san-sebastian/",
-   "at": 1795780834,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -271,30 +190,12 @@
    ]
   },
   {
-   "t": "Deutsche Bahn wins partial victory in appeal over ticket sales practices",
-   "link": "https://www.railwaygazette.com/germany/2026/11/27/deutsche-bahn-wins-partial-victory-in-appeal-over-over-ticket-sales-practices/",
-   "at": 1795777040,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Stadler Anticipating Strong Revenue Performance for FY26",
    "link": "https://railway-news.com/stadler-anticipating-strong-revenue-performance-for-fy26/",
    "at": 1795774190,
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Westbahn seeks entry into Austrian regional passenger market",
-   "link": "https://www.railwaygazette.com/passenger/2026/11/27/westbahn-seeks-entry-into-austrian-regional-passenger-market/",
-   "at": 1795773625,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "AT"
-   ]
   },
   {
    "t": "GCF Electrification for Danish High-Speed Rail",
@@ -385,16 +286,6 @@
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "New Helsinki Tram Connection Attracts Visitors From Across Finland",
-   "link": "https://railway-news.com/new-helsinki-tram-connection-attracts-visitors-from-across-finland/",
-   "at": 1795632705,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "FI"
-   ]
   },
   {
    "t": "FY26 Year-End Ridership",

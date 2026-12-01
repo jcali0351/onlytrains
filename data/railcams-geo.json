@@ -42,18 +42,65 @@
 61.4978,
 23.7616
 ],
+"GB|Banbury": [
+52.0602,
+-1.3403
+],
+"GB|Colyford": [
+50.7263,
+-3.0648
+],
+"GB|Colyford Station Camera, Seaton Tramway": null,
+"GB|Corfe Castle": [
+50.6389,
+-2.0572
+],
+"GB|Crewe": [
+53.0996,
+-2.4415
+],
 "GB|ELR-Bury-Bolton Street-C7 North": null,
+"GB|Epping Signal Cabin, Epping Essex": null,
+"GB|Havenstreet": [
+50.7102,
+-1.2063
+],
+"GB|Horton-in-Ribblesdale": [
+54.1456,
+-2.2929
+],
 "GB|Kidderminster": [
 52.3881,
 -2.2479
+],
+"GB|London Underground": [
+51.5391,
+0.0515
+],
+"GB|Newcastle Central": [
+54.9686,
+-1.6167
+],
+"GB|Partnership": [
+51.4536,
+-2.603
 ],
 "GB|Swanage": [
 50.6087,
 -1.9572
 ],
+"GB|WSR - Watchet . Watchet Visitor Centre": null,
 "GB|West Somerset Railway, Somerset": [
 51.2071,
 -3.4697
+],
+"GB|York North": [
+53.9657,
+-1.0743
+],
+"GB|York South Dringhouses": [
+53.9524,
+-1.0992
 ],
 "IT|Savona": [
 44.2334,
@@ -80,6 +127,14 @@
 "JP|Tokyo Shinjuku JR Cam東京 新宿 鉄道 ライブカメラ OmoideYokocho 2024": null,
 "JP|Train LIVE CAM from Tajimi Station, Japan": null,
 "JP|の箱の笠寺駅": null,
+"JP|中条駅": [
+37.1648,
+138.7862
+],
+"JP|久居駅": [
+34.6758,
+136.4779
+],
 "JP|北向き LIVECAM OSAKA 東海道本線 JR京都線 ・おおさか東線 梅田貨物線 ライブカメラ 4KUHD": null,
 "JP|名古屋駅": [
 35.1726,
@@ -91,6 +146,10 @@
 ],
 "JP|大阪環状線・梅田貨物線ライブカメラ Osaka": null,
 "JP|大阪環状線・梅田貨物線ライブカメラ Osaka, JAPAN": null,
+"JP|大阪駅": [
+34.7019,
+135.4944
+],
 "JP|小田原駅": [
 35.2558,
 139.1567
@@ -133,6 +192,10 @@
 35.6551,
 139.7571
 ],
+"JP|湯野上温泉駅": [
+37.304,
+139.8953
+],
 "JP|福井県": [
 35.9264,
 136.6068
@@ -140,6 +203,18 @@
 "JP|福島駅": [
 34.695,
 135.4874
+],
+"JP|能登鹿島駅": [
+37.1802,
+136.8982
+],
+"JP|草津駅": [
+35.0223,
+135.9623
+],
+"JP|赤羽駅": [
+35.7789,
+139.7202
 ],
 "JP|郡山": [
 37.3985,
@@ -168,6 +243,9 @@
 52.3789,
 4.9006
 ],
+"NL|Station Amsterdam Centraal Dijksgracht": null,
+"NL|Station Amsterdam Centraal Dijksgracht, Livestream": null,
+"NL|Station Amsterdam Centraal Dijksgracht, Livestream ProRail": null,
 "NL|Twello": [
 52.2383,
 6.1007
@@ -188,10 +266,15 @@
 37.7594,
 -77.4807
 ],
+"US|BNSF Railway Yard in Barstow, California": null,
 "US|BNSF Railway Yard in Belen, New Mexico": null,
 "US|Barrett, MN": [
 45.9105,
 -95.8903
+],
+"US|Barstow": [
+34.8986,
+-117.0244
 ],
 "US|Barstow, CA": [
 34.8986,
@@ -215,6 +298,10 @@
 "US|Calmar, IA": [
 43.1828,
 -91.8648
+],
+"US|Chehalis, Washington": [
+46.66,
+-122.9634
 ],
 "US|Chesterton, Indiana": [
 41.6107,
@@ -291,9 +378,17 @@
 40.0861,
 -105.9395
 ],
+"US|Grandy, MN": [
+45.6352,
+-93.1953
+],
 "US|Greeley, Colorado": [
 40.4233,
 -104.7091
+],
+"US|Houston, Texas": [
+29.7589,
+-95.3677
 ],
 "US|Indio, CA": [
 33.7193,
@@ -387,6 +482,10 @@
 47.7093,
 -121.3606
 ],
+"US|Spartanburg, South Carolina": [
+34.9498,
+-81.932
+],
 "US|Spokane, Washington": [
 47.6572,
 -117.4235
@@ -399,6 +498,10 @@
 "US|Tucson, Arizona": [
 32.2229,
 -110.9748
+],
+"US|Waukesha, WI": [
+43.0623,
+-88.3124
 ],
 "US|Waupaca, WI": [
 44.4928,
