@@ -527,3 +527,8 @@ body .otl-tile img, body .otl-tile:hover img { filter: none !important; opacity:
 
 /* the glossary and the in-depth sections use the full content width, so their right edge lines up with the photos */
 body .ot-gloss, body .ot-deep { max-width: none; }
+
+/* hero text: every line starts at the same left edge (the lead paragraph sat centred inside .hero-text) */
+body .hero .hero-text { text-align: left !important; margin-left: 0 !important; max-width: 760px; }
+body .hero .hero-text > *, body .hero .hero-text .lead, body .hero .hero-text p { margin-left: 0 !important; margin-right: 0 !important; text-align: left !important; }
+body .hero .hero-text .actions { justify-content: flex-start !important; }
