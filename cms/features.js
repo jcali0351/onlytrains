@@ -1315,7 +1315,7 @@
         return '<a class="otl-tile" data-i="' + i + '" href="' + esc(x.href) + '" title="' + esc(x.t) + '"' + (copy ? ' aria-hidden="true" tabindex="-1"' : "") + '><img loading="eager" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
       };
       var sec = document.createElement("section"); sec.className = "ot-logos"; sec.setAttribute("aria-label", "Railway companies in Only Trains");
-      sec.innerHTML = '<div class="wrap"><p class="otl-h"><b>Railways from around the world</b>, past and present <a href="railroads.html">US railroads</a> · <a href="world-trains.html#set=railways">World railways</a></p></div>' +
+      sec.innerHTML =
         '<div class="otl-row"><div class="otl-track">' + Lg.map(function (x, i) { return tile(x, i, false); }).join("") + Lg.map(function (x, i) { return tile(x, i, true); }).join("") + "</div></div>";
       sec.addEventListener("error", function (e) {
         if (e.target.tagName !== "IMG") return;
