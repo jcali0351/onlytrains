@@ -1,0 +1,75 @@
+{
+ "title": "Interlockings: Making Conflicting Moves Impossible",
+ "seo_title": "Railroad Interlocking Explained: Towers, Levers, Relays and Computer Control",
+ "seo_description": "What an interlocking is: the system that ties signals and switches together so trains cannot be routed into conflict, from mechanical lever towers to relay and computer interlockings.",
+ "lead": "An interlocking is an arrangement of signals and switches linked together so that they can only be set in combinations that are safe. If a route is set for one train, the interlocking prevents any conflicting route from being set until the first train has passed. It is one of the oldest and most important safety systems on any railway, and the word is also used for the places where it is installed.",
+ "sections": [
+  {
+   "h": "The problem interlockings solve",
+   "p": [
+    "Wherever tracks join, cross or divide, there is a risk of collision. At a junction, a signalman might set the switches for a train to turn off the main line, then mistakenly clear the signal for a train on the main line too. In the early days of railways, safety depended entirely on the signalman getting every move right, and mistakes caused terrible accidents.",
+    "Interlocking makes those mistakes physically or electrically impossible. A signal cannot be cleared unless every switch on its route is set and locked in the correct position, and a switch cannot be moved while a signal over it is cleared or a train is on it. Routes that would conflict cannot be set at the same time."
+   ]
+  },
+  {
+   "h": "Mechanical interlocking",
+   "p": [
+    "The first interlockings were mechanical. In a signal box or interlocking tower, a row of large levers controlled the switches and signals through rods and wires running out along the track. Beneath the levers, a locking frame of sliding bars and tappets made it impossible to pull a lever unless the levers it depended on were already in the correct position. A signal lever would not move until the switch levers for its route had been reversed and locked.",
+    "Mechanical interlocking was developed in Britain in the 1850s and 1860s, with John Saxby among its pioneers, and spread rapidly around the world. In North America, the Union Switch and Signal Company and others built interlocking machines, and towers with rows of levers stood at junctions, crossings and terminals across the continent. Each tower was staffed around the clock by operators, often called towermen, who also handed up train orders and reported passing trains to the dispatcher."
+   ]
+  },
+  {
+   "h": "Power and relay interlocking",
+   "p": [
+    "As railways grew busier, mechanical levers were replaced by power interlocking, in which small levers or switches in the tower controlled electric or pneumatic motors that moved the switches and signals. The locking moved too, from steel bars to electrical relays. A relay interlocking uses hundreds or thousands of relays, wired together so that the logic of which routes may be set is built into the circuits themselves.",
+    "Relay interlockings also brought track circuits into the logic, so that the interlocking knows where trains are. A switch cannot be moved while a train is standing on it, and a route stays locked until the train has passed through. Large terminals such as New York's Penn Station and Grand Central Terminal had huge relay interlockings controlled from panels showing the entire track layout."
+   ]
+  },
+  {
+   "h": "Computer-based interlocking",
+   "p": [
+    "Today, new interlockings are usually computer-based, or solid-state, using redundant computers running carefully verified software to apply the same safety rules. Computer interlockings are smaller and cheaper to change than relay rooms full of equipment, and they can be controlled remotely from a dispatching center hundreds of miles away. They are designed so that any failure leads to a safe state: signals at stop and switches locked.",
+    "Most interlockings in North America are now remotely controlled, part of centralized traffic control systems. The towers that once stood at every junction have largely closed, though many survive as historic buildings, and a few still operate on busy corridors and in terminals."
+   ]
+  },
+  {
+   "h": "Interlocking as a place",
+   "p": [
+    "In North American railroad language, an interlocking is also the location itself: the stretch of track at a junction or crossover controlled by interlocked signals and switches. Railroads give each interlocking a name, often a short code or a nearby place name, and timetables and rulebooks refer to trains approaching, passing or stopping at a named interlocking. On the Northeast Corridor, for example, interlockings have names like Zoo, near the Philadelphia Zoo, and Harold, in Queens, New York, one of the busiest interlockings in North America.",
+    "Special rules apply within interlocking limits, marked by home signals at each entrance. Trains may not enter without a signal or the dispatcher's permission, and maintenance work inside an interlocking requires coordination with the signal department and the dispatcher."
+   ]
+  },
+  {
+   "h": "Interlocking at grade crossings of railways",
+   "p": [
+    "Where two railways cross at grade, at a diamond, interlocking is particularly important. Historically, the law in many states required trains to stop before crossing another railroad unless the crossing was protected by an interlocking. Railroads built towers at these crossings, and the signals for one railroad could only be cleared when the signals for the other were at stop. Many famous towers, such as those at Rochelle and Joliet in Illinois, guarded railroad crossings of this kind; today most such crossings are controlled automatically, with the first train to arrive getting the signal."
+   ]
+  },
+  {
+   "h": "Seeing an interlocking",
+   "p": [
+    "Look for clusters of switches and crossovers with signals at each entrance, often near junctions and stations. Old towers, many preserved as museums or landmarks, show where operators once worked; some museum towers keep their lever frames, and a few let visitors try the levers and feel the locking at work. Inside, model boards with lights for each track circuit show how operators followed trains through their territory, long before computer screens."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is an interlocking on a railroad?",
+   "a": "A system that links signals and switches so they can only be set in safe combinations, preventing conflicting routes. The word also names the track location it controls."
+  },
+  {
+   "q": "What was an interlocking tower?",
+   "a": "A building at a junction or crossing where operators controlled interlocked switches and signals with levers, before most interlockings were controlled remotely."
+  },
+  {
+   "q": "Are interlockings still used?",
+   "a": "Yes. Every junction and crossover on a signaled railway is protected by an interlocking, now usually relay or computer-based and controlled from a dispatching center."
+  }
+ ],
+ "links": [
+  ["Glossary: Signal", "glossary-signal.html"],
+  ["Glossary: Switch", "glossary-switch.html"],
+  ["Glossary: Dispatcher", "glossary-dispatcher.html"],
+  ["Glossary: Junction", "glossary-junction.html"]
+ ]
+}

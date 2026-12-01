@@ -1,0 +1,74 @@
+{
+ "title": "Grades: Why Railways Hate Hills",
+ "seo_title": "Railroad Grades Explained: Percent Grade, Ruling Grades and Mountain Railroading",
+ "seo_description": "What a railroad grade is, how percent grade is measured, why a 1 percent grade matters so much to a train, ruling grades, famous mountain grades and how railways climb them.",
+ "lead": "A grade is the slope of a railway line, the rise or fall of the track over distance. Because steel wheels on steel rails have so little grip and trains are so heavy, even a gentle-looking slope can make an enormous difference to how much a train can pull. Grades have shaped where railways were built, how trains are run and what locomotives they need.",
+ "sections": [
+  {
+   "h": "Measuring a grade",
+   "p": [
+    "In North America, grades are expressed as a percentage: the number of feet the track rises or falls in every hundred feet of distance. A 1 percent grade climbs one foot in a hundred, or 52.8 feet in a mile. A 2 percent grade climbs twice that. In Britain and many other countries, grades are often given as a ratio, such as 1 in 100, which is the same as 1 percent, or 1 in 50, which is 2 percent. European engineers also use per mille, parts per thousand, so a 1 percent grade is 10 per mille.",
+    "To a driver used to roads, these numbers sound tiny. Highways commonly have grades of 5 or 6 percent, and city streets can be much steeper. But a railway main line with a sustained 2 percent grade is considered steep, and anything above about 2.5 percent is exceptional for an adhesion railway carrying heavy freight."
+   ]
+  },
+  {
+   "h": "Why a small slope matters so much",
+   "p": [
+    "On level track, it takes surprisingly little force to keep a train rolling: steel wheels on steel rails have very low rolling resistance, which is the great advantage of railways. Roughly speaking, a freight train on straight, level track needs only a few pounds of force for every ton it weighs. On a grade, however, the train must also lift its own weight, and each 1 percent of grade adds about twenty pounds of resistance for every ton of train.",
+    "That means a 1 percent grade can multiply the force needed to move a train several times over compared with level track. A locomotive that can easily haul a long, heavy train across the plains might only manage a fraction of that tonnage up a 2 percent grade. The limit is not just engine power but adhesion: the grip of the driving wheels on the rails, which depends on the locomotive's weight. Beyond that limit, the wheels simply slip."
+   ]
+  },
+  {
+   "h": "The ruling grade",
+   "p": [
+    "The steepest grade on a section of railway, which limits how heavy a train can be without extra help, is called the ruling grade. Railways plan their trains around it. If a division has one stretch of 1.5 percent grade and everything else is gentler, every train on the division must be sized for that one hill, or must have helper locomotives added there.",
+    "Much of the history of railway engineering is a battle to lower ruling grades. Engineers built long detours around hills, tunnels through mountains, cuts and fills to smooth out the landscape, and spirals and loops that gain height gradually. Railroads spent fortunes on line relocations that shaved a few tenths of a percent from a ruling grade, because the savings in locomotives, fuel and crews over decades of operation were enormous."
+   ]
+  },
+  {
+   "h": "Famous mountain grades",
+   "p": [
+    "North America's mountain railroads include some legendary grades. The Pennsylvania Railroad's line over the Allegheny Mountains climbs around Horseshoe Curve near Altoona, Pennsylvania, completed in 1854, which lets the railroad gain height on a manageable grade of about 1.8 percent by curving around a valley. In California, the Tehachapi Loop, completed in 1876, carries the line over itself in a spiral to gain height, and Cajon Pass in the San Bernardino Mountains has main lines with grades of up to about 3 percent.",
+    "The steepest standard gauge main line grade in the United States was long Norfolk Southern's Saluda Grade in North Carolina, which reached about 4.7 percent; it has been out of service since 2001. The Canadian Pacific's original line through Kicking Horse Pass in British Columbia, the Big Hill, had grades of about 4.5 percent until the Spiral Tunnels, opened in 1909, reduced them to about 2.2 percent by looping the line inside two mountains."
+   ]
+  },
+  {
+   "h": "Going down is hard too",
+   "p": [
+    "Descending a grade is as demanding as climbing one. A heavy train on a long downgrade wants to accelerate, and the engineer must hold its speed for miles without overheating the brake shoes or wheels. Engineers use dynamic braking on the locomotives, combined with careful use of the train's air brakes, and in steep territory railroads set lower speed limits for heavy trains. Runaway trains on mountain grades have caused some of the worst accidents in railroad history.",
+    "In the steam era, crews descending steep grades used retainer valves on each car, which held some air in the brake cylinders while the brake pipe was recharged, and brakemen sometimes set handbrakes on cars before the descent. Modern trains have better brakes and dynamic braking, but downgrades remain among the most carefully managed parts of the railway."
+   ]
+  },
+  {
+   "h": "Beyond adhesion: rack and cable railways",
+   "p": [
+    "Where grades are steeper than adhesion can handle, railways use other methods. Rack railways have a toothed rail between the running rails, engaged by a cog wheel on the locomotive, and can climb grades of 25 percent or more. The Mount Washington Cog Railway in New Hampshire, opened in 1869, climbs grades of up to about 37 percent, and the Pilatus Railway in Switzerland reaches 48 percent. Funiculars and cable railways haul cars up even steeper slopes with cables."
+   ]
+  },
+  {
+   "h": "Reading grades in the field",
+   "p": [
+    "Many railways mark changes of grade with lineside grade posts, small signs showing the grade in each direction from that point. Railfans can also read grades from the trains themselves: watch for helper locomotives added at the foot of a climb, freight trains slowing to a crawl as they near a summit, and the roar of dynamic brakes on the way down. Places like Horseshoe Curve, Tehachapi and Cajon are popular with photographers precisely because grades slow the trains and show them working hard."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a 1 percent grade mean?",
+   "a": "The track rises or falls one foot for every hundred feet of distance, or 52.8 feet per mile."
+  },
+  {
+   "q": "What is the steepest grade a train can climb?",
+   "a": "Conventional adhesion railways rarely exceed about 4 to 5 percent, and heavy freight main lines are usually kept under about 2.2 percent. Rack railways can climb 25 to 48 percent."
+  },
+  {
+   "q": "What is a ruling grade?",
+   "a": "The steepest grade on a section of railway, which limits the maximum weight a train can haul there without extra locomotives."
+  }
+ ],
+ "links": [
+  ["Glossary: Helper", "glossary-helper.html"],
+  ["Glossary: Air brake", "glossary-air-brake.html"],
+  ["Glossary: Geared locomotive", "glossary-geared-locomotive.html"]
+ ]
+}

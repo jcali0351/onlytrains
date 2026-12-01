@@ -1,0 +1,74 @@
+{
+ "title": "Hopper Cars: Built to Empty Themselves",
+ "seo_title": "Railroad Hopper Cars Explained: Open Hoppers, Covered Hoppers and How They Unload",
+ "seo_description": "Hopper cars explained: open hoppers for coal and stone, covered hoppers for grain, plastics and cement, how gates and gravity unloading work, and why they dominate bulk freight.",
+ "lead": "A hopper car is a freight car designed to unload through doors or gates in its floor, letting gravity do the work. Hoppers carry the bulk commodities that move in the greatest volumes on North American railroads: coal, grain, crushed stone, sand, fertilizer, cement and plastic pellets. They come in two great families, open hoppers and covered hoppers.",
+ "sections": [
+  {
+   "h": "How a hopper unloads",
+   "p": [
+    "The defining feature of a hopper is its sloped floor. Inside, the car is shaped into one or more funnel-like bays, each sloping down to a gate or door at the bottom. When the gates open over a pit or conveyor, the load slides out under its own weight. A car carrying a hundred tons of coal or grain can empty in minutes, with no one needing to shovel or lift anything.",
+    "That simple idea made hoppers enormously efficient. Before hoppers, coal was shoveled out of gondolas by hand, a slow, exhausting job. Hoppers let railroads and their customers handle bulk materials at a speed that made modern power stations, steel mills and grain export terminals possible."
+   ]
+  },
+  {
+   "h": "Open hoppers",
+   "p": [
+    "Open hoppers have no roof and carry materials that can tolerate the weather: coal, coke, crushed stone, gravel, iron ore and similar products. They are loaded from above, usually by a chute or loader at a mine or quarry, and unloaded through bottom doors, often while the train creeps slowly over a trestle or pit. Two-bay, three-bay and four-bay designs are common, with the number of bays referring to the number of discharge hoppers under the car.",
+    "On coal routes, open hoppers run in unit trains of more than a hundred cars, cycling endlessly between mines and power plants. Some coal unloads through rotary dumpers instead, which grip a gondola-style car and turn it upside down, but hopper cars with automatic doors that open as the train moves over the unloading pit remain widely used, especially for coal and ballast."
+   ]
+  },
+  {
+   "h": "Covered hoppers",
+   "p": [
+    "Covered hoppers have a roof with hatches along the top for loading, and gates beneath for unloading, and they protect their contents from rain and contamination. They are the workhorses for grain, flour, sugar, corn syrup ingredients, plastic pellets, cement, sand, potash, fertilizer and many chemicals. Long trains of covered hoppers moving grain from the Great Plains to export ports on the Gulf of Mexico and the Pacific Northwest are among the most familiar sights in North American railroading.",
+    "Covered hoppers vary greatly in size according to the density of what they carry. Cement and sand are heavy, so the cars that carry them are short and squat, filling to their weight limit in a small volume. Grain is lighter, so grain hoppers are larger. Plastic pellets are lighter still, and cars built for them are among the largest covered hoppers, with a capacity of more than 5,800 cubic feet. You can often guess what a covered hopper carries from its size."
+   ]
+  },
+  {
+   "h": "Gates and unloading systems",
+   "p": [
+    "Open hoppers usually have hinged doors that swing down, controlled by levers or by an automatic system that opens them as the car passes over the pit. Covered hoppers usually have sliding gravity gates, opened with a bar or a powered tool, or pneumatic outlets, sealed fittings to which a hose is connected so that the product can be blown out by air. Pneumatic unloading is used for fine powders like flour and plastic pellets, which must be kept clean and away from moisture.",
+    "Unloading can be helped by vibrators that shake the car to get sticky or frozen loads moving. In winter, coal and wet materials can freeze into a solid mass, and receiving plants use thaw sheds or heaters to loosen them."
+   ]
+  },
+  {
+   "h": "A brief history",
+   "p": [
+    "Hopper cars appeared in the nineteenth century on coal-hauling railroads in Pennsylvania and elsewhere, first built of wood and later steel. The Pennsylvania Railroad and the coal railroads of the Appalachians built enormous fleets of steel hoppers in the early twentieth century. Covered hoppers came later: early cement-carrying cars appeared in the 1930s, and the large modern grain hopper became common in the 1960s, when railroads won back grain traffic from boxcars, which had to be laboriously loaded and unloaded through their side doors.",
+    "Aluminum hoppers, much lighter than steel, became popular for coal from the 1980s onward, allowing each car to carry more tons within the same total weight limit. Today's cars are typically rated for a gross weight of 286,000 pounds, the North American standard for heavy freight cars."
+   ]
+  },
+  {
+   "h": "Hoppers around the world",
+   "p": [
+    "Every railway that carries bulk freight uses hopper wagons. In Europe they are classed as F wagons for open hoppers and U or T wagons for specialized covered hoppers and wagons with opening roofs. Australia's iron ore lines in the Pilbara run some of the heaviest trains in the world, with ore cars carrying well over a hundred tonnes each, and China and India move enormous quantities of coal in hopper wagons. The principle everywhere is the same: let gravity do the unloading."
+   ]
+  },
+  {
+   "h": "Spotting hopper cars",
+   "p": [
+    "Open hoppers are easy to recognize by their open tops and the sloped chutes visible beneath them; loaded coal hoppers show a black heap above the sides. Covered hoppers have a smooth roof with a row of hatches and sloping bays underneath. Look at their size to guess their load, and read the lettering on the side, which often includes the owner, a lessor's name or a shipper's logo, along with the car's capacity in cubic feet."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between a hopper car and a gondola?",
+   "a": "A hopper unloads through gates or doors in its sloped floor using gravity; a gondola has a flat floor and is unloaded by tipping it over or lifting the load out from above."
+  },
+  {
+   "q": "What do covered hoppers carry?",
+   "a": "Dry bulk products that must be kept dry and clean, such as grain, flour, sugar, plastic pellets, cement, sand, potash and fertilizer."
+  },
+  {
+   "q": "How much does a hopper car hold?",
+   "a": "Most modern North American hoppers carry roughly 100 to 115 tons of product, within a gross weight limit of 286,000 pounds for car and load together."
+  }
+ ],
+ "links": [
+  ["Glossary: Unit train", "glossary-unit-train.html"],
+  ["Glossary: Boxcar", "glossary-boxcar.html"],
+  ["Glossary: Tank car", "glossary-tank-car.html"]
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Helpers: Extra Locomotives for the Hard Climbs",
+ "seo_title": "Helper Locomotives Explained: Pushers, Mid-Train Helpers and Distributed Power",
+ "seo_description": "What a helper locomotive is, why railroads add pushers on mountain grades, how helpers are cut in and out, famous helper districts and how distributed power changed the practice.",
+ "lead": "A helper is an extra locomotive added to a train to help it over a difficult stretch of line, usually a steep grade. Helpers may be placed at the front, in the middle or at the rear of a train, where they are often called pushers. For more than a century, helper districts were some of the most spectacular places to watch railroads at work.",
+ "sections": [
+  {
+   "h": "Why helpers are needed",
+   "p": [
+    "A railway division is usually mostly level or gently graded, with perhaps one mountain climb. Giving every train enough locomotives to climb that hill unaided would mean hauling idle locomotives across hundreds of miles of easy country. It is cheaper to keep a pool of helper locomotives at the foot of the grade, add them to each heavy train for the climb, and send them back down once the train has crested the summit.",
+    "Helpers also solve a mechanical problem. The couplers and draft gear at the front of a train can only withstand so much pulling force. On a steep grade, a very heavy train pulled only from the front might break a coupler. Pushing from the rear, or adding power in the middle, spreads the forces through the train and keeps them within safe limits."
+   ]
+  },
+  {
+   "h": "Pushers, mid-train helpers and lead helpers",
+   "p": [
+    "Where helpers go in the train depends on the forces involved and on local practice. Pushers at the rear were common in the steam era and remain so: they push against the rear car and are uncoupled at the summit, sometimes on the move. Mid-train helpers are cut into the train somewhere in the middle, which requires stopping, separating the train and recoupling, but spreads the forces very effectively. Lead helpers are simply added to the front, coupled ahead of the road locomotives.",
+    "In the steam era, every helper locomotive needed its own crew, who worked by whistle signals and careful timing with the head end. Starting a train with a pusher took skill: the pusher engineer had to take up slack and push at the right moment, neither too early nor too late. Today, helpers are often controlled by radio from the lead locomotive, or run by their own crew in constant radio contact with the head end."
+   ]
+  },
+  {
+   "h": "Famous helper districts",
+   "p": [
+    "Some of North America's most celebrated railroad locations are helper districts. On the Pennsylvania Railroad's main line over the Alleghenies, helpers based at Altoona pushed trains up past Horseshoe Curve to Gallitzin, and Norfolk Southern still uses helpers there. In California, Cajon Pass and the Tehachapi Loop have long seen helpers added to heavy freights. The Denver and Rio Grande Western used helpers on Soldier Summit in Utah, where a town named Helper grew up around the railroad's helper base, and on Tennessee Pass in Colorado.",
+    "In the East, the Baltimore and Ohio's Sand Patch Grade in Pennsylvania and its Seventeen Mile Grade in West Virginia were classic helper districts, as were the coal routes of the Norfolk and Western and the Virginian in the Appalachians. The Southern Pacific's line over Donner Pass in the Sierra Nevada used massive numbers of helpers in the steam era, including articulated cab-forward locomotives designed so that crews would not be choked by smoke in the long snowsheds and tunnels."
+   ]
+  },
+  {
+   "h": "Life at a helper station",
+   "p": [
+    "A helper station was a small railroad world of its own. It needed engine facilities to service the helpers, tracks where they could wait and turn, crews on call around the clock, and often a wye or turntable. Helper crews spent their days shuttling up the hill behind heavy trains and drifting back down light, sometimes making several round trips a shift. In the steam era, the sound of a road engine and a pusher working hard together, their exhausts echoing off the mountainsides, was a sound railfans traveled great distances to hear."
+   ]
+  },
+  {
+   "h": "Distributed power",
+   "p": [
+    "Modern technology has changed helper operations. Distributed power systems allow remote-controlled locomotives placed in the middle or at the rear of a train to be operated by radio from the lead cab, with no crew aboard. Many long trains now carry distributed power units for their whole journey, providing the extra pulling and braking force on grades without the need to stop and add helpers. Coal, grain and intermodal trains on western railroads often run with power at both ends.",
+    "As a result, many traditional helper districts have reduced or ended their helper operations, though helpers are still used where trains do not have enough power for a particular climb. The practice of sending a locomotive to help a stalled or underpowered train out of trouble, called a rescue or helper move, also continues."
+   ]
+  },
+  {
+   "h": "Helpers in other countries",
+   "p": [
+    "Railways around the world use helpers. In Britain they are called banking engines or bankers, and famous banks such as the Lickey Incline near Birmingham, at about 1 in 37.7 the steepest sustained main line climb in Britain, required banking engines for heavy trains for well over a century. Switzerland's Gotthard and Lötschberg lines and Austria's Semmering, built through the Alps, have long used extra locomotives on heavy freight trains, and Russia's Trans-Siberian Railway uses helpers on mountain sections."
+   ]
+  },
+  {
+   "h": "Watching helpers",
+   "p": [
+    "To see helpers at work, visit a grade with a helper base. Watch for locomotives waiting in a siding near the foot of the hill, listen for the radio calls between crews, and look for the moment when the helpers couple on or cut off. At the summit, the helpers may be uncoupled and sent back down light, sometimes running back to the base in a group to wait for the next heavy train."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a pusher locomotive?",
+   "a": "A helper locomotive placed at the rear of a train to push it up a grade, usually uncoupled at the summit."
+  },
+  {
+   "q": "Why do trains have locomotives in the middle?",
+   "a": "Locomotives in the middle or at the rear, called distributed power, spread the pulling and braking forces through a long train, reducing stress on couplers and helping on grades."
+  },
+  {
+   "q": "Is Helper, Utah named after helper locomotives?",
+   "a": "Yes. The town grew up around the Denver and Rio Grande Western's helper base, where extra locomotives were added to trains climbing to Soldier Summit."
+  }
+ ],
+ "links": [
+  ["Glossary: Grade", "glossary-grade.html"],
+  ["Glossary: Head end", "glossary-head-end.html"],
+  ["Glossary: Consist", "glossary-consist.html"]
+ ]
+}

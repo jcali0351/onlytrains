@@ -1475,4 +1475,47 @@
     }).catch(function () { /* the sections stay as text */ });
   })();
 
+  // ---------------------------------------------------------------- 32. the blog: four featured posts in the left column
+  // The blog's featured block shows one big post on the left and the rest in a column on the right, leaving the left side
+  // empty below the first post. The left column now holds four featured posts: the big one, then the next three posts that
+  // have a picture, each as a large card; the right column keeps the others.
+  (function () {
+    var feat = $(".tw-blog-feat"); if (!feat || $(".ot-blog-left", feat)) return;
+    var big = $(".tw-post-big", feat), side = $(".tw-blog-side", feat); if (!big || !side) return;
+    var left = document.createElement("div"); left.className = "ot-blog-left";
+    feat.insertBefore(left, big); left.appendChild(big);
+    var picks = Array.prototype.filter.call(side.querySelectorAll(":scope > .tw-post"), function (p) { return p.querySelector(".tw-post-pic img"); }).slice(0, 3);
+    if (picks.length < 3) picks = Array.prototype.slice.call(side.querySelectorAll(":scope > .tw-post"), 0, 3);
+    picks.forEach(function (p) { p.classList.add("ot-feat-post"); left.appendChild(p); });
+    var h = document.createElement("p"); h.className = "ot-blog-feat-k"; h.textContent = "Featured";
+    left.insertBefore(h, left.firstChild);
+  })();
+
+  // ---------------------------------------------------------------- 33. a picture for every post card
+  // Blog cards whose post has no picture get one that fits their title: photos from fold-photos.json scored by how many
+  // of their tags the title and excerpt use (no photo twice on a page), credited in the picture's title.
+  (function () {
+    var bare = Array.prototype.filter.call(document.querySelectorAll(".tw-post"), function (p) { return !p.querySelector(".tw-post-pic") && p.querySelector("h3 a"); });
+    if (!bare.length) return;
+    fetch(siteRoot() + "fold-photos.json").then(function (r) { return r.json(); }).then(function (P) {
+      var used = {};
+      Array.prototype.forEach.call(document.querySelectorAll(".tw-post-pic img"), function (im) { used[im.getAttribute("src")] = 1; });
+      bare.forEach(function (post, pi) {
+        var text = " " + post.textContent.toLowerCase().replace(/\s+/g, " ") + " ", best = null, bs = 0;
+        P.forEach(function (x, i) {
+          if (used[x.f]) return;
+          var s = 0; (x.g || []).forEach(function (t) { if (t.length > 3 && text.indexOf(" " + t) >= 0) s += t.indexOf(" ") > 0 ? 2 : 1; });
+          s += ((i * 7 + pi * 13) % 10) / 100;
+          if (s > bs) { bs = s; best = x; }
+        });
+        if (!best || bs < 1) best = P[(pi * 97) % P.length];
+        used[best.f] = 1;
+        var href = post.querySelector("h3 a").getAttribute("href");
+        var a = document.createElement("a"); a.className = "tw-post-pic"; a.href = href; a.tabIndex = -1; a.setAttribute("aria-hidden", "true");
+        a.innerHTML = '<img loading="lazy" alt="" title="Photo: ' + esc(best.c) + '" src="https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(best.f) + '?width=640">';
+        post.insertBefore(a, post.firstChild);
+      });
+    }).catch(function () { /* cards stay as they are */ });
+  })();
+
 })();

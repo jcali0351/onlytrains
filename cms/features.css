@@ -605,3 +605,14 @@ body .hero .hero-text .actions { justify-content: flex-start !important; }
 .ot-fold-pics figcaption { padding: 7px 9px; font-size: .74rem; line-height: 1.35; color: #4B5563; }
 .ot-fold-pics figcaption b { display: block; color: #1C2B3A; font-size: .82rem; }
 @media (prefers-reduced-motion: reduce) { .ot-fold.open .ot-fold-pics figure { animation: none; } .ot-fold-pics img { transition: none; } }
+
+/* the blog: four featured posts in the left column (features.js 32) */
+.tw-blog-feat .ot-blog-left { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.ot-blog-feat-k { margin: 0; font: 800 .78rem/1 var(--font-body, inherit); letter-spacing: .16em; text-transform: uppercase; color: #C96500; }
+.ot-blog-left .ot-feat-post { display: block !important; grid-template-columns: none !important; margin: 0; overflow: hidden; }
+.ot-blog-left .ot-feat-post .tw-post-pic { display: block; position: static !important; width: 100% !important; height: auto !important; aspect-ratio: 16 / 7; min-height: 0; overflow: hidden; }
+.ot-blog-left .ot-feat-post .tw-post-pic img { position: static !important; width: 100% !important; height: 100% !important; object-fit: cover; display: block; transition: transform .6s; }
+.ot-blog-left .ot-feat-post:hover .tw-post-pic img { transform: scale(1.04); }
+.ot-blog-left .ot-feat-post .tw-post-body { padding: 18px 22px 20px; }
+.ot-blog-left .ot-feat-post h3 { font-size: 1.3rem; }
+@media (prefers-reduced-motion: reduce) { .ot-blog-left .ot-feat-post .tw-post-pic img { transition: none; } }

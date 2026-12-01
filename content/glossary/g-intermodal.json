@@ -1,0 +1,75 @@
+{
+ "title": "Intermodal Freight: One Box, Many Modes",
+ "seo_title": "Intermodal Rail Freight Explained: Containers, Trailers and Terminals",
+ "seo_description": "Intermodal freight explained: how containers and trailers move between ships, trains and trucks, piggyback history, intermodal terminals, double-stack trains and why intermodal is rail's growth business.",
+ "lead": "Intermodal freight moves in containers or trailers that travel by more than one mode of transport, usually ship, train and truck, without the goods inside being handled. In North America, intermodal is one of the largest and fastest-growing businesses on the railroads, carrying everything from imported electronics and clothing to parcels and groceries.",
+ "sections": [
+  {
+   "h": "The idea",
+   "p": [
+    "The principle of intermodal transport is simple: put the cargo in a standard box once, and move the box rather than the cargo. A container loaded at a factory in Asia can cross the Pacific on a ship, be lifted onto a train at a port in California, ride two thousand miles to Chicago, and be delivered to a warehouse on a truck, all without anyone touching the goods inside. Each mode does what it does best: ships and trains for long distances at low cost, trucks for the first and last few miles.",
+    "Railroads are especially efficient at the long middle part of the journey. One train can carry hundreds of containers or trailers with a crew of two, using a fraction of the fuel the same freight would need on the highway, which is why intermodal has grown into a cornerstone of North American freight."
+   ]
+  },
+  {
+   "h": "From piggyback to double-stack",
+   "p": [
+    "Intermodal rail began with piggyback service, carrying highway trailers on flatcars, known as trailer-on-flatcar or TOFC. Railroads experimented with it early in the twentieth century, but it took off in the 1950s, when the Pennsylvania Railroad's Trailer Train Company, later TTX, began building standard flatcars for trailers. Trucking companies and railroads came to cooperate, with the railroad handling the long haul and trucks the local delivery.",
+    "Containers transformed the business. After container shipping spread across the oceans in the 1960s and 1970s, railroads began carrying containers on flatcars, then on specialized well cars stacked two high. The double-stack train, launched commercially in 1984, made intermodal dramatically cheaper and helped make the West Coast ports gateways for Asian imports to the whole continent."
+   ]
+  },
+  {
+   "h": "International and domestic intermodal",
+   "p": [
+    "North American intermodal traffic falls into two main types. International intermodal moves the 20-foot and 40-foot containers used on ocean ships, between ports and inland destinations. Domestic intermodal moves freight within North America, mostly in 53-foot domestic containers and highway trailers, competing directly with long-haul trucking.",
+    "Many of the largest customers of domestic intermodal are trucking companies and logistics firms, such as J.B. Hunt, which owns a large fleet of domestic containers and contracts with railroads for the rail portion of the move. Parcel carriers like UPS have long been among the railroads' biggest intermodal customers, running trailers and containers on fast trains between hubs."
+   ]
+  },
+  {
+   "h": "Intermodal terminals",
+   "p": [
+    "Containers and trailers are transferred between trucks and trains at intermodal terminals, sometimes called ramps or hubs. A modern terminal has long tracks where trains are loaded and unloaded, lift equipment, parking for containers and chassis, and automated gates where trucks are checked in and out with cameras and scanners. Large terminals can handle hundreds of thousands or even more than a million lifts a year.",
+    "The lift equipment ranges from rubber-tired gantry cranes that straddle several tracks and rows of containers, to wide-span electric cranes running on rails, to mobile machines called side loaders and reach stackers. At ports, on-dock rail yards allow containers to move directly between ships and trains, saving a truck trip through crowded city streets."
+   ]
+  },
+  {
+   "h": "Running intermodal trains",
+   "p": [
+    "Intermodal trains are the express freights of the railroad. Because they compete with trucks, they run on tight schedules, often at the highest freight speeds allowed, and railroads give them priority over slower bulk trains. Major intermodal corridors include BNSF's Southern Transcon between Los Angeles and Chicago, Union Pacific's routes from the West Coast to Chicago and Texas, Norfolk Southern's Crescent and Heartland Corridors, CSX's routes linking East Coast ports and the Midwest, and Canadian National's line from Prince Rupert to Chicago.",
+    "Intermodal trains are typically long, often more than two miles, and are frequently powered by distributed power units in the middle or rear. Their schedules are built around the cutoff times when trucks must deliver containers to the terminal and the availability times when they can collect them at the other end."
+   ]
+  },
+  {
+   "h": "Intermodal around the world",
+   "p": [
+    "Intermodal rail is important worldwide. In Europe, container trains link ports such as Rotterdam, Hamburg and Antwerp with inland terminals across the continent, and some trains carry entire highway trucks on low-floor wagons through the Alps. Trains between China and Europe carry containers across Asia in about two to three weeks, faster than ships and cheaper than aircraft. India, Australia and many other countries are expanding container rail to relieve crowded roads and ports."
+   ]
+  },
+  {
+   "h": "Watching intermodal",
+   "p": [
+    "Intermodal trains are easy to spot: long strings of containers, often stacked two high, or trailers riding on flatcars, painted in the colors of shipping lines, trucking companies and leasing firms. Count the different names and you will see how many companies depend on the railroad. Busy intermodal main lines can see a train every half hour or less, especially near Chicago, the hub where most transcontinental intermodal traffic is exchanged between the eastern and western railroads."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does intermodal mean in rail?",
+   "a": "Freight carried in containers or trailers that move between ships, trains and trucks without the goods inside being unloaded."
+  },
+  {
+   "q": "What is piggyback service?",
+   "a": "The carriage of highway trailers on railway flatcars, also called trailer-on-flatcar or TOFC, the original form of intermodal rail freight."
+  },
+  {
+   "q": "Why do railroads carry containers?",
+   "a": "Trains can move large numbers of containers over long distances at lower cost and with less fuel than trucks, while trucks handle the short local legs."
+  }
+ ],
+ "links": [
+  ["Glossary: Container", "glossary-container.html"],
+  ["Glossary: Double-stack", "glossary-double-stack.html"],
+  ["Glossary: Well car", "glossary-well-car.html"],
+  ["Glossary: Flatcar", "glossary-flatcar.html"]
+ ]
+}

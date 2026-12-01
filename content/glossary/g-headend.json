@@ -1,0 +1,83 @@
+{
+ "title": "Head End: The Front of the Train and the Power It Carries",
+ "seo_title": "Head End Explained: Head-End Power, Head-End Traffic and the Front of the Train",
+ "seo_description": "What railroaders mean by the head end: the locomotives at the front of a train, head-end power for passenger cars, and the mail and express traffic once carried up front.",
+ "lead": "In railroad language, the head end is the front of a train: the locomotives and the cars right behind them. The phrase turns up in several important terms, from head-end power, which supplies electricity to passenger cars, to head-end traffic, the mail and express that once rode at the front of passenger trains.",
+ "sections": [
+  {
+   "h": "The head end and the rear end",
+   "p": [
+    "Railroaders divide a train into the head end and the rear end. The head-end crew are the people in the locomotive cab, traditionally the engineer and the head brakeman or, today, the conductor. In the days of cabooses, the rear-end crew were the conductor and flagman riding at the back. Radio calls between crew members still often refer to the head end and the rear end, and a dispatcher may ask a crew to confirm that the head end is clear of a switch or crossing.",
+    "On a long freight train, the head end may be well over a mile from the rear, and events at one end take time to reach the other. Slack running in or out, a brake application or an emergency stop all begin at one end and travel along the train, which is why engineers think carefully about what is happening at both ends."
+   ]
+  },
+  {
+   "h": "Head-end power",
+   "p": [
+    "Passenger cars need electricity for lights, heating, air conditioning, kitchens, doors and outlets. Head-end power, or HEP, supplies it from the locomotive at the head end through electrical cables running the length of the train. In North America, HEP is typically supplied as three-phase alternating current at 480 volts. The locomotive either has a separate generator for the purpose or draws power from its main engine-driven alternator, which reduces the power available for traction.",
+    "Before HEP became standard, North American passenger cars were heated by steam piped back from a steam generator in the locomotive, and electricity came from generators driven by the cars' own axles, charging batteries. Steam heat lines leaked and froze, axle generators gave no power when the train stood still, and air conditioning required heavy equipment under each car. Amtrak converted its fleet to head-end power in the 1970s and 1980s, which greatly improved reliability and comfort.",
+    "Today, almost every locomotive-hauled passenger train in North America uses head-end power. Commuter locomotives, Amtrak's long-distance diesels and the cars they haul are all built around it, and a locomotive with a failed HEP system leaves a train dark and without heat or air conditioning even if it can still move."
+   ]
+  },
+  {
+   "h": "Head-end cars and traffic",
+   "p": [
+    "For much of the twentieth century, passenger trains earned a large share of their revenue not from passengers but from head-end traffic: mail, express parcels, newspapers, baggage and perishable goods, carried in cars coupled directly behind the locomotive. Railway post office cars, where postal clerks sorted mail on the move, baggage cars, express cars and refrigerated express cars were all head-end cars.",
+    "Head-end traffic was so important that some trains were mainly mail and express runs with a coach or two for passengers. When the United States Post Office moved first-class mail to airlines and trucks in the late 1960s, the loss of mail contracts helped push many passenger trains into deficit and contributed to the end of private passenger service and the creation of Amtrak in 1971. Amtrak itself carried mail and express for a time in later decades, but gave up most of that business in the early 2000s."
+   ]
+  },
+  {
+   "h": "Head-end power on commuter and corridor trains",
+   "p": [
+    "Commuter railroads lean on head-end power harder than anyone. A rush-hour train of bilevel coaches packed with passengers needs heating in a Chicago winter and air conditioning in a New Jersey summer, along with lighting, doors and public address systems, and all of it comes from the locomotive. Some commuter locomotives have a separate diesel generator set dedicated to head-end power, so the main engine can give all its power to moving the train; others draw it from the main engine, and the locomotive's tractive power drops when the train's electrical load is high.",
+    "Electric locomotives supply head-end power too, converting it from the overhead line. On the Northeast Corridor, Amtrak's ACS-64 locomotives feed the Northeast Regional's coaches this way, and when a train changes from diesel to electric power at a station such as New York or Washington, the passengers may notice the lights flicker as the supply is handed over."
+   ]
+  },
+  {
+   "h": "Why mail rode at the front",
+   "p": [
+    "Placing mail and express cars at the head end had practical reasons. Those cars were loaded and unloaded at stations without disturbing the passenger cars, and they could be set out or picked up at intermediate stations quickly, with the locomotive switching them on and off the front. Keeping them together also simplified the flow of baggage and mail carts along the platform, and kept passengers from walking through working cars."
+   ]
+  },
+  {
+   "h": "The head end on modern freight trains",
+   "p": [
+    "On freight trains, the head end is where most of the power is, but no longer all of it. Distributed power places remotely controlled locomotives in the middle or at the rear of long trains, controlled by radio from the head end. This spreads the pulling and braking forces through the train, reducing stress on couplers and making very long trains practical. The locomotives at the front are still called the head-end consist, and the engineer controls the whole train from the lead cab."
+   ]
+  },
+  {
+   "h": "Spotting head-end equipment",
+   "p": [
+    "On an Amtrak long-distance train, look at the first cars behind the locomotives: you may see a baggage car, and on some trains a crew dormitory car. On the locomotive, look for the heavy electrical jumper cables connecting it to the train, which carry the head-end power. At heritage railways, preserved railway post office cars and baggage cars are often displayed with their original fittings, and some are open to visitors, showing the sorting racks where postal clerks once worked through the night."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is head-end power on a train?",
+   "a": "Electricity supplied from the locomotive to the passenger cars through cables along the train, for lighting, heating, air conditioning and other needs. In North America it is usually 480-volt three-phase AC."
+  },
+  {
+   "q": "What was head-end traffic?",
+   "a": "Mail, express parcels, newspapers and baggage carried in cars at the front of passenger trains, once a major source of passenger train revenue."
+  },
+  {
+   "q": "What does head end mean on a freight train?",
+   "a": "The front of the train: the lead locomotives and the cars just behind them, where the engineer controls the train."
+  }
+ ],
+ "links": [
+  [
+   "Glossary: Consist",
+   "glossary-consist.html"
+  ],
+  [
+   "Glossary: Long-distance train",
+   "glossary-long-distance-train.html"
+  ],
+  [
+   "Glossary: Amtrak",
+   "glossary-amtrak.html"
+  ]
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": "Hotboxes: When a Bearing Overheats",
+ "seo_title": "Hotbox Explained: Overheated Railroad Bearings and Wayside Detectors",
+ "seo_description": "What a hotbox is, why plain journal bearings overheated, how roller bearings and wayside hot bearing detectors made trains safer, and what happens when a detector finds one.",
+ "lead": "A hotbox is an overheated wheel bearing on a railway car. For a century it was one of the most common causes of delays and derailments, and spotting a smoking journal box was a central duty of train crews. Roller bearings and electronic detectors beside the track have made hotboxes much rarer, but railways still watch for them on every train.",
+ "sections": [
+  {
+   "h": "Where the name comes from",
+   "p": [
+    "Each axle of a railway car turns in bearings at its ends, outside the wheels. On older cars, the end of the axle, called the journal, rested on a brass or bronze bearing inside a metal housing called a journal box. The box was packed with cotton or wool waste soaked in oil, which wicked lubricant up to the journal as the axle turned. When the packing dried out or slipped, the oil ran low, or dirt and water got in, friction rose quickly and the bearing overheated. The journal box grew hot, and the oil-soaked packing began to smoke and sometimes burst into flame. That was a hotbox.",
+    "If the train kept going, the bearing could melt and the journal could overheat until the steel weakened and the end of the axle broke off, a failure called a burnt-off journal. The car would then drop onto the track and could derail the train."
+   ]
+  },
+  {
+   "h": "Watching for hotboxes",
+   "p": [
+    "In the era of friction bearings, train crews constantly watched for hotboxes. The crew in the caboose looked along the train on curves, the head-end crew looked back, and operators at stations and towers watched passing trains, ready to warn the crew by signal or telegraph. Smoke, the smell of burning oil and a red glow at night were telltale signs. Crews carried packing and oil to treat minor hotboxes, and a car with a serious one was set out at the next siding.",
+    "Car inspectors, called car knockers, checked and re-oiled journal boxes at terminals, lifting the lids to look at the packing. Because North America had well over a million freight cars, each with eight bearings, keeping them all lubricated was an endless task."
+   ]
+  },
+  {
+   "h": "Roller bearings",
+   "p": [
+    "The great solution was the roller bearing, a sealed bearing with steel rollers running between hardened races, packed with grease and requiring almost no attention. Roller bearings were used on passenger trains and some locomotives from the 1930s, and the Timken Company famously demonstrated them with its Four Aces locomotive, which was pulled by three women in 1930 to show how little friction its bearings had.",
+    "Freight cars converted more slowly because of the enormous cost, but by the 1960s new freight cars were built with roller bearings, and interchange rules eventually banned friction bearings from cars in general service in North America. Roller bearings run cooler and fail far less often, but they can still overheat if their seals fail, if they lose their grease, or if a brake sticks on and heats the wheel."
+   ]
+  },
+  {
+   "h": "Wayside detectors",
+   "p": [
+    "Today, trains are checked automatically by hot bearing detectors placed beside the track at intervals along main lines, often every twenty to thirty miles in North America. These devices use infrared sensors to measure the temperature of every bearing as it passes, comparing each one with the others on the same train and with set limits. Similar hot wheel detectors look for wheels overheated by sticking brakes.",
+    "When a train passes, the detector counts the axles and announces its result over the railway radio in a synthesized voice: the railroad, the milepost, the track, the number of axles, the train's speed and either no defects or the location of the problem, such as a hot bearing on axle 212, south rail. The crew must stop and inspect the reported axle, counting cars back from the locomotive to find it. Railfans with scanners often hear these detector announcements, and they are a good way to know a train is approaching."
+   ]
+  },
+  {
+   "h": "When a detector finds a hotbox",
+   "p": [
+    "If a detector reports a hot bearing, the crew stops the train and walks back to inspect the car. They check the bearing's temperature, often with a handheld infrared thermometer or a temperature-indicating stick that melts at a known temperature, and look for leaking grease, damaged seals or a sticking brake. If the bearing is confirmed hot, the car is usually set out at the nearest siding, sometimes after moving at restricted speed, and a mechanical crew repairs or replaces the wheelset.",
+    "Railroads also use acoustic bearing detectors, which listen for the sound of a failing bearing long before it overheats, and analyze data from detectors across their networks to spot cars whose bearings are getting gradually warmer. This allows cars to be pulled for repair before they become a problem on the road."
+   ]
+  },
+  {
+   "h": "Why it still matters",
+   "p": [
+    "Overheated bearings remain a cause of derailments. Investigations into several high-profile accidents in North America have examined how bearing temperatures were detected and reported, and how close together detectors should be. After the 2023 derailment of a Norfolk Southern freight train in East Palestine, Ohio, which the National Transportation Safety Board found was caused by an overheated wheel bearing, regulators and railroads reviewed detector spacing and alarm thresholds. Better detection, more detectors and faster responses to warnings are part of the continuing effort to keep trains safe."
+   ]
+  },
+  {
+   "h": "Hotboxes in language and lore",
+   "p": [
+    "The word hotbox entered everyday language, and older railroaders still speak of hotboxes even though the boxes themselves have largely disappeared. At heritage railways that run cars with friction bearings, crews still oil and check journal boxes before every trip, keeping an old skill alive. Lift a journal box lid on a preserved car and you will see the brass bearing and oily packing that once kept every train in North America rolling."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a hotbox on a train?",
+   "a": "An overheated bearing at the end of a wheel axle. On older cars it was the journal box that grew hot and smoked when its oil-soaked packing failed."
+  },
+  {
+   "q": "What does a hot box detector do?",
+   "a": "It measures the temperature of every bearing on a passing train with infrared sensors and announces any defects to the crew by radio."
+  },
+  {
+   "q": "Do modern trains still get hotboxes?",
+   "a": "Rarely. Sealed roller bearings have made them much less common, but bearings can still overheat, so railways watch for them with wayside detectors."
+  }
+ ],
+ "links": [
+  ["Glossary: Caboose", "glossary-caboose.html"],
+  ["Glossary: Milepost", "glossary-milepost.html"],
+  ["Glossary: Dispatcher", "glossary-dispatcher.html"]
+ ]
+}
