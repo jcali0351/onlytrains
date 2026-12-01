@@ -778,5 +778,5 @@ a.otcr-t:focus-visible { outline: 3px solid #13202C; outline-offset: 2px; }
 .ot-mb-addr b { display: block; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: #6B7280; }
 .ot-mb-safe { margin-top: 6px; font-size: .9rem; color: #5A6270; }
 
-/* Photo captions: 10px more room on the left everywhere (cards, strips, galleries, dialogs). */
-main figcaption, .otw-dlg figcaption { padding-left: 20px !important; }
+/* Photo captions: 10px more room on the left and at the bottom everywhere (cards, strips, galleries, dialogs). */
+main figcaption, .otw-dlg figcaption { padding-left: 20px !important; padding-bottom: 20px !important; }
