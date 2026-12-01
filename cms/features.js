@@ -85,9 +85,11 @@
 
   // load a section's data only when it comes near the screen
   function whenNear(el, fn) {
-    if (!("IntersectionObserver" in window)) { fn(); return; }
-    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); fn(); } }, { rootMargin: "800px 0px" });
+    var done = false, go = function () { if (done) return; done = true; if (io) io.disconnect(); fn(); }, io = null;
+    if (!("IntersectionObserver" in window)) { go(); return; }
+    io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) go(); }, { rootMargin: "800px 0px" });
     io.observe(el);
+    setTimeout(go, 8000);           // in case the observer never reports (hidden tabs, unusual browsers)
   }
 
   // ---------------------------------------------------------------- 1. radio scanner
