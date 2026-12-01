@@ -1450,7 +1450,7 @@
     var folds = document.querySelectorAll(".ot-fold"); if (!folds.length) return;
     fetch(siteRoot() + "fold-photos.json").then(function (r) { return r.json(); }).then(function (P) {
       var used = {};
-      var has = function (text, tag) { var i = text.indexOf(tag); while (i >= 0) { var a = text.charAt(i - 1), b = text.charAt(i + tag.length); if (!/[a-z0-9]/.test(a) && !/[a-z0-9]/.test(b)) return true; i = text.indexOf(tag, i + 1); } return false; };
+      var has = function (text, tag) { var i = text.indexOf(tag); while (i >= 0) { var a = text.charAt(i - 1), b = text.charAt(i + tag.length); if (!/[a-z0-9-]/.test(a) && !/[a-z0-9-]/.test(b)) return true; i = text.indexOf(tag, i + 1); } return false; };
       Array.prototype.forEach.call(folds, function (sec, si) {
         var body = sec.querySelector(".ot-fold-body"); if (!body || body.querySelector(".ot-fold-pics")) return;
         var head = " " + sec.querySelector(".ot-fold-t").textContent.toLowerCase() + " ", text = " " + body.textContent.toLowerCase().replace(/\s+/g, " ") + " ";
