@@ -461,7 +461,7 @@ body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 .otl-h a { margin-left: 8px; font-weight: 700; }
 .otl-row { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 .otl-row + .otl-row { margin-top: 12px; }
-.otl-track { display: flex; gap: 14px; width: max-content; animation: otl-run 90s linear infinite; }
+.otl-track { display: flex; gap: 14px; width: max-content; animation: otl-run 220s linear infinite; }
 .otl-row.rev .otl-track { animation-direction: reverse; animation-duration: 110s; }
 .otl-row:hover .otl-track, .otl-row:focus-within .otl-track { animation-play-state: paused; }
 .otl-tile { flex: none; display: grid; place-items: center; width: 150px; height: 84px; padding: 10px 14px; box-sizing: border-box; background: #fff; border: 1px solid #DDD8CC; border-radius: 10px; transition: transform .2s, border-color .2s, box-shadow .2s; }

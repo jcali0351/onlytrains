@@ -1310,13 +1310,18 @@
     var foot = $("footer"); if (!foot || $(".ot-logos")) return;
     fetch(siteRoot() + "logos.json").then(function (r) { return r.json(); }).then(function (Lg) {
       if (!Lg || Lg.length < 8) return;
-      var half = Math.ceil(Lg.length / 2), rows = [Lg.slice(0, half), Lg.slice(half)];
-      var tile = function (x) {
-        return '<a class="otl-tile" href="' + esc(x.href) + '" title="' + esc(x.t) + '"><img loading="lazy" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
+      // one row; a logo whose picture doesn't load is taken out (both copies, so the loop stays seamless)
+      var tile = function (x, i, copy) {
+        return '<a class="otl-tile" data-i="' + i + '" href="' + esc(x.href) + '" title="' + esc(x.t) + '"' + (copy ? ' aria-hidden="true" tabindex="-1"' : "") + '><img loading="eager" alt="' + esc(x.t) + '" src="' + esc(x.src) + '"></a>';
       };
       var sec = document.createElement("section"); sec.className = "ot-logos"; sec.setAttribute("aria-label", "Railway companies in Only Trains");
-      sec.innerHTML = '<div class="wrap"><p class="otl-h"><b>' + Lg.length + " railways</b> from around the world, past and present " + '<a href="railroads.html">US railroads</a> · <a href="world-trains.html#set=railways">World railways</a></p></div>' +
-        rows.map(function (r, i) { return '<div class="otl-row' + (i ? " rev" : "") + '"><div class="otl-track">' + r.map(tile).join("") + r.map(tile).join("").replace(/<a /g, '<a aria-hidden="true" tabindex="-1" ') + "</div></div>"; }).join("");
+      sec.innerHTML = '<div class="wrap"><p class="otl-h"><b>Railways from around the world</b>, past and present <a href="railroads.html">US railroads</a> · <a href="world-trains.html#set=railways">World railways</a></p></div>' +
+        '<div class="otl-row"><div class="otl-track">' + Lg.map(function (x, i) { return tile(x, i, false); }).join("") + Lg.map(function (x, i) { return tile(x, i, true); }).join("") + "</div></div>";
+      sec.addEventListener("error", function (e) {
+        if (e.target.tagName !== "IMG") return;
+        var a = e.target.closest(".otl-tile"); if (!a) return;
+        sec.querySelectorAll('.otl-tile[data-i="' + a.getAttribute("data-i") + '"]').forEach(function (x) { x.remove(); });
+      }, true);
       foot.parentNode.insertBefore(sec, foot);
     }).catch(function () { /* no logos file */ });
   })();
