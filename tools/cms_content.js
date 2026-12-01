@@ -62,7 +62,11 @@
   // the logo parade: US railroad logos from the media library, then the world's railways
   {
     const media = ((await api("GET", "/api/sites/" + sid + "/media")).items || []).filter((m) => /^rr-.+-logo$/.test(m.title || ""));
-    const us = media.map((m) => ({ t: m.alt ? m.alt.replace(/ logo$/, "") : m.title, src: "media/" + ((m.variants && m.variants["320"]) || m.url).split("/").pop(), href: "railroads-" + m.title.replace(/^rr-|-logo$/g, "") + ".html" }));
+    // the published site has each logo's original file (media/<name>.png); the best-known railroads first
+    const TOP = ["union pacific", "bnsf", "csx", "norfolk southern", "amtrak", "canadian national", "canadian pacific", "kansas city southern", "conrail", "santa fe", "pennsylvania railroad", "new york central", "southern pacific", "baltimore and ohio", "great northern", "northern pacific", "chesapeake and ohio", "illinois central", "erie", "reading", "brightline", "metra", "septa"];
+    const rank = (t) => { const i = TOP.findIndex((k) => t.toLowerCase().includes(k)); return i < 0 ? 99 : i; };
+    const us = media.map((m) => ({ t: m.alt ? m.alt.replace(/ logo$/, "") : m.title, src: "media/" + m.url.split("/").pop(), href: "railroads-" + m.title.replace(/^rr-|-logo$/g, "") + ".html" }))
+      .sort((x, y) => rank(x.t) - rank(y.t) || x.t.localeCompare(y.t));
     const world = JSON.parse(await raw("content/logos.json")).map((x) => ({ t: x.t, src: img(x.p, 240), href: x.page || "world-trains.html#set=railways&q=" + encodeURIComponent(x.t) }));
     const seen = new Set(), logos = [];
     for (const x of us.slice(0, 60).concat(world)) { const k = x.t.toLowerCase(); if (!seen.has(k)) { seen.add(k); logos.push(x); } }
