@@ -18,7 +18,8 @@
   "photographer": "Tracks_Rails",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Sunday_Texas_Eagle.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak Texas Eagle passenger train led by a P42DC diesel locomotive"
  },
  {
   "id": "union-pacific-4014",
@@ -42,7 +43,8 @@
   "photographer": "ACLR3",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_4014.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Union Pacific Big Boy 4014, a restored 4-8-8-4 steam locomotive"
  },
  {
   "id": "union-pacific-big-boy-4014-in-ogden-utah",
@@ -64,7 +66,8 @@
   "photographer": "Rockclaw1030",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_in_Oden,_Utah.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Union Pacific Big Boy 4014 on display in Ogden, Utah"
  },
  {
   "id": "cumbres-toltec-scenic-railroad-excursion-train-headed-by-locomotive-484-in-2015",
@@ -85,7 +88,8 @@
   "photographer": "Drew Jacksich",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Cumbres_&_Toltec_Scenic_Railroad_excursion_train_headed_by_locomotive_484_in_2015.jpg",
-  "license": "CC BY 2.0 (attribution required)"
+  "license": "CC BY 2.0 (attribution required)",
+  "alt": "Cumbres and Toltec Scenic Railroad excursion train led by steam locomotive 484"
  },
  {
   "id": "n-w-475-steaming-on-the-strasburg-railroad-april-2021",
@@ -108,7 +112,8 @@
   "photographer": "Eli Christman",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:N&W_475_steaming_on_the_Strasburg_Railroad_-_April_2021.jpg",
-  "license": "CC BY 2.0 (attribution required)"
+  "license": "CC BY 2.0 (attribution required)",
+  "alt": "Norfolk and Western 475 steaming on the Strasburg Rail Road"
  },
  {
   "id": "metro-north-train-at-milford-station",
@@ -131,7 +136,8 @@
   "photographer": "Tessa Bury",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Metro-North_train_at_Milford_Station.jpg",
-  "license": "CC BY 4.0 (attribution required)"
+  "license": "CC BY 4.0 (attribution required)",
+  "alt": "Metro-North commuter train stopped at Milford station"
  },
  {
   "id": "autorack",
@@ -149,7 +155,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Autorack.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Union Pacific freight train carrying enclosed autorack cars for vehicles"
  },
  {
   "id": "bnsf-es44dc-westbound-pumpkin-leading-a-train",
@@ -168,7 +175,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Westbound_Pumpkin_(BNSF_GE_ES44DC_locomotive_leading_train_August_2025).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "BNSF ES44DC diesel in orange paint leading a westbound freight train"
  },
  {
   "id": "bnsf-locomotives-on-curve-in-chicago-august-2025",
@@ -188,7 +196,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:BNSF_locomotives_on_curve_in_Chicago_August_2025.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "BNSF diesel locomotives rounding a curve in Chicago"
  },
  {
   "id": "bnsf-railway-diesel-waiting",
@@ -205,7 +214,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:BNSF_Railway_diesel_Waiting.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "BNSF Railway diesel locomotive waiting with a freight train"
  },
  {
   "id": "bnsf-train-marsh",
@@ -222,7 +232,8 @@
   "photographer": "Wikideas1",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:BNSF_train_marsh.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "BNSF freight train passing a marsh"
  },
  {
   "id": "cape-cod-central-railroad-diesel-locomotive",
@@ -240,7 +251,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Train_equipment,_including_a_former_New_Haven_Railroad_diesel_locomotive,_belonging_to_the_excursion-line_Cape_Cod_Central_Rail,_by_Carol_M._Highsmith,_2019,_from_the_Library_of_Congress_-_master-pnp-highsm-57400-57440a.tif",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Cape Cod Central Railroad diesel locomotive in a rail yard"
  },
  {
   "id": "chicago-and-north-western-heritage-locomotive",
@@ -261,7 +273,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Fallen_Flag_Saturday-_C&NW.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Union Pacific diesel painted in Chicago and North Western heritage colors"
  },
  {
   "id": "cn-us-250th-anniversary-unit-leading-intermodal-train",
@@ -280,7 +293,8 @@
   "photographer": "Rui",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:CN_2026_US_250th_unit_leading_intermodal_train,_June_2026.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Canadian National anniversary diesel leading an intermodal freight train"
  },
  {
   "id": "copper-basin-railway-emd-sd39-5320",
@@ -299,7 +313,8 @@
   "photographer": "Craig Garver",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Copper_Basin_Railway_EMD_SD39_5320_(50333995021).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Copper Basin Railway EMD SD39 number 5320, a diesel freight locomotive"
  },
  {
   "id": "csx-3194-spirit-of-law-enforcement-leading-a-train",
@@ -317,7 +332,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:CSX_3194_\"Spirit_of_Law_Enforcement\"_locomotive_leading_a_train.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "CSX diesel 3194, the Spirit of Law Enforcement unit, leading a freight train"
  },
  {
   "id": "csx-es40dc-5310-leading-an-intermodal-train-in-blue-island-il-february-2026",
@@ -338,7 +354,8 @@
   "photographer": "Rui",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:CSX_ES40DC_5310_leading_an_intermodal_train_in_Blue_Island,_IL,_February_2026.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "CSX ES40DC 5310 leading an intermodal train in Blue Island, Illinois"
  },
  {
   "id": "csx-marshall-university-locomotive-huntington",
@@ -356,7 +373,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_diesel_locomotive,_painted_in_the_colors_and_with_the_symbols_of_the_local_Marshall_University,_sits_at_the_CSX_station_in_Huntington,_West_Virginia._The_railroad_donated_the_locomotive_and_a_LCCN2015631815.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "CSX diesel painted for Marshall University, in Huntington, West Virginia"
  },
  {
   "id": "acela-2014",
@@ -375,7 +393,8 @@
   "photographer": "Gary Todd",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:ACELA_2014_(10567691876).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak Acela Express high-speed train at a station"
  },
  {
   "id": "acela-express-amtrak-at-newark-penn-station",
@@ -398,7 +417,8 @@
   "photographer": "Bonnachoven",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Acela_Express_Amtrak_at_Newark_Penn_Station.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak Acela Express at Newark Penn Station on the Northeast Corridor"
  },
  {
   "id": "acela-express-just-out-side-of-newark-penn-station",
@@ -421,7 +441,8 @@
   "photographer": "Bonnachoven",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Acela_Express_just_out_side_of_Newark_Penn_Station.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak Acela Express just outside Newark Penn Station"
  },
  {
   "id": "amtrak-524-in-benicia",
@@ -439,7 +460,8 @@
   "photographer": "George Luchs",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Amtrak_524_in_Benicia.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak train in Benicia, California"
  },
  {
   "id": "amtrak-amfleet-ii-at-plattsburgh-station",
@@ -459,7 +481,8 @@
   "photographer": "D. Benjamin Miller",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Amtrak_Amfleet_II_at_Plattsburgh_station,_December_2,_2023_(2).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak Amfleet II passenger cars at Plattsburgh station in New York"
  },
  {
   "id": "amtrak-california-zephyr-departing-chicago-union-station",
@@ -481,7 +504,8 @@
   "photographer": "GP FullFrame",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:See_Zephyr?_Think_Amtrak!_(Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak California Zephyr departing Chicago Union Station"
  },
  {
   "id": "amtrak-cascades-at-albany-oregon",
@@ -501,7 +525,8 @@
   "photographer": "George Luchs",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:AMT14_15_Albany_OR_(54213723085).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak Cascades train at Albany, Oregon"
  },
  {
   "id": "amtrak-devils-lake-north-dakota-station",
@@ -520,7 +545,8 @@
   "photographer": "Quincylvania",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Devils_Lake_Amtrak_station_June_2024_03.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak passenger train at Devils Lake station in North Dakota"
  },
  {
   "id": "amtrak-empire-builder-at-west-glacier-station",
@@ -542,7 +568,8 @@
   "photographer": "GlacierNPS",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Empire_Builder_at_West_Glacier_station_(55087339376).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak Empire Builder stopped at West Glacier station in Montana"
  },
  {
   "id": "amtrak-empire-builder-chicago-bound",
@@ -564,7 +591,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Chicago-Bound_Builder.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Chicago-bound Amtrak Empire Builder passenger train"
  },
  {
   "id": "amtrak-empire-builder-with-bnsf-locomotive",
@@ -586,7 +614,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:BNSF_Builder.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak Empire Builder with a BNSF locomotive in the consist"
  },
  {
   "id": "amtrak-locomotives-at-18th-street-locomotive-shop-in-chicago-march-2026",
@@ -607,7 +636,8 @@
   "photographer": "Rui",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Amtrak_locomotives_at_18th_Street_locomotive_shop_in_Chicago,_March_2026.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak P42DC and ALC-42 locomotives at the 18th Street shop in Chicago"
  },
  {
   "id": "amtrak-rugby-north-dakota-station",
@@ -626,7 +656,8 @@
   "photographer": "Quincylvania",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Rugby_Amtrak_station_June_2024_01.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Amtrak passenger train at Rugby station in North Dakota"
  },
  {
   "id": "baltimore-and-ohio-safety-first-train",
@@ -648,7 +679,8 @@
   "photographer": "Harris & Ewing",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:BALTIMORE_AND_OHIO_RAILWAY._SAFETY_FIRST_TRAIN_LCCN2016867280.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Baltimore and Ohio steam train carrying a Safety First message"
  },
  {
   "id": "cass-scenic-railroad-locomotive-leaving-the-station",
@@ -670,7 +702,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_classic_direct_gear_locomotive_pushes_cars_of_tourists_out_of_the_station_at_Cass_Scenic_Railroad_State_Park_in_Cass,_West_Virginia_LCCN2015634505.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Cass Scenic Railroad steam locomotive leaving the station"
  },
  {
   "id": "cass-scenic-railroad-locomotive-no-3",
@@ -692,7 +725,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Locomotive_No._3_at_Cass_Scenic_Railroad_State_Park_in_Cass,_West_Virginia_LCCN2015634272.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Cass Scenic Railroad steam locomotive number 3"
  },
  {
   "id": "cass-scenic-railroad-locomotive-no-4-blowing-steam",
@@ -714,7 +748,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Locomotive_No._4_literally_blows_off_steam_at_Cass_Scenic_Railroad_State_Park_in_Cass,_West_Virginia_LCCN2015634270.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Cass Scenic Railroad locomotive number 4 blowing steam"
  },
  {
   "id": "cass-scenic-railroad-locomotive-no-4-in-the-trainyard",
@@ -737,7 +772,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Locomotive_No._4_chugs_through_the_trainyard_at_Cass_Scenic_Railroad_State_Park_in_Cass,_West_Virginia_LCCN2015634271.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Cass Scenic Railroad locomotive number 4 in the train yard"
  },
  {
   "id": "cass-scenic-shay-locomotive-5-at-water-tower",
@@ -759,7 +795,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:The_Cass_Scenic_Railroad's_Shay_Locomotive_-5_pulls_past_a_water_tower_enroute_to_the_station_in_Cass,_West_Virginia_LCCN2015634278.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Cass Scenic Railroad Shay locomotive number 5 beside a water tower"
  },
  {
   "id": "chesapeake-and-ohio-1308-steam-locomotive",
@@ -779,7 +816,8 @@
   "photographer": "Nyttend",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:C&O_1308.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Chesapeake and Ohio steam locomotive 1308 on display in West Virginia"
  },
  {
   "id": "chicago-milwaukee-st-paul-locomotive-400",
@@ -801,7 +839,8 @@
   "photographer": "Not",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Chicago,_Milwaukee,_and_St._Paul_Railway_(Locomotive_CM&StP_400).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Chicago, Milwaukee and St. Paul steam locomotive number 400"
  },
  {
   "id": "durango-silverton-steam-locomotive-at-silverton",
@@ -823,7 +862,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Steam_locomotive_and_tender_of_a_Durango_&_Silverton_Narrow_Gauge_Railroad_train_at_its_northern_terminus_in_Silverton,_high_in_Colorado's_San_Juan_Mountains_LCCN2015632276.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Durango and Silverton steam locomotive at Silverton in the San Juan Mountains"
  },
  {
   "id": "durango-silverton-train-chugging-north-from-durango",
@@ -844,7 +884,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:The_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_chugs_northward_from_Durango_through_La_Plata_County,_Colorado_LCCN2015632664.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Durango and Silverton narrow-gauge train heading north from Durango"
  },
  {
   "id": "bart-platforms-at-oakland-coliseum",
@@ -864,7 +905,8 @@
   "photographer": "SaarPro",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Oakland_Colliseum_BART_platforms,_July_2025.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "BART platforms at Oakland Coliseum station in California"
  },
  {
   "id": "cable-cars-on-california-street-close-to-drumm",
@@ -886,7 +928,8 @@
   "photographer": "SaarPro",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Cable_Cars_on_California_Street_close_to_Drumm.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "San Francisco cable cars on California Street near Drumm Street"
  },
  {
   "id": "caltrain-and-ace-f40ph-at-san-jose-diridon",
@@ -908,7 +951,8 @@
   "photographer": "SaarPro",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Caltrain_and_ACE_F40PH_at_San_Jose_Diridon.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Caltrain and ACE F40PH locomotives at San Jose Diridon station"
  },
  {
   "id": "caltrain-emu-testing-at-palo-alto-station",
@@ -929,7 +973,8 @@
   "photographer": "San Mateo County Transit District",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Caltrain_EMU_testing_at_Palo_Alto_station.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Caltrain electric multiple unit on a test run at Palo Alto station"
  },
  {
   "id": "canal-streetcar-passing-in-front-of-the-university-hospital-june-2018",
@@ -950,7 +995,8 @@
   "photographer": "abbeyprivate",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Canal_streetcar_passing_in_front_of_the_University_Hospital_June_2018.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "New Orleans streetcar on Canal Street passing University Hospital"
  },
  {
   "id": "dart-light-rail-arriving-at-deep-ellum-dallas",
@@ -971,7 +1017,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_DART_(Dallas_Area_Rapid_Transit)_train_arrives_at_the_Deep_Ellum_station_in_the_artistically_rich_neighborhood_of_eastern_Dallas,_Texas_LCCN2014632795.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "DART light rail train arriving at Deep Ellum station in Dallas"
  },
  {
   "id": "dart-light-rail-leaving-akard-station-dallas",
@@ -992,7 +1039,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_DART_(Dallas_Area_Rapid_Transit)_light-rail_train_leaves_the_Akard_Station_in_downtown_Dallas,_Texas.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "DART light rail train leaving Akard station in Dallas"
  },
  {
   "id": "historic-streetcars-on-canal-street-new-orleans",
@@ -1013,7 +1061,8 @@
   "photographer": "Unnamed photographer for Detroit Publishing Company.",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Canal_Street_New_Orleans_LA_streetcars_Godchaux.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Historic streetcars on Canal Street in New Orleans"
  },
  {
   "id": "lirr-tracks-at-grand-central-madison",
@@ -1034,7 +1083,8 @@
   "photographer": "D. Benjamin Miller",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Long_Island_Rail_Road_tracks_203_and_204_at_Grand_Central,_December_30,_2023.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Long Island Rail Road tracks at Grand Central Madison in New York"
  },
  {
   "id": "a-cog-railway-on-new-hampshire-s-mount-washington-in-the-white-mountains",
@@ -1053,7 +1103,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_cog_railway_on_New_Hampshire's_Mount_Washington_in_the_White_Mountains_LCCN2011633760.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Mount Washington Cog Railway train in New Hampshire's White Mountains"
  },
  {
   "id": "a-freight-train-churns-across-the-high-desert-near-valentine-in-jeff-davis-count",
@@ -1071,7 +1122,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_freight_train_churns_across_the_high_desert_near_Valentine_in_Jeff_Davis_County,_Texas_LCCN2014631119.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Freight train crossing the high desert near Valentine in Jeff Davis County, Texas"
  },
  {
   "id": "amtrak-train-at-night",
@@ -1094,7 +1146,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Night_&_Amtrak.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Amtrak locomotives at night in Chicago"
  },
  {
   "id": "bo-metropolitan-in-snow-at-germantown",
@@ -1114,7 +1167,8 @@
   "photographer": "Roger Puta",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:B&O's_Metropolitan_in_snow_at_Germantown,_March_1969_(27638287046).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Baltimore and Ohio Metropolitan train in snow at Germantown, Maryland"
  },
  {
   "id": "bo-royal-blue-train-on-thomas-viaduct",
@@ -1135,7 +1189,8 @@
   "photographer": "Harris & Ewing",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Coronation_sect.?_(train)_LCCN2016878045.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Baltimore and Ohio Royal Blue steam train on the Thomas Viaduct"
  },
  {
   "id": "csx-freight-train-in-a-philadelphia-blizzard",
@@ -1155,7 +1210,8 @@
   "photographer": "Leizmonk",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Philly_blizzard_2.JPG",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "CSX freight train crossing a bridge in a Philadelphia blizzard"
  },
  {
   "id": "durango-silverton-train-on-the-highline-above-animas-river",
@@ -1176,7 +1232,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_Durango_&_Silverton_Narrow_Gauge_Railroad_(D&SNG)_train_proceeds_along_the_rocky_\"Highline\"_ridge_high_above_the_Animas_River_Valley_in_La_Plata_County,_Colorado_LCCN2015632667.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Durango and Silverton train on the High Line above the Animas River"
  },
  {
   "id": "f-40ph-locomotive-grand-canyon-railway",
@@ -1198,7 +1255,8 @@
   "photographer": "Bernard Spragg. NZ",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:F-40PH_locomotive._Grand_Canyon_Railway._(31607464005).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Grand Canyon Railway F40PH diesel locomotive"
  },
  {
   "id": "freight-train-desert-wind-farm-cabazon-california",
@@ -1217,7 +1275,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:A_long_freight_train_approaches_between_a_wind-turbine_farm_and_desert_land_outside_the_town_of_Cabazon_in_Riverside_County,_California_LCCN2013631271.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Freight train passing a desert wind farm near Cabazon, California"
  },
  {
   "id": "freight-train-with-helpers-climbing-cajon-pass",
@@ -1238,7 +1297,8 @@
   "photographer": "Jack Delano",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Freight_train_with_two_helper_engines_climbing_the_steep_grade_of_Cajon_Pass_(westbound),_Cajon,_Calif._LOC_2178417249.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Freight train with helper locomotives climbing Cajon Pass in California"
  },
  {
   "id": "grand-canyon-railway-fleet-no-6776",
@@ -1257,7 +1317,8 @@
   "photographer": "Bernard Spragg. NZ",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Railway._Fleet_no_6776._(35429160073).jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Grand Canyon Railway locomotive 6776 in Arizona"
  },
  {
   "id": "grand-canyon-railway-train-on-the-plains",
@@ -1277,7 +1338,8 @@
   "photographer": "Reinhard Dietrich",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:GCRy.JPG",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Grand Canyon Railway train crossing the plains in Arizona"
  },
  {
   "id": "hawaiian-railroad-company-locomotive-no-1-kinau-and-train-on-the-james-wood-tres",
@@ -1297,7 +1359,8 @@
   "photographer": "Unknown photographer. Call number: PP-88-3-024.",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Hawaiian_Railroad_Company_locomotive_No_1_'Kinau'_and_train_on_the_James_Wood_trestle,_Mahukona,_Hawaii.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Hawaiian Railroad locomotive Kinau and its train on the James Wood trestle"
  },
  {
   "id": "intermodal-and-bridge",
@@ -1316,7 +1379,8 @@
   "photographer": "G. Pei",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Intermodal_and_Bridge.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "BNSF intermodal freight train crossing a bridge"
  },
  {
   "id": "chicago-union-station-adams-street-entrance",
@@ -1336,7 +1400,8 @@
   "photographer": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:ChicagoUnionStationAdamsStreetEntrance.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Adams Street entrance of Chicago Union Station"
  },
  {
   "id": "conway-yard-overview",
@@ -1359,7 +1424,8 @@
   "photographer": "Nyttend",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Conway_Yard_overview.jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Overview of Norfolk Southern's Conway Yard"
  },
  {
   "id": "csx-locomotives-in-huntington-west-virginia-yards",
@@ -1379,7 +1445,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:String_of_locomotives_in_the_CSX_rail_yards_in_Huntington,_West_Virginia_LCCN2015631810.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "CSX locomotives in the Huntington, West Virginia yards"
  },
  {
   "id": "dallas-union-station-eddie-bernice-johnson",
@@ -1398,7 +1465,8 @@
   "photographer": "IcedCowboyCoffee",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Dallas_EBJ_Eddie_Bernice_Johnson_Union_Station_May_2024.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Dallas Union Station, the Eddie Bernice Johnson station"
  },
  {
   "id": "denver-union-station-historic-depot",
@@ -1419,7 +1487,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:The_artsy_new,_and_classic_old_portions_of_Denver,_Colorado's,_historic_Union_Station_train_depot._Completed_in_1914,_the_depot_got_a_wholesale_renovation_almost_a_century_later,_in_2012_LCCN2017885562.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Historic Denver Union Station depot at night"
  },
  {
   "id": "dusk-over-denver-union-station",
@@ -1440,7 +1509,8 @@
   "photographer": "Carol M. Highsmith",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Dusk_falls_over_Denver's_Union_Station_train_depot_LCCN2017885046.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Dusk over the train hall at Denver Union Station"
  },
  {
   "id": "grand-central-terminal-main-concourse",
@@ -1460,7 +1530,8 @@
   "photographer": "D. Benjamin Miller",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Main_Concourse,_Grand_Central_Terminal,_August_30,_2024_-_001.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Main concourse of Grand Central Terminal in New York, with its arched windows"
  },
  {
   "id": "illinois-central-south-water-street-freight-depot-chicago",
@@ -1482,7 +1553,8 @@
   "photographer": "Jack Delano",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Illinois_Central_Railroad_Depot_(2).jpg",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Illinois Central freight depot on South Water Street in Chicago"
  },
  {
   "id": "new-pennsylvania-station-dc-4a23930a",
@@ -1501,7 +1573,8 @@
   "photographer": "Detroit Publishing Co. ,",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:New_pennsylvania_station_dc_4a23930a.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Historic view of Washington Union Station when it was new"
  },
  {
   "id": "new-union-station",
@@ -1520,7 +1593,8 @@
   "photographer": "Detroit Publishing Co.,",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:New_union_station.tif",
-  "license": "Public domain"
+  "license": "Public domain",
+  "alt": "Early photograph of the new Washington Union Station"
  },
  {
   "id": "newark-penn-station-tracks-toward-new-york",
@@ -1542,7 +1616,8 @@
   "photographer": "Bonnachoven",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Newark_Penn_Station_Tracks_toward_New_York.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Tracks at Newark Penn Station looking toward New York"
  },
  {
   "id": "northeast-corridor-train-at-newark-penn-station",
@@ -1564,6 +1639,7 @@
   "photographer": "Bonnachoven",
   "source": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Northeast_Corridor_train_in_Newark_Penn_Station_during_COVID-19_crisis.jpg",
-  "license": "CC0 1.0 Universal (Public Domain Dedication)"
+  "license": "CC0 1.0 Universal (Public Domain Dedication)",
+  "alt": "Northeast Corridor passenger train at Newark Penn Station"
  }
 ]

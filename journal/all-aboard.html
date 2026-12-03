@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>All aboard — Only Trains</title>
-<meta name="description" content="Only Trains is live: a free, open database of American railways and a live map of passenger trains. What's on day one, what isn't yet, and how to help.">
+<title>All Aboard: What Only Trains Published First</title>
+<meta name="description" content="Only Trains opened as a free railway database and a live passenger-train map. This note lists what was public on the first day, and what was left out.">
+<meta name="keywords" content="Only Trains launch, live train map, day one records, Amtrak map, open railway database, passenger trains">
 <link rel="canonical" href="https://onlytrains.tenshisystems.com/journal/all-aboard.html">
 <meta name="theme-color" content="#1C2B3A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Only Trains">
-<meta property="og:title" content="All aboard">
-<meta property="og:description" content="Only Trains is live: a free, open database of American railways and a live map of passenger trains. What's on day one, what isn't yet, and how to help.">
+<meta property="og:title" content="All Aboard: What Only Trains Published First">
+<meta property="og:description" content="Only Trains opened as a free railway database and a live passenger-train map. This note lists what was public on the first day, and what was left out.">
 <meta property="og:url" content="https://onlytrains.tenshisystems.com/journal/all-aboard.html">
 <meta property="og:image" content="https://onlytrains.tenshisystems.com/img/card.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +21,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="preload" href="../fonts/oswald/oswald-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=08992b22">
+<link rel="stylesheet" href="../css/site.css?v=cbb3dcc4">
 </head>
 <body class="">
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +74,7 @@
   <p class="small">November 30, 2026 · Release</p>
   <h1>All aboard</h1>
   <p class="lead">Only Trains is live. It's a free, open database of American railways, and it opens with something you can watch: every passenger train we can see, moving on a map.</p>
-  <figure class="rec-hero"><img class="" src="../img/photos/amtrak-california-zephyr-departing-chicago-union-station.webp" srcset="../img/photos/amtrak-california-zephyr-departing-chicago-union-station-sm.webp 640w, ../img/photos/amtrak-california-zephyr-departing-chicago-union-station.webp 1600w" sizes="100vw" width="1600" height="1067" alt="amtrak california zephyr departing chicago union station" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:See_Zephyr?_Think_Amtrak!_(Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025).jpg" rel="noopener">GP FullFrame</a>, Public domain, via Wikimedia Commons</figcaption></figure>
+  <figure class="rec-hero"><img class="" src="../img/photos/amtrak-california-zephyr-departing-chicago-union-station.webp" srcset="../img/photos/amtrak-california-zephyr-departing-chicago-union-station-sm.webp 640w, ../img/photos/amtrak-california-zephyr-departing-chicago-union-station.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Amtrak California Zephyr departing Chicago Union Station" loading="lazy" decoding="async"><figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:See_Zephyr?_Think_Amtrak!_(Amtrak_California_Zephyr_departing_Chicago_Union_Station_April_2025).jpg" rel="noopener">GP FullFrame</a>, Public domain, via Wikimedia Commons</figcaption></figure>
 
   <h2>What's here on day one</h2>
   <ul>
@@ -94,6 +95,16 @@
   </ul>
   <p>And watch from public ground. The trains will still be there.</p>
 </article>
+
+<div class="page-essay"><div class="wrap narrow essay"><h2>The map you could open on day one</h2>
+<p>The <a href="../live.html">live map</a> started with the passenger railroads whose public feeds a browser can read. Amtrak, Brightline and VIA Rail come through Amtraker, an open-source project that gathers those railroads' own public tracking. MBTA Commuter Rail comes from the MBTA's V3 API. The Long Island Rail Road and Metro-North come from the MTA's GTFS-realtime feeds. The page asks again about every 30 to 60 seconds. A train that has not reported for a while is drawn so you can tell it from one that just checked in. Positions can be a few minutes old. They are the railroad's estimate, not a surveyor's mark.</p>
+<p>Click a train for the speed, the next stop, the delay and the stops on that run, when the feed includes them. The list beside the map is the same information without the picture, which matters if you are using a keyboard or if the map tiles fail to load. Freight is not a missing layer you can toggle. The large freight railroads do not publish positions. Some commuter railroads publish feeds that need a key or that block browser requests. Those were not switched on by pretending the data was public.</p>
+<h2>The records that opened with the site</h2>
+<p>The database opened with a small set of sourced records, not with an import of every station in the country. You can read Union Pacific 4014 and <a href="../stock/southern-pacific-4449.html">Southern Pacific 4449</a>, the GG1 prototype, the <a href="../heritage/strasburg-rail-road.html">Strasburg Rail Road</a>, the <a href="../heritage/durango-and-silverton-narrow-gauge-railroad.html">Durango and Silverton</a>, the <a href="../heritage/cumbres-and-toltec-scenic-railroad.html">Cumbres and Toltec</a>, three museums, Chicago, Washington and Los Angeles union stations, the <a href="../lines/northeast-corridor.html">Northeast Corridor</a>, the <a href="../trails/katy-trail-state-park.html">Katy Trail</a>, <a href="../spotting/horseshoe-curve-national-historic-landmark.html">Horseshoe Curve</a>, the <a href="../histories/first-transcontinental-railroad.html">first transcontinental railroad</a> and the <a href="../histories/pennsylvania-railroad.html">Pennsylvania Railroad</a>. Each one lists sources. The <a href="../browse.html">browse map</a> filters them by category, state and the fields that category uses, such as builder or status.</p>
+<p>The open-data download shipped with those records under the Open Database License, with a schema and dated snapshots. Photo credits shipped with the pictures. The <a href="../safety.html">safety page</a> shipped with the rule the pins have to meet. That set is the floor, not a claim that American railroading fits in seventeen pages.</p>
+<h2>What was deliberately missing</h2>
+<p>Contributor accounts, photo uploads from the form, and official line overlays drawn from the North American Rail Network were not part of the first public site. The editors would rather link a government map than redraw it and call the copy official. The journal will say when any of that changes. Until then, the honest description is the one on the <a href="../sources.html">sources page</a>.</p>
+<p>If you want the next record to be yours, submit it with a source. If you want a mistake in this note corrected, the <a href="../contact.html">contact form</a> is the path. Watch trains from public ground. The feeds will still update if you stay off the track.</p></div></div>
 
 </main>
 <footer class="foot">
