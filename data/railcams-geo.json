@@ -73,18 +73,32 @@
 52.3881,
 -2.2479
 ],
+"GB|Live1": null,
 "GB|London Underground": [
 51.5391,
 0.0515
+],
+"GB|Minehead Station, West Somerset": [
+51.2141,
+-3.4753
 ],
 "GB|Newcastle Central": [
 54.9686,
 -1.6167
 ],
+"GB|Oakworth": [
+53.8459,
+-1.9482
+],
 "GB|Partnership": [
 51.4536,
 -2.603
 ],
+"GB|Riverside Depot": [
+50.7074,
+-3.0606
+],
+"GB|Riverside Depot Camera, Seaton Tramway": null,
 "GB|Swanage": [
 50.6087,
 -1.9572
@@ -135,6 +149,10 @@
 34.6758,
 136.4779
 ],
+"JP|保谷駅": [
+35.7483,
+139.5674
+],
 "JP|北向き LIVECAM OSAKA 東海道本線 JR京都線 ・おおさか東線 梅田貨物線 ライブカメラ 4KUHD": null,
 "JP|名古屋駅": [
 35.1726,
@@ -143,6 +161,10 @@
 "JP|多治見駅": [
 35.3361,
 137.1219
+],
+"JP|大三東駅": [
+32.8438,
+130.3447
 ],
 "JP|大阪環状線・梅田貨物線ライブカメラ Osaka": null,
 "JP|大阪環状線・梅田貨物線ライブカメラ Osaka, JAPAN": null,
@@ -153,6 +175,10 @@
 "JP|小田原駅": [
 35.2558,
 139.1567
+],
+"JP|幕張駅": [
+35.6594,
+140.0579
 ],
 "JP|広島駅": [
 34.3978,
@@ -258,6 +284,10 @@
 51.8513,
 5.2574
 ],
+"US|Altoona, Pennsylvania": [
+40.5194,
+-78.3968
+],
 "US|Anchorage, Alaska": [
 61.2163,
 -149.8949
@@ -320,11 +350,19 @@
 41.9055,
 -90.56
 ],
+"US|Cordele, Georgia": [
+31.9692,
+-83.7827
+],
 "US|Cresson, Pennsylvania": [
 40.4598,
 -78.5917
 ],
 "US|Curve at Arvada, Colorado": null,
+"US|Deshler, Ohio": [
+41.2077,
+-83.9056
+],
 "US|Dragoon, AZ": [
 32.0281,
 -110.0387
@@ -366,6 +404,10 @@
 40.6311,
 -91.3084
 ],
+"US|Fostoria, Ohio": [
+41.1574,
+-83.4141
+],
 "US|Fruitland, IA": [
 41.3559,
 -91.1294
@@ -373,6 +415,10 @@
 "US|Galesburg, Illinois": [
 40.9476,
 -90.3712
+],
+"US|Glendale, Ohio": [
+39.2722,
+-84.4584
 ],
 "US|Granby, CO": [
 40.0861,
@@ -489,6 +535,15 @@
 "US|Spokane, Washington": [
 47.6572,
 -117.4235
+],
+"US|Strasburg Rail Road at Paradise, Pennsylvania": null,
+"US|Sweetwater, Tennessee": [
+35.6014,
+-84.4611
+],
+"US|Thomasville, North Carolina": [
+35.8832,
+-80.0818
 ],
 "US|Trains in the Street at La Grange, Kentucky": null,
 "US|Truckee, California": [

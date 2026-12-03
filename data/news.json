@@ -1,21 +1,113 @@
 {
- "checked": "2026-12-01 08:36 UTC",
+ "checked": "2026-12-03 07:12 UTC",
  "items": [
   {
-   "t": "The Railway-News Magazine Issue 3 2026 Is Here!",
-   "link": "https://railway-news.com/the-railway-news-magazine-issue-3-2026-is-here/",
-   "at": 1796083832,
-   "source": "Railway News",
+   "t": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
+   "link": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+   "at": 1796250602,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "JR West urges early completion of Hokuriku Shinkansen to Osaka",
+   "link": "https://www.railjournal.com/infrastructure/jr-west-urges-early-completion-of-hokuriku-shinkansen-to-osaka/",
+   "at": 1796225501,
+   "source": "International Railway Journal",
    "official": false,
    "cc": []
   },
   {
-   "t": "East Midlands Railway to Transfer to Public Ownership in May 2027",
-   "link": "https://railway-news.com/east-midlands-railway-to-transfer-to-public-ownership-in-may-2027/",
-   "at": 1796057397,
-   "source": "Railway News",
+   "t": "New metro trains to enter service in Rome this month",
+   "link": "https://www.railjournal.com/passenger/metros/new-metro-trains-to-enter-service-in-rome-this-month/",
+   "at": 1796217395,
+   "source": "International Railway Journal",
    "official": false,
    "cc": []
+  },
+  {
+   "t": "China opens new high-speed lines in Anhui province",
+   "link": "https://www.railjournal.com/passenger/high-speed/china-opens-new-high-speed-lines-in-anhui-province/",
+   "at": 1796214829,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CN"
+   ]
+  },
+  {
+   "t": "IRJ announces winners of Young Rail Leaders Award 2026",
+   "link": "https://www.railjournal.com/news/irj-announces-winners-of-young-rail-leaders-award-2026/",
+   "at": 1796214339,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Spain rejects case for nationwide standard-gauge migration",
+   "link": "https://www.railjournal.com/infrastructure/spain-rejects-case-for-nationwide-standard-gauge-migration/",
+   "at": 1796208624,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "ES"
+   ]
+  },
+  {
+   "t": "Gateway programme achieves bridge and tunnelling milestones",
+   "link": "https://www.railjournal.com/infrastructure/gateway-programme-achieves-bridge-and-tunnelling-milestones/",
+   "at": 1796142457,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Ghana seeks private investment in 3205km railway network",
+   "link": "https://www.railjournal.com/freight/ghana-seeks-private-investment-in-3205km-railway-network/",
+   "at": 1796141347,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "GH"
+   ]
+  },
+  {
+   "t": "Baden-Württemberg tackles Coradia Max delivery delays",
+   "link": "https://www.railjournal.com/fleet/baden-wurttemberg-tackles-coradia-max-delivery-delays/",
+   "at": 1796140324,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Port Polska receives nine bids for HS signalling contracts",
+   "link": "https://www.railjournal.com/infrastructure/port-polska-receives-nine-bids-for-hs-signalling-contracts/",
+   "at": 1796136860,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Travel Tuesday Is Your Ticket to up to 30% Savings on Amtrak",
+   "link": "https://media.amtrak.com/2026/12/travel-tuesday-is-your-ticket-to-up-to-30-savings-on-amtrak/",
+   "at": 1796136200,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Transparency data: Freight Innovation Fund: winning projects",
+   "link": "https://www.gov.uk/government/publications/freight-innovation-fund-winning-projects",
+   "at": 1796125553,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
   },
   {
    "t": "Norway’s Vestfold Line partially reopens",
@@ -28,93 +120,6 @@
    ]
   },
   {
-   "t": "FRMCS specifications reach milestone",
-   "link": "https://www.railjournal.com/infrastructure/frmcs-specifications-reach-milestone/",
-   "at": 1796055988,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "EC sets out investment priorities for Mediterranean Corridor",
-   "link": "https://www.railjournal.com/policy/ec-sets-out-investment-priorities-for-mediterranean-corridor/",
-   "at": 1796050199,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Cameroon freight project contract awarded",
-   "link": "https://www.railjournal.com/infrastructure/cameroon-freight-project-contract-awarded/",
-   "at": 1796049491,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "CM"
-   ]
-  },
-  {
-   "t": "From Austria to Finland: CALIPRI X Expands with VR Fleetcare Deployment",
-   "link": "https://railway-news.com/from-austria-to-finland-calipri-x-expands-with-vr-fleetcare-deployment/",
-   "at": 1796047027,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "AT",
-    "FI"
-   ]
-  },
-  {
-   "t": "Alstom and SENAI Launch Free Training Programme for Electrical Railway Systems",
-   "link": "https://railway-news.com/alstom-and-senai-launch-free-training-programme-for-electrical-railway-systems/",
-   "at": 1796041870,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "European coach market set to grow",
-   "link": "https://www.railjournal.com/fleet/european-coach-market-set-to-grow/",
-   "at": 1796041602,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "HS2 Workers Complete Two-Mile-Long Bucks Railway Cutting",
-   "link": "https://railway-news.com/hs2-workers-complete-two-mile-long-bucks-railway-cutting/",
-   "at": 1796035371,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "700,000 Extra Seats Added to Services Across England",
-   "link": "https://railway-news.com/700000-extra-seats-added-to-services-across-england/",
-   "at": 1796033924,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Complex Infrastructures: Track the Evolution of Your 3D Data",
-   "link": "https://railway-news.com/complex-infrastructures-track-the-evolution-of-your-3d-data/",
-   "at": 1796023762,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Zonegreen Secures Railway Children Grant Extension",
-   "link": "https://railway-news.com/zonegreen-secures-railway-children-grant-extension/",
-   "at": 1796022013,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Over 700,000 extra train seats every week on publicly owned services from December",
    "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
    "at": 1795996864,
@@ -122,135 +127,6 @@
    "official": true,
    "cc": [
     "GB"
-   ]
-  },
-  {
-   "t": "Amtrak orders eight more Airo trains",
-   "link": "https://www.railjournal.com/passenger/main-line/amtrak-orders-eight-more-airo-trains/",
-   "at": 1795798335,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "China - Russia passenger services resume",
-   "link": "https://www.railjournal.com/regions/asia/china-russia-passenger-services-resume/",
-   "at": 1795790412,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "CN",
-    "RU"
-   ]
-  },
-  {
-   "t": "Iran gives full land access for Rasht - Astara railway",
-   "link": "https://www.railjournal.com/regions/middle-east/iran-gives-full-land-access-for-rasht-astara-railway/",
-   "at": 1795788177,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "IR"
-   ]
-  },
-  {
-   "t": "Alstom Extends Maintenance Services for Ferrovalle Fleet to 2030",
-   "link": "https://railway-news.com/alstom-extends-maintenance-services-for-ferrovalle-fleet-to-2030/",
-   "at": 1795782738,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "New York City Subway to be equipped with CBTC by 2050",
-   "link": "https://www.railjournal.com/passenger/metros/new-york-city-subway-to-be-equipped-with-cbtc-by-2050/",
-   "at": 1795780704,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Sacyr leads bid for Portuguese HSL second stage",
-   "link": "https://www.railjournal.com/passenger/high-speed/sacyr-leads-bid-for-portuguese-hsl-second-stage/",
-   "at": 1795780428,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "PT"
-   ]
-  },
-  {
-   "t": "Siemens Begins 450km Railway Signalling Upgrade in Taiwan",
-   "link": "https://railway-news.com/siemens-begins-450km-railway-signalling-upgrade-in-taiwan/",
-   "at": 1795779849,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "TW"
-   ]
-  },
-  {
-   "t": "Stadler Anticipating Strong Revenue Performance for FY26",
-   "link": "https://railway-news.com/stadler-anticipating-strong-revenue-performance-for-fy26/",
-   "at": 1795774190,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "GCF Electrification for Danish High-Speed Rail",
-   "link": "https://railway-news.com/gcf-electrification-for-danish-high-speed-rail/",
-   "at": 1795773255,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "DK"
-   ]
-  },
-  {
-   "t": "Forecasting Rail Demand Is Difficult – But Doable If Done Right",
-   "link": "https://railway-news.com/forecasting-rail-demand-is-difficult-but-doable-if-done-right/",
-   "at": 1795762859,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "From Track Measurement Trolleys to Railway Digital Twins: A New Era for Track Center Distance Analysis",
-   "link": "https://railway-news.com/from-track-measurement-trolleys-to-railway-digital-twins-a-new-era-for-track-center-distance-analysis/",
-   "at": 1795762800,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Poland Maps Out New High-Speed Rail Connections",
-   "link": "https://railway-news.com/poland-maps-out-new-high-speed-rail-connections/",
-   "at": 1795692569,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "PL"
-   ]
-  },
-  {
-   "t": "First Conventional-Speed Chinese Inspection Train Enters Service",
-   "link": "https://railway-news.com/first-conventional-speed-chinese-inspection-train-enters-service/",
-   "at": 1795688094,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "CN"
-   ]
-  },
-  {
-   "t": "First Battery-Powered Stadler FLIRT Unit Enters Service in Lithuania",
-   "link": "https://railway-news.com/first-battery-powered-stadler-flirt-unit-enters-service-in-lithuania/",
-   "at": 1795686913,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "LT"
    ]
   },
   {
@@ -262,30 +138,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "Light Rail Install at Brides Glen and Cooper Crossing",
-   "link": "https://railway-news.com/light-rail-install-at-brides-glen-and-cooper-crossing/",
-   "at": 1795678699,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "KfW IPEX-Bank Finances 50 New Electric Multiple Units for Regional Rail Passenger Services in North Rhine-Westphalia",
-   "link": "https://railway-news.com/kfw-ipex-bank-finances-50-new-electric-multiple-units-for-regional-rail-passenger-services-in-north-rhine-westphalia/",
-   "at": 1795676451,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "greentec steel: The Path to Low-Carbon Solutions for Railway Infrastructure",
-   "link": "https://railway-news.com/greentec-steel-the-path-to-low-carbon-solutions-for-railway-infrastructure/",
-   "at": 1795676448,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "FY26 Year-End Ridership",
@@ -448,16 +300,6 @@
    ]
   },
   {
-   "t": "NJ TRANSIT and Amtrak Mark Historic Milestone as Portal North Bridge Enters Full Service",
-   "link": "https://media.amtrak.com/2026/11/nj-transit-and-amtrak-mark-historic-milestone-as-portal-north-bridge-enters-full-service/",
-   "at": 1794861394,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
    "t": "LNER tops ORR passenger assistance rankings as demand rises 18%",
    "link": "https://www.orr.gov.uk/search-news/lner-tops-orr-passenger-assistance-rankings-demand-rises-18",
    "at": 1794821400,
@@ -537,16 +379,6 @@
    "t": "ORR rejects new West Coast services over capacity constraints and risk of worsening delays for passengers",
    "link": "https://www.orr.gov.uk/search-news/orr-rejects-new-west-coast-services-over-capacity-constraints-and-risk-worsening-delays",
    "at": 1791442800,
-   "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "ORR authorises Salford Crescent station improvements",
-   "link": "https://www.orr.gov.uk/search-news/orr-authorises-salford-crescent-station-improvements",
-   "at": 1790940540,
    "source": "Office of Rail and Road",
    "official": true,
    "cc": [
