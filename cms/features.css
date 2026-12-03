@@ -491,7 +491,8 @@ body .ot-banner .otb-title { font-size: clamp(2.6rem, 7vw, 5.2rem); }
 @media (prefers-reduced-motion: reduce) { .ot-cue { animation: none; } }
 
 /* 28. the logo parade above the footer */
-.ot-logos { padding: 34px 0 30px; background: linear-gradient(180deg, #F4F0E6, #ECE6D8); border-top: 1px solid #DDD8CC; overflow: hidden; }
+.ot-logos { padding: 34px 0 30px; background: #EFE9DC; border-top: 1px solid #DDD8CC; overflow: hidden; }
+.ot-improve + .ot-logos, .ot-improve ~ .ot-logos { border-top: 0; }   /* one colour with the band above it, no line between */
 .otl-h { margin: 0 0 16px; text-align: center; color: #4B5563; font-size: .95rem; }
 .otl-h b { color: #1C2B3A; }
 .otl-h a { margin-left: 8px; font-weight: 700; }
@@ -608,7 +609,7 @@ body .hero .hero-text .actions { justify-content: flex-start !important; }
 }
 
 /* help improve this page (.ot-improve, features.js 30) */
-.ot-improve { padding: 34px 0; background: #E4E4E2; color: #111; border-top: 3px solid #F47F00; }
+.ot-improve { padding: 34px 0; background: #EFE9DC; color: #111; border-top: 3px solid #F47F00; }   /* the same warm cream as the logo strip below */
 .otim-in { display: flex; gap: 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .otim-text { flex: 1 1 420px; }
 .otim-k { margin: 0 0 4px; font: 700 .75rem/1.2 var(--font-body, inherit); letter-spacing: .16em; text-transform: uppercase; color: #9A4A00; }
