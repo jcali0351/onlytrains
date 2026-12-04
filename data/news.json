@@ -1,10 +1,266 @@
 {
- "checked": "2026-12-03 07:12 UTC",
+ "checked": "2026-12-04 14:49 UTC",
  "items": [
+  {
+   "t": "Trenitalia and Eurostar lose track access appeals",
+   "link": "https://www.railjournal.com/passenger/high-speed/trenitalia-and-eurostar-lose-track-access-appeals/",
+   "at": 1796391613,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Dhaka underground metro contract awarded",
+   "link": "https://www.railjournal.com/passenger/metros/dhaka-underground-metro-contract-awarded/",
+   "at": 1796390101,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Office of Rail and Road December 2026 newsletter",
+   "link": "https://www.orr.gov.uk/search-news/office-rail-and-road-december-2026-newsletter",
+   "at": 1796390040,
+   "source": "Office of Rail and Road",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Deutsche Bahn Celebrates Commissioning of New Rastatt Tunnel",
+   "link": "https://railway-news.com/deutsche-bahn-celebrates-commissioning-of-new-rastatt-tunnel/",
+   "at": 1796388815,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Rastatt Tunnel opening removes Rhine Valley bottleneck",
+   "link": "https://www.railjournal.com/infrastructure/rastatt-tunnel-opening-removes-rhine-valley-bottleneck/",
+   "at": 1796385952,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Ukraine receives donated locomotives from Europe",
+   "link": "https://www.railjournal.com/fleet/ukraine-receives-donated-locomotives-from-europe/",
+   "at": 1796384470,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "UA"
+   ]
+  },
+  {
+   "t": "Amtrak Authorises Construction on New Susquehanna River Bridge",
+   "link": "https://railway-news.com/amtrak-authorises-construction-on-new-susquehanna-river-bridge/",
+   "at": 1796380767,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "TfL Finalises Key Principals for DLR Extension Funding Package",
+   "link": "https://railway-news.com/tfl-finalises-key-principals-for-dlr-extension-funding-package/",
+   "at": 1796379844,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "UK: Council Representatives Tour Shipley TrainCare Centre",
+   "link": "https://railway-news.com/uk-council-representatives-tour-shipley-traincare-centre/",
+   "at": 1796378575,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "UK: Northern Restores Ribble Valley Sunday Services",
+   "link": "https://railway-news.com/uk-northern-restores-ribble-valley-sunday-services/",
+   "at": 1796377267,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Closing Rail’s Connectivity Gaps",
+   "link": "https://railway-news.com/closing-rails-connectivity-gaps/",
+   "at": 1796372733,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Boots Off Ballast Through Non-Intrusive Current Measurement",
+   "link": "https://railway-news.com/boots-off-ballast-through-non-intrusive-current-measurement/",
+   "at": 1796372142,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Paragon Products Brings Its Pumps Closer to the Customer",
+   "link": "https://railway-news.com/paragon-products-brings-its-pumps-closer-to-the-customer/",
+   "at": 1796371557,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Better Visibility, Faster Response: Digital Solutions for Modern Fleets",
+   "link": "https://railway-news.com/better-visibility-faster-response-digital-solutions-for-modern-fleets/",
+   "at": 1796371253,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Amtrak Green Lights Construction on First Phase of Susquehanna River Bridge Project",
+   "link": "https://media.amtrak.com/2026/12/amtrak-green-lights-construction-on-first-phase-of-susquehanna-river-bridge-project/",
+   "at": 1796328138,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Amtrak Breaks Thanksgiving Ridership Record for Third Year in a Row",
+   "link": "https://media.amtrak.com/2026/12/amtrak-breaks-thanksgiving-ridership-record-for-third-year-in-a-row/",
+   "at": 1796318000,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Partner Feature: Amtrak Supports NYSDOT’s Livingston Avenue Bridge Replacement in Albany",
+   "link": "https://media.amtrak.com/2026/12/partner-feature-amtrak-supports-nysdots-livingston-avenue-bridge-replacement-in-albany/",
+   "at": 1796313231,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Transdev VolkerRail to Operate Greater Manchester Metrolink",
+   "link": "https://railway-news.com/transdev-volkerrail-to-operate-greater-manchester-metrolink/",
+   "at": 1796311054,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Bringing Board Repair Back In-House",
+   "link": "https://railway-news.com/astronics-bringing-board-repair-back-in-house/",
+   "at": 1796310720,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Framework signed for Indonesia’s Trans-Kalimantan Railway",
+   "link": "https://www.railjournal.com/infrastructure/framework-signed-for-indonesias-trans-kalimantan-railway/",
+   "at": 1796309021,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "ID"
+   ]
+  },
+  {
+   "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
+   "link": "https://www.gov.uk/government/statistics/announcements/port-freight-quarterly-statistics-july-to-september-2026",
+   "at": 1796308021,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Welsh government suspends investment in Global Centre of Rail Excellence",
+   "link": "https://www.railjournal.com/financial/welsh-government-suspends-investment-in-global-centre-of-rail-excellence/",
+   "at": 1796302307,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Welsh Government Pulls Funding for New Global Centre of Rail Excellence",
+   "link": "https://railway-news.com/welsh-government-pulls-funding-for-new-global-centre-of-rail-excellence/",
+   "at": 1796302025,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Rail accessibility: building on progress",
+   "link": "https://www.orr.gov.uk/search-news/rail-accessibility-building-progress",
+   "at": 1796299607,
+   "source": "Office of Rail and Road",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Eleven EU member states call for successor to Europe’s Rail",
+   "link": "https://www.railjournal.com/financial/eleven-eu-member-states-call-for-successor-to-europes-rail/",
+   "at": 1796294078,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "SNCF Passenger pushes back Italy HS launch",
+   "link": "https://www.railjournal.com/passenger/high-speed/sncf-passenger-pushes-back-italy-hs-launch/",
+   "at": 1796292772,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "IT"
+   ]
+  },
+  {
+   "t": "Southeastern to Invest in Brand-New Metro Fleet",
+   "link": "https://railway-news.com/southeastern-to-invest-in-brand-new-metro-fleet/",
+   "at": 1796291552,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Alstom wins major British commuter train order",
+   "link": "https://www.railjournal.com/passenger/commuter-rail/alstom-wins-major-british-commuter-train-order/",
+   "at": 1796291377,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Altametris Suite Is a Platform for Visualizing the Industrial Digital Twin",
+   "link": "https://railway-news.com/altametris-suite-is-a-platform-for-visualizing-the-industrial-digital-twin/",
+   "at": 1796281200,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
    "link": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
-   "at": 1796250602,
+   "at": 1796250600,
    "source": "UK Department for Transport",
    "official": true,
    "cc": [
@@ -20,72 +276,44 @@
    "cc": []
   },
   {
-   "t": "New metro trains to enter service in Rome this month",
-   "link": "https://www.railjournal.com/passenger/metros/new-metro-trains-to-enter-service-in-rome-this-month/",
-   "at": 1796217395,
-   "source": "International Railway Journal",
+   "t": "Network Rail Reminds Scottish Passengers to Plan Ahead this Christmas",
+   "link": "https://railway-news.com/network-rail-reminds-scottish-passengers-to-plan-ahead-this-christmas/",
+   "at": 1796216486,
+   "source": "Railway News",
    "official": false,
    "cc": []
   },
   {
-   "t": "China opens new high-speed lines in Anhui province",
-   "link": "https://www.railjournal.com/passenger/high-speed/china-opens-new-high-speed-lines-in-anhui-province/",
-   "at": 1796214829,
-   "source": "International Railway Journal",
+   "t": "Porterbrook Appoints Key Senior Leaders to Bolster Passenger and Freight Teams",
+   "link": "https://railway-news.com/porterbrook-appoints-key-senior-leaders-to-bolster-passenger-and-freight-teams/",
+   "at": 1796212090,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "SYSTRA to Lead Consortium for Vietnam’s Future North-South High-Speed Railway",
+   "link": "https://railway-news.com/systra-to-lead-consortium-for-vietnams-future-north-south-high-speed-railway/",
+   "at": 1796205491,
+   "source": "Railway News",
    "official": false,
    "cc": [
-    "CN"
+    "VN"
    ]
   },
   {
-   "t": "IRJ announces winners of Young Rail Leaders Award 2026",
-   "link": "https://www.railjournal.com/news/irj-announces-winners-of-young-rail-leaders-award-2026/",
-   "at": 1796214339,
-   "source": "International Railway Journal",
+   "t": "The Confidential Search: Navigating the Delicate Process of Replacing a Sitting Executive",
+   "link": "https://railway-news.com/stahl-recruiting-the-confidential-search-navigating-the-delicate-process-of-replacing-a-sitting-executive/",
+   "at": 1796204223,
+   "source": "Railway News",
    "official": false,
    "cc": []
   },
   {
-   "t": "Spain rejects case for nationwide standard-gauge migration",
-   "link": "https://www.railjournal.com/infrastructure/spain-rejects-case-for-nationwide-standard-gauge-migration/",
-   "at": 1796208624,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "ES"
-   ]
-  },
-  {
-   "t": "Gateway programme achieves bridge and tunnelling milestones",
-   "link": "https://www.railjournal.com/infrastructure/gateway-programme-achieves-bridge-and-tunnelling-milestones/",
-   "at": 1796142457,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Ghana seeks private investment in 3205km railway network",
-   "link": "https://www.railjournal.com/freight/ghana-seeks-private-investment-in-3205km-railway-network/",
-   "at": 1796141347,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "GH"
-   ]
-  },
-  {
-   "t": "Baden-Württemberg tackles Coradia Max delivery delays",
-   "link": "https://www.railjournal.com/fleet/baden-wurttemberg-tackles-coradia-max-delivery-delays/",
-   "at": 1796140324,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Port Polska receives nine bids for HS signalling contracts",
-   "link": "https://www.railjournal.com/infrastructure/port-polska-receives-nine-bids-for-hs-signalling-contracts/",
-   "at": 1796136860,
-   "source": "International Railway Journal",
+   "t": "Visual Condition Analysis of Trains: New Possibilities for More Efficient Maintenance",
+   "link": "https://railway-news.com/voestalpine-visual-condition-analysis-of-trains-new-possibilities-for-more-efficient-maintenance/",
+   "at": 1796203376,
+   "source": "Railway News",
    "official": false,
    "cc": []
   },
@@ -100,34 +328,12 @@
    ]
   },
   {
-   "t": "Transparency data: Freight Innovation Fund: winning projects",
-   "link": "https://www.gov.uk/government/publications/freight-innovation-fund-winning-projects",
-   "at": 1796125553,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Norway’s Vestfold Line partially reopens",
-   "link": "https://www.railjournal.com/infrastructure/norways-vestfold-line-partially-reopens/",
-   "at": 1796056693,
-   "source": "International Railway Journal",
+   "t": "Hitachi to Build New Railway Signalling Test Building at Mito Works",
+   "link": "https://railway-news.com/hitachi-to-build-new-railway-signalling-test-building-at-mito-works/",
+   "at": 1796133441,
+   "source": "Railway News",
    "official": false,
-   "cc": [
-    "NO"
-   ]
-  },
-  {
-   "t": "Over 700,000 extra train seats every week on publicly owned services from December",
-   "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
-   "at": 1795996864,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
+   "cc": []
   },
   {
    "t": "ORR stats show fares income continues to grow, but not at the same rate as passenger journeys",
@@ -230,16 +436,6 @@
    ]
   },
   {
-   "t": "Paul Grether Appointed Acting President of Long Island Rail Road",
-   "link": "https://www.mta.info/press-release/paul-grether-appointed-acting-president-of-long-island-rail-road",
-   "at": 1795117245,
-   "source": "MTA",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
    "t": "London Liverpool Street becomes first British railway station to surpass 100 million entries and exits in a year, ORR stats show",
    "link": "https://www.orr.gov.uk/search-news/london-liverpool-street-becomes-first-british-railway-station-surpass-100-million",
    "at": 1795080780,
@@ -267,36 +463,6 @@
    "official": true,
    "cc": [
     "GB"
-   ]
-  },
-  {
-   "t": "Airo Fleet: Supplier Fact Sheet",
-   "link": "https://media.amtrak.com/2026/11/airo-supplier-fact-sheet/",
-   "at": 1794947450,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Amtrak Expands Airo Fleet with Higher-Capacity Trains",
-   "link": "https://media.amtrak.com/2026/11/amtrak-expands-airo-fleet-with-higher-capacity-trains/",
-   "at": 1794946899,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "More Trains, More Service, More NextGen Acela!",
-   "link": "https://media.amtrak.com/2026/11/more-trains-more-service-more-nextgen-acela/",
-   "at": 1794934747,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
    ]
   },
   {
@@ -369,16 +535,6 @@
    "t": "ORR seeks views on new safeguards for fair rail ticket market under Great British Railways",
    "link": "https://www.orr.gov.uk/search-news/orr-seeks-views-new-safeguards-fair-rail-ticket-market-under-great-british-railways",
    "at": 1791529200,
-   "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "ORR rejects new West Coast services over capacity constraints and risk of worsening delays for passengers",
-   "link": "https://www.orr.gov.uk/search-news/orr-rejects-new-west-coast-services-over-capacity-constraints-and-risk-worsening-delays",
-   "at": 1791442800,
    "source": "Office of Rail and Road",
    "official": true,
    "cc": [

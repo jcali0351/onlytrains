@@ -69,6 +69,7 @@
 54.1456,
 -2.2929
 ],
+"GB|K&WVR-Ingrow West": null,
 "GB|Kidderminster": [
 52.3881,
 -2.2479
@@ -120,8 +121,13 @@
 44.2334,
 8.2526
 ],
+"JP|2026.12": [
+35.4621,
+139.3941
+],
 "JP|Kanazawa Station Live Webcam Ishikawa, Japan": null,
 "JP|Live Camera Sapporo Station, Hokkaido": null,
+"JP|Morioka GINGA train + のライブ配信": null,
 "JP|Nagoya Station, Japan": [
 35.1706,
 136.881
@@ -149,11 +155,19 @@
 34.6758,
 136.4779
 ],
+"JP|京都駅": [
+34.9862,
+135.7601
+],
 "JP|保谷駅": [
 35.7483,
 139.5674
 ],
 "JP|北向き LIVECAM OSAKA 東海道本線 JR京都線 ・おおさか東線 梅田貨物線 ライブカメラ 4KUHD": null,
+"JP|博多駅": [
+33.59,
+130.4199
+],
 "JP|名古屋駅": [
 35.1726,
 136.8821
@@ -218,6 +232,10 @@
 35.6551,
 139.7571
 ],
+"JP|浜松駅": [
+34.7048,
+137.7343
+],
 "JP|湯野上温泉駅": [
 37.304,
 139.8953
@@ -264,6 +282,7 @@
 52.1638,
 5.4089
 ],
+"NL|Amsterdam De Vijf Bruggen": null,
 "NL|LIVE RailCam Twello, Netherlands": null,
 "NL|Station Amsterdam Centraal": [
 52.3789,
@@ -276,6 +295,7 @@
 52.2383,
 6.1007
 ],
+"NL|Werkzaamheden station Nijmegen I Livestream ProRail": null,
 "NL|Zandvoort": [
 52.372,
 4.5302
@@ -444,9 +464,17 @@
 31.6074,
 -81.8854
 ],
+"US|Kansas City, Missouri": [
+39.1001,
+-94.5781
+],
 "US|Kearney, Nebraska": [
 40.4906,
 -98.9472
+],
+"US|LIVE New London, CT": [
+41.3596,
+-71.9647
 ],
 "US|La Plata, Missouri": [
 40.0234,
@@ -540,6 +568,10 @@
 "US|Sweetwater, Tennessee": [
 35.6014,
 -84.4611
+],
+"US|Texarkana, Arkansas": [
+33.4335,
+-93.991
 ],
 "US|Thomasville, North Carolina": [
 35.8832,
