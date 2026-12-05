@@ -121,14 +121,16 @@
     if (same) same.q = Math.min(25, same.q + line.q); else c.push(line);
     saveCart(c);
   }
+  // a floating cart button (bottom right) while the cart holds something, so the header's menu keeps its width
   function paintCartButton() {
-    var bar = $("header .top-in"); if (!bar) return;
-    var a = $(".ots-cart-btn", bar), n = cart().reduce(function (s, x) { return s + x.q; }, 0);
-    if (!a) { a = el("a", { "class": "ots-cart-btn", href: "cart.html", "aria-label": "Your cart" }); var mb = $(".menu-btn", bar); bar.insertBefore(a, mb || null); }
-    a.innerHTML = '<span aria-hidden="true">🛒</span>' + (n ? '<b class="ots-cart-n">' + n + "</b>" : "");
-    a.setAttribute("aria-label", "Your cart" + (n ? ", " + n + " item" + (n > 1 ? "s" : "") : ""));
+    if (!document.body) return;
+    var a = $(".ots-cart-btn"), n = cart().reduce(function (s, x) { return s + x.q; }, 0), here = /(^|\/)cart\.html$/.test(location.pathname);
+    if (!n || here) { if (a) a.remove(); return; }
+    if (!a) { a = el("a", { "class": "ots-cart-btn", href: "cart.html" }); document.body.appendChild(a); }
+    a.innerHTML = '<span aria-hidden="true">🛒</span> Cart <b class="ots-cart-n">' + n + "</b>";
+    a.setAttribute("aria-label", "Your cart, " + n + " item" + (n > 1 ? "s" : ""));
   }
-  (function waitTools(t) { if ($("header .top-in")) paintCartButton(); else if (t < 30) setTimeout(function () { waitTools(t + 1); }, 150); })(0);
+  if (document.body) paintCartButton(); else document.addEventListener("DOMContentLoaded", paintCartButton);
   function toast(t) { var d = el("div", { "class": "ots-ad-toast", role: "status" }, t); document.body.appendChild(d); setTimeout(function () { d.classList.add("out"); }, 2600); setTimeout(function () { d.remove(); }, 3200); }
 
   // ------------------------------------------------------------------ shop.html

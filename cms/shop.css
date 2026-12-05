@@ -16,9 +16,9 @@
 .ots-ad-toast.out { opacity: 0; }
 .ots-shop-this { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 6px 0 16px; } .ots-shop-this small { color: #5B6470; }
 .ots-mk { width: 100%; height: auto; display: block; }
-.ots-cart-btn { position: relative; display: inline-flex; color: inherit; margin-left: auto; margin-right: 6px; flex: none; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 999px; text-decoration: none !important; font-size: 1.1rem; }
-.ots-cart-btn:hover { background: rgba(255,255,255,.12); }
-.ots-cart-n { position: absolute; top: -2px; right: -4px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 999px; background: #F47F00; color: #1A1F27; font-size: .7rem; line-height: 18px; text-align: center; }
+.ots-cart-btn { position: fixed; right: 18px; bottom: 18px; z-index: 900; display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 999px; background: #F47F00; color: #fff !important; font-weight: 800; text-decoration: none !important; box-shadow: 0 12px 28px -10px rgba(0,0,0,.5); }
+.ots-cart-btn:hover { background: #D96F00; }
+.ots-cart-n { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: #fff; color: #1F2A36; font-size: .8rem; line-height: 22px; text-align: center; }
 
 .ots-sh-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; padding: 26px 28px; border-radius: 20px; background: linear-gradient(135deg, #0F1720, #1F2A36); color: #E6EBF1; margin: 0 0 20px; }
 .ots-sh-hero h2 { color: #fff; margin: 4px 0 10px; font-size: clamp(1.8rem, 4vw, 2.8rem); }
