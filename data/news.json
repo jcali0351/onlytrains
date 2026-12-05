@@ -1,6 +1,24 @@
 {
- "checked": "2026-12-04 14:49 UTC",
+ "checked": "2026-12-05 15:36 UTC",
  "items": [
+  {
+   "t": "Dubai unveils Blue Line trains and signalling laboratory plans",
+   "link": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/",
+   "at": 1796405905,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "India completes tunnelling on first railway to Sikkim",
+   "link": "https://www.railjournal.com/infrastructure/india-completes-tunnelling-on-first-railway-to-sikkim/",
+   "at": 1796403077,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "IN"
+   ]
+  },
   {
    "t": "Trenitalia and Eurostar lose track access appeals",
    "link": "https://www.railjournal.com/passenger/high-speed/trenitalia-and-eurostar-lose-track-access-appeals/",
@@ -62,8 +80,8 @@
    "cc": []
   },
   {
-   "t": "TfL Finalises Key Principals for DLR Extension Funding Package",
-   "link": "https://railway-news.com/tfl-finalises-key-principals-for-dlr-extension-funding-package/",
+   "t": "TfL Finalises Key Principles for DLR Extension Funding Package",
+   "link": "https://railway-news.com/tfl-finalises-key-principles-for-dlr-extension-funding-package/",
    "at": 1796379844,
    "source": "Railway News",
    "official": false,
@@ -240,16 +258,6 @@
    "cc": []
   },
   {
-   "t": "Alstom wins major British commuter train order",
-   "link": "https://www.railjournal.com/passenger/commuter-rail/alstom-wins-major-british-commuter-train-order/",
-   "at": 1796291377,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
    "t": "Altametris Suite Is a Platform for Visualizing the Industrial Digital Twin",
    "link": "https://railway-news.com/altametris-suite-is-a-platform-for-visualizing-the-industrial-digital-twin/",
    "at": 1796281200,
@@ -266,14 +274,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "JR West urges early completion of Hokuriku Shinkansen to Osaka",
-   "link": "https://www.railjournal.com/infrastructure/jr-west-urges-early-completion-of-hokuriku-shinkansen-to-osaka/",
-   "at": 1796225501,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
   },
   {
    "t": "Network Rail Reminds Scottish Passengers to Plan Ahead this Christmas",
@@ -420,16 +420,6 @@
    "link": "https://media.amtrak.com/2026/11/amtrak-to-hold-public-board-of-directors-meeting-in-philadelphia/",
    "at": 1795195931,
    "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "ICYMI: Governor Hochul Announces MTA Installed Platform Barriers at 200 Subway Stations Across The Transit System",
-   "link": "https://www.mta.info/press-release/icymi-governor-hochul-announces-mta-installed-platform-barriers-200-subway-stations",
-   "at": 1795126891,
-   "source": "MTA",
    "official": true,
    "cc": [
     "US"
