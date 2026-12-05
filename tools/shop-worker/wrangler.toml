@@ -1,0 +1,15 @@
+# Only Trains: the train shop's server. Deploy: npx.cmd wrangler deploy (from this folder). Secrets: docs/SHOP_SETUP.md.
+name = "onlytrains-shop"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "onlytrains-shop"
+database_id = "6114a6fd-2e92-435d-9c23-db3abda0a789"
+
+# [vars]
+# STORE_CONFIRM = "auto"   # send paid orders straight to production at Printful (default: drafts you confirm)
+# STRIPE_TAX = "0"         # turn Stripe Tax off
+# MAIL_FROM = "Only Trains <shop@onlytrains.tenshisystems.com>"   # a sender on a domain verified in Resend
