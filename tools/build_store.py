@@ -168,7 +168,9 @@ def catalog():
         form = form_of(t) or "diesel"
         wh = WHEELS.get(x["qid"]) or (wheels_of(x.get("desc") or "") if form in ("steam", "tank") else "")
         page = "locomotives-" + slugify(x["label"]) + ".html"
-        if pages is not None and page not in pages: page = ""
+        if pages is not None and page not in pages:   # the CMS title may carry a nickname the label lacks ("... 4014 Big Boy")
+            near = sorted(p for p in pages if p.startswith(page[:-5] + "-") and p.count("-") <= page.count("-") + 3)
+            page = near[0] if len(near) == 1 else ""
         place = ascii_name(x.get("state") or x.get("place") or "")
         country = "Canada" if re.search(r"ontario|quebec|alberta|british columbia|manitoba|saskatchewan|nova scotia|new brunswick|yukon", place, re.I) else "United States"
         score = 16 if NICK.search(name) else (9 if form == "steam" and x.get("image") else 7)
