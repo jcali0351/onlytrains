@@ -50,6 +50,10 @@
 51.5403,
 0.0793
 ],
+"GB|Bishops Lydeard, West Somerset": [
+51.0543,
+-3.192
+],
 "GB|Colyford": [
 50.7263,
 -3.0648
@@ -65,6 +69,7 @@
 ],
 "GB|ELR Bury Bolton Street": null,
 "GB|ELR Bury Bolton Street - C5 - North": null,
+"GB|ELR Heywood": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
 "GB|Epping Signal Cabin, Epping Essex": null,
 "GB|Havenstreet": [
@@ -148,6 +153,10 @@
 35.8428,
 139.8544
 ],
+"JP|Tokyo": [
+35.6769,
+139.7639
+],
 "JP|Tokyo Shinjuku JR": [
 35.6945,
 139.755
@@ -155,6 +164,7 @@
 "JP|Tokyo Shinjuku JR Cam東京 新宿 鉄道 ライブカメラ OmoideYokocho 2024": null,
 "JP|Train LIVE CAM from Tajimi Station, Japan": null,
 "JP|の箱の笠寺駅": null,
+"JP|カキカラ!! ライブカメラ TOKYO SHINJUKU 東京 新宿 鉄道 Camera JR 西武鉄道 Seibu": null,
 "JP|中条駅": [
 37.1648,
 138.7862
@@ -167,6 +177,7 @@
 34.9862,
 135.7601
 ],
+"JP|京阪電車 ライブカメラ 中書島～淀 24時間配信｜Keihan Railway Kyoto Japan Camera": null,
 "JP|保谷駅": [
 35.7483,
 139.5674
@@ -555,6 +566,10 @@
 "US|Rockwood, Tennessee": [
 35.8656,
 -84.6849
+],
+"US|Russellville, Arkansas": [
+35.2784,
+-93.1338
 ],
 "US|Saint Louis, Missouri": [
 38.6254,
