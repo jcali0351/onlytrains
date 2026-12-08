@@ -1,37 +1,213 @@
 {
- "checked": "2026-12-06 15:38 UTC",
+ "checked": "2026-12-08 18:19 UTC",
  "items": [
   {
-   "t": "Dubai unveils Blue Line trains and signalling laboratory plans",
-   "link": "https://www.railjournal.com/regions/middle-east/dubai-unveils-blue-line-trains-and-signalling-laboratory-plans/",
-   "at": 1796405905,
+   "t": "Toronto Ontario Line elevated section deal agreed",
+   "link": "https://www.railjournal.com/passenger/metros/toronto-ontario-line-elevated-section-deal-agreed/",
+   "at": 1796744995,
    "source": "International Railway Journal",
    "official": false,
    "cc": []
   },
   {
-   "t": "India completes tunnelling on first railway to Sikkim",
-   "link": "https://www.railjournal.com/infrastructure/india-completes-tunnelling-on-first-railway-to-sikkim/",
-   "at": 1796403077,
-   "source": "International Railway Journal",
+   "t": "Amtrak Wants to Restructure Its Railway. Does Britain’s Rail Reform Offer a Warning?",
+   "link": "https://railway-news.com/amtrak-wants-to-restructure-its-railway-does-britains-rail-reform-offer-a-warning/",
+   "at": 1796739203,
+   "source": "Railway News",
    "official": false,
    "cc": [
-    "IN"
+    "GB"
    ]
   },
   {
-   "t": "Trenitalia and Eurostar lose track access appeals",
-   "link": "https://www.railjournal.com/passenger/high-speed/trenitalia-and-eurostar-lose-track-access-appeals/",
-   "at": 1796391613,
+   "t": "CRRC finalises design of 400km/h high-speed train",
+   "link": "https://www.railjournal.com/passenger/high-speed/crrc-finalises-design-of-400km-h-high-speed-train/",
+   "at": 1796737362,
    "source": "International Railway Journal",
    "official": false,
    "cc": []
   },
   {
-   "t": "Dhaka underground metro contract awarded",
-   "link": "https://www.railjournal.com/passenger/metros/dhaka-underground-metro-contract-awarded/",
-   "at": 1796390101,
+   "t": "Melbourne’s Suburban Rail Loop under review",
+   "link": "https://www.railjournal.com/regions/australia-nz/melbournes-suburban-rail-loop-under-review-as-new-contract-awards-suspended/",
+   "at": 1796732639,
    "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Alstom Begins Production of 47 Passenger Trains for Mexico’s Trenes del Norte",
+   "link": "https://railway-news.com/alstom-begins-production-of-47-passenger-trains-for-mexicos-trenes-del-norte/",
+   "at": 1796727910,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "MX"
+   ]
+  },
+  {
+   "t": "JR East targets driverless passenger operation on two lines in 2035",
+   "link": "https://www.railjournal.com/passenger/main-line/jr-east-targets-driverless-passenger-operation-on-two-lines-in-2035/",
+   "at": 1796727321,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Polar Express Returns to London Euston for Christmas Season",
+   "link": "https://railway-news.com/polar-express-returns-to-london-euston-for-christmas-season/",
+   "at": 1796727104,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "New SNCF Network contract targets 25% traffic increase",
+   "link": "https://www.railjournal.com/financial/french-government-signs-new-contract-with-sncf-network/",
+   "at": 1796725959,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Official Statistics: Rail Trends 2026",
+   "link": "https://www.gov.uk/government/statistics/rail-trends-2026",
+   "at": 1796722203,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Innovative Wheelset Solutions for Chennai’s Next-Generation Metro Trains",
+   "link": "https://railway-news.com/innovative-wheelset-solutions-for-chennais-next-generation-metro-trains/",
+   "at": 1796718574,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "How Rail Planning Teams Manage Dependencies Between Interventions, Packages and Delivery Windows",
+   "link": "https://railway-news.com/railbi-how-rail-planning-teams-manage-dependencies-between-interventions-packages-and-delivery-windows/",
+   "at": 1796718311,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Bridge Fixing Is No Issue with ARCO",
+   "link": "https://railway-news.com/complete-composite-systems-bridge-fixing-is-no-issue-with-arco/",
+   "at": 1796716801,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "ORR approves additional Oxford-Bristol services but rejects two Lumo proposals for new London Paddington services",
+   "link": "https://www.orr.gov.uk/search-news/orr-approves-additional-oxford-bristol-services-rejects-two-lumo-proposals",
+   "at": 1796713201,
+   "source": "Office of Rail and Road",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Calgary - Edmonton high-speed procurement launched",
+   "link": "https://www.railjournal.com/regions/north-america/calgary-edmonton-high-speed-procurement-launched/",
+   "at": 1796662260,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "New metro lines open across China",
+   "link": "https://www.railjournal.com/passenger/metros/new-metro-lines-open-across-china/",
+   "at": 1796656442,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CN"
+   ]
+  },
+  {
+   "t": "Korea outlines $US 75.6bn railway investment programme",
+   "link": "https://www.railjournal.com/financial/korea-outlines-us-75-6bn-railway-investment-programme/",
+   "at": 1796653717,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Automatic Detection of Visible Reinforcements: Artificial Intelligence in the Service of Industrial Asset Maintenance",
+   "link": "https://railway-news.com/automatic-detection-of-visible-reinforcements-artificial-intelligence-in-the-service-of-industrial-asset-maintenance/",
+   "at": 1796653030,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Vietnam to trial hydrogen-powered freight locomotive",
+   "link": "https://www.railjournal.com/fleet/vietnam-to-trial-hydrogen-powered-freight-locomotive/",
+   "at": 1796644415,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "VN"
+   ]
+  },
+  {
+   "t": "Hitachi Rail Supports Operations on Sydney’s Southwest Metro",
+   "link": "https://railway-news.com/hitachi-rail-supports-operations-on-sydneys-southwest-metro/",
+   "at": 1796644249,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Ontario derailment underlines risk of older wheel failures",
+   "link": "https://www.railjournal.com/regions/north-america/ontario-derailment-underlines-risk-of-older-wheel-failures/",
+   "at": 1796642594,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Britain’s Biggest Train Order to Leave Southeastern Passengers With Fewer Seats",
+   "link": "https://railway-news.com/britains-biggest-train-order-to-leave-southeastern-passengers-with-fewer-seats/",
+   "at": 1796638156,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Ninehundred Communications Becomes an Authorised Distributor for Instagrid GO RAIL",
+   "link": "https://railway-news.com/ninehundred-communications-becomes-an-authorised-distributor-for-instagrid-go-rail/",
+   "at": 1796633193,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "REMINDER: MBTA Prioritizing Investments in the Blue Line Track Revitalization in December, Continues to Make Significant Improvements in Reliability",
+   "link": "https://www.mbta.com/news/2026-12-07/reminder-mbta-prioritizing-investments-the-blue-line-track-revitalization-december",
+   "at": 1796629317,
+   "source": "MBTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Hammered, Dunked and Dropped – Testing the TUFF Handset",
+   "link": "https://railway-news.com/hammered-dunked-and-dropped-testing-the-tuff-handset/",
+   "at": 1796624933,
+   "source": "Railway News",
    "official": false,
    "cc": []
   },
@@ -52,24 +228,6 @@
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Rastatt Tunnel opening removes Rhine Valley bottleneck",
-   "link": "https://www.railjournal.com/infrastructure/rastatt-tunnel-opening-removes-rhine-valley-bottleneck/",
-   "at": 1796385952,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Ukraine receives donated locomotives from Europe",
-   "link": "https://www.railjournal.com/fleet/ukraine-receives-donated-locomotives-from-europe/",
-   "at": 1796384470,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "UA"
-   ]
   },
   {
    "t": "Amtrak Authorises Construction on New Susquehanna River Bridge",
@@ -170,32 +328,6 @@
    ]
   },
   {
-   "t": "Transdev VolkerRail to Operate Greater Manchester Metrolink",
-   "link": "https://railway-news.com/transdev-volkerrail-to-operate-greater-manchester-metrolink/",
-   "at": 1796311054,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Bringing Board Repair Back In-House",
-   "link": "https://railway-news.com/astronics-bringing-board-repair-back-in-house/",
-   "at": 1796310720,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Framework signed for Indonesia’s Trans-Kalimantan Railway",
-   "link": "https://www.railjournal.com/infrastructure/framework-signed-for-indonesias-trans-kalimantan-railway/",
-   "at": 1796309021,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "ID"
-   ]
-  },
-  {
    "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
    "link": "https://www.gov.uk/government/statistics/announcements/port-freight-quarterly-statistics-july-to-september-2026",
    "at": 1796308021,
@@ -204,22 +336,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "Welsh government suspends investment in Global Centre of Rail Excellence",
-   "link": "https://www.railjournal.com/financial/welsh-government-suspends-investment-in-global-centre-of-rail-excellence/",
-   "at": 1796302307,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Welsh Government Pulls Funding for New Global Centre of Rail Excellence",
-   "link": "https://railway-news.com/welsh-government-pulls-funding-for-new-global-centre-of-rail-excellence/",
-   "at": 1796302025,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "Rail accessibility: building on progress",
@@ -232,40 +348,6 @@
    ]
   },
   {
-   "t": "Eleven EU member states call for successor to Europe’s Rail",
-   "link": "https://www.railjournal.com/financial/eleven-eu-member-states-call-for-successor-to-europes-rail/",
-   "at": 1796294078,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "SNCF Passenger pushes back Italy HS launch",
-   "link": "https://www.railjournal.com/passenger/high-speed/sncf-passenger-pushes-back-italy-hs-launch/",
-   "at": 1796292772,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "IT"
-   ]
-  },
-  {
-   "t": "Southeastern to Invest in Brand-New Metro Fleet",
-   "link": "https://railway-news.com/southeastern-to-invest-in-brand-new-metro-fleet/",
-   "at": 1796291552,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Altametris Suite Is a Platform for Visualizing the Industrial Digital Twin",
-   "link": "https://railway-news.com/altametris-suite-is-a-platform-for-visualizing-the-industrial-digital-twin/",
-   "at": 1796281200,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
    "link": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
    "at": 1796250600,
@@ -276,48 +358,6 @@
    ]
   },
   {
-   "t": "Network Rail Reminds Scottish Passengers to Plan Ahead this Christmas",
-   "link": "https://railway-news.com/network-rail-reminds-scottish-passengers-to-plan-ahead-this-christmas/",
-   "at": 1796216486,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Porterbrook Appoints Key Senior Leaders to Bolster Passenger and Freight Teams",
-   "link": "https://railway-news.com/porterbrook-appoints-key-senior-leaders-to-bolster-passenger-and-freight-teams/",
-   "at": 1796212090,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "SYSTRA to Lead Consortium for Vietnam’s Future North-South High-Speed Railway",
-   "link": "https://railway-news.com/systra-to-lead-consortium-for-vietnams-future-north-south-high-speed-railway/",
-   "at": 1796205491,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "VN"
-   ]
-  },
-  {
-   "t": "The Confidential Search: Navigating the Delicate Process of Replacing a Sitting Executive",
-   "link": "https://railway-news.com/stahl-recruiting-the-confidential-search-navigating-the-delicate-process-of-replacing-a-sitting-executive/",
-   "at": 1796204223,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Visual Condition Analysis of Trains: New Possibilities for More Efficient Maintenance",
-   "link": "https://railway-news.com/voestalpine-visual-condition-analysis-of-trains-new-possibilities-for-more-efficient-maintenance/",
-   "at": 1796203376,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Travel Tuesday Is Your Ticket to up to 30% Savings on Amtrak",
    "link": "https://media.amtrak.com/2026/12/travel-tuesday-is-your-ticket-to-up-to-30-savings-on-amtrak/",
    "at": 1796136200,
@@ -326,14 +366,6 @@
    "cc": [
     "US"
    ]
-  },
-  {
-   "t": "Hitachi to Build New Railway Signalling Test Building at Mito Works",
-   "link": "https://railway-news.com/hitachi-to-build-new-railway-signalling-test-building-at-mito-works/",
-   "at": 1796133441,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "ORR stats show fares income continues to grow, but not at the same rate as passenger journeys",
@@ -393,16 +425,6 @@
    "official": true,
    "cc": [
     "FI"
-   ]
-  },
-  {
-   "t": "PHOTOS: MTA Metro-North Railroad Celebrates Largest Wood Tie Replacement Program in 30 Years with Ceremonial Golden Tie Installation",
-   "link": "https://www.mta.info/press-release/photos-mta-metro-north-railroad-celebrates-largest-wood-tie-replacement-program-30-0",
-   "at": 1795447448,
-   "source": "MTA",
-   "official": true,
-   "cc": [
-    "US"
    ]
   },
   {
@@ -515,16 +537,6 @@
    "t": "Passenger rolling stock age explained",
    "link": "https://www.orr.gov.uk/search-news/passenger-rolling-stock-age-explained-0",
    "at": 1792654089,
-   "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "ORR seeks views on new safeguards for fair rail ticket market under Great British Railways",
-   "link": "https://www.orr.gov.uk/search-news/orr-seeks-views-new-safeguards-fair-rail-ticket-market-under-great-british-railways",
-   "at": 1791529200,
    "source": "Office of Rail and Road",
    "official": true,
    "cc": [
