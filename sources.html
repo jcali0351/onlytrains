@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Data sources — Only Trains</title>
-<meta name="description" content="Where Only Trains' live train positions, maps and reference data come from, and the license for each: Amtraker, MBTA, MTA, OpenStreetMap, OpenRailwayMap, BTS, FRA, Wikidata and the Library of Congress.">
+<title>Where Only Trains Data and Maps Come From</title>
+<meta name="description" content="Sources for the Only Trains live map, the base maps and the records: Amtraker, MBTA, MTA, OpenStreetMap, OpenRailwayMap, BTS, FRA, Wikidata and Wikipedia.">
+<meta name="keywords" content="train data sources, Amtraker, GTFS realtime, OpenRailwayMap, Federal Railroad Administration, BTS rail network, Wikidata, OpenStreetMap">
 <link rel="canonical" href="https://onlytrains.tenshisystems.com/sources.html">
 <meta name="theme-color" content="#1C2B3A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Only Trains">
-<meta property="og:title" content="Data sources">
-<meta property="og:description" content="Where Only Trains' live train positions, maps and reference data come from, and the license for each: Amtraker, MBTA, MTA, OpenStreetMap, OpenRailwayMap, BTS, FRA, Wikidata and the Library of Congress.">
+<meta property="og:title" content="Where Only Trains Data and Maps Come From">
+<meta property="og:description" content="Sources for the Only Trains live map, the base maps and the records: Amtraker, MBTA, MTA, OpenStreetMap, OpenRailwayMap, BTS, FRA, Wikidata and Wikipedia.">
 <meta property="og:url" content="https://onlytrains.tenshisystems.com/sources.html">
 <meta property="og:image" content="https://onlytrains.tenshisystems.com/img/card.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +21,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/oswald/oswald-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=08992b22">
+<link rel="stylesheet" href="css/site.css?v=cbb3dcc4">
 </head>
 <body class="">
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -110,6 +111,16 @@
   </table>
   <p>We don't scrape photo sites or forums to fill the database. Photographs are credited individually on the <a href="credits.html">Photo credits</a> page.</p>
 </div>
+
+<div class="page-essay"><div class="wrap narrow essay"><h2>Live positions, named properly</h2>
+<p>The <a href="live.html">live map</a> does not invent a train's location. Your browser asks a public feed, and the dot is that answer. Amtrak, Brightline and VIA Rail are gathered by Amtraker, an open-source project, from those railroads' own public tracking, and the map reads Amtraker's API about every 60 seconds. MBTA Commuter Rail comes from the MBTA V3 API about every 30 seconds. The data is the Massachusetts Bay Transportation Authority's. The Long Island Rail Road and Metro-North come from the MTA's GTFS-realtime feeds about every 30 seconds. Only Trains is not affiliated with any of those railroads and does not store the responses.</p>
+<p>A position is as fresh as the feed. If a railroad stops updating, the train should look stale rather than certain. Freight railroads, including BNSF, Union Pacific, CSX, Norfolk Southern, CPKC, CN and the short lines, do not publish positions, so they are not missing by accident. Some commuter feeds need a key or refuse to answer a browser. The editors will add a feed when it can be read on those terms, and they will say so. They will not hide a key inside the page and call the result public.</p>
+<h2>Maps under the trains</h2>
+<p>The base map is OpenFreeMap tiles built from OpenStreetMap data. The rail-lines switch adds OpenRailwayMap, which is also built on OpenStreetMap. Those projects have their own licenses: ODbL for the OpenStreetMap data, OpenFreeMap's terms for its tiles, and CC BY-SA for the OpenRailwayMap tiles. Only Trains uses them as maps. It does not relicense them as its own drawing. Station dots that come from Amtraker's station list are credited to that feed, as Amtrak published them.</p>
+<h2>Reference material for records</h2>
+<p>Line records can lean on the USDOT Bureau of Transportation Statistics National Transportation Atlas Database, whose North American Rail Network is maintained with the Federal Railroad Administration. That file is a United States government work for public use. It is the authoritative public map of the network. Only Trains cites it. A record on this site is not a replacement for it, and it is not a track chart.</p>
+<p>Federal Railroad Administration <a href="safety.html">safety page</a>s, crossing inventory and safety data are linked when the question is safety rather than history. Wikidata and Wikipedia are cited when a record uses them. Wikidata's data is CC0. Wikipedia's text is CC BY-SA, which is one reason Only Trains writes its own summaries instead of pasting articles. The Library of Congress railroad-map collection, covering 1828 to 1900, is linked from history records, and each item keeps the rights statement on the Library's page.</p>
+<p>Museum, railway and agency websites are linked for the facts those organizations publish about themselves, including schedules. Their hours and fares stay theirs. Only Trains does not scrape photo sites or forums to fill a record. If you want to know why a sentence is on a page, open the sources on that record. If a source does not support the sentence, send a correction.</p></div></div>
 
 </main>
 <footer class="foot">

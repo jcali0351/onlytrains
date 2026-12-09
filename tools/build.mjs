@@ -101,10 +101,14 @@ function credit(id) {
   if (!p) return "";
   return `Photo: <a href="${esc(p.url)}" rel="noopener">${esc(p.photographer || "Unknown")}</a>, ${esc(shortLicense(p.license))}, via ${esc(p.source)}`;
 }
+function photoAlt(p, id) {
+  if (!p) return "";
+  return p.alt || id.replace(/-/g, " ");
+}
 function img(id, pre, { cls = "", alt = "", sizes = "100vw", eager = false } = {}) {
   const p = PHOTOS[id];
   if (!p) return "";
-  const a = alt || p.id.replace(/-/g, " ");
+  const a = alt || photoAlt(p, id);
   return `<img class="${cls}" src="${pre}img/photos/${id}.webp" srcset="${pre}img/photos/${id}-sm.webp 640w, ${pre}img/photos/${id}.webp 1600w" sizes="${sizes}" width="${p.width}" height="${p.height}" alt="${esc(a)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 const icon = (n, cls = "ico") => `<svg class="${cls}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
@@ -140,22 +144,23 @@ const NAV = [
 ];
 const SPRITE = rd("img/icons.svg").replace(/<\?xml[^>]*>/, "").replace("<svg ", '<svg style="display:none" ');
 
-function layout({ title, description, body, pre = "", nav = "", url = "", ogImage = "", bodyClass = "", head = "", scripts = [], footer = true }) {
-  const full = title ? `${title} — ${NAME}` : `${NAME} — ${TAGLINE}`;
+function layout({ title, description, keywords = "", documentTitle = "", body, pre = "", nav = "", url = "", ogImage = "", bodyClass = "", head = "", scripts = [], footer = true }) {
+  const full = documentTitle || (title ? `${title} — ${NAME}` : `${NAME} — ${TAGLINE}`);
   const canon = SITE + url.replace(/index\.html$/, "");
   const og = SITE + (ogImage || "img/card.jpg");
+  const kw = keywords ? `\n<meta name="keywords" content="${esc(keywords)}">` : "";
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(full)}</title>
-<meta name="description" content="${esc(description)}">
+<meta name="description" content="${esc(description)}">${kw}
 <link rel="canonical" href="${esc(canon)}">
 <meta name="theme-color" content="#1C2B3A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${NAME}">
-<meta property="og:title" content="${esc(title || NAME + " — " + TAGLINE)}">
+<meta property="og:title" content="${esc(documentTitle || title || NAME + " — " + TAGLINE)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(canon)}">
 <meta property="og:image" content="${esc(og)}">
@@ -246,9 +251,17 @@ function pickSpread(list) { // one of each category in turn, records with photos
 function creditsTable(pre) {
   const used = Object.values(PHOTOS).sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id));
   return `<div class="credits">${used.map((p) => `<figure>
-  <img src="${pre}img/photos/${p.id}-sm.webp" width="320" height="${Math.round(320 * p.height / p.width)}" alt="${esc(p.id.replace(/-/g, " "))}" loading="lazy" decoding="async">
-  <figcaption><b>${esc(p.id.replace(/-/g, " "))}</b>${esc(p.photographer || "Unknown")} · <a href="${esc(p.url)}" rel="noopener">${esc(shortLicense(p.license))}, ${esc(p.source)}</a></figcaption>
+  <img src="${pre}img/photos/${p.id}-sm.webp" width="320" height="${Math.round(320 * p.height / p.width)}" alt="${esc(photoAlt(p, p.id))}" loading="lazy" decoding="async">
+  <figcaption><a href="${esc(p.url)}" rel="noopener">${esc(p.photographer || "Unknown")}</a>, ${esc(shortLicense(p.license))}</figcaption>
 </figure>`).join("\n")}</div>`;
+}
+function loadCopy(rel) {
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) return null;
+  const raw = fs.readFileSync(file, "utf8");
+  const m = raw.match(/^<!--\s*(\{[\s\S]*?\})\s*-->\s*/);
+  const meta = m ? JSON.parse(m[1]) : {};
+  return { meta, body: raw.slice(m ? m[0].length : 0).trim() };
 }
 
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -264,14 +277,22 @@ function walkPages(dir) {
   }
   return out;
 }
+const auditFiles = [];
 for (const src of walkPages("pages")) {
   const raw = rd(src);
   const m = raw.match(/^<!--\s*(\{[\s\S]*?\})\s*-->\s*/);
-  const meta = m ? JSON.parse(m[1]) : {};
+  let meta = m ? JSON.parse(m[1]) : {};
   const url = src.replace(/^pages\//, "");
   const pre = meta.pre ?? "../".repeat(url.split("/").length - 1); // 404.html uses the absolute "/"
-  const body = tokens(raw.slice(m ? m[0].length : 0), pre);
+  const copy = loadCopy(`content/copy/pages/${url}`);
+  if (copy) meta = { ...meta, ...copy.meta };
+  let body = tokens(raw.slice(m ? m[0].length : 0), pre);
+  if (copy) {
+    const block = `\n<div class="page-essay"><div class="wrap narrow essay">${tokens(copy.body, pre)}</div></div>\n`;
+    body = copy.meta.place === "before" ? block + body : body + block;
+  }
   wr(url, layout({ ...meta, body, pre, url, scripts: meta.scripts || [], head: (meta.head || "").replace(/\{\{pre\}\}/g, pre).replace(/\{\{asset:([^}]+)\}\}/g, (_, p) => asset(pre, p)) }));
+  auditFiles.push(url);
   if (!meta.noindex) built.push([url, url === "index.html" ? "1.0" : url === "live.html" ? "0.9" : "0.7"]);
 }
 
@@ -289,6 +310,8 @@ const DISCLAIMER = {
 function recordPage(r) {
   const pre = "../";
   const cat = CATS[r.category];
+  const copy = loadCopy(`content/copy/records/${r.id}.html`);
+  const essay = copy ? `<div class="essay">${tokens(copy.body, pre)}</div>` : "";
   const photos = r.photos || [];
   const rows = cat.attributes.filter((a) => r.attributes?.[a.key] !== undefined && r.attributes[a.key] !== "")
     .map((a) => `<tr><th scope="row">${esc(a.label)}</th><td>${fmt(r.attributes[a.key], a)}</td></tr>`).join("");
@@ -319,6 +342,7 @@ function recordPage(r) {
         <p class="lead">${esc(r.summary)}</p>
         ${(r.description || "").split(/\n\n+/).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("")}
       </section>
+      ${essay}
       <section class="panel">
         <h2>Details</h2>
         <table class="facts-table"><tbody>${rows}</tbody></table>
@@ -361,7 +385,14 @@ function recordPage(r) {
     </aside>
   </div>
 </div>`;
-  return layout({ title: r.title, description: `${r.summary} ${place(r)}.`.slice(0, 300), body, pre, nav: r.category, url: recUrl(r), ogImage: "" });
+  const seo = copy?.meta || {};
+  return layout({
+    title: r.title,
+    documentTitle: seo.documentTitle || "",
+    description: seo.description || `${r.summary} ${place(r)}.`.slice(0, 160),
+    keywords: seo.keywords || "",
+    body, pre, nav: r.category, url: recUrl(r), ogImage: "",
+  });
 }
 
 function publicRecord(r) {
@@ -372,6 +403,7 @@ function publicRecord(r) {
 for (const r of published) {
   wr(recUrl(r), recordPage(r));
   wr(`${r.category}/${r.slug}.json`, JSON.stringify(publicRecord(r), null, 2) + "\n");
+  auditFiles.push(recUrl(r));
   built.push([recUrl(r), "0.6"]);
 }
 
@@ -387,6 +419,9 @@ for (const [key, cat] of Object.entries(CATS)) {
   const pre = "../";
   const list = published.filter((r) => r.category === key);
   const ph = PHOTOS[CAT_PHOTO[key]] ? CAT_PHOTO[key] : "";
+  const copy = loadCopy(`content/copy/categories/${key}.html`);
+  const essay = copy ? `<div class="page-essay"><div class="wrap narrow essay">${tokens(copy.body, pre)}</div></div>` : "";
+  const seo = copy?.meta || {};
   const body = `
 <section class="band-hero${ph ? "" : " plain"}">
   ${ph ? img(ph, pre, { cls: "bg", eager: true }) : ""}
@@ -397,6 +432,7 @@ for (const [key, cat] of Object.entries(CATS)) {
   </div>
   ${ph ? `<p class="credit">${credit(ph)}</p>` : ""}
 </section>
+${essay}
 <div class="wrap">
   ${key === "spotting" || key === "trails" ? `<div class="notice safety sect" role="note">${icon("alert")}<div>${SAFETY}</div></div>` : ""}
   <section class="sect">
@@ -412,7 +448,14 @@ for (const [key, cat] of Object.entries(CATS)) {
     <a class="btn brass" href="${pre}submit.html?c=${key}">${icon("upload")} Submit a record</a>
   </section>
 </div>`;
-  wr(`${key}/index.html`, layout({ title: cat.title, description: cat.blurb, body, pre, nav: key, url: `${key}/index.html` }));
+  auditFiles.push(`${key}/index.html`);
+  wr(`${key}/index.html`, layout({
+    title: cat.title,
+    documentTitle: seo.documentTitle || "",
+    description: seo.description || cat.blurb,
+    keywords: seo.keywords || "",
+    body, pre, nav: key, url: `${key}/index.html`,
+  }));
   built.push([`${key}/`, "0.8"]);
 }
 
@@ -441,5 +484,41 @@ for (const [key, cat] of Object.entries(CATS)) {
   const urls = built.map(([u, p]) => `  <url><loc>${SITE}${u.replace(/index\.html$/, "")}</loc><lastmod>${TODAY}</lastmod><priority>${p}</priority></url>`);
   wr("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
   wr("robots.txt", `User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /pages/\n\nSitemap: ${SITE}sitemap.xml\n`);
+}
+function visibleWords(html) {
+  const m = html.match(/<main\b[^>]*>([\s\S]*)<\/main>/i);
+  let s = m ? m[1] : "";
+  s = s.replace(/<!--[\s\S]*?-->/g, " ");
+  s = s.replace(/<script[\s\S]*?<\/script>/gi, " ");
+  s = s.replace(/<style[\s\S]*?<\/style>/gi, " ");
+  s = s.replace(/<svg[\s\S]*?<\/svg>/gi, " ");
+  s = s.replace(/<nav\b[\s\S]*?<\/nav>/gi, " ");
+  s = s.replace(/<[^>]+>/g, " ");
+  s = s.replace(/&(?:amp|lt|gt|quot|nbsp|#\d+);/g, " ");
+  return s.split(/\s+/).filter((w) => /[A-Za-z0-9]/.test(w));
+}
+const seoProblems = [];
+for (const file of auditFiles) {
+  const html = rd(file);
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [, ""])[1];
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [, ""])[1];
+  const kw = (html.match(/<meta name="keywords" content="([^"]*)"/) || [, ""])[1];
+  const h1 = [...html.matchAll(/<h1\b[^>]*>/gi)].length;
+  const words = visibleWords(html).length;
+  const kws = kw.split(",").map((s) => s.trim()).filter(Boolean);
+  const imgs = [...html.matchAll(/<img\b[^>]*>/gi)].map((x) => x[0]);
+  const imgBad = imgs.filter((tag) => !/\balt="[^"]*"/.test(tag) || !/\bwidth="\d+"/.test(tag) || !/\bheight="\d+"/.test(tag));
+  const row = { file, words, titleLen: title.length, descLen: desc.length, h1, keywords: kws.length, imgBad: imgBad.length };
+  if (title.length < 40 || title.length > 60) seoProblems.push(`${file}: title is ${title.length} characters (${title})`);
+  if (desc.length < 150 || desc.length > 160) seoProblems.push(`${file}: meta description is ${desc.length} characters`);
+  if (h1 !== 1) seoProblems.push(`${file}: ${h1} h1 elements`);
+  if (kws.length < 5 || kws.length > 10) seoProblems.push(`${file}: ${kws.length} keywords`);
+  if (imgBad.length) seoProblems.push(`${file}: ${imgBad.length} images missing alt, width or height`);
+  if (words < 600 || words > 1000) seoProblems.push(`${file}: ${words} visible body words`);
+  console.log(`${String(words).padStart(4)}  ${String(title.length).padStart(2)}c  ${String(desc.length).padStart(3)}d  ${file}`);
+}
+if (seoProblems.length) {
+  console.error("Page SEO check failed:\n  " + seoProblems.join("\n  "));
+  process.exit(1);
 }
 console.log(`Built ${built.length} pages.`);
