@@ -70,6 +70,7 @@
 "GB|ELR Bury Bolton Street": null,
 "GB|ELR Bury Bolton Street - C5 - North": null,
 "GB|ELR Heywood": null,
+"GB|ELR Rawtenstall Platform": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
 "GB|Epping Signal Cabin, Epping Essex": null,
 "GB|Havenstreet": [
@@ -95,6 +96,10 @@
 "GB|Minehead Station, West Somerset": [
 51.2141,
 -3.4753
+],
+"GB|NVR- Wansford UK": [
+52.5682,
+-0.3899
 ],
 "GB|Newcastle Central": [
 54.9686,
@@ -138,6 +143,7 @@
 35.4621,
 139.3941
 ],
+"JP|Hakubi Line, Tottori": null,
 "JP|Kanazawa Station Live Webcam Ishikawa, Japan": null,
 "JP|Live Camera Sapporo Station, Hokkaido": null,
 "JP|Morioka GINGA train + のライブ配信": null,
@@ -149,6 +155,8 @@
 34.6938,
 135.5015
 ],
+"JP|Railroad Crossing, JR": null,
+"JP|Rural Japan Train": null,
 "JP|Saitama City, Japan": [
 35.8428,
 139.8544
@@ -287,6 +295,10 @@
 35.0223,
 135.9623
 ],
+"JP|貨物": [
+39.7422,
+140.1031
+],
 "JP|赤羽駅": [
 35.7789,
 139.7202
@@ -383,6 +395,10 @@
 "US|Calmar, IA": [
 43.1828,
 -91.8648
+],
+"US|Chehalis, WA": [
+46.66,
+-122.9634
 ],
 "US|Chehalis, Washington": [
 46.66,
@@ -620,6 +636,7 @@
 35.6014,
 -84.4611
 ],
+"US|Tehachapi Train Cams at the Tehachapi Depot Railroad Museum": null,
 "US|Texarkana, Arkansas": [
 33.4335,
 -93.991

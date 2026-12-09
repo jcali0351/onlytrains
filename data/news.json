@@ -1,6 +1,105 @@
 {
- "checked": "2026-12-08 18:19 UTC",
+ "checked": "2026-12-09 20:54 UTC",
  "items": [
+  {
+   "t": "Hokkaido Shinkansen extension costs more than double",
+   "link": "https://www.railjournal.com/passenger/high-speed/hokkaido-shinkansen-extension-costs-more-than-double/",
+   "at": 1796837684,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Lumo expansion plans suffer further setback",
+   "link": "https://www.railjournal.com/passenger/main-line/lumo-expansion-plans-suffer-further-setback/",
+   "at": 1796836543,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "South Africa publishes draft legislation to liberalise rail sector",
+   "link": "https://www.railjournal.com/financial/south-africa-publishes-draft-legislation-to-liberalise-rail-sector/",
+   "at": 1796824961,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "ZA"
+   ]
+  },
+  {
+   "t": "Switzerland moves to support rail freight as market share falls to record low",
+   "link": "https://www.railjournal.com/freight/switzerland-moves-to-support-rail-freight-as-market-share-falls-to-record-low/",
+   "at": 1796818770,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CH"
+   ]
+  },
+  {
+   "t": "Brazil’s FTL proposes $US 1.1bn network upgrade",
+   "link": "https://www.railjournal.com/freight/brazils-ftl-proposes-us-1-1bn-network-upgrade/",
+   "at": 1796816360,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "BR",
+    "US"
+   ]
+  },
+  {
+   "t": "Toronto’s Line 6 Finch West LRT Marks First Year of Service",
+   "link": "https://railway-news.com/torontos-line-6-finch-west-lrt-marks-first-year-of-service/",
+   "at": 1796810266,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "China Finalises Design of 400 km/h CR450 High-Speed Train",
+   "link": "https://railway-news.com/china-finalises-design-of-400-km-h-cr450-high-speed-train/",
+   "at": 1796808197,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "CN"
+   ]
+  },
+  {
+   "t": "Intelligent Condition Monitoring for Rail Transport",
+   "link": "https://railway-news.com/intelligent-condition-monitoring-for-rail-transport/",
+   "at": 1796801431,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "BONATRANS Receives Deutsche Bahn Supplier of the Year Award",
+   "link": "https://railway-news.com/bonatrans-receives-deutsche-bahn-supplier-of-the-year-award/",
+   "at": 1796801184,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "PKP PLK on Automating Inspection of Poland’s Rail Network (Video Interview)",
+   "link": "https://railway-news.com/pkp-plk-on-automating-inspection-of-polands-rail-network-video-interview/",
+   "at": 1796799639,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "PL"
+   ]
+  },
+  {
+   "t": "C-Suite Brings 30 Years of AEI Experience to Small Yards",
+   "link": "https://railway-news.com/c-suite-brings-30-years-of-aei-experience-to-small-yards/",
+   "at": 1796799633,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Toronto Ontario Line elevated section deal agreed",
    "link": "https://www.railjournal.com/passenger/metros/toronto-ontario-line-elevated-section-deal-agreed/",
@@ -104,6 +203,16 @@
    "cc": []
   },
   {
+   "t": "American Businesses Are Delivering for Amtrak",
+   "link": "https://media.amtrak.com/2026/12/american-businesses-delivering-for-amtrak/",
+   "at": 1796714714,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
    "t": "ORR approves additional Oxford-Bristol services but rejects two Lumo proposals for new London Paddington services",
    "link": "https://www.orr.gov.uk/search-news/orr-approves-additional-oxford-bristol-services-rejects-two-lumo-proposals",
    "at": 1796713201,
@@ -111,34 +220,6 @@
    "official": true,
    "cc": [
     "GB"
-   ]
-  },
-  {
-   "t": "Calgary - Edmonton high-speed procurement launched",
-   "link": "https://www.railjournal.com/regions/north-america/calgary-edmonton-high-speed-procurement-launched/",
-   "at": 1796662260,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "New metro lines open across China",
-   "link": "https://www.railjournal.com/passenger/metros/new-metro-lines-open-across-china/",
-   "at": 1796656442,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "CN"
-   ]
-  },
-  {
-   "t": "Korea outlines $US 75.6bn railway investment programme",
-   "link": "https://www.railjournal.com/financial/korea-outlines-us-75-6bn-railway-investment-programme/",
-   "at": 1796653717,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "US"
    ]
   },
   {
@@ -150,28 +231,10 @@
    "cc": []
   },
   {
-   "t": "Vietnam to trial hydrogen-powered freight locomotive",
-   "link": "https://www.railjournal.com/fleet/vietnam-to-trial-hydrogen-powered-freight-locomotive/",
-   "at": 1796644415,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "VN"
-   ]
-  },
-  {
    "t": "Hitachi Rail Supports Operations on Sydney’s Southwest Metro",
    "link": "https://railway-news.com/hitachi-rail-supports-operations-on-sydneys-southwest-metro/",
    "at": 1796644249,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Ontario derailment underlines risk of older wheel failures",
-   "link": "https://www.railjournal.com/regions/north-america/ontario-derailment-underlines-risk-of-older-wheel-failures/",
-   "at": 1796642594,
-   "source": "International Railway Journal",
    "official": false,
    "cc": []
   },
@@ -246,58 +309,6 @@
    "cc": []
   },
   {
-   "t": "UK: Council Representatives Tour Shipley TrainCare Centre",
-   "link": "https://railway-news.com/uk-council-representatives-tour-shipley-traincare-centre/",
-   "at": 1796378575,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "UK: Northern Restores Ribble Valley Sunday Services",
-   "link": "https://railway-news.com/uk-northern-restores-ribble-valley-sunday-services/",
-   "at": 1796377267,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Closing Rail’s Connectivity Gaps",
-   "link": "https://railway-news.com/closing-rails-connectivity-gaps/",
-   "at": 1796372733,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Boots Off Ballast Through Non-Intrusive Current Measurement",
-   "link": "https://railway-news.com/boots-off-ballast-through-non-intrusive-current-measurement/",
-   "at": 1796372142,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Paragon Products Brings Its Pumps Closer to the Customer",
-   "link": "https://railway-news.com/paragon-products-brings-its-pumps-closer-to-the-customer/",
-   "at": 1796371557,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Better Visibility, Faster Response: Digital Solutions for Modern Fleets",
-   "link": "https://railway-news.com/better-visibility-faster-response-digital-solutions-for-modern-fleets/",
-   "at": 1796371253,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Amtrak Green Lights Construction on First Phase of Susquehanna River Bridge Project",
    "link": "https://media.amtrak.com/2026/12/amtrak-green-lights-construction-on-first-phase-of-susquehanna-river-bridge-project/",
    "at": 1796328138,
@@ -328,30 +339,10 @@
    ]
   },
   {
-   "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
-   "link": "https://www.gov.uk/government/statistics/announcements/port-freight-quarterly-statistics-july-to-september-2026",
-   "at": 1796308021,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
    "t": "Rail accessibility: building on progress",
    "link": "https://www.orr.gov.uk/search-news/rail-accessibility-building-progress",
    "at": 1796299607,
    "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
-   "link": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
-   "at": 1796250600,
-   "source": "UK Department for Transport",
    "official": true,
    "cc": [
     "GB"
@@ -458,16 +449,6 @@
    ]
   },
   {
-   "t": "Amtrak Launches Second Daily Pennsylvanian Service Expanded service doubles daily travel options between New York and Pittsburgh",
-   "link": "https://media.amtrak.com/2026/11/amtrak-launches-second-daily-pennsylvanian-service-expanded-service-doubles-daily-travel-options-between-new-york-and-pittsburgh/",
-   "at": 1795037705,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
    "t": "ORR authorises Bristol Brabazon station ahead of opening",
    "link": "https://www.orr.gov.uk/search-news/orr-authorises-bristol-brabazon-station-ahead-opening",
    "at": 1795001646,
@@ -503,16 +484,6 @@
    "official": true,
    "cc": [
     "GB"
-   ]
-  },
-  {
-   "t": "REMINDER: Green Line C Branch Fairbanks Street Stop to Permanently Close, Trains Will No Longer Stop at Fairbanks Street Beginning November 7",
-   "link": "https://www.mbta.com/news/2026-11-05/reminder-green-line-c-branch-fairbanks-street-stop-permanently-close-trains-will-no",
-   "at": 1793889324,
-   "source": "MBTA",
-   "official": true,
-   "cc": [
-    "US"
    ]
   },
   {
