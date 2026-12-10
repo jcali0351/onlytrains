@@ -33,9 +33,23 @@
 7.7272
 ],
 "DE|REs, Freight Trains": null,
+"ES|Fornells de la Selva Nord": [
+41.9231,
+2.793
+],
+"ES|Fornells de la Selva Nord, Girona": null,
+"ES|Fornells de la Selva Sud": [
+41.9322,
+2.7974
+],
+"ES|Fornells de la Selva Sud, Girona": null,
 "ES|Girona Centre": [
 41.7874,
 3.0289
+],
+"FI|Kytömaa": [
+60.4274,
+25.1162
 ],
 "FI|Railcam Tampere, Finland": null,
 "FI|Tampere": [
@@ -73,14 +87,27 @@
 "GB|ELR Rawtenstall Platform": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
 "GB|Epping Signal Cabin, Epping Essex": null,
+"GB|Ford": [
+51.7777,
+-0.8732
+],
 "GB|Havenstreet": [
 50.7102,
 -1.2063
+],
+"GB|Hill Gate": [
+54.9728,
+-3.7799
 ],
 "GB|Horton-in-Ribblesdale": [
 54.1456,
 -2.2929
 ],
+"GB|Isle Of Wight, Ryde Pier": [
+50.7332,
+-1.1601
+],
+"GB|K&WVR - Haworth": null,
 "GB|K&WVR - Keighley": null,
 "GB|K&WVR - Oxenhope": null,
 "GB|K&WVR-Ingrow West": null,
@@ -112,6 +139,10 @@
 "GB|Partnership": [
 51.4536,
 -2.603
+],
+"GB|Ribblehead Viaduct": [
+54.2102,
+-2.3701
 ],
 "GB|Riverside Depot": [
 50.7074,
@@ -334,6 +365,7 @@
 "NL|Station Amsterdam Centraal Dijksgracht": null,
 "NL|Station Amsterdam Centraal Dijksgracht, Livestream": null,
 "NL|Station Amsterdam Centraal Dijksgracht, Livestream ProRail": null,
+"NL|Strukton PACS C11": null,
 "NL|Twello": [
 52.2383,
 6.1007
@@ -383,6 +415,10 @@
 ],
 "US|Big 10 Curve at Arvada": null,
 "US|Big 10 Curve at Arvada, Colorado, USA": null,
+"US|Big Sandy, Texas": [
+32.5838,
+-95.1088
+],
 "US|Blue Island, Illinois": [
 41.6573,
 -87.6799
@@ -395,6 +431,15 @@
 "US|Calmar, IA": [
 43.1828,
 -91.8648
+],
+"US|Centralia": [
+38.525,
+-89.1334
+],
+"US|Centralia, Washington Live": null,
+"US|Chattanooga": [
+35.0457,
+-85.3095
 ],
 "US|Chehalis, WA": [
 46.66,
@@ -434,6 +479,10 @@
 -78.5917
 ],
 "US|Curve at Arvada, Colorado": null,
+"US|Dalton, Georgia": [
+34.7692,
+-84.9702
+],
 "US|Deshler, Ohio": [
 41.2077,
 -83.9056
@@ -539,6 +588,10 @@
 40.0234,
 -92.4916
 ],
+"US|Moncks Corner, SC": [
+33.196,
+-80.0131
+],
 "US|Muncie, Indiana": [
 40.1937,
 -85.3865
@@ -631,6 +684,11 @@
 47.6572,
 -117.4235
 ],
+"US|St Louis, Missouri": [
+38.6254,
+-90.19
+],
+"US|Steam Trains in Chattanooga, Tennessee": null,
 "US|Strasburg Rail Road at Paradise, Pennsylvania": null,
 "US|Sweetwater, Tennessee": [
 35.6014,
