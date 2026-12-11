@@ -1,6 +1,205 @@
 {
- "checked": "2026-12-10 22:37 UTC",
+ "checked": "2026-12-11 23:26 UTC",
  "items": [
+  {
+   "t": "Platform for change: Great Western Railway moves into public ownership",
+   "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership",
+   "at": 1797009747,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Alstom wins €1.2bn Paris CDG airport peoplemover contract",
+   "link": "https://www.railjournal.com/regions/europe/alstom-wins-e1-2bn-paris-cdg-airport-peoplemover-contract/",
+   "at": 1797009142,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "South Africa secures $US 1bn loan for commuter rail resignalling",
+   "link": "https://www.railjournal.com/infrastructure/south-africa-secures-us-1bn-loan-for-commuter-rail-resignalling/",
+   "at": 1797008682,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "ZA",
+    "US"
+   ]
+  },
+  {
+   "t": "Intelligent Temperature Monitoring for Greater Safety on the Rails",
+   "link": "https://railway-news.com/intelligent-temperature-monitoring-for-greater-safety-on-the-rails/",
+   "at": 1797005147,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "First XXL Plus tram delivered to Leipzig",
+   "link": "https://www.railwaygazette.com/light-rail/2026/12/11/first-xxl-plus-tram-delivered-to-leipzig/",
+   "at": 1797004825,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "German broadcaster goes to law over DB Stuttgart 21 audit report",
+   "link": "https://www.railjournal.com/infrastructure/german-broadcaster-goes-to-law-over-db-stuttgart-21-audit-report/",
+   "at": 1797000140,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "DE"
+   ]
+  },
+  {
+   "t": "Zagreb awards contract for more LRVs",
+   "link": "https://www.railjournal.com/passenger/light-rail/zagreb-awards-contract-for-more-lrvs/",
+   "at": 1796998602,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "CN takes delivery of battery locomotive",
+   "link": "https://www.railwaygazette.com/battery-traction/2026/12/11/cn-takes-delivery-of-battery-locomotive/",
+   "at": 1796997633,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Turin selects preferred bidders for metro contracts",
+   "link": "https://www.railjournal.com/passenger/metros/turin-selects-preferred-bidders-for-metro-contracts/",
+   "at": 1796994565,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Platform for change: Great Western Railway moves into public ownership with satellite wifi and more seats to improve journeys",
+   "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wifi-and-more-seats-to-improve-journeys",
+   "at": 1796994206,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Alstom to Modernise Legacy Interlockings in Mannheim",
+   "link": "https://railway-news.com/alstom-to-modernise-legacy-interlockings-in-mannheim/",
+   "at": 1796993080,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Vinci to acquire Czech railway construction company OHLA ŽS for €295m",
+   "link": "https://www.railwaygazette.com/business/2026/12/11/vinci-to-acquire-czech-railway-construction-company-ohla-zs-for-e295m/",
+   "at": 1796990406,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": [
+    "CZ"
+   ]
+  },
+  {
+   "t": "High speed train fleet to be increased to handle growing ridership on ‘the artery of Silicon Island’",
+   "link": "https://www.railwaygazette.com/taiwan/2026/12/11/high-speed-train-fleet-to-be-increased-to-handle-growing-ridership-on-the-artery-of-silicon-island/",
+   "at": 1796983247,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Can GBR Break the Cycle of Stop-Start Rail Investment?",
+   "link": "https://railway-news.com/can-gbr-break-the-cycle-of-stop-start-rail-investment/",
+   "at": 1796982637,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Official Statistics: Rail Trends 2026",
+   "link": "https://www.gov.uk/government/statistics/rail-trends-2026",
+   "at": 1796982038,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "West Yorkshire Mass Transit Receives Strong Local Support",
+   "link": "https://railway-news.com/west-yorkshire-mass-transit-receives-strong-local-support/",
+   "at": 1796981087,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Amey Announces Key Consulting and Rail Leadership Appointments",
+   "link": "https://railway-news.com/amey-announces-key-consulting-and-rail-leadership-appointments/",
+   "at": 1796979665,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Incoming state government starts review of Melbourne’s Suburban Rail Loop programme",
+   "link": "https://www.railwaygazette.com/australia/2026/12/11/incoming-state-government-starts-review-of-melbournes-suburban-rail-loop-programme/",
+   "at": 1796976000,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Private 5G for Rail Depots and Yards: When It Beats Fibre and Public Mobile",
+   "link": "https://railway-news.com/private-5g-for-rail-depots-and-yards-when-it-beats-fibre-and-public-mobile/",
+   "at": 1796975148,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Why Quality Chemistry Pays Off in Rail Depots",
+   "link": "https://railway-news.com/why-quality-chemistry-pays-off-in-rail-depots/",
+   "at": 1796972459,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Exchange, Perspectives, and Inspiration for the Future – BODE Hosts the 2026 TRegKS Annual Event",
+   "link": "https://railway-news.com/exchange-perspectives-and-inspiration-for-the-future-bode-hosts-the-2026-tregks-annual-event/",
+   "at": 1796972452,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Railway supply industry news round-up",
+   "link": "https://www.railwaygazette.com/business/2026/12/11/railway-supply-industry-news-round-up-36/",
+   "at": 1796961659,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "MTA to Ban Alcohol on All LIRR and Metro-North Railroad Trains and Stations for 32 Hours During SantaCon 2026",
+   "link": "https://www.mta.info/press-release/mta-ban-alcohol-all-lirr-and-metro-north-railroad-trains-and-stations-32-hours-0",
+   "at": 1796939906,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
   {
    "t": "ÖBB appoints new CEO and COO ahead of group restructuring",
    "link": "https://www.railjournal.com/regions/europe/obb-appoints-new-ceo-and-coo-ahead-of-group-restructuring/",
@@ -38,6 +237,16 @@
    "cc": []
   },
   {
+   "t": "North American railway associations call for an extension of the USMCA trade agreement",
+   "link": "https://www.railwaygazette.com/north-america/2026/12/10/north-american-railway-associations-call-for-an-extension-of-the-usmca-trade-agreement/",
+   "at": 1796911201,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": [
+    "US"
+   ]
+  },
+  {
    "t": "Indonesia orders more Chinese commuter trains",
    "link": "https://www.railjournal.com/passenger/commuter-rail/indonesia-orders-more-chinese-commuter-trains/",
    "at": 1796909380,
@@ -63,6 +272,16 @@
    "source": "Railway News",
    "official": false,
    "cc": []
+  },
+  {
+   "t": "Croatian passenger operator HŽPP and Končar to buy TŽV Gredelj",
+   "link": "https://www.railwaygazette.com/croatia/2026/12/10/croatian-passenger-operator-hzpp-and-koncar-to-buy-tzv-gredelj/",
+   "at": 1796904037,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": [
+    "HR"
+   ]
   },
   {
    "t": "DB limits German track access charge hike",
@@ -148,51 +367,38 @@
    "cc": []
   },
   {
-   "t": "Hokkaido Shinkansen extension costs more than double",
-   "link": "https://www.railjournal.com/passenger/high-speed/hokkaido-shinkansen-extension-costs-more-than-double/",
-   "at": 1796837684,
-   "source": "International Railway Journal",
+   "t": "Singapore pilots NEC4 contract model for metro civil works",
+   "link": "https://www.railwaygazette.com/singapore/2026/12/10/singapore-pilots-nec4-contract-model-for-metro-civil-works/",
+   "at": 1796882409,
+   "source": "Railway Gazette",
+   "official": false,
+   "cc": [
+    "SG"
+   ]
+  },
+  {
+   "t": "SBB Cargo orders electric-battery shunting locos as part of standardisation strategy",
+   "link": "https://www.railwaygazette.com/switzerland/2026/12/09/sbb-cargo-orders-electric-battery-shunting-locos-as-part-of-standardisation-strategy/",
+   "at": 1796835944,
+   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
   {
-   "t": "Lumo expansion plans suffer further setback",
-   "link": "https://www.railjournal.com/passenger/main-line/lumo-expansion-plans-suffer-further-setback/",
-   "at": 1796836543,
-   "source": "International Railway Journal",
+   "t": "Jerusalem’s Green Line tramway reaches Gilo West",
+   "link": "https://www.railwaygazette.com/israel/2026/12/09/jerusalems-green-line-tramway-reaches-gilo-west/",
+   "at": 1796827363,
+   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
   {
-   "t": "South Africa publishes draft legislation to liberalise rail sector",
-   "link": "https://www.railjournal.com/financial/south-africa-publishes-draft-legislation-to-liberalise-rail-sector/",
-   "at": 1796824961,
-   "source": "International Railway Journal",
+   "t": "Kalimantan coal railway plan revived",
+   "link": "https://www.railwaygazette.com/heavy-haul/2026/12/09/kalimantan-coal-railway-plan-revived/",
+   "at": 1796810445,
+   "source": "Railway Gazette",
    "official": false,
-   "cc": [
-    "ZA"
-   ]
-  },
-  {
-   "t": "Switzerland moves to support rail freight as market share falls to record low",
-   "link": "https://www.railjournal.com/freight/switzerland-moves-to-support-rail-freight-as-market-share-falls-to-record-low/",
-   "at": 1796818770,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "CH"
-   ]
-  },
-  {
-   "t": "Brazil’s FTL proposes $US 1.1bn network upgrade",
-   "link": "https://www.railjournal.com/freight/brazils-ftl-proposes-us-1-1bn-network-upgrade/",
-   "at": 1796816360,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "BR",
-    "US"
-   ]
+   "cc": []
   },
   {
    "t": "Toronto’s Line 6 Finch West LRT Marks First Year of Service",
@@ -239,76 +445,6 @@
    ]
   },
   {
-   "t": "C-Suite Brings 30 Years of AEI Experience to Small Yards",
-   "link": "https://railway-news.com/c-suite-brings-30-years-of-aei-experience-to-small-yards/",
-   "at": 1796799633,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Amtrak Wants to Restructure Its Railway. Does Britain’s Rail Reform Offer a Warning?",
-   "link": "https://railway-news.com/amtrak-wants-to-restructure-its-railway-does-britains-rail-reform-offer-a-warning/",
-   "at": 1796739203,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Alstom Begins Production of 47 Passenger Trains for Mexico’s Trenes del Norte",
-   "link": "https://railway-news.com/alstom-begins-production-of-47-passenger-trains-for-mexicos-trenes-del-norte/",
-   "at": 1796727910,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "MX"
-   ]
-  },
-  {
-   "t": "Polar Express Returns to London Euston for Christmas Season",
-   "link": "https://railway-news.com/polar-express-returns-to-london-euston-for-christmas-season/",
-   "at": 1796727104,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Official Statistics: Rail Trends 2026",
-   "link": "https://www.gov.uk/government/statistics/rail-trends-2026",
-   "at": 1796722203,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Innovative Wheelset Solutions for Chennai’s Next-Generation Metro Trains",
-   "link": "https://railway-news.com/innovative-wheelset-solutions-for-chennais-next-generation-metro-trains/",
-   "at": 1796718574,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "How Rail Planning Teams Manage Dependencies Between Interventions, Packages and Delivery Windows",
-   "link": "https://railway-news.com/railbi-how-rail-planning-teams-manage-dependencies-between-interventions-packages-and-delivery-windows/",
-   "at": 1796718311,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Bridge Fixing Is No Issue with ARCO",
-   "link": "https://railway-news.com/complete-composite-systems-bridge-fixing-is-no-issue-with-arco/",
-   "at": 1796716801,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "American Businesses Are Delivering for Amtrak",
    "link": "https://media.amtrak.com/2026/12/american-businesses-delivering-for-amtrak/",
    "at": 1796714714,
@@ -327,14 +463,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "Automatic Detection of Visible Reinforcements: Artificial Intelligence in the Service of Industrial Asset Maintenance",
-   "link": "https://railway-news.com/automatic-detection-of-visible-reinforcements-artificial-intelligence-in-the-service-of-industrial-asset-maintenance/",
-   "at": 1796653030,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "REMINDER: MBTA Prioritizing Investments in the Blue Line Track Revitalization in December, Continues to Make Significant Improvements in Reliability",
