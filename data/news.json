@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11 23:26 UTC",
+ "checked": "2026-12-12 22:07 UTC",
  "items": [
   {
    "t": "Platform for change: Great Western Railway moves into public ownership",
@@ -39,14 +39,6 @@
    "cc": []
   },
   {
-   "t": "First XXL Plus tram delivered to Leipzig",
-   "link": "https://www.railwaygazette.com/light-rail/2026/12/11/first-xxl-plus-tram-delivered-to-leipzig/",
-   "at": 1797004825,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "German broadcaster goes to law over DB Stuttgart 21 audit report",
    "link": "https://www.railjournal.com/infrastructure/german-broadcaster-goes-to-law-over-db-stuttgart-21-audit-report/",
    "at": 1797000140,
@@ -61,14 +53,6 @@
    "link": "https://www.railjournal.com/passenger/light-rail/zagreb-awards-contract-for-more-lrvs/",
    "at": 1796998602,
    "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "CN takes delivery of battery locomotive",
-   "link": "https://www.railwaygazette.com/battery-traction/2026/12/11/cn-takes-delivery-of-battery-locomotive/",
-   "at": 1796997633,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -95,24 +79,6 @@
    "link": "https://railway-news.com/alstom-to-modernise-legacy-interlockings-in-mannheim/",
    "at": 1796993080,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Vinci to acquire Czech railway construction company OHLA ŽS for €295m",
-   "link": "https://www.railwaygazette.com/business/2026/12/11/vinci-to-acquire-czech-railway-construction-company-ohla-zs-for-e295m/",
-   "at": 1796990406,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "CZ"
-   ]
-  },
-  {
-   "t": "High speed train fleet to be increased to handle growing ridership on ‘the artery of Silicon Island’",
-   "link": "https://www.railwaygazette.com/taiwan/2026/12/11/high-speed-train-fleet-to-be-increased-to-handle-growing-ridership-on-the-artery-of-silicon-island/",
-   "at": 1796983247,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -151,14 +117,6 @@
    "cc": []
   },
   {
-   "t": "Incoming state government starts review of Melbourne’s Suburban Rail Loop programme",
-   "link": "https://www.railwaygazette.com/australia/2026/12/11/incoming-state-government-starts-review-of-melbournes-suburban-rail-loop-programme/",
-   "at": 1796976000,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Private 5G for Rail Depots and Yards: When It Beats Fibre and Public Mobile",
    "link": "https://railway-news.com/private-5g-for-rail-depots-and-yards-when-it-beats-fibre-and-public-mobile/",
    "at": 1796975148,
@@ -179,14 +137,6 @@
    "link": "https://railway-news.com/exchange-perspectives-and-inspiration-for-the-future-bode-hosts-the-2026-tregks-annual-event/",
    "at": 1796972452,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Railway supply industry news round-up",
-   "link": "https://www.railwaygazette.com/business/2026/12/11/railway-supply-industry-news-round-up-36/",
-   "at": 1796961659,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -237,16 +187,6 @@
    "cc": []
   },
   {
-   "t": "North American railway associations call for an extension of the USMCA trade agreement",
-   "link": "https://www.railwaygazette.com/north-america/2026/12/10/north-american-railway-associations-call-for-an-extension-of-the-usmca-trade-agreement/",
-   "at": 1796911201,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "US"
-   ]
-  },
-  {
    "t": "Indonesia orders more Chinese commuter trains",
    "link": "https://www.railjournal.com/passenger/commuter-rail/indonesia-orders-more-chinese-commuter-trains/",
    "at": 1796909380,
@@ -272,16 +212,6 @@
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Croatian passenger operator HŽPP and Končar to buy TŽV Gredelj",
-   "link": "https://www.railwaygazette.com/croatia/2026/12/10/croatian-passenger-operator-hzpp-and-koncar-to-buy-tzv-gredelj/",
-   "at": 1796904037,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "HR"
-   ]
   },
   {
    "t": "DB limits German track access charge hike",
@@ -363,40 +293,6 @@
    "link": "https://railway-news.com/grueber-brings-digital-thinking-to-springs-at-innotrans/",
    "at": 1796887127,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Singapore pilots NEC4 contract model for metro civil works",
-   "link": "https://www.railwaygazette.com/singapore/2026/12/10/singapore-pilots-nec4-contract-model-for-metro-civil-works/",
-   "at": 1796882409,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "SG"
-   ]
-  },
-  {
-   "t": "SBB Cargo orders electric-battery shunting locos as part of standardisation strategy",
-   "link": "https://www.railwaygazette.com/switzerland/2026/12/09/sbb-cargo-orders-electric-battery-shunting-locos-as-part-of-standardisation-strategy/",
-   "at": 1796835944,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Jerusalem’s Green Line tramway reaches Gilo West",
-   "link": "https://www.railwaygazette.com/israel/2026/12/09/jerusalems-green-line-tramway-reaches-gilo-west/",
-   "at": 1796827363,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Kalimantan coal railway plan revived",
-   "link": "https://www.railwaygazette.com/heavy-haul/2026/12/09/kalimantan-coal-railway-plan-revived/",
-   "at": 1796810445,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },

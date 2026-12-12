@@ -174,6 +174,7 @@
 35.4621,
 139.3941
 ],
+"JP|4Kライブカメラ 12/12～ JR西日本 JR京都線 阪急 京都線 東海道 新幹線 天気カメラ ライブカメラ JR": null,
 "JP|Hakubi Line, Tottori": null,
 "JP|Kanazawa Station Live Webcam Ishikawa, Japan": null,
 "JP|Live Camera Sapporo Station, Hokkaido": null,
@@ -357,6 +358,10 @@
 "JP|長野駅": [
 36.6437,
 138.1883
+],
+"JP|阪急": [
+34.4342,
+135.2225
 ],
 "JP|静岡駅": [
 34.9718,
@@ -701,6 +706,10 @@
 "US|St Louis, Missouri": [
 38.6254,
 -90.19
+],
+"US|St. Paul, Minnesota": [
+44.9497,
+-93.0931
 ],
 "US|Steam Trains in Chattanooga, Tennessee": null,
 "US|Strasburg Rail Road at Paradise, Pennsylvania": null,
