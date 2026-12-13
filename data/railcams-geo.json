@@ -7,9 +7,17 @@
 -37.7893,
 144.8343
 ],
+"CA|Bayview": [
+43.7668,
+-79.3874
+],
 "CA|Ingersoll, Ontario": [
 43.0377,
 -80.8821
+],
+"CA|McAdam Railway Station, NB": [
+45.59,
+-67.3289
 ],
 "CA|Revelstoke, British Columbia": [
 50.998,
@@ -82,10 +90,15 @@
 -2.4415
 ],
 "GB|ELR Bury Bolton Street": null,
+"GB|ELR Bury Bolton Street - C4 - Platform": null,
 "GB|ELR Bury Bolton Street - C5 - North": null,
 "GB|ELR Heywood": null,
 "GB|ELR Rawtenstall Platform": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
+"GB|Epping Ongar Railway": [
+51.7115,
+0.1642
+],
 "GB|Epping Signal Cabin, Epping Essex": null,
 "GB|Ford": [
 51.7777,
@@ -107,6 +120,7 @@
 50.7332,
 -1.1601
 ],
+"GB|K&WVR - Damems Loop South": null,
 "GB|K&WVR - Haworth": null,
 "GB|K&WVR - Keighley": null,
 "GB|K&WVR - Oxenhope": null,
@@ -575,6 +589,10 @@
 40.4233,
 -104.7091
 ],
+"US|Griffith, IN": [
+41.5345,
+-87.4255
+],
 "US|Houston, Texas": [
 29.7589,
 -95.3677
@@ -611,6 +629,8 @@
 33.196,
 -80.0131
 ],
+"US|Mount Washington Cog Railway Waumbek": null,
+"US|Mount Washington Cog Railway Waumbek Station Down the Tracks": null,
 "US|Muncie, Indiana": [
 40.1937,
 -85.3865
@@ -651,6 +671,7 @@
 34.2937,
 -99.7424
 ],
+"US|Railway Waumbek": null,
 "US|Richville, MN": [
 46.5066,
 -95.6256
