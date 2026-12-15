@@ -1,6 +1,116 @@
 {
- "checked": "2026-12-13 21:30 UTC",
+ "checked": "2026-12-15 01:34 UTC",
  "items": [
+  {
+   "t": "Amtrak Downeaster Celebrates 25 Years of Service",
+   "link": "https://media.amtrak.com/2026/12/amtrak-downeaster-celebrates-25-years-of-service/",
+   "at": 1797261120,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Transfer of Great Western Railway ’s services into public ownership",
+   "link": "https://www.gov.uk/government/speeches/transfer-of-great-western-railway-s-services-into-public-ownership",
+   "at": 1797257628,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Malaysia opens first phase of East Coast Rail Link",
+   "link": "https://www.railjournal.com/regions/asia/malaysia-opens-first-phase-of-east-coast-rail-link/",
+   "at": 1797255124,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "MY"
+   ]
+  },
+  {
+   "t": "ORR Approves Additional Oxford-Bristol Services, Rejects Lumo Paddington Proposals",
+   "link": "https://railway-news.com/orr-approves-additional-oxford-bristol-temple-meads-services-rejects-lumo-paddington-proposals/",
+   "at": 1797254126,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Britain’s Great Western Railway in public ownership",
+   "link": "https://www.railjournal.com/policy/britains-great-western-railway-in-public-ownership/",
+   "at": 1797254013,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "UK: New Image Shows Future of Bury Interchange Modernisation Plans",
+   "link": "https://railway-news.com/uk-new-image-shows-future-of-bury-interchange-modernisation-plans/",
+   "at": 1797248525,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Sweden’s West Link Phase 1 opens",
+   "link": "https://www.railjournal.com/passenger/main-line/swedens-west-link-phase-1-opens/",
+   "at": 1797247662,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "SE"
+   ]
+  },
+  {
+   "t": "Bee Network Introduces First 14 Rail Stations to Growing Network",
+   "link": "https://railway-news.com/bee-network-introduces-first-14-rail-stations-to-growing-network/",
+   "at": 1797238801,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Great Western Railway Comes Under Public Ownership",
+   "link": "https://railway-news.com/great-western-railway-comes-under-public-ownership/",
+   "at": 1797235242,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Great British Railways and the public ownership programme",
+   "link": "https://www.gov.uk/guidance/great-british-railways",
+   "at": 1797234807,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Predictive, Prescriptive, Generative, Agentic: What AI Actually Means for Rail Revenue Management",
+   "link": "https://railway-news.com/predictive-prescriptive-generative-agentic-what-ai-actually-means-for-rail-revenue-management/",
+   "at": 1797231611,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Cleveland’s S200 Fleet Moves Closer to Service with Hanning & Kahl Hydraulic Braking",
+   "link": "https://railway-news.com/clevelands-s200-fleet-moves-closer-to-service-with-hanning-kahl-hydraulic-braking/",
+   "at": 1797231608,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Platform for change: Great Western Railway moves into public ownership",
    "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership",
@@ -9,6 +119,16 @@
    "official": true,
    "cc": [
     "GB"
+   ]
+  },
+  {
+   "t": "Why is my station closed? Using New York City Transit General Orders data",
+   "link": "https://www.mta.info/article/why-my-station-closed-using-new-york-city-transit-general-orders-data",
+   "at": 1797009657,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
    ]
   },
   {
@@ -198,41 +318,12 @@
    ]
   },
   {
-   "t": "SBB Cargo awards Stadler shunter contract",
-   "link": "https://www.railjournal.com/fleet/sbb-cargo-awards-stadler-shunter-contract/",
-   "at": 1796908336,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Hitachi to Continue Marschbahn Modernisation Efforts",
    "link": "https://railway-news.com/hitachi-to-continue-marschbahn-modernisation-efforts/",
    "at": 1796904644,
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "DB limits German track access charge hike",
-   "link": "https://www.railjournal.com/financial/db-limits-german-track-access-charge-hike/",
-   "at": 1796902788,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "DE"
-   ]
-  },
-  {
-   "t": "Taiwan orders more Shinkansen trains from Japan",
-   "link": "https://www.railjournal.com/passenger/high-speed/taiwan-orders-more-shinkansen-trains-from-japan/",
-   "at": 1796901424,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "TW",
-    "JP"
-   ]
   },
   {
    "t": "Lucy McAuliffe Named as Managing Director of GBR | South Eastern",
@@ -287,58 +378,6 @@
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Grueber Brings Digital Thinking to Springs at InnoTrans",
-   "link": "https://railway-news.com/grueber-brings-digital-thinking-to-springs-at-innotrans/",
-   "at": 1796887127,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Toronto’s Line 6 Finch West LRT Marks First Year of Service",
-   "link": "https://railway-news.com/torontos-line-6-finch-west-lrt-marks-first-year-of-service/",
-   "at": 1796810266,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "China Finalises Design of 400 km/h CR450 High-Speed Train",
-   "link": "https://railway-news.com/china-finalises-design-of-400-km-h-cr450-high-speed-train/",
-   "at": 1796808197,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "CN"
-   ]
-  },
-  {
-   "t": "Intelligent Condition Monitoring for Rail Transport",
-   "link": "https://railway-news.com/intelligent-condition-monitoring-for-rail-transport/",
-   "at": 1796801431,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "BONATRANS Receives Deutsche Bahn Supplier of the Year Award",
-   "link": "https://railway-news.com/bonatrans-receives-deutsche-bahn-supplier-of-the-year-award/",
-   "at": 1796801184,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "PKP PLK on Automating Inspection of Poland’s Rail Network (Video Interview)",
-   "link": "https://railway-news.com/pkp-plk-on-automating-inspection-of-polands-rail-network-video-interview/",
-   "at": 1796799639,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "PL"
-   ]
   },
   {
    "t": "American Businesses Are Delivering for Amtrak",
@@ -484,16 +523,6 @@
    "t": "Shop the Amtrak Holiday Collection!",
    "link": "https://media.amtrak.com/2026/11/shop-the-amtrak-holiday-collection/",
    "at": 1795201590,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Amtrak to Hold Public Board of Directors Meeting in Philadelphia",
-   "link": "https://media.amtrak.com/2026/11/amtrak-to-hold-public-board-of-directors-meeting-in-philadelphia/",
-   "at": 1795195931,
    "source": "Amtrak",
    "official": true,
    "cc": [
