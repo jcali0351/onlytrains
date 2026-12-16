@@ -98,6 +98,7 @@
 "GB|ELR Bury Bolton Street - C4 - Platform": null,
 "GB|ELR Bury Bolton Street - C5 - North": null,
 "GB|ELR Heywood": null,
+"GB|ELR Ramsbottom North": null,
 "GB|ELR Rawtenstall Platform": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
 "GB|Epping Ongar Railway": [
@@ -172,6 +173,7 @@
 50.6087,
 -1.9572
 ],
+"GB|Type Any": null,
 "GB|WSR - Watchet . Watchet Visitor Centre": null,
 "GB|West Somerset Railway, Somerset": [
 51.2071,
@@ -418,6 +420,10 @@
 51.8513,
 5.2574
 ],
+"US|Alma, WI": [
+44.3203,
+-91.9149
+],
 "US|Altoona, Pennsylvania": [
 40.5194,
 -78.3968
@@ -425,6 +431,10 @@
 "US|Anchorage, Alaska": [
 61.2163,
 -149.8949
+],
+"US|Ashland, VA": [
+37.7594,
+-77.4807
 ],
 "US|Ashland, Virginia": [
 37.7594,
@@ -461,6 +471,10 @@
 "US|Blue Island, Illinois": [
 41.6573,
 -87.6799
+],
+"US|Burlington, WI": [
+42.6801,
+-88.2764
 ],
 "US|Cajon Pass California": [
 34.3253,
@@ -734,6 +748,10 @@
 38.6254,
 -90.19
 ],
+"US|St. Paul, MN": [
+44.9497,
+-93.0931
+],
 "US|St. Paul, Minnesota": [
 44.9497,
 -93.0931
@@ -761,6 +779,10 @@
 "US|Tucson, Arizona": [
 32.2229,
 -110.9748
+],
+"US|Washington, IA": [
+41.316,
+-91.734
 ],
 "US|Waukesha, WI": [
 43.0623,

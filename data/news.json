@@ -1,6 +1,122 @@
 {
- "checked": "2026-12-15 01:34 UTC",
+ "checked": "2026-12-16 02:18 UTC",
  "items": [
+  {
+   "t": "Train Towns: Brattleboro, Vt.",
+   "link": "https://media.amtrak.com/2026/12/train-towns-brattleboro-vt/",
+   "at": 1797359740,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "ICYMI: Safer, More Accessible Subways: Governor Hochul Announces 50 Additional Stations to Receive Modern Fare Gates in MTA Capital Plan; 200 Stations Will Be Outfitted By 2029",
+   "link": "https://www.mta.info/press-release/icymi-safer-more-accessible-subways-governor-hochul-announces-50-additional-stations",
+   "at": 1797358876,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Work to Begin on £25 Million Upgrade Along North Wales Coast Line",
+   "link": "https://railway-news.com/work-to-begin-on-25-million-upgrade-along-north-wales-coast-line/",
+   "at": 1797349408,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "DB Regio orders 105 commuter EMUs and new battery trains",
+   "link": "https://www.railjournal.com/fleet/db-regio-orders-105-commuter-emus-and-new-battery-trains/",
+   "at": 1797344081,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "CHSR: Construction Completed on Grangeville Boulevard Underpass",
+   "link": "https://railway-news.com/california-high-speed-rail-authority-celebrates-completion-of-grangeville-boulevard-underpass/",
+   "at": 1797343234,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Germany: Alstom & VMS Celebrate Launch of New RB 86 Line",
+   "link": "https://railway-news.com/germany-alstom-vms-celebrate-launch-of-new-rb-86-line/",
+   "at": 1797339110,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "DE"
+   ]
+  },
+  {
+   "t": "Eurostar Launches New Direct Service Between London and Antwerp",
+   "link": "https://railway-news.com/eurostar-launches-new-direct-service-between-london-and-antwerp/",
+   "at": 1797339064,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Senior managers dismissed as Bulgaria tackles rail crisis",
+   "link": "https://www.railjournal.com/policy/senior-managers-dismissed-as-bulgaria-tackles-rail-crisis/",
+   "at": 1797336501,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "BG"
+   ]
+  },
+  {
+   "t": "Tracklaying complete on Mongolian cross-border line",
+   "link": "https://www.railjournal.com/infrastructure/tracklaying-complete-on-mongolian-cross-border-line/",
+   "at": 1797335147,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Deutsche Bahn Completes Corridor Upgrades Across Germany",
+   "link": "https://railway-news.com/deutsche-bahn-completes-corridor-upgrades-across-germany/",
+   "at": 1797325253,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "DE"
+   ]
+  },
+  {
+   "t": "Reducing Operational Risk in Rail’s Mission-Critical Communications Networks",
+   "link": "https://railway-news.com/reducing-operational-risk-in-rails-mission-critical-communications-networks/",
+   "at": 1797324617,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "KfW IPEX-Bank Finances Battery-Electric Trains for the Weser-Leine Network in Lower Saxony",
+   "link": "https://railway-news.com/kfw-ipex-bank-finances-battery-electric-trains-for-the-weser-leine-network-in-lower-saxony/",
+   "at": 1797321323,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "The Hidden Force That Can Delay Rail Bridge Welding",
+   "link": "https://railway-news.com/maurer-the-hidden-force-that-can-delay-rail-bridge-welding/",
+   "at": 1797320739,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Amtrak Downeaster Celebrates 25 Years of Service",
    "link": "https://media.amtrak.com/2026/12/amtrak-downeaster-celebrates-25-years-of-service/",
@@ -177,14 +293,6 @@
    "cc": []
   },
   {
-   "t": "Turin selects preferred bidders for metro contracts",
-   "link": "https://www.railjournal.com/passenger/metros/turin-selects-preferred-bidders-for-metro-contracts/",
-   "at": 1796994565,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Platform for change: Great Western Railway moves into public ownership with satellite wifi and more seats to improve journeys",
    "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wifi-and-more-seats-to-improve-journeys",
    "at": 1796994206,
@@ -245,22 +353,6 @@
    "cc": []
   },
   {
-   "t": "Why Quality Chemistry Pays Off in Rail Depots",
-   "link": "https://railway-news.com/why-quality-chemistry-pays-off-in-rail-depots/",
-   "at": 1796972459,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Exchange, Perspectives, and Inspiration for the Future – BODE Hosts the 2026 TRegKS Annual Event",
-   "link": "https://railway-news.com/exchange-perspectives-and-inspiration-for-the-future-bode-hosts-the-2026-tregks-annual-event/",
-   "at": 1796972452,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "MTA to Ban Alcohol on All LIRR and Metro-North Railroad Trains and Stations for 32 Hours During SantaCon 2026",
    "link": "https://www.mta.info/press-release/mta-ban-alcohol-all-lirr-and-metro-north-railroad-trains-and-stations-32-hours-0",
    "at": 1796939906,
@@ -271,82 +363,9 @@
    ]
   },
   {
-   "t": "ÖBB appoints new CEO and COO ahead of group restructuring",
-   "link": "https://www.railjournal.com/regions/europe/obb-appoints-new-ceo-and-coo-ahead-of-group-restructuring/",
-   "at": 1796923885,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
    "link": "https://www.gov.uk/government/statistics/port-freight-quarterly-statistics-july-to-september-2026",
    "at": 1796919767,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Amtrak Spends $5.7 Billion with US Businesses in 2025",
-   "link": "https://railway-news.com/amtrak-spends-5-7-billion-with-us-businesses-in-2025/",
-   "at": 1796916857,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "ORR Demands Tangible Improvements for Passengers After ‘Challenging’ Summer",
-   "link": "https://railway-news.com/orr-demands-tangible-improvements-for-passengers-after-challenging-summer/",
-   "at": 1796914915,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Indonesia orders more Chinese commuter trains",
-   "link": "https://www.railjournal.com/passenger/commuter-rail/indonesia-orders-more-chinese-commuter-trains/",
-   "at": 1796909380,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "ID",
-    "CN"
-   ]
-  },
-  {
-   "t": "Hitachi to Continue Marschbahn Modernisation Efforts",
-   "link": "https://railway-news.com/hitachi-to-continue-marschbahn-modernisation-efforts/",
-   "at": 1796904644,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Lucy McAuliffe Named as Managing Director of GBR | South Eastern",
-   "link": "https://railway-news.com/lucy-mcauliffe-named-as-managing-director-of-gbr-south-eastern/",
-   "at": 1796895646,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
-   "link": "https://www.gov.uk/government/statistics/port-freight-quarterly-statistics-july-to-september-2025",
-   "at": 1796895008,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Port and domestic waterborne freight statistics: data tables (PORT)",
-   "link": "https://www.gov.uk/government/statistical-data-sets/port-and-domestic-waterborne-freight-statistics-port",
-   "at": 1796895008,
    "source": "UK Department for Transport",
    "official": true,
    "cc": [
@@ -362,22 +381,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "Complex Infrastructures: Precision 3D Metrology with Suite",
-   "link": "https://railway-news.com/altametris-complex-infrastructures-precision-3d-metrology-with-suite/",
-   "at": 1796889607,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Personal Audio Comes to Existing Rail Fleets",
-   "link": "https://railway-news.com/personal-audio-comes-to-existing-rail-fleets/",
-   "at": 1796887817,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "American Businesses Are Delivering for Amtrak",
@@ -503,26 +506,6 @@
    "t": "Amtrak Midwest Maintenance Facility Statement",
    "link": "https://media.amtrak.com/2026/11/amtrak-midwest-maintenance-facility-statement/",
    "at": 1795527051,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Trespassing on the railway has increased dramatically, endangering lives and disrupting train traffic",
-   "link": "https://www.fintraffic.fi/en/news/trespassing-railway-has-increased-dramatically-endangering-lives-and-disrupting-train-traffic",
-   "at": 1795448846,
-   "source": "Fintraffic",
-   "official": true,
-   "cc": [
-    "FI"
-   ]
-  },
-  {
-   "t": "Shop the Amtrak Holiday Collection!",
-   "link": "https://media.amtrak.com/2026/11/shop-the-amtrak-holiday-collection/",
-   "at": 1795201590,
    "source": "Amtrak",
    "official": true,
    "cc": [
