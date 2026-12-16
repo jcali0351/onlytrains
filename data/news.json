@@ -1,6 +1,108 @@
 {
- "checked": "2026-12-16 02:18 UTC",
+ "checked": "2026-12-16 17:12 UTC",
  "items": [
+  {
+   "t": "Rail Safety Reimagined: Smart Detection Prevents Damage Before It Occurs",
+   "link": "https://railway-news.com/rail-safety-reimagined-smart-detection-prevents-damage-before-it-occurs/",
+   "at": 1797436873,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "On the right track: Transport Secretary doubles HS2 jobs targets after original goals smashed",
+   "link": "https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed",
+   "at": 1797427983,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Dublin orders 35 LRVs to renew Luas Red Line fleet",
+   "link": "https://www.railjournal.com/fleet/dublin-orders-35-lrvs-to-renew-luas-red-line-fleet/",
+   "at": 1797424865,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Madrid - Seville high-speed line to reopen following fatal accident",
+   "link": "https://www.railjournal.com/passenger/high-speed/madrid-seville-high-speed-line-to-reopen-following-fatal-accident/",
+   "at": 1797418696,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "ORR develops new framework to help industry deliver consistent redress when passenger assistance fails",
+   "link": "https://www.orr.gov.uk/search-news/orr-develops-new-framework-help-industry-deliver-consistent-redress-when-passenger-assistance-fails",
+   "at": 1797413880,
+   "source": "Office of Rail and Road",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Australia Tenders 62km Section of Newcastle–Sydney High-Speed Rail",
+   "link": "https://railway-news.com/australia-tenders-62km-section-of-newcastle-sydney-high-speed-rail/",
+   "at": 1797409740,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "AU"
+   ]
+  },
+  {
+   "t": "Hitachi Rail Completes Interlocking Upgrade Along the Right Bank of the Rhine",
+   "link": "https://railway-news.com/hitachi-rail-completes-interlocking-upgrade-along-the-right-bank-of-the-rhine/",
+   "at": 1797407817,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "DB Orders 105 Siemens Mireo City Trains for Rhine-Main S-Bahn",
+   "link": "https://railway-news.com/db-orders-105-siemens-mireo-city-trains-for-rhine-main-s-bahn/",
+   "at": 1797407147,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Alstom Delivers 100th Mark V Car for Vancouver’s SkyTrain",
+   "link": "https://railway-news.com/alstom-delivers-100th-mark-v-car-for-vancouvers-skytrain/",
+   "at": 1797405375,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Giving Historic Interurban Cars a New Lease of Life",
+   "link": "https://railway-news.com/giving-historic-interurban-cars-a-new-lease-of-life/",
+   "at": 1797404440,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "HARTING Continues Its Global Growth With Impressive Results",
+   "link": "https://railway-news.com/harting-continues-its-global-growth-with-impressive-results/",
+   "at": 1797404413,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Keeping Rail Project Cost Forecasts in Step with Scope Changes",
+   "link": "https://railway-news.com/keeping-rail-project-cost-forecasts-in-step-with-scope-changes/",
+   "at": 1797404408,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Train Towns: Brattleboro, Vt.",
    "link": "https://media.amtrak.com/2026/12/train-towns-brattleboro-vt/",
@@ -128,16 +230,6 @@
    ]
   },
   {
-   "t": "Transfer of Great Western Railway ’s services into public ownership",
-   "link": "https://www.gov.uk/government/speeches/transfer-of-great-western-railway-s-services-into-public-ownership",
-   "at": 1797257628,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
    "t": "Malaysia opens first phase of East Coast Rail Link",
    "link": "https://www.railjournal.com/regions/asia/malaysia-opens-first-phase-of-east-coast-rail-link/",
    "at": 1797255124,
@@ -202,42 +294,6 @@
    "cc": []
   },
   {
-   "t": "Great British Railways and the public ownership programme",
-   "link": "https://www.gov.uk/guidance/great-british-railways",
-   "at": 1797234807,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Predictive, Prescriptive, Generative, Agentic: What AI Actually Means for Rail Revenue Management",
-   "link": "https://railway-news.com/predictive-prescriptive-generative-agentic-what-ai-actually-means-for-rail-revenue-management/",
-   "at": 1797231611,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Cleveland’s S200 Fleet Moves Closer to Service with Hanning & Kahl Hydraulic Braking",
-   "link": "https://railway-news.com/clevelands-s200-fleet-moves-closer-to-service-with-hanning-kahl-hydraulic-braking/",
-   "at": 1797231608,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Platform for change: Great Western Railway moves into public ownership",
-   "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership",
-   "at": 1797009747,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
    "t": "Why is my station closed? Using New York City Transit General Orders data",
    "link": "https://www.mta.info/article/why-my-station-closed-using-new-york-city-transit-general-orders-data",
    "at": 1797009657,
@@ -267,92 +323,6 @@
    ]
   },
   {
-   "t": "Intelligent Temperature Monitoring for Greater Safety on the Rails",
-   "link": "https://railway-news.com/intelligent-temperature-monitoring-for-greater-safety-on-the-rails/",
-   "at": 1797005147,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "German broadcaster goes to law over DB Stuttgart 21 audit report",
-   "link": "https://www.railjournal.com/infrastructure/german-broadcaster-goes-to-law-over-db-stuttgart-21-audit-report/",
-   "at": 1797000140,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "DE"
-   ]
-  },
-  {
-   "t": "Zagreb awards contract for more LRVs",
-   "link": "https://www.railjournal.com/passenger/light-rail/zagreb-awards-contract-for-more-lrvs/",
-   "at": 1796998602,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Platform for change: Great Western Railway moves into public ownership with satellite wifi and more seats to improve journeys",
-   "link": "https://www.gov.uk/government/news/platform-for-change-great-western-railway-moves-into-public-ownership-with-satellite-wifi-and-more-seats-to-improve-journeys",
-   "at": 1796994206,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Alstom to Modernise Legacy Interlockings in Mannheim",
-   "link": "https://railway-news.com/alstom-to-modernise-legacy-interlockings-in-mannheim/",
-   "at": 1796993080,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Can GBR Break the Cycle of Stop-Start Rail Investment?",
-   "link": "https://railway-news.com/can-gbr-break-the-cycle-of-stop-start-rail-investment/",
-   "at": 1796982637,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Official Statistics: Rail Trends 2026",
-   "link": "https://www.gov.uk/government/statistics/rail-trends-2026",
-   "at": 1796982038,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "West Yorkshire Mass Transit Receives Strong Local Support",
-   "link": "https://railway-news.com/west-yorkshire-mass-transit-receives-strong-local-support/",
-   "at": 1796981087,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Amey Announces Key Consulting and Rail Leadership Appointments",
-   "link": "https://railway-news.com/amey-announces-key-consulting-and-rail-leadership-appointments/",
-   "at": 1796979665,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Private 5G for Rail Depots and Yards: When It Beats Fibre and Public Mobile",
-   "link": "https://railway-news.com/private-5g-for-rail-depots-and-yards-when-it-beats-fibre-and-public-mobile/",
-   "at": 1796975148,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "MTA to Ban Alcohol on All LIRR and Metro-North Railroad Trains and Stations for 32 Hours During SantaCon 2026",
    "link": "https://www.mta.info/press-release/mta-ban-alcohol-all-lirr-and-metro-north-railroad-trains-and-stations-32-hours-0",
    "at": 1796939906,
@@ -360,16 +330,6 @@
    "official": true,
    "cc": [
     "US"
-   ]
-  },
-  {
-   "t": "Accredited official statistics: Port freight quarterly statistics: July to September 2026",
-   "link": "https://www.gov.uk/government/statistics/port-freight-quarterly-statistics-july-to-september-2026",
-   "at": 1796919767,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
    ]
   },
   {
@@ -554,16 +514,6 @@
    "t": "Ten years on from Sandilands: remembering the tragedy and the progress made",
    "link": "https://www.orr.gov.uk/search-news/ten-years-sandilands-remembering-tragedy-and-progress-made-0",
    "at": 1794229053,
-   "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Office of Rail and Road November 2026 newsletter",
-   "link": "https://www.orr.gov.uk/search-news/office-rail-and-road-november-2026-newsletter",
-   "at": 1793360365,
    "source": "Office of Rail and Road",
    "official": true,
    "cc": [
