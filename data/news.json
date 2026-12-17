@@ -1,6 +1,114 @@
 {
- "checked": "2026-12-16 17:12 UTC",
+ "checked": "2026-12-17 12:59 UTC",
  "items": [
+  {
+   "t": "Škoda to Supply Czech Railways with Seven RegioPanter EMUs",
+   "link": "https://railway-news.com/skoda-to-supply-czech-railways-with-seven-regiopanter-emus/",
+   "at": 1797511879,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "CZ"
+   ]
+  },
+  {
+   "t": "Transport Secretary Heidi Alexander Doubles HS2 Job Goals",
+   "link": "https://railway-news.com/transport-secretary-heidi-alexander-doubles-hs2-job-goals/",
+   "at": 1797510695,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "UK: Prime Minister Announces New Cap on Long-Distance Anytime Tickets",
+   "link": "https://railway-news.com/uk-prime-minister-announces-new-cap-on-long-distance-anytime-tickets/",
+   "at": 1797508683,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Alstom to Support Modernisation of Metro System at Paris-Charles de Gaulle Airport",
+   "link": "https://railway-news.com/alstom-to-support-modernisation-of-metro-system-at-cdg/",
+   "at": 1797506655,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Saudi Arabia orders more trains for North-South Railway",
+   "link": "https://www.railjournal.com/passenger/main-line/saudi-arabia-orders-more-trains-for-north-south-railway/",
+   "at": 1797504221,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "SA"
+   ]
+  },
+  {
+   "t": "Lufthansa and DB Launch Revamped Air Rail Service",
+   "link": "https://railway-news.com/lufthansa-and-db-launch-revamped-air-rail-service/",
+   "at": 1797501051,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Amorim Cork Solutions Introduces Calculation Tool – Track Design Assistant – to Support Railway Material Selection",
+   "link": "https://railway-news.com/amorim-cork-solutions-introduces-calculation-tool-track-design-assistant-to-support-railway-material-selection/",
+   "at": 1797495915,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "The Future of Rail Operations: Connected Data and Intelligent Infrastructure",
+   "link": "https://railway-news.com/the-future-of-rail-operations-connected-data-and-intelligent-infrastructure/",
+   "at": 1797490859,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Tracsis Joins UNIFE, Strengthening Collaboration With the European Rail Industry",
+   "link": "https://railway-news.com/tracsis-joins-unife-strengthening-collaboration-with-the-european-rail-industry/",
+   "at": 1797490822,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",
+   "link": "https://www.mta.info/press-release/mta-board-approves-accessibility-upgrades-eight-subway-stations-bronx-brooklyn-and",
+   "at": 1797456368,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "MTA Board Approves Agreement to Advance Accessibility at Delancey St-Essex St station as Part of Essex Crossing Housing Development",
+   "link": "https://www.mta.info/press-release/mta-board-approves-agreement-advance-accessibility-delancey-st-essex-st-station-part",
+   "at": 1797455090,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Singapore awards metro tunnelling contract",
+   "link": "https://www.railjournal.com/infrastructure/singapore-awards-metro-tunnelling-contract/",
+   "at": 1797443931,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "SG"
+   ]
+  },
   {
    "t": "Rail Safety Reimagined: Smart Detection Prevents Damage Before It Occurs",
    "link": "https://railway-news.com/rail-safety-reimagined-smart-detection-prevents-damage-before-it-occurs/",
@@ -8,16 +116,6 @@
    "source": "Railway News",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "On the right track: Transport Secretary doubles HS2 jobs targets after original goals smashed",
-   "link": "https://www.gov.uk/government/news/on-the-right-track-transport-secretary-doubles-hs2-jobs-targets-after-original-goals-smashed",
-   "at": 1797427983,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
   },
   {
    "t": "Dublin orders 35 LRVs to renew Luas Red Line fleet",
@@ -186,40 +284,6 @@
    "cc": []
   },
   {
-   "t": "Deutsche Bahn Completes Corridor Upgrades Across Germany",
-   "link": "https://railway-news.com/deutsche-bahn-completes-corridor-upgrades-across-germany/",
-   "at": 1797325253,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "DE"
-   ]
-  },
-  {
-   "t": "Reducing Operational Risk in Rail’s Mission-Critical Communications Networks",
-   "link": "https://railway-news.com/reducing-operational-risk-in-rails-mission-critical-communications-networks/",
-   "at": 1797324617,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "KfW IPEX-Bank Finances Battery-Electric Trains for the Weser-Leine Network in Lower Saxony",
-   "link": "https://railway-news.com/kfw-ipex-bank-finances-battery-electric-trains-for-the-weser-leine-network-in-lower-saxony/",
-   "at": 1797321323,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "The Hidden Force That Can Delay Rail Bridge Welding",
-   "link": "https://railway-news.com/maurer-the-hidden-force-that-can-delay-rail-bridge-welding/",
-   "at": 1797320739,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Amtrak Downeaster Celebrates 25 Years of Service",
    "link": "https://media.amtrak.com/2026/12/amtrak-downeaster-celebrates-25-years-of-service/",
    "at": 1797261120,
@@ -240,28 +304,10 @@
    ]
   },
   {
-   "t": "ORR Approves Additional Oxford-Bristol Services, Rejects Lumo Paddington Proposals",
-   "link": "https://railway-news.com/orr-approves-additional-oxford-bristol-temple-meads-services-rejects-lumo-paddington-proposals/",
-   "at": 1797254126,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Britain’s Great Western Railway in public ownership",
    "link": "https://www.railjournal.com/policy/britains-great-western-railway-in-public-ownership/",
    "at": 1797254013,
    "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "UK: New Image Shows Future of Bury Interchange Modernisation Plans",
-   "link": "https://railway-news.com/uk-new-image-shows-future-of-bury-interchange-modernisation-plans/",
-   "at": 1797248525,
-   "source": "Railway News",
    "official": false,
    "cc": [
     "GB"
@@ -278,47 +324,12 @@
    ]
   },
   {
-   "t": "Bee Network Introduces First 14 Rail Stations to Growing Network",
-   "link": "https://railway-news.com/bee-network-introduces-first-14-rail-stations-to-growing-network/",
-   "at": 1797238801,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Great Western Railway Comes Under Public Ownership",
-   "link": "https://railway-news.com/great-western-railway-comes-under-public-ownership/",
-   "at": 1797235242,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Why is my station closed? Using New York City Transit General Orders data",
    "link": "https://www.mta.info/article/why-my-station-closed-using-new-york-city-transit-general-orders-data",
    "at": 1797009657,
    "source": "MTA",
    "official": true,
    "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Alstom wins €1.2bn Paris CDG airport peoplemover contract",
-   "link": "https://www.railjournal.com/regions/europe/alstom-wins-e1-2bn-paris-cdg-airport-peoplemover-contract/",
-   "at": 1797009142,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "South Africa secures $US 1bn loan for commuter rail resignalling",
-   "link": "https://www.railjournal.com/infrastructure/south-africa-secures-us-1bn-loan-for-commuter-rail-resignalling/",
-   "at": 1797008682,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "ZA",
     "US"
    ]
   },
