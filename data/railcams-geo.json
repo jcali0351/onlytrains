@@ -41,6 +41,8 @@
 7.7272
 ],
 "DE|REs, Freight Trains": null,
+"DE|Zugverspätungen": null,
+"DE|Zugverspätungen : Wie pünktlich ist die Bahn gerade?": null,
 "ES|Fornells de la Selva Nord": [
 41.9231,
 2.793
@@ -335,6 +337,10 @@
 35.466,
 139.6226
 ],
+"JP|武庫之荘駅": [
+34.7516,
+135.3934
+],
 "JP|河口湖駅": [
 35.4986,
 138.7683
@@ -517,6 +523,10 @@
 "US|Chehalis, Washington": [
 46.66,
 -122.9634
+],
+"US|Chester Railway": [
+34.7142,
+-80.7673
 ],
 "US|Chesterton, Indiana": [
 41.6107,
@@ -759,6 +769,10 @@
 "US|Spokane, Washington": [
 47.6572,
 -117.4235
+],
+"US|Springfield, MO": [
+37.2082,
+-93.2923
 ],
 "US|St Louis, Missouri": [
 38.6254,
