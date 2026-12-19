@@ -1,15 +1,41 @@
 {
- "checked": "2026-12-18 12:41 UTC",
+ "checked": "2026-12-19 12:00 UTC",
  "items": [
   {
-   "t": "Škoda Group sees great potential for battery trains as it wins first Czech open tender",
-   "link": "https://www.railwaygazette.com/battery-traction/2026/12/18/skoda-group-sees-great-potential-for-battery-trains-as-it-wins-first-czech-open-tender/",
-   "at": 1797597036,
-   "source": "Railway Gazette",
+   "t": "Australia invites expression of interest for high-speed section",
+   "link": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
+   "at": 1797609844,
+   "source": "International Railway Journal",
    "official": false,
    "cc": [
-    "CZ"
+    "AU"
    ]
+  },
+  {
+   "t": "Accredited official statistics: Light rail and tram statistics, England: year ending March 2027",
+   "link": "https://www.gov.uk/government/statistics/announcements/light-rail-and-tram-statistics-england-year-ending-march-2026--2",
+   "at": 1797606514,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "European Commission investigates state aid for Lineas",
+   "link": "https://www.railjournal.com/freight/european-commission-investigates-state-aid-for-lineas/",
+   "at": 1797601597,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "California High Speed Rail Authority Issues 2026 Sustainability Report",
+   "link": "https://railway-news.com/california-high-speed-rail-authority-issues-2026-sustainability-report/",
+   "at": 1797597763,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
   },
   {
    "t": "Lausanne opens first light rail line",
@@ -18,16 +44,6 @@
    "source": "International Railway Journal",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Swiss railway targets tourist market with Alpine-Express branding",
-   "link": "https://www.railwaygazette.com/passenger/2026/12/18/swiss-railway-targets-tourist-market-with-alpine-express-branding/",
-   "at": 1797591650,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "CH"
-   ]
   },
   {
    "t": "New ORR Framework to Improve Redress for Passenger Assistance Failures",
@@ -46,14 +62,6 @@
    "cc": [
     "TW"
    ]
-  },
-  {
-   "t": "DB Regio orders CAF battery-electric multiple-units after Bayern contract win",
-   "link": "https://www.railwaygazette.com/germany/2026/12/18/db-regio-orders-caf-battery-electric-multiple-units-after-bayern-contract-win/",
-   "at": 1797587846,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
   },
   {
    "t": "Alpha Trains orders Stadler bi-mode locomotives",
@@ -92,14 +100,6 @@
    ]
   },
   {
-   "t": "Dubai Blue Line train mock-up with ‘a greater sense of luxury’ unveiled",
-   "link": "https://www.railwaygazette.com/uae/2026/12/18/dubai-blue-line-train-mock-up-with-a-greater-sense-of-luxury-unveiled/",
-   "at": 1797580838,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Next-Generation Revenue Management From Sqills Brings Early Demand Signals to Rail and Bus Operators",
    "link": "https://railway-news.com/next-generation-revenue-management-from-sqills-brings-early-demand-signals-to-rail-and-bus-operators/",
    "at": 1797577251,
@@ -126,39 +126,12 @@
    "cc": []
   },
   {
-   "t": "Railway supply industry news round-up",
-   "link": "https://www.railwaygazette.com/business/2026/12/18/railway-supply-industry-news-round-up-37/",
-   "at": 1797566453,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "SBB orders 25 EMUs for Geneva services",
    "link": "https://www.railjournal.com/fleet/sbb-orders-25-emus-for-geneva-services/",
    "at": 1797529790,
    "source": "International Railway Journal",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Alstom to supply Léman Express trains",
-   "link": "https://www.railwaygazette.com/switzerland/2026/12/17/alstom-to-supply-leman-express-trains/",
-   "at": 1797523247,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Sabotage suspected as disruption mars revival of German-Dutch cross-border passenger service",
-   "link": "https://www.railwaygazette.com/germany/2026/12/17/sabotage-suspected-as-disruption-mars-revival-of-german-dutch-cross-border-passenger-service/",
-   "at": 1797516013,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "DE",
-    "NL"
-   ]
   },
   {
    "t": "Washington DC metro faces service cuts",
@@ -197,14 +170,6 @@
    "cc": []
   },
   {
-   "t": "GoVolta launches Amsterdam – Paris service",
-   "link": "https://www.railwaygazette.com/passenger/2026/12/17/govolta-launches-amsterdam-paris-service/",
-   "at": 1797508813,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "UK: Prime Minister Announces New Cap on Long-Distance Anytime Tickets",
    "link": "https://railway-news.com/uk-prime-minister-announces-new-cap-on-long-distance-anytime-tickets/",
    "at": 1797508683,
@@ -223,31 +188,10 @@
    "cc": []
   },
   {
-   "t": "Turkey – Armenia rail freight revived",
-   "link": "https://www.railwaygazette.com/freight/2026/12/17/turkey-armenia-rail-freight-revived/",
-   "at": 1797505225,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": [
-    "TR",
-    "AM"
-   ]
-  },
-  {
    "t": "Saudi Arabia orders more trains for North-South Railway",
    "link": "https://www.railjournal.com/passenger/main-line/saudi-arabia-orders-more-trains-for-north-south-railway/",
    "at": 1797504221,
    "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "SA"
-   ]
-  },
-  {
-   "t": "Saudi Arabia Railways orders trainsets to boost capacity on the Northern Network",
-   "link": "https://www.railwaygazette.com/saudi-arabia/2026/12/17/saudi-arabia-railways-orders-trainsets-to-boost-capacity-on-the-northern-network/",
-   "at": 1797501607,
-   "source": "Railway Gazette",
    "official": false,
    "cc": [
     "SA"
@@ -270,14 +214,6 @@
    "cc": []
   },
   {
-   "t": "Busan metro Line 2 trainset on test",
-   "link": "https://www.railwaygazette.com/south-korea/2026/12/17/busan-metro-line-2-trainset-on-test/",
-   "at": 1797494421,
-   "source": "Railway Gazette",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "The Future of Rail Operations: Connected Data and Intelligent Infrastructure",
    "link": "https://railway-news.com/the-future-of-rail-operations-connected-data-and-intelligent-infrastructure/",
    "at": 1797490859,
@@ -290,14 +226,6 @@
    "link": "https://railway-news.com/tracsis-joins-unife-strengthening-collaboration-with-the-european-rail-industry/",
    "at": 1797490822,
    "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Australasian Railway Association launches Reconciliation Action Plan",
-   "link": "https://www.railwaygazette.com/australia/2026/12/17/australasian-railway-association-launches-reconciliation-action-plan/",
-   "at": 1797487256,
-   "source": "Railway Gazette",
    "official": false,
    "cc": []
   },
@@ -384,14 +312,6 @@
    "cc": []
   },
   {
-   "t": "DB Orders 105 Siemens Mireo City Trains for Rhine-Main S-Bahn",
-   "link": "https://railway-news.com/db-orders-105-siemens-mireo-city-trains-for-rhine-main-s-bahn/",
-   "at": 1797407147,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Train Towns: Brattleboro, Vt.",
    "link": "https://media.amtrak.com/2026/12/train-towns-brattleboro-vt/",
    "at": 1797359740,
@@ -412,24 +332,6 @@
    ]
   },
   {
-   "t": "DB Regio orders 105 commuter EMUs and new battery trains",
-   "link": "https://www.railjournal.com/fleet/db-regio-orders-105-commuter-emus-and-new-battery-trains/",
-   "at": 1797344081,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Senior managers dismissed as Bulgaria tackles rail crisis",
-   "link": "https://www.railjournal.com/policy/senior-managers-dismissed-as-bulgaria-tackles-rail-crisis/",
-   "at": 1797336501,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "BG"
-   ]
-  },
-  {
    "t": "Amtrak Downeaster Celebrates 25 Years of Service",
    "link": "https://media.amtrak.com/2026/12/amtrak-downeaster-celebrates-25-years-of-service/",
    "at": 1797261120,
@@ -443,16 +345,6 @@
    "t": "Why is my station closed? Using New York City Transit General Orders data",
    "link": "https://www.mta.info/article/why-my-station-closed-using-new-york-city-transit-general-orders-data",
    "at": 1797009657,
-   "source": "MTA",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "MTA to Ban Alcohol on All LIRR and Metro-North Railroad Trains and Stations for 32 Hours During SantaCon 2026",
-   "link": "https://www.mta.info/press-release/mta-ban-alcohol-all-lirr-and-metro-north-railroad-trains-and-stations-32-hours-0",
-   "at": 1796939906,
    "source": "MTA",
    "official": true,
    "cc": [
