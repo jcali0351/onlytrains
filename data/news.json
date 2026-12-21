@@ -1,6 +1,112 @@
 {
- "checked": "2026-12-20 12:10 UTC",
+ "checked": "2026-12-21 15:10 UTC",
  "items": [
+  {
+   "t": "Consortia Compete for Electrification Contract on First Polish High-Speed Rail Project",
+   "link": "https://railway-news.com/consortia-compete-for-electrification-contract-on-first-polish-high-speed-rail-project/",
+   "at": 1797856504,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "PL"
+   ]
+  },
+  {
+   "t": "Czech Republic: Škoda to Provide 12 Battery Trains to Arriva",
+   "link": "https://railway-news.com/czech-republic-skoda-to-provide-12-battery-trains-to-arriva/",
+   "at": 1797855826,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "CZ"
+   ]
+  },
+  {
+   "t": "FS seeks to restore profitability in €200bn investment plan",
+   "link": "https://www.railjournal.com/financial/fs-seeks-to-restore-profitability-in-e200bn-investment-plan/",
+   "at": 1797853657,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "FS Group to Invest €200 Billion into High-Speed Rail & Rolling Stock",
+   "link": "https://railway-news.com/fs-group-to-invest-e200-billion-into-high-speed-rail-rolling-stock/",
+   "at": 1797853482,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Siemens to Make Debut in Czech Republic with Five Mireo Trains",
+   "link": "https://railway-news.com/siemens-to-make-debut-in-czech-republic-with-five-mireo-trains/",
+   "at": 1797850304,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "CZ"
+   ]
+  },
+  {
+   "t": "West Yorkshire Mass Transit Business Case Submitted to Government",
+   "link": "https://railway-news.com/west-yorkshire-mass-transit-business-case-submitted-to-government/",
+   "at": 1797849117,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Transparency data: Freight Innovation Fund: venture growth projects",
+   "link": "https://www.gov.uk/government/publications/freight-innovation-fund-venture-growth-projects",
+   "at": 1797844501,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Trwydded Great British Railways",
+   "link": "https://www.gov.uk/government/consultations/trwydded-great-british-railways",
+   "at": 1797843978,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "IRIS Internal Auditor Training at GHH-Radsatz",
+   "link": "https://railway-news.com/iris-internal-auditor-training-at-ghh-radsatz/",
+   "at": 1797836457,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Rowe Hankins Makes the Move",
+   "link": "https://railway-news.com/rowe-hankins-makes-the-move/",
+   "at": 1797836422,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Why Rail Planning Teams Need a Baseline They Can Actually Trust",
+   "link": "https://railway-news.com/why-rail-planning-teams-need-a-baseline-they-can-actually-trust/",
+   "at": 1797836415,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Understanding Locomotive Couplers, Draft Gears, and Wear Components",
+   "link": "https://railway-news.com/understanding-locomotive-couplers-draft-gears-and-wear-components/",
+   "at": 1797836404,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Australia invites expression of interest for high-speed section",
    "link": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
@@ -142,16 +248,6 @@
    "cc": []
   },
   {
-   "t": "Bordesley railway station closure",
-   "link": "https://www.gov.uk/government/consultations/bordesley-railway-station-closure",
-   "at": 1797512409,
-   "source": "UK Department for Transport",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
    "t": "Škoda to Supply Czech Railways with Seven RegioPanter EMUs",
    "link": "https://railway-news.com/skoda-to-supply-czech-railways-with-seven-regiopanter-emus/",
    "at": 1797511879,
@@ -170,24 +266,6 @@
    "cc": []
   },
   {
-   "t": "UK: Prime Minister Announces New Cap on Long-Distance Anytime Tickets",
-   "link": "https://railway-news.com/uk-prime-minister-announces-new-cap-on-long-distance-anytime-tickets/",
-   "at": 1797508683,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "GB"
-   ]
-  },
-  {
-   "t": "Alstom to Support Modernisation of Metro System at Paris-Charles de Gaulle Airport",
-   "link": "https://railway-news.com/alstom-to-support-modernisation-of-metro-system-at-cdg/",
-   "at": 1797506655,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Saudi Arabia orders more trains for North-South Railway",
    "link": "https://www.railjournal.com/passenger/main-line/saudi-arabia-orders-more-trains-for-north-south-railway/",
    "at": 1797504221,
@@ -196,38 +274,6 @@
    "cc": [
     "SA"
    ]
-  },
-  {
-   "t": "Lufthansa and DB Launch Revamped Air Rail Service",
-   "link": "https://railway-news.com/lufthansa-and-db-launch-revamped-air-rail-service/",
-   "at": 1797501051,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Amorim Cork Solutions Introduces Calculation Tool – Track Design Assistant – to Support Railway Material Selection",
-   "link": "https://railway-news.com/amorim-cork-solutions-introduces-calculation-tool-track-design-assistant-to-support-railway-material-selection/",
-   "at": 1797495915,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "The Future of Rail Operations: Connected Data and Intelligent Infrastructure",
-   "link": "https://railway-news.com/the-future-of-rail-operations-connected-data-and-intelligent-infrastructure/",
-   "at": 1797490859,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Tracsis Joins UNIFE, Strengthening Collaboration With the European Rail Industry",
-   "link": "https://railway-news.com/tracsis-joins-unife-strengthening-collaboration-with-the-european-rail-industry/",
-   "at": 1797490822,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",
@@ -260,25 +306,9 @@
    ]
   },
   {
-   "t": "Rail Safety Reimagined: Smart Detection Prevents Damage Before It Occurs",
-   "link": "https://railway-news.com/rail-safety-reimagined-smart-detection-prevents-damage-before-it-occurs/",
-   "at": 1797436873,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Dublin orders 35 LRVs to renew Luas Red Line fleet",
    "link": "https://www.railjournal.com/fleet/dublin-orders-35-lrvs-to-renew-luas-red-line-fleet/",
    "at": 1797424865,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Madrid - Seville high-speed line to reopen following fatal accident",
-   "link": "https://www.railjournal.com/passenger/high-speed/madrid-seville-high-speed-line-to-reopen-following-fatal-accident/",
-   "at": 1797418696,
    "source": "International Railway Journal",
    "official": false,
    "cc": []
@@ -292,24 +322,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "Australia Tenders 62km Section of Newcastle–Sydney High-Speed Rail",
-   "link": "https://railway-news.com/australia-tenders-62km-section-of-newcastle-sydney-high-speed-rail/",
-   "at": 1797409740,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "AU"
-   ]
-  },
-  {
-   "t": "Hitachi Rail Completes Interlocking Upgrade Along the Right Bank of the Rhine",
-   "link": "https://railway-news.com/hitachi-rail-completes-interlocking-upgrade-along-the-right-bank-of-the-rhine/",
-   "at": 1797407817,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
   },
   {
    "t": "Train Towns: Brattleboro, Vt.",
@@ -336,16 +348,6 @@
    "link": "https://media.amtrak.com/2026/12/amtrak-downeaster-celebrates-25-years-of-service/",
    "at": 1797261120,
    "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Why is my station closed? Using New York City Transit General Orders data",
-   "link": "https://www.mta.info/article/why-my-station-closed-using-new-york-city-transit-general-orders-data",
-   "at": 1797009657,
-   "source": "MTA",
    "official": true,
    "cc": [
     "US"
