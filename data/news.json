@@ -1,6 +1,114 @@
 {
- "checked": "2026-12-21 15:10 UTC",
+ "checked": "2026-12-22 13:58 UTC",
  "items": [
+  {
+   "t": "Amtrak to Restore Silver Star & Capitol Limited Services in March 2027",
+   "link": "https://railway-news.com/amtrak-to-restore-silver-star-capitol-limited-services-in-march-2027/",
+   "at": 1797944606,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Keeping Trains Connected on Patchy Routes: Multi-Network eSIM and Failover Explained",
+   "link": "https://railway-news.com/keeping-trains-connected-on-patchy-routes-multi-network-esim-and-failover-explained/",
+   "at": 1797940923,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "ABB to Supply Traction Technologies for Electric Locomotives in India",
+   "link": "https://railway-news.com/abb-to-supply-traction-technologies-for-electric-locomotives-in-india/",
+   "at": 1797933595,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "IN"
+   ]
+  },
+  {
+   "t": "SYSTRA to Prepare Design Studies for Vilnius LRT Network",
+   "link": "https://railway-news.com/systra-to-prepare-design-studies-for-vilnius-lrt-network/",
+   "at": 1797932180,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Insulated Joint Monitoring: Research Published in Infrastructures",
+   "link": "https://railway-news.com/insulated-joint-monitoring-research-published-in-infrastructures/",
+   "at": 1797928313,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Advancing Rail Electrical Safety: A Conversation with Gareth Brunton, Managing Director, Bender UK",
+   "link": "https://railway-news.com/advancing-rail-electrical-safety-a-conversation-with-gareth-brunton-managing-director-bender-uk/",
+   "at": 1797923013,
+   "source": "Railway News",
+   "official": false,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "zentrak CRACKED RIM DETECTION: Detection for Safer Rail Operations",
+   "link": "https://railway-news.com/zentrak-cracked-rim-detection-detection-for-safer-rail-operations/",
+   "at": 1797922806,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Los Angeles Tourism Highlights How to Get to LA Ahead of Super Bowl LXI with New Amtrak Pacific Surfliner Train Wrap",
+   "link": "https://media.amtrak.com/2026/12/los-angeles-tourism-highlights-how-to-get-to-la-ahead-of-super-bowl-lxi-with-new-amtrak-pacific-surfliner-train-wrap/",
+   "at": 1797884112,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "German government and DB sign €83bn infrastructure investment deal",
+   "link": "https://www.railjournal.com/infrastructure/german-government-signs-infrastructure-performance-agreement/",
+   "at": 1797878251,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "DE"
+   ]
+  },
+  {
+   "t": "Alstom ends locomotive production in Kassel",
+   "link": "https://www.railjournal.com/regions/europe/alstom-ends-locomotive-production-in-kassel/",
+   "at": 1797875000,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "MTA Announces Record Year for Subway Track Panel Installations",
+   "link": "https://www.mta.info/press-release/mta-announces-record-year-subway-track-panel-installations",
+   "at": 1797869065,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
+  {
+   "t": "Amtrak to Resume Full New York-Florida and Chicago-Washington Services",
+   "link": "https://media.amtrak.com/2026/12/amtrak-to-resume-full-new-york-florida-and-chicago-washington-services/",
+   "at": 1797866830,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
   {
    "t": "Consortia Compete for Electrification Contract on First Polish High-Speed Rail Project",
    "link": "https://railway-news.com/consortia-compete-for-electrification-contract-on-first-polish-high-speed-rail-project/",
@@ -188,50 +296,6 @@
    ]
   },
   {
-   "t": "Northern to Invest £40 Million to Equip Fleet with ETCS Technology",
-   "link": "https://railway-news.com/northern-to-invest-40-million-to-equip-fleet-with-etcs-technology/",
-   "at": 1797584448,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "AtkinsRéalis and Arup to Support Irish Rail Frameworks",
-   "link": "https://railway-news.com/atkinsrealis-and-arup-to-support-irish-rail-frameworks/",
-   "at": 1797584438,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "IE"
-   ]
-  },
-  {
-   "t": "Next-Generation Revenue Management From Sqills Brings Early Demand Signals to Rail and Bus Operators",
-   "link": "https://railway-news.com/next-generation-revenue-management-from-sqills-brings-early-demand-signals-to-rail-and-bus-operators/",
-   "at": 1797577251,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "On Track for Growth: Opportunities and Entry Strategies in the Indian Rail Sector",
-   "link": "https://railway-news.com/on-track-for-growth-opportunities-and-entry-strategies-in-the-indian-rail-sector/",
-   "at": 1797577242,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "IN"
-   ]
-  },
-  {
-   "t": "What’s in the Wash Bath? Water-Based and Solvent-Based Cleaning Compared",
-   "link": "https://railway-news.com/whats-in-the-wash-bath-water-based-and-solvent-based-cleaning-compared/",
-   "at": 1797577227,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "SBB orders 25 EMUs for Geneva services",
    "link": "https://www.railjournal.com/fleet/sbb-orders-25-emus-for-geneva-services/",
    "at": 1797529790,
@@ -244,24 +308,6 @@
    "link": "https://www.railjournal.com/regions/north-america/washington-dc-metro-faces-service-cuts/",
    "at": 1797512653,
    "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Škoda to Supply Czech Railways with Seven RegioPanter EMUs",
-   "link": "https://railway-news.com/skoda-to-supply-czech-railways-with-seven-regiopanter-emus/",
-   "at": 1797511879,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "CZ"
-   ]
-  },
-  {
-   "t": "Transport Secretary Heidi Alexander Doubles HS2 Job Goals",
-   "link": "https://railway-news.com/transport-secretary-heidi-alexander-doubles-hs2-job-goals/",
-   "at": 1797510695,
-   "source": "Railway News",
    "official": false,
    "cc": []
   },
@@ -294,24 +340,6 @@
    "cc": [
     "US"
    ]
-  },
-  {
-   "t": "Singapore awards metro tunnelling contract",
-   "link": "https://www.railjournal.com/infrastructure/singapore-awards-metro-tunnelling-contract/",
-   "at": 1797443931,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "SG"
-   ]
-  },
-  {
-   "t": "Dublin orders 35 LRVs to renew Luas Red Line fleet",
-   "link": "https://www.railjournal.com/fleet/dublin-orders-35-lrvs-to-renew-luas-red-line-fleet/",
-   "at": 1797424865,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
   },
   {
    "t": "ORR develops new framework to help industry deliver consistent redress when passenger assistance fails",
@@ -464,29 +492,9 @@
    ]
   },
   {
-   "t": "FY26 Year-End Ridership",
-   "link": "https://media.amtrak.com/2026/11/fy26-year-end-ridership/",
-   "at": 1795530871,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
    "t": "Amtrak Ridership Surges to Record 37.1 Million",
    "link": "https://media.amtrak.com/2026/11/amtrak-ridership-surges-to-record-37-1-million/",
    "at": 1795530720,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "Amtrak Midwest Maintenance Facility Statement",
-   "link": "https://media.amtrak.com/2026/11/amtrak-midwest-maintenance-facility-statement/",
-   "at": 1795527051,
    "source": "Amtrak",
    "official": true,
    "cc": [
