@@ -1,6 +1,80 @@
 {
- "checked": "2026-12-22 13:58 UTC",
+ "checked": "2026-12-23 13:45 UTC",
  "items": [
+  {
+   "t": "GoVolta launches Amsterdam - Paris service",
+   "link": "https://www.railjournal.com/passenger/main-line/govolta-launches-amsterdam-paris-service/",
+   "at": 1798029508,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Rail Vision Implements Strategic Optimization Plan to Reduce Operating Costs, Extend Cash Runway Deep into 2028 and Focus on Strategic Commercial Opportunities",
+   "link": "https://railway-news.com/rail-vision-implements-strategic-optimization-plan-to-reduce-operating-costs-extend-cash-runway-deep-into-2028-and-focus-on-strategic-commercial-opportunities/",
+   "at": 1798023133,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Alstom Celebrates Introduction of Next-Generation Multilevel III Rail Cars for NJ TRANSIT",
+   "link": "https://railway-news.com/alstom-celebrates-introduction-of-next-generation-multilevel-iii-rail-cars-for-nj-transit/",
+   "at": 1798015183,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Tap and Go Ticketing to Roll Out Across Liverpool City Region by September 2027",
+   "link": "https://railway-news.com/tap-and-go-ticketing-to-roll-out-across-liverpool-city-region-by-september-2027/",
+   "at": 1798014763,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Protecting Railway Tracks and Facilities with a Modern, Sustainable Solution – the STRUCTALITE Retention System",
+   "link": "https://railway-news.com/protecting-railway-tracks-and-facilities-with-a-modern-sustainable-solution-the-structalite-retention-system/",
+   "at": 1798009415,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "“New Urban Track” Fact Check: Four Advantages for Urban Rail Transport",
+   "link": "https://railway-news.com/new-urban-track-fact-check-four-advantages-for-urban-rail-transport/",
+   "at": 1798009243,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "2026 Year in Review: Generational Industrial Growth Is Powered by Innovations in Connectivity",
+   "link": "https://railway-news.com/2026-year-in-review-generational-industrial-growth-is-powered-by-innovations-in-connectivity/",
+   "at": 1798009214,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Delhi Metro secures Japanese loan",
+   "link": "https://www.railjournal.com/passenger/metros/delhi-metro-secures-japanese-loan/",
+   "at": 1797958329,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "JP"
+   ]
+  },
+  {
+   "t": "Preferred bidder selected for Hong Kong’s Kai Tak mass transit project",
+   "link": "https://www.railjournal.com/passenger/light-rail/preferred-bidder-selected-for-hong-kongs-kai-tak-mass-transit-project/",
+   "at": 1797954342,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "Amtrak to Restore Silver Star & Capitol Limited Services in March 2027",
    "link": "https://railway-news.com/amtrak-to-restore-silver-star-capitol-limited-services-in-march-2027/",
@@ -200,22 +274,6 @@
    "cc": []
   },
   {
-   "t": "Why Rail Planning Teams Need a Baseline They Can Actually Trust",
-   "link": "https://railway-news.com/why-rail-planning-teams-need-a-baseline-they-can-actually-trust/",
-   "at": 1797836415,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Understanding Locomotive Couplers, Draft Gears, and Wear Components",
-   "link": "https://railway-news.com/understanding-locomotive-couplers-draft-gears-and-wear-components/",
-   "at": 1797836404,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Australia invites expression of interest for high-speed section",
    "link": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
    "at": 1797609844,
@@ -244,14 +302,6 @@
    "cc": []
   },
   {
-   "t": "California High Speed Rail Authority Issues 2026 Sustainability Report",
-   "link": "https://railway-news.com/california-high-speed-rail-authority-issues-2026-sustainability-report/",
-   "at": 1797597763,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Lausanne opens first light rail line",
    "link": "https://www.railjournal.com/passenger/light-rail/lausanne-opens-first-light-rail-line/",
    "at": 1797593913,
@@ -260,66 +310,12 @@
    "cc": []
   },
   {
-   "t": "New ORR Framework to Improve Redress for Passenger Assistance Failures",
-   "link": "https://railway-news.com/new-orr-framework-to-improve-redress-for-passenger-assistance-failures/",
-   "at": 1797590584,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Hitachi & Toshiba to Supply 12 Additional N700ST Trainsets to Taiwan",
-   "link": "https://railway-news.com/hitachi-toshiba-to-supply-12-additional-n700st-trainsets-to-taiwan/",
-   "at": 1797589312,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "TW"
-   ]
-  },
-  {
    "t": "Alpha Trains orders Stadler bi-mode locomotives",
    "link": "https://www.railjournal.com/fleet/alpha-trains-orders-stadler-bi-mode-locomotives/",
    "at": 1797587518,
    "source": "International Railway Journal",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Ireland: Alstom to Supply 35 Citadis Trams for Operation on Luas Red Line",
-   "link": "https://railway-news.com/ireland-alstom-to-supply-35-citadis-trams-for-operation-on-luas-red-line/",
-   "at": 1797586224,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "IE"
-   ]
-  },
-  {
-   "t": "SBB orders 25 EMUs for Geneva services",
-   "link": "https://www.railjournal.com/fleet/sbb-orders-25-emus-for-geneva-services/",
-   "at": 1797529790,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Washington DC metro faces service cuts",
-   "link": "https://www.railjournal.com/regions/north-america/washington-dc-metro-faces-service-cuts/",
-   "at": 1797512653,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Saudi Arabia orders more trains for North-South Railway",
-   "link": "https://www.railjournal.com/passenger/main-line/saudi-arabia-orders-more-trains-for-north-south-railway/",
-   "at": 1797504221,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "SA"
-   ]
   },
   {
    "t": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",

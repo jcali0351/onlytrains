@@ -7,6 +7,8 @@
 -37.7893,
 144.8343
 ],
+"AU|Sydney Transport Every train": null,
+"AU|Sydney Transport Every train, metro, bus & ferry moving now": null,
 "CA|Bayview": [
 43.7668,
 -79.3874
@@ -14,6 +16,10 @@
 "CA|Ingersoll, Ontario": [
 43.0377,
 -80.8821
+],
+"CA|London, Ontario": [
+42.9837,
+-81.2496
 ],
 "CA|McAdam Railway Station, NB": [
 45.59,
@@ -103,6 +109,7 @@
 "GB|ELR Bury Bolton Street - C5 - North": null,
 "GB|ELR Heywood": null,
 "GB|ELR Ramsbottom North": null,
+"GB|ELR Rawtenstall": null,
 "GB|ELR Rawtenstall Platform": null,
 "GB|ELR-Bury-Bolton Street-C7 North": null,
 "GB|Epping Ongar Railway": [
@@ -237,6 +244,7 @@
 "JP|カキカラ!! ライブカメラ TOKYO SHINJUKU 東京 新宿 鉄道 Camera JR 西武鉄道 Seibu": null,
 "JP|フリー動画 さいたま市鉄道ライブカメラ JR上野東京ライン・京浜東北線・湘南新宿ライン・東北本線の運行情報": null,
 "JP|ライブカメラ 盛岡の風景・新幹線・在来線 24時間生配信｜Morioka Japan Camera": null,
+"JP|ライブカメラ 盛岡の風景・新幹線・在来線24時間生配信": null,
 "JP|中条駅": [
 37.1648,
 138.7862
@@ -331,6 +339,8 @@
 "JP|東京新幹線車両センター周辺の鉄道風景 ライブカメラ": null,
 "JP|東京日暮里 鉄道ライブカメラ 2026-12-12 03": null,
 "JP|東京日暮里 鉄道ライブカメラ 2026-12-12 03:00- Nippori,Tokyo,Japan railcam": null,
+"JP|東京日暮里 鉄道ライブカメラ 2026-12-23 15": null,
+"JP|東京日暮里 鉄道ライブカメラ 2026-12-23 15:00- Nippori,Tokyo,Japan railcam": null,
 "JP|東京駅": [
 35.6812,
 139.7679
@@ -414,6 +424,11 @@
 34.9718,
 138.3892
 ],
+"JP|韓国": [
+34.7135,
+137.6033
+],
+"JP|韓国 鉄道ライブカメラ 24時間 KTX": null,
 "JP|高尾駅": [
 35.6417,
 139.2816
@@ -586,6 +601,10 @@
 -93.2021
 ],
 "US|Dundas, Minnesota Live": null,
+"US|East Greenwich": [
+41.6604,
+-71.4559
+],
 "US|Edison": [
 40.5005,
 -74.3984
@@ -666,6 +685,7 @@
 40.4906,
 -98.9472
 ],
+"US|LIVE East Greenwich, RI": null,
 "US|LIVE New London, CT": [
 41.3596,
 -71.9647
@@ -677,6 +697,10 @@
 "US|La Plata, Missouri": [
 40.0234,
 -92.4916
+],
+"US|Laramie, Wyoming": [
+41.3116,
+-105.5918
 ],
 "US|Moncks Corner, SC": [
 33.196,
