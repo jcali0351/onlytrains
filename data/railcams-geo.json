@@ -25,6 +25,7 @@
 45.59,
 -67.3289
 ],
+"CA|Ottawa's O-Train Network": null,
 "CA|Revelstoke, British Columbia": [
 50.998,
 -118.1957
@@ -209,6 +210,10 @@
 "JP|4Kライブカメラ 12/12～ JR西日本 JR京都線 阪急 京都線 東海道 新幹線 天気カメラ ライブカメラ JR": null,
 "JP|Hakubi Line, Tottori": null,
 "JP|Kanazawa Station Live Webcam Ishikawa, Japan": null,
+"JP|Korea": [
+35.6518,
+139.7324
+],
 "JP|Live Camera Sapporo Station, Hokkaido": null,
 "JP|Morioka GINGA train + のライブ配信": null,
 "JP|Nagoya Station, Japan": [
@@ -411,6 +416,10 @@
 "JP|長崎駅": [
 32.7524,
 129.8689
+],
+"JP|長野県駅": [
+36.3401,
+138.4384
 ],
 "JP|長野駅": [
 36.6437,
@@ -676,6 +685,10 @@
 "US|Jesup, Georgia": [
 31.6074,
 -81.8854
+],
+"US|Johnstown, Pennsylvania": [
+40.3267,
+-78.922
 ],
 "US|Kansas City, Missouri": [
 39.1001,

@@ -1,6 +1,56 @@
 {
- "checked": "2026-12-23 13:45 UTC",
+ "checked": "2026-12-24 13:49 UTC",
  "items": [
+  {
+   "t": "KfW IPEX-Bank Supports European Rail Exports with GBP 100 Million Loan for Angel Trains",
+   "link": "https://railway-news.com/kfw-ipex-bank-supports-european-rail-exports-with-gbp-100-million-loan-for-angel-trains/",
+   "at": 1798095658,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Tracsis Technology Enables Simpler Rail Travel with Greater Manchester’s Tap and Go Launch",
+   "link": "https://railway-news.com/tracsis-technology-enables-simpler-rail-travel-with-greater-manchesters-tap-and-go-launch/",
+   "at": 1798095650,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "How AEI Tags Work: The Foundation of Connected Rail Intelligence",
+   "link": "https://railway-news.com/how-aei-tags-work-the-foundation-of-connected-rail-intelligence/",
+   "at": 1798095617,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Hokuriku Shinkansen extension faces economic viability challenge",
+   "link": "https://www.railjournal.com/passenger/high-speed/hokuriku-shinkansen-extension-faces-economic-viability-challenge/",
+   "at": 1798043619,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Canada's Alto advances systems and rolling stock procurement",
+   "link": "https://www.railjournal.com/passenger/high-speed/canadas-alto-advances-systems-and-rolling-stock-procurement/",
+   "at": 1798042734,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CA"
+   ]
+  },
+  {
+   "t": "Hanoi approves bond issue to fund metro construction",
+   "link": "https://www.railjournal.com/regions/asia/hanoi-approves-bond-issue-to-fund-metro-construction/",
+   "at": 1798040030,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": []
+  },
   {
    "t": "GoVolta launches Amsterdam - Paris service",
    "link": "https://www.railjournal.com/passenger/main-line/govolta-launches-amsterdam-paris-service/",
@@ -230,14 +280,6 @@
    ]
   },
   {
-   "t": "West Yorkshire Mass Transit Business Case Submitted to Government",
-   "link": "https://railway-news.com/west-yorkshire-mass-transit-business-case-submitted-to-government/",
-   "at": 1797849117,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Transparency data: Freight Innovation Fund: venture growth projects",
    "link": "https://www.gov.uk/government/publications/freight-innovation-fund-venture-growth-projects",
    "at": 1797844501,
@@ -258,22 +300,6 @@
    ]
   },
   {
-   "t": "IRIS Internal Auditor Training at GHH-Radsatz",
-   "link": "https://railway-news.com/iris-internal-auditor-training-at-ghh-radsatz/",
-   "at": 1797836457,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Rowe Hankins Makes the Move",
-   "link": "https://railway-news.com/rowe-hankins-makes-the-move/",
-   "at": 1797836422,
-   "source": "Railway News",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Australia invites expression of interest for high-speed section",
    "link": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
    "at": 1797609844,
@@ -292,30 +318,6 @@
    "cc": [
     "GB"
    ]
-  },
-  {
-   "t": "European Commission investigates state aid for Lineas",
-   "link": "https://www.railjournal.com/freight/european-commission-investigates-state-aid-for-lineas/",
-   "at": 1797601597,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Lausanne opens first light rail line",
-   "link": "https://www.railjournal.com/passenger/light-rail/lausanne-opens-first-light-rail-line/",
-   "at": 1797593913,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
-   "t": "Alpha Trains orders Stadler bi-mode locomotives",
-   "link": "https://www.railjournal.com/fleet/alpha-trains-orders-stadler-bi-mode-locomotives/",
-   "at": 1797587518,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
   },
   {
    "t": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",
@@ -352,16 +354,6 @@
    "link": "https://media.amtrak.com/2026/12/train-towns-brattleboro-vt/",
    "at": 1797359740,
    "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "ICYMI: Safer, More Accessible Subways: Governor Hochul Announces 50 Additional Stations to Receive Modern Fare Gates in MTA Capital Plan; 200 Stations Will Be Outfitted By 2029",
-   "link": "https://www.mta.info/press-release/icymi-safer-more-accessible-subways-governor-hochul-announces-50-additional-stations",
-   "at": 1797358876,
-   "source": "MTA",
    "official": true,
    "cc": [
     "US"
