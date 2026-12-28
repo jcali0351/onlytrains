@@ -1,6 +1,34 @@
 {
- "checked": "2026-12-27 13:11 UTC",
+ "checked": "2026-12-28 16:32 UTC",
  "items": [
+  {
+   "t": "Eight French cities to get new Serm networks",
+   "link": "https://www.railjournal.com/regions/europe/eight-french-cities-to-get-new-serm-networks/",
+   "at": 1798456603,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "FR"
+   ]
+  },
+  {
+   "t": "Railcar Center Plates and Center Pins: What They Do and Why They Matter",
+   "link": "https://railway-news.com/railcar-center-plates-and-center-pins-what-they-do-and-why-they-matter/",
+   "at": 1798441233,
+   "source": "Railway News",
+   "official": false,
+   "cc": []
+  },
+  {
+   "t": "Amtrak’s Gift Card Flash Sale: Buy $50 and Get $10",
+   "link": "https://media.amtrak.com/2026/12/amtraks-gift-card-flash-sale-buy-50-and-get-10/",
+   "at": 1798390915,
+   "source": "Amtrak",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
   {
    "t": "KfW IPEX-Bank Supports European Rail Exports with GBP 100 Million Loan for Angel Trains",
    "link": "https://railway-news.com/kfw-ipex-bank-supports-european-rail-exports-with-gbp-100-million-loan-for-angel-trains/",
@@ -270,16 +298,6 @@
    "cc": []
   },
   {
-   "t": "Siemens to Make Debut in Czech Republic with Five Mireo Trains",
-   "link": "https://railway-news.com/siemens-to-make-debut-in-czech-republic-with-five-mireo-trains/",
-   "at": 1797850304,
-   "source": "Railway News",
-   "official": false,
-   "cc": [
-    "CZ"
-   ]
-  },
-  {
    "t": "Transparency data: Freight Innovation Fund: venture growth projects",
    "link": "https://www.gov.uk/government/publications/freight-innovation-fund-venture-growth-projects",
    "at": 1797844501,
@@ -300,16 +318,6 @@
    ]
   },
   {
-   "t": "Australia invites expression of interest for high-speed section",
-   "link": "https://www.railjournal.com/passenger/high-speed/australia-invites-expression-of-interest-for-high-speed-section/",
-   "at": 1797609844,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "AU"
-   ]
-  },
-  {
    "t": "Accredited official statistics: Light rail and tram statistics, England: year ending March 2027",
    "link": "https://www.gov.uk/government/statistics/announcements/light-rail-and-tram-statistics-england-year-ending-march-2026--2",
    "at": 1797606514,
@@ -323,16 +331,6 @@
    "t": "MTA Board Approves Accessibility Upgrades to Eight Subway Stations in The Bronx, Brooklyn, and Manhattan",
    "link": "https://www.mta.info/press-release/mta-board-approves-accessibility-upgrades-eight-subway-stations-bronx-brooklyn-and",
    "at": 1797456368,
-   "source": "MTA",
-   "official": true,
-   "cc": [
-    "US"
-   ]
-  },
-  {
-   "t": "MTA Board Approves Agreement to Advance Accessibility at Delancey St-Essex St station as Part of Essex Crossing Housing Development",
-   "link": "https://www.mta.info/press-release/mta-board-approves-agreement-advance-accessibility-delancey-st-essex-st-station-part",
-   "at": 1797455090,
    "source": "MTA",
    "official": true,
    "cc": [
@@ -477,16 +475,6 @@
    "official": true,
    "cc": [
     "GB"
-   ]
-  },
-  {
-   "t": "Amtrak Ridership Surges to Record 37.1 Million",
-   "link": "https://media.amtrak.com/2026/11/amtrak-ridership-surges-to-record-37-1-million/",
-   "at": 1795530720,
-   "source": "Amtrak",
-   "official": true,
-   "cc": [
-    "US"
    ]
   },
   {
