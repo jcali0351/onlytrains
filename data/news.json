@@ -1,6 +1,27 @@
 {
- "checked": "2026-12-29 14:59 UTC",
+ "checked": "2026-12-30 14:16 UTC",
  "items": [
+  {
+   "t": "Office of Rail and Road January 2027 newsletter",
+   "link": "https://www.orr.gov.uk/search-news/office-rail-and-road-january-2027-newsletter",
+   "at": 1798636231,
+   "source": "Office of Rail and Road",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "Morocco to invest $US 3.5bn in 2027",
+   "link": "https://www.railjournal.com/passenger/main-line/morocco-to-invest-us-3-5bn-in-2027/",
+   "at": 1798565253,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "MA",
+    "US"
+   ]
+  },
   {
    "t": "Eight French cities to get new Serm networks",
    "link": "https://www.railjournal.com/regions/europe/eight-french-cities-to-get-new-serm-networks/",
@@ -282,14 +303,6 @@
    ]
   },
   {
-   "t": "FS seeks to restore profitability in €200bn investment plan",
-   "link": "https://www.railjournal.com/financial/fs-seeks-to-restore-profitability-in-e200bn-investment-plan/",
-   "at": 1797853657,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "FS Group to Invest €200 Billion into High-Speed Rail & Rolling Stock",
    "link": "https://railway-news.com/fs-group-to-invest-e200-billion-into-high-speed-rail-rolling-stock/",
    "at": 1797853482,
@@ -504,16 +517,6 @@
    "source": "Railway Technology",
    "official": false,
    "cc": []
-  },
-  {
-   "t": "Ten years on from Sandilands: remembering the tragedy and the progress made",
-   "link": "https://www.orr.gov.uk/search-news/ten-years-sandilands-remembering-tragedy-and-progress-made-0",
-   "at": 1794229053,
-   "source": "Office of Rail and Road",
-   "official": true,
-   "cc": [
-    "GB"
-   ]
   }
  ]
 }
