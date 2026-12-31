@@ -1,6 +1,46 @@
 {
- "checked": "2026-12-30 14:16 UTC",
+ "checked": "2026-12-31 14:29 UTC",
  "items": [
+  {
+   "t": "China opens around 800km of new railways",
+   "link": "https://www.railjournal.com/passenger/high-speed/china-opens-around-800km-of-new-railways/",
+   "at": 1798717158,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CN"
+   ]
+  },
+  {
+   "t": "China steps up high-speed rail services",
+   "link": "https://www.railjournal.com/passenger/high-speed/china-steps-up-high-speed-rail-services/",
+   "at": 1798715621,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "CN"
+   ]
+  },
+  {
+   "t": "Nigeria postpones commissioning of standard-gauge projects",
+   "link": "https://www.railjournal.com/passenger/main-line/nigeria-postpones-commissioning-of-standard-gauge-projects/",
+   "at": 1798702802,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "NG"
+   ]
+  },
+  {
+   "t": "DB Regio to order Germany’s first tilting BEMUs",
+   "link": "https://www.railjournal.com/passenger/main-line/db-regio-to-order-germanys-first-tilting-bemus/",
+   "at": 1798647156,
+   "source": "International Railway Journal",
+   "official": false,
+   "cc": [
+    "DE"
+   ]
+  },
   {
    "t": "Office of Rail and Road January 2027 newsletter",
    "link": "https://www.orr.gov.uk/search-news/office-rail-and-road-january-2027-newsletter",
@@ -157,24 +197,6 @@
    "cc": []
   },
   {
-   "t": "Delhi Metro secures Japanese loan",
-   "link": "https://www.railjournal.com/passenger/metros/delhi-metro-secures-japanese-loan/",
-   "at": 1797958329,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "JP"
-   ]
-  },
-  {
-   "t": "Preferred bidder selected for Hong Kong’s Kai Tak mass transit project",
-   "link": "https://www.railjournal.com/passenger/light-rail/preferred-bidder-selected-for-hong-kongs-kai-tak-mass-transit-project/",
-   "at": 1797954342,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
-  },
-  {
    "t": "Amtrak to Restore Silver Star & Capitol Limited Services in March 2027",
    "link": "https://railway-news.com/amtrak-to-restore-silver-star-capitol-limited-services-in-march-2027/",
    "at": 1797944606,
@@ -243,24 +265,6 @@
    "cc": [
     "US"
    ]
-  },
-  {
-   "t": "German government and DB sign €83bn infrastructure investment deal",
-   "link": "https://www.railjournal.com/infrastructure/german-government-signs-infrastructure-performance-agreement/",
-   "at": 1797878251,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": [
-    "DE"
-   ]
-  },
-  {
-   "t": "Alstom ends locomotive production in Kassel",
-   "link": "https://www.railjournal.com/regions/europe/alstom-ends-locomotive-production-in-kassel/",
-   "at": 1797875000,
-   "source": "International Railway Journal",
-   "official": false,
-   "cc": []
   },
   {
    "t": "MTA Announces Record Year for Subway Track Panel Installations",

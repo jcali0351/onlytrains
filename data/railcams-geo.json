@@ -252,6 +252,7 @@
 "JP|Train LIVE CAM from Tajimi Station, Japan": null,
 "JP|ちくてつ ライブ ＶＯＬ２ ＬＩＶＥＣＡＭ 鉄道ライブカメラ CAM": null,
 "JP|の箱の笠寺駅": null,
+"JP|エンタメライブカメラ 列車が通過します ご注意ください": null,
 "JP|カキカラ!! ライブカメラ TOKYO SHINJUKU 東京 新宿 鉄道 Camera JR 西武鉄道 Seibu": null,
 "JP|フリー動画 さいたま市鉄道ライブカメラ JR上野東京ライン・京浜東北線・湘南新宿ライン・東北本線の運行情報": null,
 "JP|ライブカメラ 列車が通過します ご注意ください JR苗穂駅ー札幌駅間": null,
@@ -632,6 +633,10 @@
 "US|Cresson, Pennsylvania": [
 40.4598,
 -78.5917
+],
+"US|Creston, IA": [
+41.0586,
+-94.3614
 ],
 "US|Cumberland": [
 40.1542,
