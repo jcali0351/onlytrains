@@ -1,6 +1,26 @@
 {
- "checked": "2026-12-31 14:29 UTC",
+ "checked": "2027-01-01 14:55 UTC",
  "items": [
+  {
+   "t": "Biggest Great British Rail Sale yet: 4 million half-price tickets on offer",
+   "link": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+   "at": 1798761668,
+   "source": "UK Department for Transport",
+   "official": true,
+   "cc": [
+    "GB"
+   ]
+  },
+  {
+   "t": "A 2026 holiday message from Paul Grether, Long Island Rail Road Acting President",
+   "link": "https://www.mta.info/article/2026-holiday-message-paul-grether-long-island-rail-road-acting-president",
+   "at": 1798736159,
+   "source": "MTA",
+   "official": true,
+   "cc": [
+    "US"
+   ]
+  },
   {
    "t": "China opens around 800km of new railways",
    "link": "https://www.railjournal.com/passenger/high-speed/china-opens-around-800km-of-new-railways/",
